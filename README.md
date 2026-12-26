@@ -24,5 +24,6 @@ Readers' browsers keep every piece of the map, so that it opens at once next tim
 | `d/` | villages, one file per district |
 | `r/` | streets, in packs of small squares; `data/cells.bin` says where each square lies |
 | `fonts/` | the typefaces, with their licence |
+| `tools/` | the scripts that made the data, with a [guide](tools/README.md); the website does not need them |
 
 The sources of all figures and borders are on the Sources page of the site.
