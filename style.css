@@ -852,3 +852,9 @@ header h1{font-size:25px}.jw{line-height:1.05}header h1 small{margin-top:1px}
 
 @media(min-width:901px) and (max-width:1250px){#hn{gap:11.5px}}
 @media(min-width:901px) and (max-width:1300px){#htl{left:calc(34% + 32px)}}
+/* the flat map of the homepage: its pictures lie on one sheet in map units, and only the sheet is moved */
+#hp{position:absolute;left:0;top:0;width:0;height:0;transform-origin:0 0;will-change:transform;pointer-events:none}#hp[hidden]{display:none}#hp canvas{inset:auto;left:0;top:0;transform-origin:0 0;will-change:transform,opacity;animation:none;mask-image:none;pointer-events:none}#hp.pic canvas:not([style*="2000000"]){visibility:hidden}
+#home,#home.night{background:none;transition:none;isolation:isolate}@media(max-width:900px){header{position:relative}}#hbg{position:fixed;inset:0;z-index:-1;background:var(--sea);transition:background-color .9s var(--ease);will-change:transform;pointer-events:none}.night #hbg{background:#0a1120}
+@media(prefers-reduced-motion:reduce){#hbg{transition:none}}
+/* the parts of the page carry the same names as their addresses: the browser must not scroll to them by itself */
+#home,#map,#seat,#about{scroll-margin-top:200vh}
