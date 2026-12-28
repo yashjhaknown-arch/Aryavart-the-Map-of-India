@@ -775,8 +775,8 @@ header h1 a{display:block}header h1 small{display:block;font:400 12.5px/1.2 Mukt
  .yrs.dl{--D:124px}.foot .yrs.dl .dm{width:calc(var(--D)*.6)}.foot #pil .kt b.xl{font-size:14px;width:min-content;margin-inline:auto}
  .dl .rw{width:32px;height:32px;margin-left:-16px;bottom:-6px}.dl .rw svg{width:17px;height:17px}
  .dl .yy{font-size:25px}.dm{top:49%}
- .foot .dl .yt,.foot .dl .kt span{position:absolute;left:calc(50% + var(--D)*.5 + 10px);bottom:-6px;width:max-content;max-width:min(178px,calc(100vw - 226px));text-align:left;font-size:13.5px;line-height:1.25;color:var(--ink);background:color-mix(in srgb,var(--card) 88%,transparent);padding:3px 8px;border-radius:3px;text-wrap:pretty}
- .foot .dl .gx{bottom:-2px}.foot #yrs .yt{bottom:36px}.foot #pil:not(:has(.gx>*)) .kt span{bottom:-39px}
+ .foot .dl .yt,.foot .dl .kt span{position:absolute;left:calc(50% + var(--D)*.5 + 10px);bottom:-6px;width:max-content;max-width:min(178px,calc(100vw - 204px));text-align:left;font-size:13.5px;line-height:1.25;color:var(--ink);background:color-mix(in srgb,var(--card) 88%,transparent);padding:3px 8px;border-radius:3px;text-wrap:pretty}
+ .foot .dl .gx{bottom:-2px}.foot #yrs .yt{left:calc(50% + var(--D)*.5 + 38px);bottom:-43px;max-width:min(178px,calc(100vw - 232px))}.foot #pil:not(:has(.gx>*)) .kt span{bottom:-39px}
  #syr .yt,#vyr .yt,#tur .yt{display:none}#syr .dm,#vyr .dm,#tur .dm{top:47%}#hyr .yt{position:absolute;top:calc(100% + var(--D)*.5 + 4px);width:max-content;font-size:13px}#hyr .dm{top:47%}
  .ptg{grid-template-columns:minmax(0,1fr);gap:16px}.ptd.dl{--D:140px;justify-self:center}
 }
