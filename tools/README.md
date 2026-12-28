@@ -299,6 +299,7 @@ Roads, railways, airports, ports, power, mines, industry, tap water and bank acc
 | `fl1` | Long unbroken routes for the moving pictures: highways, railways, metro, rivers |
 | `dev15` | Corrections to the development data, each with its source |
 | `src15` | One list of sources for the whole site: key → (name, what and when, link, kind) |
+| `met` | Metro stations of the open map: duplicates joined, open or being built, compared with the published lists; the newest Jan Dhan figures by state → `data/metro.json`, `data/now.json` |
 
 ### Rivers, dams and tunnels: `rivers/`
 
