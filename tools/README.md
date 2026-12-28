@@ -99,6 +99,7 @@ Borders of the assembly and Lok Sabha seats, the people in them, and the search 
 | `rd5` | Redrawn states + unchanged states → out12/fix.geojson |
 | `setq` | The final outlines with the facts of the site; people, town share, religion mix and Lok Sabha sums from the villages inside them |
 | `jkswap` | Sopore and Uri carried each other's outline: the villages are changed over (once) |
+| `nabadwip` | Nabadwip and Krishnanagar Dakshin sat under each other's Lok Sabha seat: outlines and figures of the two Lok Sabha seats put right (once) |
 | `r14b . re13` | The same as w10b, for the final outlines |
 | `r10cn . re13` | The same, for the final outlines |
 | `d11` | The 2011 district of every seat, by the name in use so far → out12/d11.pkl |
@@ -394,6 +395,20 @@ Run from the main folder, e.g. `python3 -I tools/booths/a2.py 2024 up,ga`. The t
 | `ix` | The index `b/i<year>.json` and the picture of the whole country |
 | `ck` | Reads the packs as the page does and compares them with the table |
 | `tr`, `sc` | Booth names written in Indian scripts, spelled in English; the states' short names |
+
+The years before 2019 and the Vidhan Sabha elections came later and from many places, so they have their own chain (folders `work/booth/` and `work/b14/`):
+
+| Script | What it does |
+| --- | --- |
+| `ccget`, `orgx` | Fetch copies of Form 20 sheets: from the public web archive Common Crawl, and out of the archives of Orgpedia |
+| `f20`, `f20b`, `f20c` | Read the numbers off a sheet by the place of the words on the page, also from pages scanned sideways |
+| `hdr`, `kd` | The names printed over the columns; Hindi typed in the old Kruti Dev font |
+| `segs`, `split`, `mend` | Files that hold several assembly seats; numbers broken in two |
+| `off` | The official results of Lok Dhaba (Trivedi Centre for Political Data) for the check |
+| `mt` | Which column is which candidate: by name and by the official sums |
+| `cv`, `vs` | The same for tables others have already typed or read (DataMeet, Raphael Susewind, india-boothresults, SAGE) |
+| `l2`, `pk2`, `ix2` | Place, pack and index, as `l1`, `pk` and `ix`, with a line for every election: `2014`, `2010v` and so on |
+| `acc`, `strays` | How far off an estimated place is; places that fall outside their state |
 
 ### Shared helpers: `shared/`
 
