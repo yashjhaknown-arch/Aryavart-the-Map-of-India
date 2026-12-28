@@ -8,13 +8,14 @@ import hashlib,json,os,re,glob
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 sha=lambda b:hashlib.sha256(b).hexdigest()[:8]
 read=lambda p:open(p,'rb').read()
-single=sorted(glob.glob('data/**/*.json',recursive=True)+glob.glob('[scn]/*.json'))+['data/cells.bin','data/cube.bin','data/things.bin','mesh.js']
+single=sorted(glob.glob('data/**/*.json',recursive=True)+glob.glob('[scnb]/*.json')+glob.glob('b/*.png'))+['data/cells.bin','data/cube.bin','data/things.bin','mesh.js']
 V={p.replace(os.sep,'/'):[sha(read(p)),max(1,round(os.path.getsize(p)/1000))] for p in single}
 D=sorted(glob.glob('d/*.bin'));tag={open(p,'rb').read(4).hex() for p in D};assert len(tag)==1,'the district files do not belong together'
 P=sorted(glob.glob('r/*.bin'))
 S={'d/':[tag.pop(),round(sum(map(os.path.getsize,D))/len(D)/1000)],'r/':[sha(b''.join(hashlib.sha256(read(p)).digest() for p in P)+read('data/cells.bin')),40]}
+U=sorted(glob.glob('b/*.bin'));S['b/']=[sha(b''.join(hashlib.sha256(read(p)).digest() for p in U)),40]
 h=open('index.html',encoding='utf-8').read()
 h,n=re.subn(r'/\*v\*/.*?/\*v\*/',lambda _:f'/*v*/V={json.dumps(V,separators=(",",":"))},S={json.dumps(S,separators=(",",":"))}/*v*/',h,flags=re.S);assert n==1
 h,k=re.subn(r'((?:src|href)=")((?:lib/)?[\w.-]+\.(?:js|css))(?:\?v=\w+)?"',lambda m:f'{m[1]}{m[2]}?v={sha(read(m[2]))}"',h)
 open('index.html','w',encoding='utf-8',newline='').write(h)
-print(len(V),'files,',len(D),'districts,',len(P),'street packs and',k,'parts of the page stamped')
+print(len(V),'files,',len(D),'districts,',len(P),'street packs,',len(U),'booth packs and',k,'parts of the page stamped')

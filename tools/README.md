@@ -380,6 +380,20 @@ The last step. These are the only scripts that read or change the website itself
 | `cube` | Everything together → data/cube.bin |
 | `things` | The turbine, the bulb, the tap and the other things made of cubes → data/things.bin |
 
+### Polling booths: `booths/`
+
+Run from the main folder, e.g. `python3 -I tools/booths/a2.py 2024 up,ga`. The two tables of [SAGE](https://doi.org/10.7910/DVN/YGJR1L) (India 2019 and 2024) go to `work/sage/`; `site.json` (official results), `acpoly.json` (seat outlines) and the Election Commission's station list of 2017 are taken from the site and the earlier steps.
+
+| Script | What it does |
+| --- | --- |
+| `a2` | One file for each state and year: every booth with the votes of every candidate |
+| `m2` | Which assembly seat and Lok Sabha seat a part of the table belongs to, by name, place and candidates |
+| `l1` | Where each booth stands: official place, place found by name, or estimated |
+| `pk` | Leaves out rows that cannot be right and writes the packs `b/<state><year>.bin` |
+| `ix` | The index `b/i<year>.json` and the picture of the whole country |
+| `ck` | Reads the packs as the page does and compares them with the table |
+| `tr`, `sc` | Booth names written in Indian scripts, spelled in English; the states' short names |
+
 ### Shared helpers: `shared/`
 
 Used by the scripts above, not run by themselves.

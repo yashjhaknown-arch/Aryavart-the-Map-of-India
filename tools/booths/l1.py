@@ -1,0 +1,76 @@
+# where each booth stands. exact points stay if they lie in their seat; named booths are looked up in the 2017 list; the rest take the place of the booth at the same position in the list
+import pickle,json,glob,os,sys,re,math,collections,numpy as np
+from rapidfuzz import fuzz,process
+sys.path.insert(0,'tools/booths')
+B='work/';M={}
+for f in glob.glob(B+'map2_*.json'):M.update(json.load(open(f)))
+from shapely import contains_xy,distance,points,prepare
+PG=pickle.load(open(B+'pgup.pkl','rb'));AP=json.load(open(B+'acpoly.json'));NM={i:n for i,n,*_ in AP}
+R=math.pi/180;sc=1000/((97.6-68)*R);y0=math.log(math.tan(math.pi/4+37.3*R/2))
+def proj(x,y):return (x-68)*R*sc,(y0-np.log(np.tan(np.pi/4+y*R/2)))*sc
+def nm(s):
+    s=re.sub(r'\b(govt|government|primary|upper|school|p\.?s|u\.?p\.?s|room|no|kaksh|kamra|vidyalay|vidyalaya|prathmik|prathamik|building|bhawan|bhavan|east|west|north|south|side|wing|part|left|right|middle|high|sec|sr|jr|junior|senior|the|of|and|at|new|old|z|zp|g|r|k|centre|center|anganwadi|aanganwadi|panchayat|office|hall|community)\b',' ',re.sub(r'[^a-z0-9 ]',' ',s.lower()));s=re.sub(r'\d+',' ',s)
+    for a,b in(('aa','a'),('ee','i'),('oo','u'),('w','v'),('sh','s'),('th','t'),('dh','d'),('bh','b'),('kh','k'),('gh','g'),('ph','p'),('ch','c'),('z','j'),('y','i')):s=s.replace(a,b)
+    return ' '.join(re.sub(r'(.)\1',r'\1',s).split())
+P0=pickle.load(open(B+'../out12/ps.pkl','rb'));XY=pickle.load(open(B+'../out12/ps8.pkl','rb'))[2];LI=collections.defaultdict(list)
+SN={}
+for i,(st,ac,part,lo,la,an,bn) in enumerate(P0):
+    x,y=XY[i]
+    if x==x and y==y and 60<x<100:LI[(st,ac)].append((part,x,y,bn))
+    SN[(st,ac)]=an.strip()
+EX={'Government (ECI polling station GPS)','Government (KGIS polling station)','Government (Odisha CEO booth map)','Government (UDISE+ school)','Government (UDISE+ village schools)','Government (KGIS polling area)'}
+def near(q,x,y,tol=1.2):
+    X,Yy=proj(x,y);return distance(q,points(X,Yy))<=tol
+T=collections.Counter()
+for st in sys.argv[2].split(','):
+    Y=int(sys.argv[1]);f=B+f'raw/{st}{Y}.pkl'
+    if not os.path.exists(f):continue
+    S=pickle.load(open(f,'rb'));old=st in('as','jk') and Y==2019
+    ol={(s,a):nm(n) for (s,a),n in SN.items() if s==st or st=='jk' and s in('jk','la')} if old else {}
+    for x in S:
+        m=M[f"{Y}|{st}|{x['n']}"];ac=m['ac'];b=x['b'];n=len(b);q=PG.get(ac)
+        lon=np.array([z[4] for z in b],float);lat=np.array([z[3] for z in b],float);ty=[z[5] for z in b]
+        kind=np.array([0 if t is None else 3 if t.startswith('Inferred') else 1 if t.replace(' (same building)','') in EX else 2 for t in ty])# 1 exact 2 by village or address 3 estimated 0 none
+        kind[~(lon==lon)]=0
+        if q is not None and n:
+            i=np.where(kind>0)[0]
+            if len(i):
+                ok=near(q,lon[i],lat[i]);T['outside its seat']+=int((~ok & (kind[i]!=3)).sum());kind[i[~ok]]=0
+        if ac:L=LI.get((st,int(ac.split('-')[1])),[]) if st!='la' else []
+        elif old:
+            k=process.extractOne(nm(x['n']),ol,score_cutoff=80);L=LI.get(k[2],[]) if k else []
+        else:L=LI.get((st,1),[]) if st in('ch','ld') else []
+        L=sorted(L);T['booths']+=n
+        if L and q is not None:
+            la=np.array([(l[1],l[2]) for l in L]);ok=near(q,la[:,0],la[:,1]);L=[l for l,o in zip(L,ok) if o]
+        src=np.array([1 if k==1 else 2 if k==2 else 3 if k==3 else 0 for k in kind])
+        if L:
+            ln=[nm(l[3] or '') for l in L];nL=len(L);want=[j for j in range(n) if src[j] in(0,3) and (b[j][1] or b[j][2])]
+            used=np.full(n,-1)
+            if want:
+                qn=[nm((b[j][1] or '')+(' ' if b[j][1] and b[j][2] and b[j][2] not in b[j][1] else '')+(b[j][2] if b[j][2] and (not b[j][1] or b[j][2] not in b[j][1]) else '')) for j in want]
+                D=process.cdist(qn,ln,scorer=fuzz.token_set_ratio,dtype=np.uint8);E=process.cdist(qn,ln,scorer=fuzz.ratio,dtype=np.uint8)
+                pos=np.arange(nL)/max(1,nL-1)
+                for a,j in enumerate(want):
+                    if len(qn[a])<4:continue
+                    off=np.abs(pos-j/max(1,n-1));s=np.maximum(E[a],D[a]*.96)-120*np.maximum(0,off-.04);k=int(np.argmax(s))
+                    if max(E[a][k],D[a][k]*.96)>=86 and off[k]<.12 and len(ln[k])>=4:
+                        if src[j]==0 or src[j]==3:lon[j],lat[j]=L[k][1],L[k][2];src[j]=4;used[j]=k
+            # the rest: between the neighbours that are known in the list
+            an=[(j,used[j]) for j in range(n) if used[j]>=0]
+            # keep a rising chain of anchors
+            ch=[]
+            for j,k in an:
+                while ch and ch[-1][1]>k:ch.pop()
+                ch.append((j,k))
+            ax=[-1]+[c[0] for c in ch]+[n];ay=[-1]+[c[1] for c in ch]+[nL]
+            for j in np.where(src==0)[0]:
+                k=int(round(np.interp(j,ax,ay)));k=min(max(k,0),nL-1);lon[j],lat[j]=L[k][1],L[k][2];src[j]=5
+        i=np.where(src==0)[0]
+        g=np.where(src>0)[0]
+        if len(i) and len(g):
+            for j in i:
+                a=g[g<j];c=g[g>j];h=a[-1] if len(a) and (not len(c) or j-a[-1]<=c[0]-j) else c[0];lon[j],lat[j]=lon[h],lat[h];src[j]=5
+        T.update({f's{k}':int(v) for k,v in zip(*np.unique(src,return_counts=True))});x['x']=lon;x['y']=lat;x['s']=src;x['ac']=ac;x['pc']=m['pc']
+    pickle.dump(S,open(B+f'raw/{st}{Y}l.pkl','wb'),4)
+print(sys.argv[1],sys.argv[2][:8],dict(T));json.dump(dict(T),open(B+f'raw/_l{sys.argv[1]}{sys.argv[2][:2]}.json','w'))

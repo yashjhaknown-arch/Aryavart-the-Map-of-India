@@ -23,6 +23,7 @@ Readers' browsers keep every piece of the map, so that it opens at once next tim
 | `c/` | census figures, one file per state |
 | `d/` | villages, one file per district |
 | `r/` | streets, in packs of small squares; `data/cells.bin` says where each square lies |
+| `b/`, `booth.js` | polling booths: one pack per state and election, their index, and the page that shows them |
 | `fonts/` | the typefaces, with their licence |
 | `tools/` | the scripts that made the data, with a [guide](tools/README.md); the website does not need them |
 
