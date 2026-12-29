@@ -62,7 +62,7 @@ function paintDots(c,D,q){const w=c.canvas.width,h=c.canvas.height,im=c.createIm
  else for(let i=0;i<D.n;i++)if(i<from||i>=to)put(i,q?.16:al(i));
  c.putImageData(im,0,0)}
 function bake(){clearTimeout(bakeT);bakeT=0;if(!mode||!W)return;const s=document.createElement('canvas');s.width=W*R;s.height=H*R;const c=s.getContext('2d'),set=()=>c.setTransform(t.k*R,0,0,t.k*R,t.x*R,t.y*R),line=(p,w,k,a=1)=>{c.globalAlpha=a;c.strokeStyle=k;c.lineWidth=w/t.k;c.stroke(p);c.globalAlpha=1};set();c.lineJoin='round';
- const nb=A.nb&&A.nb();if(nb){c.fillStyle=C.nb;c.fill(nb,'evenodd');line(nb,.8,C.bedge,.35)}else if(nbT<12){nbT++;later(500)}/* the countries around are land, not sea */
+ const nb=A.nb&&A.nb();if(nb){c.fillStyle=C.nb;c.fill(nb,'evenodd');line(nb,.8,C.bedge,.35);A.nbEnd(c,-t.x/t.k,-t.y/t.k,(W-t.x)/t.k,(H-t.y)/t.k)}else if(nbT<12){nbT++;later(500)}/* the countries around are land, not sea */
  c.fillStyle=C.bland;c.fill(A.IND);
  if(mode.pic){c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';c.globalAlpha=S.st?.14:1;c.drawImage(S.st?mode.pic.c:only(mode.pic,P),0,0,1000,1090);c.globalAlpha=1}
  for(const x of A.ST)line(x.path,.9,C.bedge,S.st?.5:.8);line(A.IND,1.3,C.bedge);

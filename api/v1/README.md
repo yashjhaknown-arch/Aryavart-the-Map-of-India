@@ -47,13 +47,13 @@ Columns: `level`, `site_id`, `name`, `people_1991`, `people_2001`, `people_2011`
 
 **All figures of the districts** (`indicators-districts.csv`, 789 rows, label b, CC BY-NC-SA 4.0 (SHRUG))  
 Every measure the atlas shows, for 752 districts, the states and India.  
-Columns: 165 columns, named in the first two rows
+Columns: 116 columns, named in the first two rows
 
 **All figures of the Lok Sabha seats** (`indicators-lok-sabha.csv`, 543 rows, label d, CC BY-NC-SA 4.0 (SHRUG))  
 The same measures for the 543 seats.  
-Columns: 165 columns, named in the first two rows
+Columns: 116 columns, named in the first two rows
 
-**What the columns of the two tables above mean** (`indicators-columns.csv`, 161 rows, label b, free to use)  
+**What the columns of the two tables above mean** (`indicators-columns.csv`, 112 rows, label b, free to use)  
 Full name, unit, subject and time of every measure.  
 Columns: `column`, `what`, `unit`, `subject`, `time`
 
