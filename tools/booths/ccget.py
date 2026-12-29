@@ -18,11 +18,16 @@ def go(j):
             if r.status_code==206:
                 CN[206]+=1;ROW[0]=0
                 dl[0]=max(LOW,dl[0]*.95)
-                x=gzip.decompress(r.content);h=x.index(b'\r\n\r\n');h2=x.index(b'\r\n\r\n',h+4);hd=x[h+4:h2].decode('latin1');body=x[h2+4:]
+                x=gzip.decompress(r.content)
+                if x[:5]==b'WARC/':h=x.index(b'\r\n\r\n')+4
+                else:h=x.index(b'\n')+1  # the older form: one line, then the answer of the server
+                h2=x.find(b'\r\n\r\n',h);h2,w=(h2,4) if h2>=0 else (x.index(b'\n\n',h),2);hd=x[h:h2].decode('latin1');body=x[h2+w:]
                 if re.search(r'transfer-encoding:\s*chunked',hd,re.I) and re.match(rb'^[0-9a-fA-F]+\r\n',body[:12]):
                     o=b'';q=body
                     while q:
-                        e=q.index(b'\r\n');z=int(q[:e].split(b';')[0],16)
+                        e=q.find(b'\r\n')
+                        if e<0:break  # the copy in the archive is cut off here
+                        z=int(q[:e].split(b';')[0],16)
                         if not z:break
                         o+=q[e+2:e+2+z];q=q[e+4+z:]
                     body=o

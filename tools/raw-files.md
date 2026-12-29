@@ -62,6 +62,20 @@ A folder called `owner__name` holds the GitHub project `https://github.com/owner
 | `rv/dem/` | heights of the land | [AWS Terrain Tiles](https://registry.opendata.aws/terrain-tiles/), loaded by `tn3` and `tn5` |
 | `dl/ne/`, `dl10/wa/package` | rivers and coasts of the neighbours | [Natural Earth](https://www.naturalearthdata.com/); the second through the npm package `world-atlas` |
 
+## Poverty, schooling, health and nature
+
+| Folder in `work/more/` | What it holds | From |
+| --- | --- | --- |
+| `mpi/mpi.pdf` | poverty by district, 2015–16 and 2019–21 | [NITI Aayog, Progress Review 2023](https://www.niti.gov.in/sites/default/files/2023-08/India-National-Multidimentional-Poverty-Index-2023.pdf) |
+| `nfhs6d/` | the health survey of 2023–24 and 2019–21 by district | [nfhs6-district-data-india](https://github.com/nabinpatra007/nfhs6-district-data-india) |
+| `nfhs6/` | the states in the surveys since 2005 | [Pakhare and Joshi, 2026](https://doi.org/10.5281/zenodo.20460014) |
+| `wd/` | text of the Wikipedia lists of institutes, tiger reserves and world heritage sites, and their places in Wikidata and OpenStreetMap | [Wikipedia](https://en.wikipedia.org/wiki/Institutes_of_National_Importance), December 2026 |
+| `imd/` | rain of every day, one file a year | [India Meteorological Department](https://imdpune.gov.in/cmpg/Griddata/Rainfall_25_Bin.html) |
+| `pw/` | monthly rain, for the check | [NASA POWER](https://power.larc.nasa.gov/) |
+| `ib/ni.csv` | cyclones of the North Indian Ocean | [IBTrACS, NOAA](https://www.ncei.noaa.gov/products/international-best-track-archive) |
+| `eq/eq.csv` | earthquakes of magnitude 5 or more since 1900 | [United States Geological Survey](https://earthquake.usgs.gov/earthquakes/search/) |
+| `fsi/v2.pdf` | forest by district, 2023 | [Forest Survey of India, volume 2](https://fsi.nic.in/uploads/isfr2023/isfr_book_eng-vol-2_2023.pdf) |
+
 ## Voter rolls
 
 Only totals by seat and district were ever collected, never the names of voters.

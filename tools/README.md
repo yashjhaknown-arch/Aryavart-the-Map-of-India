@@ -383,6 +383,34 @@ The last step. These are the only scripts that read or change the website itself
 | `cube` | Everything together → data/cube.bin (phones), data/cubef.bin (computers), data/lines.bin (borders, rivers, roads, railways, lakes) and data/relief.webp (the shaded land) |
 | `heights` | How high each river runs from its spring to its mouth, written into data/rivers.json, and data/height.webp for the relief in the stories |
 
+### Poverty, schooling, health and colleges: `people/`
+
+Run from the main folder, in this order, e.g. `python3 tools/people/mpi1.py`. `work/local.json` is `data/local.json`, unpacked with `shared/pk.py`. The last script writes `data/life.json`, exactly as it is on the site.
+
+| Script | What it does |
+| --- | --- |
+| `dm` | Finds the district of the atlas for a name in the survey. The other scripts use it |
+| `mpi1` | Poverty by district, read out of the report of NITI Aayog |
+| `people` | The health survey of 2023–24 and 2019–21 and the poverty figures, put on the districts of the atlas. Newer districts take the figure of the district they were cut from |
+| `people2` | Adds the states in four surveys since 2005 → data/life.json |
+| `inst`, `inst4` | The institutes of national importance with their places, and four places moved after a look at the open map → data/life.json |
+| `lf1` | A look at the ranges of the figures, to find misread ones |
+
+### Rain, storms, earthquakes, forests, tigers and heritage: `nature/`
+
+Run from the main folder, in this order. The last two write `data/nature.json`, `data/rain.json`, `data/rain.webp` and `data/monsoon.webp`, exactly as they are on the site.
+
+| Script | What it does |
+| --- | --- |
+| `imd` | Loads the rain of every day on a grid of 0.25°, 1991 to 2025 (890 MB) |
+| `rain` | Adds the days up to months → work/more/rain.npz |
+| `power` | Loads the monthly rain of NASA POWER, for the check |
+| `qc`, `qc2` | Compares every point of the rain grid with its surroundings and with NASA’s record → work/more/qc.npz |
+| `storm`, `lists`, `fsi1` | A first look at the cyclones, the lists of tiger reserves and heritage sites, and the forest tables read out of the report |
+| `nature`, `nature2` | Cyclones, earthquakes, forests, tiger reserves and heritage sites, put on the map |
+| `nature3` | The rain without the points that fitted neither their surroundings nor NASA’s record: averages, districts, states and the two pictures |
+| `land` | Where each cyclone crossed the coast, and on which day |
+
 ### Polling booths: `booths/`
 
 Run from the main folder, e.g. `python3 -I tools/booths/a2.py 2024 up,ga`. The two tables of [SAGE](https://doi.org/10.7910/DVN/YGJR1L) (India 2019 and 2024) go to `work/sage/`; `site.json` (official results), `acpoly.json` (seat outlines) and the Election Commission's station list of 2017 are taken from the site and the earlier steps.

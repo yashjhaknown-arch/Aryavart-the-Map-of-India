@@ -8,7 +8,7 @@ import hashlib,json,os,re,glob
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 sha=lambda b:hashlib.sha256(b).hexdigest()[:8]
 read=lambda p:open(p,'rb').read()
-single=sorted(glob.glob('data/**/*.json',recursive=True)+glob.glob('[scnb]/*.json')+glob.glob('b/*.png'))+['data/cells.bin','data/cube.bin','data/cubef.bin','data/lines.bin','data/relief.webp','data/height.webp','mesh.js']
+single=sorted(glob.glob('data/**/*.json',recursive=True)+glob.glob('[scnb]/*.json')+glob.glob('b/*.png'))+['data/cells.bin','data/cube.bin','data/cubef.bin','data/lines.bin','data/relief.webp','data/height.webp','data/rain.webp','data/monsoon.webp','mesh.js','nature.js']
 V={p.replace(os.sep,'/'):[sha(read(p)),max(1,round(os.path.getsize(p)/1000))] for p in single}
 D=sorted(glob.glob('d/*.bin'));tag={open(p,'rb').read(4).hex() for p in D};assert len(tag)==1,'the district files do not belong together'
 P=sorted(glob.glob('r/*.bin'))

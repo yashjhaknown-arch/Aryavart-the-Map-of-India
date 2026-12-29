@@ -1,0 +1,3 @@
+cd work/more/pw
+g(){ for q in "$@"; do IFS=, read a b c d <<<"$q"; f=p_${a}_${c}.csv; [ -s $f ] && [ $(wc -l <$f) -gt 500 ] && continue; for k in 1 2 3; do curl -s --max-time 170 -A 'atlas-data-check/1.0' -o $f.tmp "https://power.larc.nasa.gov/api/temporal/monthly/regional?parameters=PRECTOTCORR&community=AG&longitude-min=$a&longitude-max=$b&latitude-min=$c&latitude-max=$d&start=1991&end=2025&format=CSV"; [ $(wc -l <$f.tmp) -gt 500 ] && { mv $f.tmp $f; break; }; sleep 6; done; echo $f $(wc -l <$f 2>/dev/null) $(head -c 160 $f.tmp 2>/dev/null); done; }
+g 68,77.5,6.5,16 68,77.5,16.5,26 68,77.5,26.5,36 & g 78,87.5,6.5,16 78,87.5,16.5,26 78,87.5,26.5,36 & g 88,97.5,6.5,16 88,97.5,16.5,26 88,97.5,26.5,30 73,82.5,36.5,38.5 & wait; echo done
