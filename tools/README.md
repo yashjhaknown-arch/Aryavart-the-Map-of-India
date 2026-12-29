@@ -413,6 +413,7 @@ Run from the main folder, in this order. The last two write `data/nature.json`, 
 | `land` | Where each cyclone crossed the coast, and on which day |
 | `villages` | Every village of 2011 with its place, its district of today and its sown land |
 | `fields` | Crops by district and season, fruit and spices by state, sown and watered land → `data/fields.bin` (one dot for 5,000 hectares) and `data/fields.json`. The tables of the India Data Portal lie in work/lang: `upag.csv`, `apy.csv`, `irr.csv`, `cls.csv`, `hort.csv` |
+| `wells` | Depth to water in 17,118 observation wells, four seasons a year from 2013 to 2020 → `data/wells.bin`, `data/wells.json` and one file of names and readings for each state in `data/w/` |
 
 ### Polling booths: `booths/`
 
@@ -443,6 +444,7 @@ The years before 2019 and the Vidhan Sabha elections came later and from many pl
 | `samebooth 2019v od` | Where both houses were elected on one day, the booths of the state election take name and place from the Lok Sabha set, if the number of votes agrees |
 | `l2`, `pk2`, `ix2` | Place, pack and index, as `l1`, `pk` and `ix`, with a line for every election: `2014`, `2010v` and so on |
 | `hist` | Every election of a seat side by side: how many booths each party led → `b/h/<state>.json`. Run it after `ix2` |
+| `sets`, `cohere` | Booths without a name are placed by their number or their order in a list. Which list suits an election: the one after which neighbours on the map vote most alike |
 | `acc`, `strays` | How far off an estimated place is; places that fall outside their state |
 | `pair`, `mz09` | Typed sheets whose rows stand on two lines or run over two pages; the first four seats of Mizoram, 2009 |
 | `names`, `allpk` | Party codes and their full names; packs every election again |
@@ -457,6 +459,7 @@ Many sheets are scans. A small reader of printed digits, trained on scans whose 
 | `net`, `pp` | Reads the cells; a ready-made reader (RapidOCR) used as a teacher at the start |
 | `sheets KEY` | Reads all sheets of one election: turn, layout, sums, sub-totals, postal votes, pages scanned twice |
 | `rounds`, `tmpl` | Sheets written round by round; pages with broken lines, read with the columns of the best page |
+| `addpar KEY n,n` | Sheets that arrived later, four at a time, added to the ones already read |
 | `addscan`, `again`, `renum` | Single sheets once more; the weak seats once more; the numbers of the booths |
 | `heads`, `perseat` | Which seat each page of a district's file belongs to, and one file for each seat |
 

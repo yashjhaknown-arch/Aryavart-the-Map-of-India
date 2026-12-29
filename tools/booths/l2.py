@@ -22,7 +22,7 @@ for i,(st,ac,part,lo,la,an,bn) in enumerate(P0):
     if x==x and y==y and 60<x<100:LI[(st,ac)].append((part,x,y,bn))
     SN[(st,ac)]=an.strip()
 # elections held soon before or after another one, in the same stations: the booth of the same number stands where it stood then
-REF={('mz','2009'):'2014',('br','2020v'):'2019',('rj','2018v'):'2019',('rj','2023v'):'2024',('wb','2021v'):'2024',('tn','2021v'):'2019',('hr','2014v'):'2014',('dn','2009'):'2019',('mz','2018v'):'2019',('mz','2013v'):'2014',('uk','2017v'):'2019',('br','2015v'):'2014',('br','2025v'):'2024',('tn','2016v'):'2019',('tn','2011v'):'2009',('hr','2009v'):'2009',('mn','2014'):'2019'}
+REF={('dl','2014'):'list',('dl','2015v'):'list',('mn','2022v'):'2024',('ap','2014'):'list3',('uk','2014'):'list3',('kl','2016v'):'list3',('wb','2016v'):'list',('wb','2014'):'list',('mz','2009'):'2014',('br','2020v'):'2019',('rj','2018v'):'2019',('rj','2023v'):'2024',('wb','2021v'):'2024',('tn','2021v'):'2019',('hr','2014v'):'2014',('dn','2009'):'2019',('mz','2018v'):'2019',('mz','2013v'):'2014',('uk','2017v'):'list3',('pb','2017v'):'list3',('up','2017v'):'list3',('mh','2014v'):'list3',('br','2015v'):'list3',('br','2025v'):'2024',('tn','2016v'):'list3',('tn','2011v'):'2009',('hr','2009v'):'2009',('mn','2014'):'2019'}
 # the middle of each inhabited island of Lakshadweep, from the outlines of the villages
 ISL=dict(agatti=(72.191,10.851),kadmat=(72.775,11.219),amini=(72.725,11.124),kavaratti=(72.633,10.559),andr=(73.681,10.812),kiltan=(73.005,11.482),chetlat=(72.711,11.692),bitra=(72.187,11.598),kalpeni=(73.643,10.074),minicoy=(73.046,8.291))
 def base(s):
@@ -36,7 +36,8 @@ for st in sys.argv[2].split(','):
     if not os.path.exists(f):continue
     S=pickle.load(open(f,'rb'));old=st=='as' and Y<2024 or st=='jk' and Y<2022
     ref=REF.get((st,KEY))
-    if ref and os.path.exists(B+f'raw/{st}{ref}l.pkl'):
+    if ref in('list','list3'):pass# the list of 2017 has the numbers of this very election, so sheets of which only the first pages exist are placed right as well
+    elif ref and os.path.exists(B+f'raw/{st}{ref}l.pkl'):
         for x in pickle.load(open(B+f'raw/{st}{ref}l.pkl','rb')):
             if x['ac'] or x['pc']=='dn-ls-1':LI[(st,int(x['ac'].split('-')[1]) if x['ac'] else 1)]=[(base(b[0]),float(u),float(v),b[1] or b[2]) for b,u,v,k in zip(x['b'],x['x'],x['y'],x['s']) if k>0 and u==u and base(b[0])]
     else:ref=None
@@ -98,8 +99,8 @@ for st in sys.argv[2].split(','):
                         if src[j]==0 or src[j]==3:lon[j],lat[j]=L[k][1],L[k][2];src[j]=4;used[j]=k
             if ref:# by the number, when both elections count the stations alike
                 no=[base(z[0]) for z in b];mx=max([z for z in no if z] or [0]);ix={}
-                for k,l in enumerate(L):ix.setdefault(l[0],k)
-                if mx and abs(max(ix)/mx-1)<.03:
+                for k,l in enumerate(L):ix.setdefault(base(l[0]),k)
+                if mx and (ref=='list' or abs(max(ix)/mx-1)<.03):
                     for j in range(n):
                         if src[j]==0 and no[j] in ix:k=ix[no[j]];lon[j],lat[j]=L[k][1],L[k][2];src[j]=5;used[j]=k;T['by number']+=1
             # the rest: between the neighbours that are known in the list
