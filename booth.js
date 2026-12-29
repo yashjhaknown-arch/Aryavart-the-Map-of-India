@@ -36,9 +36,9 @@ const no=s=>s.replace(/\s*\(.*\)/,'');const url=(o={})=>{const s={...S,...o};ret
 /* ---- the map ---- */
 let sheet=null,old=null,wipe=null,mode=null,raf=0,bakeT=0,C={},live=null,hov=-1,hovF=null,fly=null,pal=null;
 const css=v=>{const e=document.createElement('i');e.style.color=`var(${v})`;document.body.append(e);const c=getComputedStyle(e).color;e.remove();return c};
-const inks=()=>{for(const k of['bland','bline','bedge','ink','mute','bg','card','mari'])C[k]=css('--'+k)};
+const inks=()=>{for(const k of['bland','bline','bedge','ink','mute','bg','card','mari','nb'])C[k]=css('--'+k)};
 const feats=()=>S.st?A.L.ac.F.filter(f=>f.s==S.st||S.st=='jk'&&oldB()&&f.s=='la'):[],stOf=s=>A.ST.find(x=>x.c==s);
-const kick=()=>{if(!raf&&on)raf=requestAnimationFrame(frame)};
+let nbT=0;const kick=()=>{if(!raf&&on)raf=requestAnimationFrame(frame)};
 const size=()=>{const e=cv.parentNode,w=e.clientWidth,h=e.clientHeight,r=Math.min(2,devicePixelRatio||1);if(!w||w==W&&h==H&&r==R)return false;W=w;H=h;R=r;cv.width=W*R;cv.height=H*R;return true};
 const boxOf=()=>{const u=[[1/0,1/0],[-1/0,-1/0]],add=b=>{for(const i of[0,1]){u[0][i]=Math.min(u[0][i],b[0][i]);u[1][i]=Math.max(u[1][i],b[1][i])}};
  if(S.lv=='in')return[[18,8],[985,1086]];if(S.lv=='st'){add(stOf(S.st).b);if(S.st=='jk'&&oldB())add(stOf('la').b);return u}
@@ -55,6 +55,7 @@ function paintDots(c,D,q){const w=c.canvas.width,h=c.canvas.height,im=c.createIm
  else for(let i=0;i<D.n;i++)if(i<from||i>=to)put(i,q?.16:al(i));
  c.putImageData(im,0,0)}
 function bake(){clearTimeout(bakeT);bakeT=0;if(!mode||!W)return;const s=document.createElement('canvas');s.width=W*R;s.height=H*R;const c=s.getContext('2d'),set=()=>c.setTransform(t.k*R,0,0,t.k*R,t.x*R,t.y*R),line=(p,w,k,a=1)=>{c.globalAlpha=a;c.strokeStyle=k;c.lineWidth=w/t.k;c.stroke(p);c.globalAlpha=1};set();c.lineJoin='round';
+ const nb=A.nb&&A.nb();if(nb){c.fillStyle=C.nb;c.fill(nb,'evenodd');line(nb,.8,C.bedge,.35)}else if(nbT<12){nbT++;later(500)}/* the countries around are land, not sea */
  c.fillStyle=C.bland;c.fill(A.IND);
  if(mode.pic){c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';c.globalAlpha=S.st?.14:1;c.drawImage(S.st?mode.pic.c:only(mode.pic,P),0,0,1000,1090);c.globalAlpha=1}
  for(const x of A.ST)line(x.path,.9,C.bedge,S.st?.5:.8);line(A.IND,1.3,C.bedge);
