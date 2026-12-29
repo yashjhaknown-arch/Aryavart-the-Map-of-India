@@ -394,6 +394,7 @@ Run from the main folder, in this order, e.g. `python3 tools/people/mpi1.py`. `w
 | `people` | The health survey of 2023–24 and 2019–21 and the poverty figures, put on the districts of the atlas. Newer districts take the figure of the district they were cut from |
 | `people2` | Adds the states in four surveys since 2005 → data/life.json |
 | `inst`, `inst4` | The institutes of national importance with their places, and four places moved after a look at the open map → data/life.json |
+| `more` | The school test of December 2024 by district, the people killed on the road, electric vehicles and air passengers → data/life.json. Reads `pk24.csv` (PARAKH), `acc.csv` and `accm.csv` (road deaths by state and by vehicle), `fuel.csv` (VAHAN) and `air.csv` (passengers) of the [India Data Portal](https://ckandev.indiadataportal.com/), saved in `work/lang/` |
 | `lf1` | A look at the ranges of the figures, to find misread ones |
 
 ### Rain, storms, earthquakes, forests, fields, tigers and heritage: `nature/`
