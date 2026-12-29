@@ -1,0 +1,782 @@
+seat_id,state_code,state,year,month,by_election,seat_no,seat_name,reserved_for,seats_in_constituency,registered_voters,valid_votes,turnout_pct,candidates,winner,winner_party,winner_votes,second,second_party,second_votes,third,third_party,third_votes,margin_votes,margin_pct,source,confidence
+AC-DL-1952-001,dl,Delhi,1952,,0,1,Kotla Feroze Shah,,1,15254,8258,54.1,4,Shanta Vasisht,INC,4646,V . P . Joshi,BJS,2657,Om Parkash Gupta,IND,562,1989,24.09,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-002,dl,Delhi,1952,,0,2,Parliament Street,,1,16691,8400,50.3,3,Khushaleshwar Prashad Shankara,INC,5646,Rajindar Narain,IND,2579,Surendra Nath,IND,175,3067,36.51,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-003,dl,Delhi,1952,,0,3,Safdar Jang,,1,16258,7228,44.5,3,Daljit Singh,INC,5870,Arthur W . Menezes,SP,1042,K . R . Chandran,IND,316,4828,66.8,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-004,dl,Delhi,1952,,0,4,Lodhi Road,,1,14667,7928,54.1,6,Shiv Nandan Rishi,INC,3860,Partap Singh,BJS,2062,Devi Saran,KMPP,1328,1798,22.68,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-005,dl,Delhi,1952,,0,5,Purana Qilla Viney Nagar,,1,15943,7899,49.5,5,Pushpa Devi,INC,4418,Gurdit Singh,KMPP,1630,Vishwa Nath,BJS,1264,2788,35.3,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-006,dl,Delhi,1952,,0,6,Delhi Cantt,,1,14951,7836,52.4,2,Raghvendra Singh,INC,4606,Raghbir Singh,KMPP,3230,,,,1376,17.56,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-007,dl,Delhi,1952,,0,7,Reading Road,,2,28506,16769,,7,Prafulla Ranjan Chakarvarti,INC,10107,Amin Chand,BJS,0,Bhagwan Das,BJS,5492,-5492,-32.75,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-008,dl,Delhi,1952,,0,8,Chittar Gupta,,1,14418,8466,58.7,4,Kartar Singh,INC,4470,Siri Ram,BJS,2883,Attar Singh,IND,593,1587,18.75,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-009,dl,Delhi,1952,,0,9,Mantola,,1,15583,10396,66.7,3,Mushtaq Rai,INC,5234,K . Narendra,BJS,4951,Sarnagat Singh,IND,211,283,2.72,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-010,dl,Delhi,1952,,0,10,Ram Nagar,,1,15594,9516,61.0,4,Shankar Lal,INC,4718,Surendra Nath,IND,4302,Din Dayal,IND,311,416,4.37,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-011,dl,Delhi,1952,,0,11,Jhanday Walan,,1,14428,8965,62.1,2,Gardhari Lal Salwan,BJS,4587,Bachittar Singh,INC,4378,,,,209,2.33,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-012,dl,Delhi,1952,,0,12,Kashmere Gate,,1,16930,10702,63.2,4,Bhagwan Dass,INC,5537,Ram Lal,BJS,4728,Gurbux Singh,IND,241,809,7.56,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-013,dl,Delhi,1952,,0,13,Chandni Chowk,,1,16911,8352,49.4,4,Yudhvir Singh,INC,4413,Yagya Dutt Sharma,IND,3461,Ram Nath Kalia,RRP,337,952,11.4,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-014,dl,Delhi,1952,,0,14,Phatak Habash Khan,,1,13635,8212,60.2,5,Harkishan Lal,INC,4891,Gobind Sahai,BJS,3045,Hari Singh Rai,IND,169,1846,22.48,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-015,dl,Delhi,1952,,0,15,Maliwara,,1,16083,9299,57.8,4,Anand Raj,INC,5911,Brij Behari Tawakley,IND,3178,Brij Bhushan Sharan,IND,143,2733,29.39,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-016,dl,Delhi,1952,,0,16,Ballimaran,,1,16440,10243,62.3,5,Sultan Yar Khan,INC,5498,Shiv Swaroop Sharma,BJS,4220,Demodar Dass Vaid,FBL(MG),288,1278,12.48,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-017,dl,Delhi,1952,,0,17,Chawri Bazar,,1,15670,8988,57.4,2,Nuruddin Ahmad,INC,6024,Harish Chander,IND,2964,,,,3060,34.05,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-018,dl,Delhi,1952,,0,18,Ajmeri Gate,,1,14932,9734,65.2,3,Shafiq-ur-rehman Kidwai,INC,4986,Brij Lal,BJS,4487,Mirza Ahmad Ali,IND,261,499,5.13,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-019,dl,Delhi,1952,,0,19,Sita Ram Bazar Turkman Gate,,2,29395,32700,,9,Shiv Charan Dass,INC,9468,Sudershan Singh,INC,8492,Krishna Das,BJS,5722,2770,8.47,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-020,dl,Delhi,1952,,0,20,Kucha Chelan,,1,17265,9461,54.8,4,Mushtaq Ahmed,SP,4078,Hafiz Mohammad Said,INC,3062,Uttam Parkash,BJS,2106,1016,10.74,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-021,dl,Delhi,1952,,0,21,Darya Ganj,,1,17261,9692,56.1,3,Gurmukh Nihal Singh,INC,5024,Ishar Dass,IND,4469,Prem Chandra Jain,IND,199,555,5.73,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-022,dl,Delhi,1952,,0,22,Chandrawal,,1,15855,9219,58.1,5,Hukam Singh,INC,4507,Jaswant Singh,BJS,2975,Bode Ram,IND,1185,1532,16.62,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-023,dl,Delhi,1952,,0,23,Roshanara,,1,15855,9779,61.7,4,Jagan Nath,INC,4922,Ram Prashad Poddar,IND,4452,Brahma Swarup,IND,233,470,4.81,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-024,dl,Delhi,1952,,0,24,Arya Pura,,1,17430,10431,59.8,6,Mangal Dass,INC,5908,Harbans Singh Bedi,BJS,3642,Bhim Sen,HMS,369,2266,21.72,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-025,dl,Delhi,1952,,0,25,Tokriwalan,,1,14570,8372,57.5,3,Gopi Nath,INC,4365,Karam Narain,BJS,3699,Gian Chand,HMS,308,666,7.96,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-026,dl,Delhi,1952,,0,26,Deputy Ganj,,1,14626,8887,60.8,5,Sham Charan,BJS,4232,Sushila Mohan,INC,3941,Daya Nand,HMS,290,291,3.27,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-027,dl,Delhi,1952,,0,27,Pahari Dhiraj Basti Jullahan,,2,29202,32397,,5,Hem Chand Jain,INC,10831,Dhanpat Rai,INC,10076,Parbhati Lal,BJS,6745,3331,10.28,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-028,dl,Delhi,1952,,0,28,Manak Pura,,1,16826,9988,59.4,4,B . D . Joshi,SP,3271,Vishwa Nath,INC,3213,Haribansh Lal,BJS,3197,58,0.58,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-029,dl,Delhi,1952,,0,29,Tibbia College,,1,15838,10270,64.8,2,Ram Singh,HMS,5756,Uttam Singh Dugal,INC,4514,,,,1242,12.09,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-030,dl,Delhi,1952,,0,30,Naiwala,,1,16295,10606,65.1,5,Dilawar Singh,BJS,3718,Dr. M . C . Davar,INC,3585,Vimla Kapur,CPI,2591,133,1.25,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-031,dl,Delhi,1952,,0,31,Rehgar Pura Dev Nagar,,2,31019,32312,,6,Daya Ram,INC,8937,Sushila Nayar,INC,7375,Rattan Lal Sharda,KMPP,6733,642,1.99,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-032,dl,Delhi,1952,,0,32,Kishan Ganj Anand Parbat,,1,17787,10164,57.1,6,Jag Parvesh Chandra,INC,5110,Nidhan Singh,BJS,3197,Dev Datt,SP,1206,1913,18.82,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-033,dl,Delhi,1952,,0,33,Civil Lines,,1,14724,8652,58.8,2,Krishna,INC,5143,Mohan Singh Obrai,IND,3509,,,,1634,18.89,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-034,dl,Delhi,1952,,0,34,Kingsway Camp,,1,14817,7910,53.4,4,Jang Bhadur Singh,BJS,4135,Surat Singh,INC,3426,Dhanpat Rai,IND,226,709,8.96,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-035,dl,Delhi,1952,,0,35,Wazirabad,,1,17642,11363,64.4,2,Fateh Singh,INC,7043,Ghasi Ram,BJS,4320,,,,2723,23.96,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-036,dl,Delhi,1952,,0,36,Shahdara,,1,16727,11071,66.2,6,Chinta Mani,INC,4484,Ram Kishore,BJS,4022,Bhim Singh,IND,1448,462,4.17,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-037,dl,Delhi,1952,,0,37,Narela,,2,28153,37154,,6,Mange Ram,INC,10992,Prabhu Dayal,INC,9598,Dip Chand,BJS,7009,2589,6.97,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-038,dl,Delhi,1952,,0,38,Nangloi,,1,15966,10422,65.3,4,Brahm Prakash,INC,7218,Balbir Singh,SP,2701,Jagdish Narain,IND,294,4517,43.34,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-039,dl,Delhi,1952,,0,39,Khanjhawla,,1,15335,11078,72.2,4,Bhup Singh,IND,4394,Dev Datt,INC,4370,Chandgi Ram,IND,1992,24,0.22,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-040,dl,Delhi,1952,,0,40,Isa Pur,,1,14885,8936,60.0,5,Subedar Hati Singh,INC,3676,Fateh Singh,IND,2043,Budh Ram,IND,1616,1633,18.27,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-041,dl,Delhi,1952,,0,41,Najaf Garh,,1,15069,10689,70.9,4,Ajit Singh,INC,6255,Kishan Chand,BJS,2268,Raghbir Singh,IND,1653,3987,37.3,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1952-042,dl,Delhi,1952,,0,42,Mehrauli,,2,29232,33022,,13,Mitter Sen,INC,6105,Sukh Dev,INC,4959,Prem Raj Sharma,IND,4440,519,1.57,TCPD 1951-62,"official, a figure or the month is missing"
+AC-DL-1972-001,dl,Delhi,1972,3,0,1,Sarojini Nagar,,1,29444,19766,67.1,2,P. N. Singh,INC,10441,Ram Bhaj,BJS,9325,,,,1116,5.65,Lok Dhaba (ECI),official
+AC-DL-1972-002,dl,Delhi,1972,3,0,2,Lakshmi Bai Nagar,,1,28711,17773,61.9,3,Arjun Das,INC,10878,Kidar Nath Sachdeva,BJS,6726,Chandan,IND,169,4152,23.36,Lok Dhaba (ECI),official
+AC-DL-1972-003,dl,Delhi,1972,3,0,3,Gole Market,,1,29432,18526,63.0,7,Asoke Chatterjee,INC,7909,Mohinder Pal Chawla,BJS,4743,Khem Chand,IND,2187,3166,17.09,Lok Dhaba (ECI),official
+AC-DL-1972-004,dl,Delhi,1972,3,0,4,Prithvi Raj Road,,1,23980,15378,64.1,5,Pushpa Devi Gupta,INC,9105,Raj Wadhwa,BJS,5982,M. S. Sandhu,IND,134,3123,20.31,Lok Dhaba (ECI),official
+AC-DL-1972-005,dl,Delhi,1972,3,0,5,Barakhamba,,1,26187,14959,57.1,3,A. L. Ralia Ram,INC,10271,Om Prakash Sharma,BJS,4460,Deep Chand Utsahi,IND,228,5811,38.85,Lok Dhaba (ECI),official
+AC-DL-1972-006,dl,Delhi,1972,3,0,6,Minto Road,,1,19280,12633,65.5,9,Surinder Saini,INC,7536,Vinod Bhushan Srivastva,BJS,3082,Ramesh Chander,IND,524,4454,35.26,Lok Dhaba (ECI),official
+AC-DL-1972-007,dl,Delhi,1972,3,0,7,Jangpura,,1,26078,18093,69.4,4,Jag Pravesh Chander,INC,10507,Inder Mohan Sehgal,BJS,7338,Nathu Ram,RPI,157,3169,17.52,Lok Dhaba (ECI),official
+AC-DL-1972-008,dl,Delhi,1972,3,0,8,Kasturba Nagar,Scheduled Castes,1,39983,21445,53.6,4,C. L. Balmiki,INC,12578,Sanwal Das,BJS,8183,Shibbu,RPI,535,4395,20.49,Lok Dhaba (ECI),official
+AC-DL-1972-009,dl,Delhi,1972,3,0,9,Lajpat Nagar,,1,50185,35744,71.2,3,Archna,INC,17908,Ram Lal Verma,BJS,16781,Mohan Singh,RPI,1055,1127,3.15,Lok Dhaba (ECI),official
+AC-DL-1972-010,dl,Delhi,1972,3,0,10,Kalkaji,,1,63837,40034,62.7,5,V. P. Singh,INC,24570,S. P. Bannerji,BJS,14887,Shyam Lal Gaur,SOP,301,9683,24.19,Lok Dhaba (ECI),official
+AC-DL-1972-011,dl,Delhi,1972,3,0,11,Ramakrishnapuram,,1,90923,55236,60.8,6,Jagdish Chander,INC,31395,Onkar Singh,BJS,22469,Budh Ram,IND,402,8926,16.16,Lok Dhaba (ECI),official
+AC-DL-1972-012,dl,Delhi,1972,3,0,12,Delhi Cantonment,,1,24026,15123,62.9,2,Brij Lal Dua,INC,11316,Dev Raj Sood,BJS,3807,,,,7509,49.65,Lok Dhaba (ECI),official
+AC-DL-1972-013,dl,Delhi,1972,3,0,13,Rajinder Nagar,,1,48327,33344,69.0,5,Thakur Das,INC,16968,Ram Nath Vij,BJS,16073,Faquir Chand,SWA,193,895,2.68,Lok Dhaba (ECI),official
+AC-DL-1972-014,dl,Delhi,1972,3,0,14,Ashok Nagar,,1,41425,29757,71.8,4,Rajander Kumar Tanwar,INC,16948,Lok Vir Singh,BJS,12405,Pyara Lal,IND,349,4543,15.27,Lok Dhaba (ECI),official
+AC-DL-1972-015,dl,Delhi,1972,3,0,15,Subhash Nagar,,1,60970,43667,71.6,8,Manmohan Singh,INC,23283,Devki Nandan Shastri,BJS,19195,Pratab Singh,NCO,406,4088,9.36,Lok Dhaba (ECI),official
+AC-DL-1972-016,dl,Delhi,1972,3,0,16,Moti Nagar,,1,53780,37624,70.0,4,K. C. Malik,INC,19410,Tilak Raj Verma,BJS,17532,Prem Nath,NCO,356,1878,4.99,Lok Dhaba (ECI),official
+AC-DL-1972-017,dl,Delhi,1972,3,0,17,Shakurbasti,,1,71128,47943,67.4,7,Sri Chand,CPI,27630,Banarsi Das,BJS,18343,Dharam Pal Gandhi,NCO,964,9287,19.37,Lok Dhaba (ECI),official
+AC-DL-1972-018,dl,Delhi,1972,3,0,18,Badli,Scheduled Castes,1,46705,28696,61.4,5,Mool Chand,INC,17194,Roshan Lal,BJS,8817,Anoop Singh,SOP,1226,8377,29.19,Lok Dhaba (ECI),official
+AC-DL-1972-019,dl,Delhi,1972,3,0,19,Narela,,1,27562,22640,82.1,5,Heera Singh,INC,12744,Babu Ram Tyagi,BJS,8405,Narain Singh,IND,949,4339,19.17,Lok Dhaba (ECI),official
+AC-DL-1972-020,dl,Delhi,1972,3,0,20,Bawana,,1,27562,23049,83.6,6,Tek Chand,IND,11828,Ram Singh,INC,6870,Balbir Singh,BJS,3309,4958,21.51,Lok Dhaba (ECI),official
+AC-DL-1972-021,dl,Delhi,1972,3,0,21,Nangloi,,1,56391,33465,59.3,5,Bharat Singh,INC,18633,Sunder Singh,BJS,8917,Kanshi Ram,IND,4618,9716,29.03,Lok Dhaba (ECI),official
+AC-DL-1972-022,dl,Delhi,1972,3,0,22,Najafgarh,,1,32502,24236,74.6,5,Mukam Singh,INC,7318,Suraj Bhan,IND,7266,Risal Singh,BJS,5659,52,0.21,Lok Dhaba (ECI),official
+AC-DL-1972-023,dl,Delhi,1972,3,0,23,Palam,,1,38964,22650,58.1,4,Mange Ram,INC,13007,Ram Dhan,BJS,4906,Om Prakash,IND,2926,8101,35.77,Lok Dhaba (ECI),official
+AC-DL-1972-024,dl,Delhi,1972,3,0,24,Tughlaqabad,Scheduled Castes,1,57010,34001,59.6,5,Prem Singh,INC,16407,Kalka Dass,BJS,15268,Dev Datt,NCO,1447,1139,3.35,Lok Dhaba (ECI),official
+AC-DL-1972-025,dl,Delhi,1972,3,0,25,Geeta Colony,,1,38476,29190,75.9,6,Brij Lal Goswami,INC,15418,Amar Chand Shnbh,BJS,13137,Brij Lal,IND,348,2281,7.81,Lok Dhaba (ECI),official
+AC-DL-1972-026,dl,Delhi,1972,3,0,26,Gandhi Nagar,,1,66032,40438,61.2,5,Inder Singh Azad,INC,21646,Som Nath,BJS,17569,Leel Chand,RPI,793,4077,10.08,Lok Dhaba (ECI),official
+AC-DL-1972-027,dl,Delhi,1972,3,0,27,Shahdara,,1,47243,30972,65.6,4,Ram Narain,INC,17373,Parmeshwari Dass,BJS,12474,Khem Chand,RPI,899,4899,15.82,Lok Dhaba (ECI),official
+AC-DL-1972-028,dl,Delhi,1972,3,0,28,Ghonda,,1,89271,50639,56.7,8,Hargain Singh,INC,28315,Devki Nandan Sharma,BJS,17534,Imdad Sabri,RPI,2352,10781,21.29,Lok Dhaba (ECI),official
+AC-DL-1972-029,dl,Delhi,1972,3,0,29,Vijay Nagar,,1,53678,33747,62.9,3,B. D. Wadhwa,INC,20532,Sikander Lal,BJS,12386,Trilok Chand Goyal,NCO,829,8146,24.14,Lok Dhaba (ECI),official
+AC-DL-1972-030,dl,Delhi,1972,3,0,30,Kamla Nagar,,1,27279,19568,71.7,4,Purushotam Lal Goel,INC,10457,Prem Chand Gupta,BJS,8734,Vonod Kumar,IND,230,1723,8.81,Lok Dhaba (ECI),official
+AC-DL-1972-031,dl,Delhi,1972,3,0,31,Timarpur,,1,27462,25842,94.1,3,Amar Nath Malhotra,INC,14456,Uttam Prakash Bansal,BJS,11165,Rawel Singh,IND,221,3291,12.74,Lok Dhaba (ECI),official
+AC-DL-1972-032,dl,Delhi,1972,3,0,32,Kashmere Gate,,1,19638,14518,73.9,3,Om Prakash Behl,INC,9791,Bhagwant Kishore,BJS,4618,Richpal Singh,IND,109,5173,35.63,Lok Dhaba (ECI),official
+AC-DL-1972-033,dl,Delhi,1972,3,0,33,Chandni Chowk,,1,27017,19293,71.4,4,Rama Shanker,INC,10055,Janardhan Gupta,BJS,8651,D. N. Pancholi,NCO,538,1404,7.28,Lok Dhaba (ECI),official
+AC-DL-1972-034,dl,Delhi,1972,3,0,34,Darya Ganj,,1,21803,16272,74.6,4,Dalit Kumar Tandan,BJS,8063,Du Choudhary,INC,7951,L D Adlakha,IND,156,112,0.69,Lok Dhaba (ECI),official
+AC-DL-1972-035,dl,Delhi,1972,3,0,35,Dariba,,1,24538,18720,76.3,4,Mehtab Chand Jain,INC,9603,Kishan Lal,BJS,8849,Mangla Mand,NCO,201,754,4.03,Lok Dhaba (ECI),official
+AC-DL-1972-036,dl,Delhi,1972,3,0,36,Matia Mahal,,1,26606,20816,78.2,7,Sikander Bakht,NCO,6495,Mohammed Zafar Ali,IND,5924,Jp Sharma,BJS,5466,571,2.74,Lok Dhaba (ECI),official
+AC-DL-1972-037,dl,Delhi,1972,3,0,37,Chawri Bazar,,1,27948,20986,75.1,5,Anwar Ali Dhehlvi,BJS,10625,Chander Bhan Khandelwal,INC,9782,Mohd. Yunus Khan,IND,254,843,4.02,Lok Dhaba (ECI),official
+AC-DL-1972-038,dl,Delhi,1972,3,0,38,Ballimaran,,1,23921,18044,75.4,6,Mohd. Ahmed,IND,6207,Sarla Sharma,CPI,5755,Krishna Gopal Bansal,BJS,4893,452,2.5,Lok Dhaba (ECI),official
+AC-DL-1972-039,dl,Delhi,1972,3,0,39,Ajmeri Gate,,1,22426,17068,76.1,5,Mirza Siddiq Ali,INC,6361,Shagiqur Rahmanan,IND,5629,Vijay Kumar Khandsaiya,BJS,4856,732,4.29,Lok Dhaba (ECI),official
+AC-DL-1972-040,dl,Delhi,1972,3,0,40,Kalan Masjid,,1,22926,17647,77.0,9,Rajesh Sharma,NCO,4140,Devkinandna Sharma,INC,3911,Ram Babu Maheshwari,BJS,3643,229,1.3,Lok Dhaba (ECI),official
+AC-DL-1972-041,dl,Delhi,1972,3,0,41,Paharganj,,1,42631,22573,53.0,2,Madan Lal Khurana,BJS,11692,Amar Nath,INC,10881,,,,811,3.59,Lok Dhaba (ECI),official
+AC-DL-1972-042,dl,Delhi,1972,3,0,42,Ram Nagar,,1,27345,23919,87.5,7,Satya Prakash,INC,13387,Govind Ram Verma,BJS,9961,Banarsi Dass,RPI,178,3426,14.32,Lok Dhaba (ECI),official
+AC-DL-1972-043,dl,Delhi,1972,3,0,43,Basti Julahan,Scheduled Castes,1,28060,19533,69.6,5,Prabhu Dayal,INC,9642,Prabhati Lal,BJS,8646,Daulat Ram,NCO,555,996,5.1,Lok Dhaba (ECI),official
+AC-DL-1972-044,dl,Delhi,1972,3,0,44,Qasab Pura,,1,27324,21657,79.3,4,Roshan Lal,INC,8042,Ram Narain Jain,BJS,7312,Sikander Bakht,NCO,6104,730,3.37,Lok Dhaba (ECI),official
+AC-DL-1972-045,dl,Delhi,1972,3,0,45,Deputy Ganj,,1,29599,22666,76.6,4,Shyam Chanran Gupta,BJS,12381,Bhiku Ram Jain,INC,9923,Brij Lal,IND,228,2458,10.84,Lok Dhaba (ECI),official
+AC-DL-1972-046,dl,Delhi,1972,3,0,46,Pratap Nagar,,1,25721,18530,72.0,4,Ved Parkash,INC,10304,Ram Kishan Bhardwaj,BJS,7818,Raghubir Prasad,IND,267,2486,13.42,Lok Dhaba (ECI),official
+AC-DL-1972-047,dl,Delhi,1972,3,0,47,Arya Pura,,1,28564,20538,71.9,7,Ram Chander Sharma,CPI,10697,Hem Raj Malhotra,BJS,8172,Kishan Singh,RPI,851,2525,12.29,Lok Dhaba (ECI),official
+AC-DL-1972-048,dl,Delhi,1972,3,0,48,Shakti Nagar,,1,27319,20007,73.2,4,Radhey Lal,INC,10629,Satya Pal Chug,BJS,9071,Jai Narain,NCO,193,1558,7.79,Lok Dhaba (ECI),official
+AC-DL-1972-049,dl,Delhi,1972,3,0,49,Sarai Rohilla,,1,49345,33371,67.6,5,Iqbal Krishna Trehan,INC,21693,Shyam Sunder Dhingra,BJS,9437,Sher Singh Anhal,IND,1774,12256,36.73,Lok Dhaba (ECI),official
+AC-DL-1972-050,dl,Delhi,1972,3,0,50,Kishan Ganj,,1,28011,20350,72.7,7,B. D. Joshit,CPI,10101,Jawahar Lal Mehra,BJS,8472,Bhoodev Parkash,IND,872,1629,8.0,Lok Dhaba (ECI),official
+AC-DL-1972-051,dl,Delhi,1972,3,0,51,Motia Khan,,1,21613,15144,70.1,3,Bansilal Chauhan,INC,7636,Banarsi Dass,BJS,7406,Soam Dutt Joshi,IND,102,230,1.52,Lok Dhaba (ECI),official
+AC-DL-1972-052,dl,Delhi,1972,3,0,52,Tibbia College,,1,21969,16649,75.8,3,R. P. Mittal,INC,8623,Jitendra Gupta,BJS,7841,Sushil Sharma,IND,185,782,4.7,Lok Dhaba (ECI),official
+AC-DL-1972-053,dl,Delhi,1972,3,0,53,Rehgarpura,Scheduled Castes,1,25292,18833,74.5,3,Sunder Wati N Parbhaker,INC,10283,Shiv Narain Sarunia,BJS,8457,Ganga Parshad,IND,93,1826,9.7,Lok Dhaba (ECI),official
+AC-DL-1972-054,dl,Delhi,1972,3,0,54,Dev Nagar,Scheduled Castes,1,24932,18112,72.7,5,Moti Lal Bokalia,INC,8513,Babu Lal,RPI,5636,Laxman Prabhakar,BJS,3816,2877,15.88,Lok Dhaba (ECI),official
+AC-DL-1972-055,dl,Delhi,1972,3,0,55,Patel Nagar,,1,30333,24018,79.2,8,Vijay Kumar Malhotra,BJS,12827,Savita Behan,INC,10928,Pursotam Kumar,IND,64,1899,7.91,Lok Dhaba (ECI),official
+AC-DL-1972-056,dl,Delhi,1972,3,0,56,Anand Parbat,Scheduled Castes,1,49723,28322,57.0,3,Krishan Swarup,INC,19397,Kharak Singh,BJS,7485,Harish Chander,IND,1440,11912,42.06,Lok Dhaba (ECI),official
+AC-DL-1977-001,dl,Delhi,1977,10,0,1,Sarojini Nagar,,1,33122,13452,40.6,5,P. N. Singh,JNP,8719,B. K. Arora,INC,3247,Virendra Kumar Bhatnagar,IND,1114,5472,40.68,Lok Dhaba (ECI),official
+AC-DL-1977-002,dl,Delhi,1977,10,0,2,Laxmibai Nagar,,1,34432,14946,43.4,4,Kidar Nath Sachdeva,JNP,9865,Pittambar Dutt Barthwal,INC,4907,Balaram Sarswati,IND,124,4958,33.17,Lok Dhaba (ECI),official
+AC-DL-1977-003,dl,Delhi,1977,10,0,3,Gole Market,Scheduled Castes,1,28308,11451,40.5,4,Swarup Chand 'Rajan',JNP,6594,Ram Nath Chandeliva,INC,4028,Rattan Lal Balmiki,IND,758,2566,22.41,Lok Dhaba (ECI),official
+AC-DL-1977-004,dl,Delhi,1977,10,0,4,Bara Khamba,,1,35006,13546,38.7,5,Shiv Charan Gupta,JNP,7299,O. P. Sharma,INC,6017,J. C. Rehna,IND,121,1282,9.46,Lok Dhaba (ECI),official
+AC-DL-1977-005,dl,Delhi,1977,10,0,5,Delhi Contonment,,1,24835,14013,56.4,3,Vimal Nagi,INC,6012,Inder Sen,JNP,5571,Brij Lal Dua,IND,2430,441,3.15,Lok Dhaba (ECI),official
+AC-DL-1977-006,dl,Delhi,1977,10,0,6,Minto Road,,1,26106,13665,52.3,4,Viresh Pratap Choudhary,JNP,6291,Subhash Chopra,INC,5557,Daljit Kumar Tandan,IND,1778,734,5.37,Lok Dhaba (ECI),official
+AC-DL-1977-007,dl,Delhi,1977,10,0,7,Jangpura,,1,44047,22191,50.4,4,Inder Mohan Sehgal,JNP,11827,Jag Pravesh Chandra,INC,9451,Jag Mohan Singh,IND,517,2376,10.71,Lok Dhaba (ECI),official
+AC-DL-1977-008,dl,Delhi,1977,10,0,8,Kasturba Nagar,,1,44469,19873,44.7,6,Jaswant Singh Phull,JNP,10802,C. B. Gupta,INC,6713,Mahesh,IND,1701,4089,20.58,Lok Dhaba (ECI),official
+AC-DL-1977-009,dl,Delhi,1977,10,0,9,Lajpat Nagar,,1,47362,25508,53.9,2,Ram Lal Verma,JNP,17292,Raghu Nath Kapur,INC,8216,,,,9076,35.58,Lok Dhaba (ECI),official
+AC-DL-1977-010,dl,Delhi,1977,10,0,10,Okhla,,1,47389,21282,44.9,5,Lalit Mohan Gautam,JNP,11997,Dewan Dwarka Khosla,INC,6899,Nem Chand Sharma,IND,1830,5098,23.95,Lok Dhaba (ECI),official
+AC-DL-1977-011,dl,Delhi,1977,10,0,11,Malviya Nagar,,1,69808,30982,44.4,2,Hans Raj Sethi,JNP,20037,Prem Singh Chauhan,INC,10945,,,,9092,29.35,Lok Dhaba (ECI),official
+AC-DL-1977-012,dl,Delhi,1977,10,0,12,R.K. Puram,,1,35313,14093,39.9,3,Ram Bhaj,JNP,10116,Jagdish Chander,INC,3450,Iqbal Marwah,IND,527,6666,47.3,Lok Dhaba (ECI),official
+AC-DL-1977-013,dl,Delhi,1977,10,0,13,Hauz Khas,,1,44244,18893,42.7,4,K. K. Gupta,JNP,12387,Jugal Kishore,INC,5906,Onkar Singh,IND,524,6481,34.3,Lok Dhaba (ECI),official
+AC-DL-1977-014,dl,Delhi,1977,10,0,14,Rajinder Nagar,,1,54089,29429,54.4,2,Ram Nath Vij,JNP,18123,Raj Kumari Salwan,INC,11306,,,,6817,23.16,Lok Dhaba (ECI),official
+AC-DL-1977-015,dl,Delhi,1977,10,0,15,Ashok Nagar,,1,78578,41581,52.9,5,Vishnu Dutt,JNP,27174,Rajinder Kumar Tanwar,INC,12796,Lokvir Singh,IND,988,14378,34.58,Lok Dhaba (ECI),official
+AC-DL-1977-016,dl,Delhi,1977,10,0,16,Tilak Nagar,,1,56039,31476,56.2,4,O. P. Babbar,JNP,18889,K. C. Malik,INC,12002,Manjit Singh,IND,399,6887,21.88,Lok Dhaba (ECI),official
+AC-DL-1977-017,dl,Delhi,1977,10,0,17,Rajouri Garden,,1,49993,29131,58.3,4,Harbhagwan Arora,JNP,17746,Hari Singh,INC,10875,Inder Nath,IND,398,6871,23.59,Lok Dhaba (ECI),official
+AC-DL-1977-018,dl,Delhi,1977,10,0,18,Moti Nagar,,1,37622,23355,62.1,3,Madan Lal Khurana,JNP,16962,Yogender Singh,INC,6149,Inder Mohan,IND,244,10813,46.3,Lok Dhaba (ECI),official
+AC-DL-1977-019,dl,Delhi,1977,10,0,19,Shakur Basti,,1,62169,35123,56.5,7,Ram Gopal Sisodia,JNP,18445,Satish Kumar,INC,13381,Ram Mehar,IND,1110,5064,14.42,Lok Dhaba (ECI),official
+AC-DL-1977-020,dl,Delhi,1977,10,0,20,Rampura,,1,49149,27475,55.9,5,Janardan Gupta,JNP,15020,Sri Chand,CPI,11608,Narenda Dutta,IND,358,3412,12.42,Lok Dhaba (ECI),official
+AC-DL-1977-021,dl,Delhi,1977,10,0,21,Wazirabad,Scheduled Castes,1,96707,47968,49.6,7,Mool Chand,INC,23408,Prabhu Dayal,JNP,22380,Ram Phal,IND,675,1028,2.14,Lok Dhaba (ECI),official
+AC-DL-1977-022,dl,Delhi,1977,10,0,22,Narela,,1,36308,24865,68.5,8,Shanti Swaroop Tyagi,JNP,8240,Hira Singh,INC,5676,Mehar Singh,IND,4726,2564,10.31,Lok Dhaba (ECI),official
+AC-DL-1977-023,dl,Delhi,1977,10,0,23,Bawana,,1,37230,24847,66.7,4,Rohtas,JNP,11669,Kartar Singh,IND,5126,Tek Chand,INC,4131,6543,26.33,Lok Dhaba (ECI),official
+AC-DL-1977-024,dl,Delhi,1977,10,0,24,Najafgarh,,1,109358,61725,56.4,6,Bharat Singh,INC,37076,Mahinder Singh,JNP,21068,Jawahar Lal,IND,1766,16008,25.93,Lok Dhaba (ECI),official
+AC-DL-1977-025,dl,Delhi,1977,10,0,25,Madipur,Scheduled Castes,1,53849,31158,57.9,5,Bhore Lal,INC,15795,Chandra Singh,JNP,13480,Har Prasad,IND,1201,2315,7.43,Lok Dhaba (ECI),official
+AC-DL-1977-026,dl,Delhi,1977,10,0,26,Palam,,1,51154,28458,55.6,6,L. Singh,JNP,10468,Phool Singh,INC,8827,Daya Kishna,IND,5400,1641,5.77,Lok Dhaba (ECI),official
+AC-DL-1977-027,dl,Delhi,1977,10,0,27,Mehrauli,Scheduled Castes,1,44358,22745,51.3,2,Kalka Dass,JNP,16457,Puran Chand,INC,6288,,,,10169,44.71,Lok Dhaba (ECI),official
+AC-DL-1977-028,dl,Delhi,1977,10,0,28,Tughlaqabad,Scheduled Castes,1,71489,36233,50.7,7,Prem Singh,INC,17059,Mitter Sain,JNP,12627,S. C. Khairalia,IND,2915,4432,12.23,Lok Dhaba (ECI),official
+AC-DL-1977-029,dl,Delhi,1977,10,0,29,Gita Colony,,1,68068,37735,55.4,3,Ishwar Dass Mahajan,JNP,23858,Brij Lal,INC,12511,Amar Chand,IND,1366,11347,30.07,Lok Dhaba (ECI),official
+AC-DL-1977-030,dl,Delhi,1977,10,0,30,Gandhi Nagar,,1,46445,25542,55.0,8,Som Nath,JNP,13152,Kartar Singh Sokhi,INC,8849,Jai Dev,IND,2242,4303,16.85,Lok Dhaba (ECI),official
+AC-DL-1977-031,dl,Delhi,1977,10,0,31,Krishna Nagar,,1,99917,53898,53.9,6,Yog Dhayan Ahuja,JNP,25840,Jagdish Chander Mongia,INC,22862,Ram Prasad,IND,2429,2978,5.53,Lok Dhaba (ECI),official
+AC-DL-1977-032,dl,Delhi,1977,10,0,32,Shahdara,,1,48050,28832,60.0,3,Devendra Kumar Jain,JNP,15402,Ram Narain,INC,12369,Janak Raj Jai,IND,1061,3033,10.52,Lok Dhaba (ECI),official
+AC-DL-1977-033,dl,Delhi,1977,10,0,33,Rohtas Nagar,,1,91055,48916,53.7,3,Ved Prakash,INC,23963,Bharat Narain,JNP,22975,Joginder Nath,IND,1978,988,2.02,Lok Dhaba (ECI),official
+AC-DL-1977-034,dl,Delhi,1977,10,0,34,Ghonda,,1,71012,34315,48.3,4,Fateh Singh,JNP,17646,Wazir Khan,INC,14198,Rehman,IND,2137,3448,10.05,Lok Dhaba (ECI),official
+AC-DL-1977-035,dl,Delhi,1977,10,0,35,Civil Lines,,1,46815,23697,50.6,7,Kanwar Lal Sharma,JNP,12027,Bhiku Ram,INC,11043,Ramesh Lal Gupta,IND,210,984,4.15,Lok Dhaba (ECI),official
+AC-DL-1977-036,dl,Delhi,1977,10,0,36,Kamla Nagar,,1,37985,21080,55.5,3,Charti Lal Goel,JNP,12939,Parshotam Lal Goel,INC,7842,Goel S. Pal,IND,299,5097,24.18,Lok Dhaba (ECI),official
+AC-DL-1977-037,dl,Delhi,1977,10,0,37,Vijay Nagar,,1,37824,21042,55.6,3,Prashant Kumar,JNP,12044,Chander Amrit,INC,8748,Mohinder Singh,IND,250,3296,15.66,Lok Dhaba (ECI),official
+AC-DL-1977-038,dl,Delhi,1977,10,0,38,Model Town,,1,40312,23093,57.3,4,Mahavir Vaid,JNP,14387,Chaman Lal Sharma,INC,8340,Ramesh Kumar,IND,297,6047,26.19,Lok Dhaba (ECI),official
+AC-DL-1977-039,dl,Delhi,1977,10,0,39,Chandni Chowk,,1,41915,25444,60.7,3,Raj Kumar Jain,JNP,16073,Rama Shanker,INC,9221,Sukhbir Saran,IND,150,6852,26.93,Lok Dhaba (ECI),official
+AC-DL-1977-040,dl,Delhi,1977,10,0,40,Ballimaran,,1,42363,26183,61.8,3,Vishwambhar Datt Sharma,JNP,14933,Mehtab Chand Jain,INC,8886,Muhammad Ahmad,MUL,2364,6047,23.1,Lok Dhaba (ECI),official
+AC-DL-1977-041,dl,Delhi,1977,10,0,41,Ajmeri Gate,,1,35903,22695,63.2,4,Sanwal Dass Gupta,JNP,10372,Mirza Siddiq Ali,INC,8316,Hafiz Shafiqur Rehman,IND,3055,2056,9.06,Lok Dhaba (ECI),official
+AC-DL-1977-042,dl,Delhi,1977,10,0,42,Kucha Pati Ram,,1,41338,25948,62.8,8,Rajesh Sharma Alias Vasudev,JNP,14945,Bhim Sen,INC,9004,Ram Babu Maheshwari,IND,1332,5941,22.9,Lok Dhaba (ECI),official
+AC-DL-1977-043,dl,Delhi,1977,10,0,43,Matia Mahal,,1,42016,26035,62.0,5,Begum Khurshid,JNP,15216,Habiba Kidwai,INC,6053,Anwar Ali Delhvi,IND,3491,9163,35.19,Lok Dhaba (ECI),official
+AC-DL-1977-044,dl,Delhi,1977,10,0,44,Pahar Ganj,,1,46378,28249,60.9,4,Amar Nath Kumar,JNP,15414,Amar Nath,INC,12400,Sonu Ram,IND,350,3014,10.67,Lok Dhaba (ECI),official
+AC-DL-1977-045,dl,Delhi,1977,10,0,45,Ram Nagar,Scheduled Castes,1,42495,24910,58.6,6,Babu Ram Solanki,INC,12694,Mohan Lal Indoria,IND,9569,Lila Ram Pahlwan,JNP,1917,3125,12.55,Lok Dhaba (ECI),official
+AC-DL-1977-046,dl,Delhi,1977,10,0,46,Qasabpura,,1,36164,23376,64.6,4,Mohd. Ismail,JNP,13274,Roshan Lal,INC,9682,Nawab Hussain,IND,262,3592,15.37,Lok Dhaba (ECI),official
+AC-DL-1977-047,dl,Delhi,1977,10,0,47,Deputy Ganj,,1,41218,24195,58.7,3,Shyam Chanran Gupta,JNP,14165,Har Sarup,INC,9792,Vishav Nath Khanna,HMS,238,4373,18.07,Lok Dhaba (ECI),official
+AC-DL-1977-048,dl,Delhi,1977,10,0,48,Sohan Ganj,,1,41026,24464,59.6,2,Inder Mohan Bhardwaj,JNP,12985,Ram Chandra Sharma,CPI,11479,,,,1506,6.16,Lok Dhaba (ECI),official
+AC-DL-1977-049,dl,Delhi,1977,10,0,49,Shakti Nagar,,1,39433,22575,57.2,3,Satya Pal Chugh,JNP,12527,Kula Nand Bhartiya,INC,9818,Bhagwan Dass Gupta,IND,230,2709,12.0,Lok Dhaba (ECI),official
+AC-DL-1977-050,dl,Delhi,1977,10,0,50,Karampura,,1,54297,31288,57.6,5,Brij Mohan Toofan,JNP,15160,Prem Sagar Gupta,CPI,12621,Ghanshyam Sinha,CPM,2238,2539,8.11,Lok Dhaba (ECI),official
+AC-DL-1977-051,dl,Delhi,1977,10,0,51,Sarai Rohilla,,1,47118,27383,58.1,8,D. D. Vasisht,JNP,12725,B. D. Joshi,CPI,11632,Abhimanyu Saini,IND,1060,1093,3.99,Lok Dhaba (ECI),official
+AC-DL-1977-052,dl,Delhi,1977,10,0,52,Motia Khan,,1,43657,25155,57.6,2,Pushpa Kale,JNP,15003,P. R. Mittal,INC,10152,,,,4851,19.28,Lok Dhaba (ECI),official
+AC-DL-1977-053,dl,Delhi,1977,10,0,53,Dev Nagar,Scheduled Castes,1,35821,21532,60.1,7,Moti Lal Bakolia,INC,8767,Travati Jatav,JNP,8530,Babu Lal Kalkar,IND,2624,237,1.1,Lok Dhaba (ECI),official
+AC-DL-1977-054,dl,Delhi,1977,10,0,54,Patel Nagar,,1,41032,23448,57.1,3,Kedar Nath Sahni,JNP,15237,Bhagwan Dass Verma,INC,8066,Harbans Singh,IND,145,7171,30.58,Lok Dhaba (ECI),official
+AC-DL-1977-055,dl,Delhi,1977,10,0,55,Anand Parbat,Scheduled Castes,1,47242,24954,52.8,6,Dharam Dass Shastri,INC,11902,Harish Chandra Choudhry,JNP,10880,Dayal Chand,IND,1026,1022,4.1,Lok Dhaba (ECI),official
+AC-DL-1977-056,dl,Delhi,1977,10,0,56,Shadipur,Scheduled Castes,1,31011,15511,50.0,3,Sundervati Naval Prabhakar,INC,7379,Om Parkash,JNP,6702,Kharak Singh,IND,1430,677,4.36,Lok Dhaba (ECI),official
+AC-DL-1977-001,dl,Delhi,1983,5,0,1,Sarojini Nagar,,1,36402,16612,45.6,12,Ram Bhaj,BJP,9566,Damyanti Sharma,INC,5942,Dharampal Avinashi,JNP,505,3624,21.82,Lok Dhaba (ECI),official
+AC-DL-1977-002,dl,Delhi,1983,5,0,2,Laxmibai Nagar,,1,39610,19679,49.7,11,Arjun Dass,INC,9972,Kedar Nath Sachdeva,BJP,8144,Suman Lata,IND,1189,1828,9.29,Lok Dhaba (ECI),official
+AC-DL-1977-003,dl,Delhi,1983,5,0,3,Gole Market,Scheduled Castes,1,35224,14865,42.2,5,R. N. Chandeliya,INC,7663,Swarup Chand Rajan,BJP,6296,Jagpal Singh,IND,508,1367,9.2,Lok Dhaba (ECI),official
+AC-DL-1977-004,dl,Delhi,1983,5,0,4,Bara Khamba,,1,38396,14851,38.7,7,Tajdar Babar,INC,8256,Mahender Pal Chawla,BJP,5652,M. M. Gope,CPI,758,2604,17.53,Lok Dhaba (ECI),official
+AC-DL-1977-005,dl,Delhi,1983,5,0,5,Delhi Contonment,,1,35064,17602,50.2,4,Karan Singh Tanwar,BJP,9389,Vimal Negi,INC,7883,E. M. Massey,IND,180,1506,8.56,Lok Dhaba (ECI),official
+AC-DL-1977-006,dl,Delhi,1983,5,0,6,Minto Road,,1,35205,17743,50.4,5,Subhash Chopra,INC,11345,Viresh Pratap Choudhary,JNP,3909,Vinod Bhushan Srivastava,LKD,2235,7436,41.91,Lok Dhaba (ECI),official
+AC-DL-1977-007,dl,Delhi,1983,5,0,7,Jangpura,,1,51942,26374,50.8,5,Jag Parvesh,INC,15824,Inder Mohan Sehgal,BJP,9561,Khushi Ram Saini,IND,489,6263,23.75,Lok Dhaba (ECI),official
+AC-DL-1977-008,dl,Delhi,1983,5,0,8,Kasturba Nagar,,1,44576,21098,47.3,7,Jagdish Lal,BJP,9678,C. B. Gupta,INC,9660,Daya Chand,JNP,701,18,0.09,Lok Dhaba (ECI),official
+AC-DL-1977-009,dl,Delhi,1983,5,0,9,Lajpat Nagar,,1,55851,28892,51.7,6,Ram Lal Verma,BJP,14967,Padam Sharma,INC,13502,Pradeep Kumar Gupta,IND,139,1465,5.07,Lok Dhaba (ECI),official
+AC-DL-1977-010,dl,Delhi,1983,5,0,10,Okhla,,1,73620,31335,42.6,8,Des Raj Chhabra,INC,13737,Ch. Rattan Singh,BJP,12937,Lalit Mohan Gautam,JNP,2776,800,2.55,Lok Dhaba (ECI),official
+AC-DL-1977-011,dl,Delhi,1983,5,0,11,Malviya Nagar,,1,110736,43586,39.4,9,Hans Raj Sethi,BJP,19987,Yoga Nath Shastri,INC,19295,P. S. Chauhan,JNP,2827,692,1.59,Lok Dhaba (ECI),official
+AC-DL-1977-012,dl,Delhi,1983,5,0,12,R .K. Puram,,1,25588,18520,72.4,9,Archna Kumari,BJP,9508,Gopal Prasad Shastri,INC,7561,Gurdiip Singh,JNP,983,1947,10.51,Lok Dhaba (ECI),official
+AC-DL-1977-013,dl,Delhi,1983,5,0,13,Hauz Khas,,1,62086,25993,41.9,7,Ashok Kumar Jain,INC,12302,Bodh Raj,BJP,11810,Kulwant Kumar,JNP,1487,492,1.89,Lok Dhaba (ECI),official
+AC-DL-1977-014,dl,Delhi,1983,5,0,14,Rajinder Nagar,,1,65580,33105,50.5,5,Ram Nath Vij,BJP,16771,Chaman Lall Chauhan,INC,15800,B. L. Juneja,IND,273,971,2.93,Lok Dhaba (ECI),official
+AC-DL-1977-015,dl,Delhi,1983,5,0,15,Ashok Nagar,,1,105175,50857,48.4,5,Jagdish Mukhi,BJP,27954,Om Parkash Walia,INC,21287,M. N. Khanna,CPM,1052,6667,13.11,Lok Dhaba (ECI),official
+AC-DL-1977-016,dl,Delhi,1983,5,0,16,Tilak Nagar,,1,72523,39169,54.0,6,Jaspal Singh,INC,19999,O. P. Babbar,BJP,17723,Devraj Bali,JNP,945,2276,5.81,Lok Dhaba (ECI),official
+AC-DL-1977-017,dl,Delhi,1983,5,0,17,Rajouri Garden,,1,63678,35228,55.3,8,Subhash Arya,BJP,17074,H. P. Malhotra,INC,15925,K. C. Malik,JNP,1616,1149,3.26,Lok Dhaba (ECI),official
+AC-DL-1977-018,dl,Delhi,1983,5,0,18,Moti Nagar,,1,40204,29793,74.1,4,Madan Lal Khurana,BJP,18655,Satya Wati Choudhary,INC,10915,Kishot Monga,IND,123,7740,25.98,Lok Dhaba (ECI),official
+AC-DL-1977-019,dl,Delhi,1983,5,0,19,Shakur Basti,,1,96552,48997,50.8,10,S. C. Vats,INC,25567,Janardan Gupta,BJP,17832,Ram Gopal Sisodia,JNP,1987,7735,15.79,Lok Dhaba (ECI),official
+AC-DL-1977-020,dl,Delhi,1983,5,0,20,Rampura,,1,57731,31612,54.8,11,Shyam Lal Garg,BJP,15557,Sham Lal Gupta,INC,14251,Jia Ram Gupta,JNP,448,1306,4.13,Lok Dhaba (ECI),official
+AC-DL-1977-021,dl,Delhi,1983,5,0,21,Wazirabad,Scheduled Castes,1,137307,72046,52.5,8,Malinder Singh,INC,36159,Hazari Singh,BJP,23985,Din Dayal,IND,4046,12174,16.9,Lok Dhaba (ECI),official
+AC-DL-1977-022,dl,Delhi,1983,5,0,22,Narela,,1,46376,31287,67.5,7,Hari Ram,LKD,12369,Hira Singh,INC,12131,Sohan Pal,IND,4870,238,0.76,Lok Dhaba (ECI),official
+AC-DL-1977-023,dl,Delhi,1983,5,0,23,Bawana,,1,44424,30523,68.7,5,Rohtash Singh,LKD,12266,Karan Singh,INC,6834,Ram Singh,IND,5476,5432,17.8,Lok Dhaba (ECI),official
+AC-DL-1977-024,dl,Delhi,1983,5,0,24,Najafgarh,,1,149673,80834,54.0,15,Bharat Singh,INC,45610,Tarif Singh,LKD,17686,Karan Singh Lakra,IND,8304,27924,34.54,Lok Dhaba (ECI),official
+AC-DL-1977-025,dl,Delhi,1983,5,0,25,Madipur,Scheduled Castes,1,88151,43838,49.7,9,Bhonri Lal Shastri,INC,23637,Shiv Narain Jaluthria,BJP,12449,Naval Kishore,IND,2674,11188,25.52,Lok Dhaba (ECI),official
+AC-DL-1977-026,dl,Delhi,1983,5,0,26,Palam,,1,77173,42333,54.9,7,Mukhtiar Singh,INC,19946,Surat Singh Yadav,LKD,18763,Ram Narain,JNP,1680,1183,2.79,Lok Dhaba (ECI),official
+AC-DL-1977-027,dl,Delhi,1983,5,0,27,Mehrauli,Scheduled Castes,1,62647,35133,56.1,3,Kalka Dass,BJP,20119,Rajender Kumar Bodh,INC,13639,Harphool Singh,JNP,1375,6480,18.44,Lok Dhaba (ECI),official
+AC-DL-1977-028,dl,Delhi,1983,5,0,28,Tughlaquabad,Scheduled Castes,1,116331,55263,47.5,7,Prem Singh,INC,36015,Lekh Ram,LKD,10446,Shabir Singh,JNP,4756,25569,46.27,Lok Dhaba (ECI),official
+AC-DL-1977-029,dl,Delhi,1983,5,0,29,Gita Colony,,1,81293,41786,51.4,9,Darshan Kumar Bahl,BJP,19476,Brij Lal Goswami,INC,17677,Hari Har Nath,JNP,1729,1799,4.31,Lok Dhaba (ECI),official
+AC-DL-1977-031,dl,Delhi,1983,5,0,31,Gandhi Nagar,,1,136384,68518,50.2,13,Sukhan,INC,32470,Ved Parkash Gaur,BJP,25895,Jagdish Chander Mongia,JNP,2447,6575,9.6,Lok Dhaba (ECI),official
+AC-DL-1977-032,dl,Delhi,1983,5,0,32,Shahdara,,1,58152,31512,54.2,12,Narender Nath,INC,14288,Kundan Lal Manchanda,BJP,12893,T. C. Gautam,IND,1282,1395,4.43,Lok Dhaba (ECI),official
+AC-DL-1977-033,dl,Delhi,1983,5,0,33,Rohtas Nagar,,1,125321,61933,49.4,15,Ram Narain,INC,30128,Bharat Bhushan,BJP,20518,Madan Tahkur,CPI,3643,9610,15.52,Lok Dhaba (ECI),official
+AC-DL-1977-034,dl,Delhi,1983,5,0,34,Ghonda,,1,113186,55024,48.6,19,Kalayan Singh,INC,23611,Lal Bihari Tiwari,BJP,16898,Wazir Khan,IND,3770,6713,12.2,Lok Dhaba (ECI),official
+AC-DL-1977-035,dl,Delhi,1983,5,0,35,Civil Lines,,1,42777,22758,53.2,5,Ram Lal,INC,14040,Banarsi Das Garg,BJP,8255,Asit Jain,IND,205,5785,25.42,Lok Dhaba (ECI),official
+AC-DL-1977-036,dl,Delhi,1983,5,0,36,Kamla Nagar,,1,34592,23565,68.1,6,Purushottam Goyal,INC,11135,Charti Lal Goel,BJP,10788,Raj Kumar Jain,JNP,998,347,1.47,Lok Dhaba (ECI),official
+AC-DL-1977-037,dl,Delhi,1983,5,0,37,Vijay Nagar,,1,35375,24976,70.6,5,Chander Amrit,INC,13745,Prashant Vedlankar,BJP,10433,Ramnath Guglani,JNP,664,3312,13.26,Lok Dhaba (ECI),official
+AC-DL-1977-038,dl,Delhi,1983,5,0,38,Model Town,,1,47490,32964,69.4,6,V. P. Khullar,INC,16409,Mahavir Vaid,BJP,14216,Kali Charan,IND,1102,2193,6.65,Lok Dhaba (ECI),official
+AC-DL-1977-039,dl,Delhi,1983,5,0,39,Chandni Chowk,,1,47490,25148,53.0,5,Vas Dev Kaptan,BJP,12712,Ram Prakash Gupta,INC,11781,Muneshwar Tyagi,JNP,520,931,3.7,Lok Dhaba (ECI),official
+AC-DL-1977-040,dl,Delhi,1983,5,0,40,Ballimaran,,1,40926,25778,63.0,6,Mehtab Chand Jain,INC,11544,Rati Ram Gotewale,BJP,9868,Mohd. Sultan,JNP,3695,1676,6.5,Lok Dhaba (ECI),official
+AC-DL-1977-041,dl,Delhi,1983,5,0,41,Ajmeri Gate,,1,36294,21868,60.2,3,Mirza Siddiq Ali,JNP,9409,Viad Vidya Rattan,BJP,6697,Iqbal Athar Usmani,INC,5762,2712,12.4,Lok Dhaba (ECI),official
+AC-DL-1977-042,dl,Delhi,1983,5,0,42,Kucha Pati Ram,,1,40203,25991,64.7,7,Ashok Jain,INC,11398,Rajesh Sharma,BJP,7917,Ch. Qayamuddin,JNP,4783,3481,13.39,Lok Dhaba (ECI),official
+AC-DL-1977-043,dl,Delhi,1983,5,0,43,Matia Mahal,,1,42946,25759,60.0,5,Begum Khursheeed Kidwai,BJP,10413,Habiba Kidwai,INC,9572,Mohd. Nawab,IND,4719,841,3.26,Lok Dhaba (ECI),official
+AC-DL-1977-044,dl,Delhi,1983,5,0,44,Pahar Ganj,,1,44926,26490,59.0,4,Ranjit Rai Sharma,BJP,12934,Pritpal Singh,INC,12823,Harparshad,JNP,557,111,0.42,Lok Dhaba (ECI),official
+AC-DL-1977-045,dl,Delhi,1983,5,0,45,Ram Nagar,Scheduled Castes,1,43714,24094,55.1,6,Babu Ram Solanki,INC,12494,Rattan Lal Bharti,BJP,10184,Bansi Lal,JNP,505,2310,9.59,Lok Dhaba (ECI),official
+AC-DL-1977-046,dl,Delhi,1983,5,0,46,Qasabpura,,1,36118,22451,62.2,9,Mohd. Ismail,BJP,12023,Roshan Lal,INC,9392,Din Dayal,IND,534,2631,11.72,Lok Dhaba (ECI),official
+AC-DL-1977-047,dl,Delhi,1983,5,0,47,Deputy Ganj,,1,33041,24466,74.0,4,Satish Saxena,INC,12082,Shayama Charan Gupta,BJP,11775,Nagim Chand,IND,481,307,1.25,Lok Dhaba (ECI),official
+AC-DL-1977-048,dl,Delhi,1983,5,0,48,Sohan Ganj,,1,34680,25919,74.7,6,Nand Lal,INC,13329,Inder Mohan Bhardwaj,BJP,11682,Raj Singh Rana,JNP,463,1647,6.35,Lok Dhaba (ECI),official
+AC-DL-1977-049,dl,Delhi,1983,5,0,49,Shakti Nagar,,1,37462,25702,68.6,3,Kulanand Bhartiya,INC,13022,Satyapal Chugh,BJP,11685,Raj Kumar,IND,995,1337,5.2,Lok Dhaba (ECI),official
+AC-DL-1977-050,dl,Delhi,1983,5,0,50,Karampura,,1,58362,41416,71.0,4,P. K. Chandla,BJP,19761,Shadi Ram,INC,19473,Shyam Sunder Sobti,JNP,1965,288,0.7,Lok Dhaba (ECI),official
+AC-DL-1977-051,dl,Delhi,1983,5,0,51,Sarai Rohilla,,1,47132,26434,56.1,7,Bansi Lal,INC,13718,Pratap Singh,BJP,10688,Komal Swaroop,JNP,1422,3030,11.46,Lok Dhaba (ECI),official
+AC-DL-1977-052,dl,Delhi,1983,5,0,52,Motia Khan,,1,44412,24454,55.1,5,Manohar Lal,INC,12397,Pushpa Kale,BJP,11358,Malik C. K.,JNP,542,1039,4.25,Lok Dhaba (ECI),official
+AC-DL-1977-053,dl,Delhi,1983,5,0,53,Dev Nagar,Scheduled Castes,1,37036,22018,59.5,4,Moti Lal Sakolia,INC,9922,Laxman Singh Atal,BJP,9211,Tarawati Jatav,IND,2269,711,3.23,Lok Dhaba (ECI),official
+AC-DL-1977-054,dl,Delhi,1983,5,0,54,Patel Nagar,,1,43474,23594,54.3,6,Mawa Ram Arya,BJP,12196,Govind Lal,INC,10085,Ram Naresh Virmani,JNP,565,2111,8.95,Lok Dhaba (ECI),official
+AC-DL-1977-055,dl,Delhi,1983,5,0,55,Anand Parbat,Scheduled Castes,1,48294,24258,50.2,7,Gurbax Singh,INC,10090,Laxshman Singh,BJP,9746,Ram Nath,IND,1989,344,1.42,Lok Dhaba (ECI),official
+AC-DL-1977-056,dl,Delhi,1983,5,0,56,Shadipur,Scheduled Castes,1,44467,19866,44.7,7,Sundervati Naval Pravhakar,INC,10444,Om Parkash Bhagat,BJP,8238,Giani Ram,IND,588,2206,11.1,Lok Dhaba (ECI),official
+AC-DL-1977-002,dl,Delhi,1985,,1,2,Laxmibai Nagar,,1,39610,18673,47.1,13,Prem Dass(w),INC,9643,K. N. Sachdeva,BJP,8294,Satpal,IND,311,1349,7.22,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-DL-1977-024,dl,Delhi,1985,,1,24,Nazafgarh,,1,149673,70078,46.8,10,P. C. Kaushik,INC,55305,D. V. Solanki,BJP,7758,Azad Singh,LKD,4595,47547,67.85,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-DL-1977-056,dl,Delhi,1985,,1,56,Shadipur,Scheduled Castes,1,44467,22839,51.4,3,K. Tirath(w),INC,14948,Mangat Ram,BJP,7735,Piyare Lal,IND,156,7213,31.58,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-DL-1993-001,dl,Delhi,1993,6,0,1,Sarojini Nagar,,1,84053,41220,49.0,11,Ram Bhaj,BJP,26307,Prem Das Ahuja,INC,12111,F. C. Pawar,JD,2144,14196,34.44,Lok Dhaba (ECI),official
+AC-DL-1993-002,dl,Delhi,1993,6,0,2,Gole Market,,1,84988,40469,47.6,22,Kirti Azad,BJP,18935,Brij Mohan Bhama,INC,15132,Himanshu Pande,JD,3896,3803,9.4,Lok Dhaba (ECI),official
+AC-DL-1993-003,dl,Delhi,1993,6,0,3,Minto Road,,1,74600,42006,56.3,19,Tajdar Babar,INC,18411,Arun Jain,BJP,16540,Manju Mohan,JD,5645,1871,4.45,Lok Dhaba (ECI),official
+AC-DL-1993-004,dl,Delhi,1993,6,0,4,Kasturba Nagar,,1,82595,45249,54.8,14,Jagdish Lal Batra,BJP,25215,Des Raj Chhabra,INC,15159,Laxmi Chand Chechi,JD,3671,10056,22.22,Lok Dhaba (ECI),official
+AC-DL-1993-005,dl,Delhi,1993,6,0,5,Jangpura,,1,88349,51052,57.8,14,Jag Parvesh Chandra,INC,24200,Ram Lal Verma,BJP,21709,P. Chakraborty,JD,3382,2491,4.88,Lok Dhaba (ECI),official
+AC-DL-1993-006,dl,Delhi,1993,6,0,6,Okhla,,1,82504,42963,52.1,32,Parvej,JD,13282,Hasan Ahmed,INC,11975,Siraj Pracha,BJP,10079,1307,3.04,Lok Dhaba (ECI),official
+AC-DL-1993-007,dl,Delhi,1993,6,0,7,Kalkaji,,1,78263,47291,60.4,16,Purnima Sethi,BJP,22468,Subhash Chopra,INC,18456,Nasib Singh,IND,3374,4012,8.48,Lok Dhaba (ECI),official
+AC-DL-1993-008,dl,Delhi,1993,6,0,8,Malviya Nagar,,1,82850,44940,54.2,11,Rajendra Gupta,BJP,19319,Yoga Nand Shastri,INC,19061,Ranjit Shastri,JD,4531,258,0.57,Lok Dhaba (ECI),official
+AC-DL-1993-009,dl,Delhi,1993,6,0,9,Hauz Khas,,1,73158,41067,56.1,16,Rajesh Sharma,BJP,18231,Ashok Kumar Jain,INC,16542,Kulwant Kumar Gupta,JD,4844,1689,4.11,Lok Dhaba (ECI),official
+AC-DL-1993-010,dl,Delhi,1993,6,0,10,R.K.Puram,,1,88200,43867,49.7,14,Bodh Raj,BJP,17838,Usha Krishana Kumar,INC,16178,Shanti Swaroop,JD,7009,1660,3.78,Lok Dhaba (ECI),official
+AC-DL-1993-011,dl,Delhi,1993,6,0,11,Delhi Cantonment,,1,75980,38862,51.1,16,Karan Singh Tanwar,BJP,23260,Kiran Chaudhary,INC,14391,Emanuel Massey,BSP,428,8869,22.82,Lok Dhaba (ECI),official
+AC-DL-1993-012,dl,Delhi,1993,6,0,12,Janak Puri,,1,97482,54216,55.6,23,Jagdish Mukhi,BJP,33905,Shailender,INC,17852,Kunwar Chatter Singh,JD,755,16053,29.61,Lok Dhaba (ECI),official
+AC-DL-1993-013,dl,Delhi,1993,6,0,13,Hari Nagar,,1,84652,52482,62.0,30,Harsaran Singh Balli,BJP,31150,Onkar Singh Thapar,INC,14251,Gurcharan Singh Bannar,JD,2697,16899,32.2,Lok Dhaba (ECI),official
+AC-DL-1993-014,dl,Delhi,1993,6,0,14,Tilak Nagar,,1,86675,54656,63.1,25,O. P Babbar,BJP,33911,Tervinder Singh Marwah,INC,17341,Mukhtar Singh,JD,864,16570,30.32,Lok Dhaba (ECI),official
+AC-DL-1993-015,dl,Delhi,1993,6,0,15,Rajouri Garden,,1,84012,55100,65.6,18,Ajay Makan,INC,28075,Manohar Lal Kumar,BJP,24524,Jai Prakash Tyagi,JD,1454,3551,6.44,Lok Dhaba (ECI),official
+AC-DL-1993-016,dl,Delhi,1993,6,0,16,Madipur,Scheduled Castes,1,90141,56483,62.7,12,Swarup Chand Rajan,BJP,28861,Mala Ram Gangwal,INC,23986,B. L. Gautam,JD,1797,4875,8.63,Lok Dhaba (ECI),official
+AC-DL-1993-017,dl,Delhi,1993,6,0,17,Tri Nagar,,1,74881,51979,69.4,20,Nand Kishore Garg,BJP,28872,Deep Chand Sharma,INC,20199,Nathu Singh Garg,JD,1202,8673,16.69,Lok Dhaba (ECI),official
+AC-DL-1993-018,dl,Delhi,1993,6,0,18,Shakurbasti,,1,82145,56237,68.5,17,Gauri Shankar Bhardwaj,BJP,28933,Kamal Kant Sharma,INC,21437,Suresh Yadav,JD,2289,7496,13.33,Lok Dhaba (ECI),official
+AC-DL-1993-019,dl,Delhi,1993,6,0,19,Shalimar Bagh,,1,91448,61463,67.2,23,Sahib Singh Verma,BJP,40077,S. C. Vats,INC,18307,Joginder Singh,JD,1328,21770,35.42,Lok Dhaba (ECI),official
+AC-DL-1993-020,dl,Delhi,1993,6,0,20,Badli,,1,104685,62403,59.6,28,Jai Bhagwan,BJP,30420,Rajesh Yadav,INC,20588,Satish Yadav,JD,5507,9832,15.76,Lok Dhaba (ECI),official
+AC-DL-1993-021,dl,Delhi,1993,6,0,21,Sahibabad Daulatpur,,1,96777,52835,54.6,25,Jet Ram Solanki,BJP,25372,Ishwar Singh,INC,16676,Chander Prakash,BSP,3392,8696,16.46,Lok Dhaba (ECI),official
+AC-DL-1993-022,dl,Delhi,1993,6,0,22,Bawana,Scheduled Castes,1,90573,51815,57.2,8,Chand Ram,BJP,18383,Rajender Singh,JD,16188,Om Prakash Ranga,INC,14876,2195,4.24,Lok Dhaba (ECI),official
+AC-DL-1993-023,dl,Delhi,1993,6,0,23,Sultanpur Majra,Scheduled Castes,1,92185,55336,60.0,15,Jai Kishan,INC,20890,Nand Ram Bagri,JD,13478,Bhagwan Dass,BJP,12562,7412,13.39,Lok Dhaba (ECI),official
+AC-DL-1993-024,dl,Delhi,1993,6,0,24,Mangolpuri,Scheduled Castes,1,79706,51428,64.5,26,Raj Kumar Chauhan,INC,21344,Soran Singh Nirala,BJP,13681,Tej Singh,JD,7207,7663,14.9,Lok Dhaba (ECI),official
+AC-DL-1993-025,dl,Delhi,1993,6,0,25,Nangloi Jat,,1,85474,52513,61.4,15,Davinder Singh,BJP,28427,Bharat Singh,INC,16287,Anil Yadav,JD,5457,12140,23.12,Lok Dhaba (ECI),official
+AC-DL-1993-026,dl,Delhi,1993,6,0,26,Vishnu Garden,,1,87726,50661,57.8,24,Mahinder Singh Saathi,INC,17962,Daya Nand Chandila,IND,12252,R. P. Singh,BJP,11086,5710,11.27,Lok Dhaba (ECI),official
+AC-DL-1993-027,dl,Delhi,1993,6,0,27,Hastsal,,1,113909,68148,59.8,22,Mukesh Sharma,INC,25193,Kamla Choudhary,BJP,17723,Rajesh Gahlot,JD,12251,7470,10.96,Lok Dhaba (ECI),official
+AC-DL-1993-028,dl,Delhi,1993,6,0,28,Najafgarh,,1,84991,55580,65.4,13,Suraj Parshad,IND,19582,Ran Singh,BJP,14203,Jai Om Dagar,JD,8785,5379,9.68,Lok Dhaba (ECI),official
+AC-DL-1993-029,dl,Delhi,1993,6,0,29,Nasirpur,,1,103041,59513,57.8,45,Vinod Kumar Sharma,BJP,23070,Inder Singh Solanki,INC,21012,Gian Singh,IND,4687,2058,3.46,Lok Dhaba (ECI),official
+AC-DL-1993-030,dl,Delhi,1993,6,0,30,Palam,,1,87948,50138,57.0,11,Dharam Dev Solanki,BJP,20671,Mukhtyar Singh,INC,16613,Sukhbir Singh Solanki,JD,10655,4058,8.09,Lok Dhaba (ECI),official
+AC-DL-1993-031,dl,Delhi,1993,6,0,31,Mahipalpur,,1,86835,49202,56.7,13,Sat Parkash Rana,BJP,17848,Vijay Singh Lochav,INC,14706,Yudhvir Singh,JD,11604,3142,6.39,Lok Dhaba (ECI),official
+AC-DL-1993-032,dl,Delhi,1993,6,0,32,Mehrauli,,1,88314,52725,59.7,10,Brahm Singh Tanwar,BJP,24396,Balram Singh Tanwar,INC,17375,Nathu Singh,JD,8889,7021,13.32,Lok Dhaba (ECI),official
+AC-DL-1993-033,dl,Delhi,1993,6,0,33,Saket,,1,76904,42268,55.0,14,Tek Chand,INC,13687,Raj Rawat,BJP,12938,Narjeet Singh,JD,9041,749,1.77,Lok Dhaba (ECI),official
+AC-DL-1993-034,dl,Delhi,1993,6,0,34,Dr. Ambedkar Nagar,Scheduled Castes,1,74586,44745,60.0,18,Prem Singh,INC,19621,Rajender Kumar Sonker,BJP,11056,Sat Pal,JD,5801,8565,19.14,Lok Dhaba (ECI),official
+AC-DL-1993-035,dl,Delhi,1993,6,0,35,Tughlakabad,,1,81526,48117,59.0,17,Shish Pal,IND,14683,Shyama Sinha,INC,12151,Ramesh Bidhuri,BJP,10434,2532,5.26,Lok Dhaba (ECI),official
+AC-DL-1993-036,dl,Delhi,1993,6,0,36,Badarpur,,1,95195,53119,55.8,18,Ram Vir Singh Bidhuri,JD,22102,Ram Singh Netaji,INC,15036,Lajja Ram,BJP,10697,7066,13.3,Lok Dhaba (ECI),official
+AC-DL-1993-037,dl,Delhi,1993,6,0,37,Trilok Puri,Scheduled Castes,1,85447,47887,56.0,11,Brahm Pal,INC,17844,Ram Charan Gujrati,BJP,14989,Mange Ram,JD,10088,2855,5.96,Lok Dhaba (ECI),official
+AC-DL-1993-038,dl,Delhi,1993,6,0,38,Patpar Ganj,Scheduled Castes,1,87085,47694,54.8,9,Gyan Chand,BJP,17020,Amrish Singh Goutam,JD,14873,Rame,INC,14065,2147,4.5,Lok Dhaba (ECI),official
+AC-DL-1993-039,dl,Delhi,1993,6,0,39,Mandawali,,1,81221,44876,55.2,23,M. S. Panwar,BJP,20872,Ashu Tosh Upreti,INC,12273,C. P. Singh,JD,7927,8599,19.16,Lok Dhaba (ECI),official
+AC-DL-1993-040,dl,Delhi,1993,6,0,40,Geeta Colony,,1,80411,54637,68.0,14,A. K. Walia,INC,27265,Rahdey Sham,BJP,24394,Surat Singh Bhadorai,JD,2007,2871,5.25,Lok Dhaba (ECI),official
+AC-DL-1993-041,dl,Delhi,1993,6,0,41,Gandhi Nagar,,1,73604,49383,67.1,21,Darshan Kumar Bahl,BJP,23093,Pyare Lal Ghee Waley,INC,20176,Chowdhary Dharam Singh,JD,3703,2917,5.91,Lok Dhaba (ECI),official
+AC-DL-1993-042,dl,Delhi,1993,6,0,42,Krishna Nagar,,1,81340,56611,69.6,23,Harsh Vardhan,BJP,30537,Balvinder Singh,INC,18118,Virender Gaur,JD,4239,12419,21.94,Lok Dhaba (ECI),official
+AC-DL-1993-043,dl,Delhi,1993,6,0,43,Vishwash Nagar,,1,85132,54901,64.5,19,Madan Lal Gawa,BJP,27711,Abjit Singh Gulati,INC,21151,Ram Singh Thekedar,JD,4519,6560,11.95,Lok Dhaba (ECI),official
+AC-DL-1993-044,dl,Delhi,1993,6,0,44,Shahdara,,1,82441,52988,64.3,25,Ram Niwas Goyal,BJP,28253,Chaman Lal Yadav,INC,16086,Ram Kishor Gupta,JD,4549,12167,22.96,Lok Dhaba (ECI),official
+AC-DL-1993-045,dl,Delhi,1993,6,0,45,Seemapuri,Scheduled Castes,1,66363,37571,56.6,11,Balbir Singh,BJP,14579,Giri Lal,INC,12817,Mam Chand Rewaria,JD,6736,1762,4.69,Lok Dhaba (ECI),official
+AC-DL-1993-046,dl,Delhi,1993,6,0,46,Nand Nagari,Scheduled Castes,1,73537,44502,60.5,16,Fateh Singh,BJP,13429,Rup Chand,INC,12648,Amar Pal Singh,JD,11440,781,1.75,Lok Dhaba (ECI),official
+AC-DL-1993-047,dl,Delhi,1993,6,0,47,Rohtas Nagar,,1,81847,51621,63.1,21,Alok Kumar,BJP,24324,Babu Krishan Lal,INC,16508,Ratan,JD,8148,7816,15.14,Lok Dhaba (ECI),official
+AC-DL-1993-048,dl,Delhi,1993,6,0,48,Babarpur,,1,61307,39425,64.3,18,Naresh Gaur,BJP,21023,Bhopal Singh,INC,5722,Rifaqt Ali,IND,4251,15301,38.81,Lok Dhaba (ECI),official
+AC-DL-1993-049,dl,Delhi,1993,6,0,49,Seelampur,,1,55828,38826,69.5,13,Matin Ahmed,JD,16518,Jai Kishan Dassgupta,BJP,15080,Sultan Ahmed,INC,6309,1438,3.7,Lok Dhaba (ECI),official
+AC-DL-1993-050,dl,Delhi,1993,6,0,50,Ghonda,,1,69149,44289,64.0,20,Lal Behari Tiwari,BJP,21614,Dhiraj Singh,INC,13841,Balraj Singh,JD,3915,7773,17.55,Lok Dhaba (ECI),official
+AC-DL-1993-051,dl,Delhi,1993,6,0,51,Yamuna Vihar,,1,77815,48663,62.5,25,Sahab Singh Chauhan,BJP,23665,Bhisham Sharma,INC,13211,Nasir Ali Alvi,JD,8670,10454,21.48,Lok Dhaba (ECI),official
+AC-DL-1993-052,dl,Delhi,1993,6,0,52,Qarawal Nagar,,1,103989,61142,58.8,24,Ram Pal,BJP,18322,Kalyan Singh,INC,12816,Chand M. A.,SP,9292,5506,9.01,Lok Dhaba (ECI),official
+AC-DL-1993-053,dl,Delhi,1993,6,0,53,Wazirpur,,1,89358,60630,67.8,14,Deep Chand Bandhu,INC,26150,Mange Ram Garg,BJP,25671,Umesh Khari,JD,7176,479,0.79,Lok Dhaba (ECI),official
+AC-DL-1993-054,dl,Delhi,1993,6,0,54,Narela,Scheduled Castes,1,73801,43763,59.3,11,Inder Raj Singh,BJP,18386,Charan Singh Kendera,INC,10733,Dharam Pal,JD,7526,7653,17.49,Lok Dhaba (ECI),official
+AC-DL-1993-055,dl,Delhi,1993,6,0,55,Bhalswa Jahangirpur,,1,97540,59710,61.2,18,Jitendra Kumar,IND,21946,Ramphal Tyagi,BJP,14124,Shyam Sunder Tyagi,INC,11775,7822,13.1,Lok Dhaba (ECI),official
+AC-DL-1993-056,dl,Delhi,1993,6,0,56,Adarsh Nagar,,1,78562,49794,63.4,20,Jai Parkash Yadav,BJP,17020,Mangat Ram,INC,16980,Guru Surender Vig,IND,5930,40,0.08,Lok Dhaba (ECI),official
+AC-DL-1993-057,dl,Delhi,1993,6,0,57,Pahar Ganj,,1,82682,54809,66.3,24,Satish Chandra Khandelwal,BJP,22889,Hari Chand Verma,INC,18875,Shakeel-ur-rehman,JD,11148,4014,7.32,Lok Dhaba (ECI),official
+AC-DL-1993-058,dl,Delhi,1993,6,0,58,Matia Mahal,,1,64038,43998,68.7,23,Shoaib Iqbal,JD,27617,Begum Khurshid,BJP,7672,Memood Pracha,INC,4221,19945,45.33,Lok Dhaba (ECI),official
+AC-DL-1993-059,dl,Delhi,1993,6,0,59,Balli Maran,,1,81056,51801,63.9,16,Haroon Yusuf,INC,20217,Vishambhar Dutt Sharma,BJP,18726,Raj Kumar Jain,JD,10146,1491,2.88,Lok Dhaba (ECI),official
+AC-DL-1993-060,dl,Delhi,1993,6,0,60,Chandni Chowk,,1,79925,51247,64.1,37,Vasdev Kaptain,BJP,25910,M. M. Agarwal,INC,21456,Ram Kishan,JD,1142,4454,8.69,Lok Dhaba (ECI),official
+AC-DL-1993-061,dl,Delhi,1993,6,0,61,Timarpur,,1,81710,53851,65.9,20,Rajender Gupta,BJP,27232,Hari Shanker Gupta,INC,22176,Nathi Singh Baghel,JD,2569,5056,9.39,Lok Dhaba (ECI),official
+AC-DL-1993-062,dl,Delhi,1993,6,0,62,Model Town,,1,84649,53893,63.7,19,Chatri Lal Goel,BJP,23870,Kanwar Karan Singh,INC,21532,Suresh Kumar Sonkar,JD,5789,2338,4.34,Lok Dhaba (ECI),official
+AC-DL-1993-063,dl,Delhi,1993,6,0,63,Kamla Nagar,,1,84579,55705,65.9,30,P. K. Chandla,BJP,28450,Rajinder Sharma,INC,22429,Inder Mohan,JD,2281,6021,10.81,Lok Dhaba (ECI),official
+AC-DL-1993-064,dl,Delhi,1993,6,0,64,Sadar Bazar,,1,88910,57798,65.0,25,Hari Krishan,BJP,27125,Harcharan Singh Joshi,INC,25786,Mohammed Ilyas,JD,1615,1339,2.32,Lok Dhaba (ECI),official
+AC-DL-1993-065,dl,Delhi,1993,6,0,65,Moti Nagar,,1,88657,61928,69.8,17,Madan Lal Khurana,BJP,33503,Anjali Ram,INC,24365,Ram Avhal,BSP,2115,9138,14.76,Lok Dhaba (ECI),official
+AC-DL-1993-066,dl,Delhi,1993,6,0,66,Patel Nagar,,1,87667,53642,61.2,24,M. R Arya,BJP,24058,Manohar Arora,INC,21911,Braham Prakash,JD,3717,2147,4.0,Lok Dhaba (ECI),official
+AC-DL-1993-067,dl,Delhi,1993,6,0,67,Rajinder Nagar,,1,78138,49943,63.9,10,Puran Chand Yogi,BJP,23847,Brahmi Yadav,INC,22234,Ram Asish,JD,2519,1613,3.23,Lok Dhaba (ECI),official
+AC-DL-1993-068,dl,Delhi,1993,6,0,68,Karol Bagh,Scheduled Castes,1,84529,51800,61.3,16,S. P. Ratwal,BJP,26794,Sunderwati Naval Prabhakar,INC,15405,Shyam Babu,JD,7182,11389,21.99,Lok Dhaba (ECI),official
+AC-DL-1993-069,dl,Delhi,1993,6,0,69,Ram Nagar,Scheduled Castes,1,84986,53894,63.4,11,Moti Lal Soddi,BJP,23181,Babu Ram Solanki,INC,19760,Nathu Prasad,CPM,7111,3421,6.35,Lok Dhaba (ECI),official
+AC-DL-1993-070,dl,Delhi,1993,6,0,70,Baljit Nagar,Scheduled Castes,1,75891,45878,60.5,13,Krishan Tirath,INC,21796,K. C. Ravi,BJP,20211,Sahatam,BSP,1343,1585,3.45,Lok Dhaba (ECI),official
+AC-DL-1993-050,dl,Delhi,1998,,1,50,Ghonda,,1,104928,49644,47.3,6,Bheeshm Sharma,INC,23171,B. D. Sharma,BJP,21551,Kumar Pal Rajora,BSP,2002,1620,3.26,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-DL-1993-001,dl,Delhi,1998,11,0,1,Sarojini Nagar,,1,97600,42808,43.9,10,Sh. Ram Bhaj,BJP,21318,Mukesh Bhatt,INC,19790,Shela Gaur,IND,741,1528,3.57,Lok Dhaba (ECI),official
+AC-DL-1993-002,dl,Delhi,1998,11,0,2,Gole Market,,1,111241,46121,41.5,8,Sheila Dikshit,INC,24881,Kirti Azad,BJP,19214,M. M. Gope,CPI,831,5667,12.29,Lok Dhaba (ECI),official
+AC-DL-1993-003,dl,Delhi,1998,11,0,3,Minto Road,,1,123321,53632,43.5,11,Tajdar Babar,INC,28815,Arun Jain Engineer,BJP,14050,Ramesh Dutta,IND,7656,14765,27.53,Lok Dhaba (ECI),official
+AC-DL-1993-004,dl,Delhi,1998,11,0,4,Kasturba Nagar,,1,97973,47923,48.9,6,Sushil Choudhary,BJP,20146,Ram Rattan Gupta,INC,19247,Jagdish Lal Batra,IND,6825,899,1.88,Lok Dhaba (ECI),official
+AC-DL-1993-005,dl,Delhi,1998,11,0,5,Jangpura,,1,110798,55144,49.8,9,Tarvinder Singh Marwah,INC,28384,Bir Bahadur,BJP,16465,Tilak Raj Malhotra,IND,8605,11919,21.61,Lok Dhaba (ECI),official
+AC-DL-1993-006,dl,Delhi,1998,11,0,6,Okhla,,1,154395,56676,36.7,13,Parvez Hashmi,INC,32774,Krishan Kumar Mehta,BJP,14613,Asif Mohhamad Khan,SP,5693,18161,32.04,Lok Dhaba (ECI),official
+AC-DL-1993-007,dl,Delhi,1998,11,0,7,Kalkaji,,1,125197,55848,44.6,8,Subhash Chopra,INC,29948,Purnima Sethi,BJP,24704,Sewa Singh,BSP,665,5244,9.39,Lok Dhaba (ECI),official
+AC-DL-1993-008,dl,Delhi,1998,11,0,8,Malviya Nagar,,1,126712,56004,44.2,8,Dr. Yoganand Shastri,INC,30910,Rajendra Gupta,BJP,22946,Pitamber Singh,BSP,1406,7964,14.22,Lok Dhaba (ECI),official
+AC-DL-1993-009,dl,Delhi,1998,11,0,9,Hauz Khas,,1,113260,51257,45.3,8,Sushma Swaraj,BJP,25267,Professor Kiran Walia,INC,22652,Virender Singh,IND,1301,2615,5.1,Lok Dhaba (ECI),official
+AC-DL-1993-010,dl,Delhi,1998,11,0,10,R.K.Puram,,1,125242,44618,35.6,8,Ashok Singh,INC,20509,Bodh Raj,BJP,17152,Ajit Singh,IND,4779,3357,7.52,Lok Dhaba (ECI),official
+AC-DL-1993-011,dl,Delhi,1998,11,0,11,Delhi Cantonment,,1,101691,45137,44.4,8,Kiran Choudhary,INC,23445,Karan Singh Tanwar,BJP,20819,Rajendra,IND,356,2626,5.82,Lok Dhaba (ECI),official
+AC-DL-1993-012,dl,Delhi,1998,11,0,12,Janak Puri,,1,105785,55701,52.6,6,Prof. Jagdish Mukhi,BJP,31115,Shiv Kumar Sondhi,INC,23415,Rajbir Singh,LS,750,7700,13.82,Lok Dhaba (ECI),official
+AC-DL-1993-013,dl,Delhi,1998,11,0,13,Hari Nagar,,1,114357,58518,51.2,7,Harsharan Singh Balli,BJP,29136,O. P. Wadhwa,INC,28519,Rajinder Singh,SP,333,617,1.05,Lok Dhaba (ECI),official
+AC-DL-1993-014,dl,Delhi,1998,11,0,14,Tilak Nagar,,1,109564,55343,50.5,15,Jaspal Singh,INC,27240,O. P. Babbar,BJP,25724,Mannu Devi,BSP,414,1516,2.74,Lok Dhaba (ECI),official
+AC-DL-1993-015,dl,Delhi,1998,11,0,15,Rajouri Garden,,1,109244,54862,50.2,9,Ajay Makan,INC,36060,Sashi Prabha Arya,BJP,16763,Shakuntla,BSP,1094,19297,35.17,Lok Dhaba (ECI),official
+AC-DL-1993-016,dl,Delhi,1998,11,0,16,Madipur,Scheduled Castes,1,117702,60737,51.6,6,Mala Ram Gangwal,INC,33639,Laxman Singh Atal,BJP,25543,Roop Singh Ahirwar,BSP,1184,8096,13.33,Lok Dhaba (ECI),official
+AC-DL-1993-017,dl,Delhi,1998,11,0,17,Tri Nagar,,1,95392,50453,52.9,8,Nand Kishore Garg,BJP,25776,Chattar Singh,INC,23493,Shiv Kumar,SP,543,2283,4.53,Lok Dhaba (ECI),official
+AC-DL-1993-018,dl,Delhi,1998,11,0,18,Shakurbasti,,1,118627,64148,54.1,5,Dr. S. C. Vats,INC,36010,Gauri Shankar Bhardwaj,BJP,27371,Pradeep,IND,417,8639,13.47,Lok Dhaba (ECI),official
+AC-DL-1993-019,dl,Delhi,1998,11,0,19,Shalimar Bagh,,1,108880,56866,52.2,8,Ravinder Nath,BJP,32623,Sarla Kaushik,INC,22618,Krishan Kumar Aggarwal,IND,656,10005,17.59,Lok Dhaba (ECI),official
+AC-DL-1993-020,dl,Delhi,1998,11,0,20,Badli,,1,193959,88136,45.4,12,Jai Bhagwan Aggarwal,BJP,42259,Narain Singh Yadav,INC,37822,Phool Chand,BSP,3808,4437,5.03,Lok Dhaba (ECI),official
+AC-DL-1993-021,dl,Delhi,1998,11,0,21,Sahibabad Daulatpur,,1,163362,79321,48.6,18,Ramesh Kumar,INC,35328,Kulwant Rana,BJP,25529,Ravinder Kumar Gupta,IND,7620,9799,12.35,Lok Dhaba (ECI),official
+AC-DL-1993-022,dl,Delhi,1998,11,0,22,Bawana,Scheduled Castes,1,156416,68002,43.5,9,Surender Kumar,INC,40241,Om Parkash Rang,IND,14543,Hem Chander,INLD,8588,25698,37.79,Lok Dhaba (ECI),official
+AC-DL-1993-023,dl,Delhi,1998,11,0,23,Sultanpur Majra,Scheduled Castes,1,109476,60208,55.0,10,Sushila Devi,INC,34194,Kailash,BJP,17261,Kiran Devi,BSP,3085,16933,28.12,Lok Dhaba (ECI),official
+AC-DL-1993-024,dl,Delhi,1998,11,0,24,Mangolpuri,Scheduled Castes,1,95382,53240,55.8,9,Raj Kumar Chauhan,INC,32372,Lakshmi Narayan,BJP,11358,Mahender Singh,BSP,6707,21014,39.47,Lok Dhaba (ECI),official
+AC-DL-1993-025,dl,Delhi,1998,11,0,25,Nangloi Jat,,1,143635,62313,43.4,13,Prem Chand,INC,30533,Devender Singh,BJP,27706,Panmeshwari,SAP,1149,2827,4.54,Lok Dhaba (ECI),official
+AC-DL-1993-026,dl,Delhi,1998,11,0,26,Vishnu Garden,,1,115323,53468,46.4,15,Mahinder Singh Saathi,INC,21612,Dayanand Chandila,JMM,17375,Dhanwant Singh,BJP,9763,4237,7.92,Lok Dhaba (ECI),official
+AC-DL-1993-027,dl,Delhi,1998,11,0,27,Hastsal,,1,186326,91200,49.0,14,Mukesh Sharma,INC,48146,Naresh Tyagi,BJP,24858,Karan Yadav,SAP,14006,23288,25.54,Lok Dhaba (ECI),official
+AC-DL-1993-028,dl,Delhi,1998,11,0,28,Najafgarh,,1,123806,75339,60.9,14,Kanwal Singh,INC,21111,Jai Kishan Sharma,IND,19284,Pritam Singh,INLD,15382,1827,2.43,Lok Dhaba (ECI),official
+AC-DL-1993-029,dl,Delhi,1998,11,0,29,Nasirpur,,1,182045,78246,43.0,47,Mahabal Mishra,INC,37774,Vinod Kumar Sharma,BJP,36344,Ahibaran Kumar,BSP,1860,1430,1.83,Lok Dhaba (ECI),official
+AC-DL-1993-030,dl,Delhi,1998,11,0,30,Palam,,1,146736,67258,45.8,9,Mahender Yadav,INC,32699,Dharam Dev Solanki,BJP,27152,Jasbir Singh Solanki,IND,2196,5547,8.25,Lok Dhaba (ECI),official
+AC-DL-1993-031,dl,Delhi,1998,11,0,31,Mahipalpur,,1,138678,61280,44.2,10,Mahender Singh,INC,31818,Surat Singh,INLD,14984,Yudhvir Singh,LD,8276,16834,27.47,Lok Dhaba (ECI),official
+AC-DL-1993-032,dl,Delhi,1998,11,0,32,Mehrauli,,1,130711,66765,51.1,11,Bhram Singh Tanwar,BJP,24996,Balram Tanwar,IND,22389,Vijay Deep,INC,17427,2607,3.9,Lok Dhaba (ECI),official
+AC-DL-1993-033,dl,Delhi,1998,11,0,33,Saket,,1,140287,61216,43.6,12,Tek Chand Sharma,INC,24903,Vijay Jolly,BJP,17729,Manoj Choudhary,JD,9426,7174,11.72,Lok Dhaba (ECI),official
+AC-DL-1993-034,dl,Delhi,1998,11,0,34,Dr. Ambedkar Nagar,Scheduled Castes,1,100290,52273,52.1,11,Ch. Prem Singh,INC,27670,Jagdish Bharti,BJP,9662,Rajbir,CPM,3614,18008,34.45,Lok Dhaba (ECI),official
+AC-DL-1993-035,dl,Delhi,1998,11,0,35,Tuglakabad,,1,163052,79763,48.9,19,Shish Pal Singh,INC,39551,Ramesh Bidhuri,BJP,30672,Dharam Vir Singh,BSP,3342,8879,11.13,Lok Dhaba (ECI),official
+AC-DL-1993-036,dl,Delhi,1998,11,0,36,Badarpur,,1,202371,89126,44.0,17,Ram Singh Netaji,IND,40548,Ramvir Singh Bidhuri,INC,26259,Suraj Bhan,BJP,8858,14289,16.03,Lok Dhaba (ECI),official
+AC-DL-1993-037,dl,Delhi,1998,11,0,37,Trilokpuri,Scheduled Castes,1,108596,52267,48.1,14,Brahm Pal,INC,22887,Ram Charan (Gujrati),BJP,18116,Ganga Ram Bairwa,BSP,9419,4771,9.13,Lok Dhaba (ECI),official
+AC-DL-1993-038,dl,Delhi,1998,11,0,38,Patpar Ganj,Scheduled Castes,1,129214,57441,44.5,12,Amrish Singh Gautam,INC,33351,Ganga Ram Pipal,BJP,17030,Rajveer Singh,BSP,4363,16321,28.41,Lok Dhaba (ECI),official
+AC-DL-1993-039,dl,Delhi,1998,11,0,39,Mandawali,,1,122722,55362,45.1,17,Meera Bhardwaj,INC,24150,Murari Singh Panwar,BJP,22307,Shripal Singh,BSP,2945,1843,3.33,Lok Dhaba (ECI),official
+AC-DL-1993-040,dl,Delhi,1998,11,0,40,Geeta Colony,,1,124410,59701,48.0,14,Ashok Kumar Walia,INC,40094,Darshan Kumar Bahal,BJP,17124,Mool Chand,BSP,908,22970,38.48,Lok Dhaba (ECI),official
+AC-DL-1993-041,dl,Delhi,1998,11,0,41,Gandhi Nagar,,1,92086,52570,57.1,9,Arvinder Singh (Lovely),INC,21905,Swinderjit Singh Bajwa,BJP,15143,Raghuvir Singh Jain,IND,8144,6762,12.86,Lok Dhaba (ECI),official
+AC-DL-1993-042,dl,Delhi,1998,11,0,42,Krishna Nagar,,1,107064,55374,51.7,6,Harsh Vardhan,BJP,30358,S. N. Misra,INC,23748,Virendra Kushwaha,BSP,567,6610,11.94,Lok Dhaba (ECI),official
+AC-DL-1993-043,dl,Delhi,1998,11,0,43,Vishwash Nagar,,1,140141,63060,45.0,11,Naseeb Singh,INC,30380,Dr. Ved Vyas Mahajan,BJP,29924,Narender Kumar,BSP,1500,456,0.72,Lok Dhaba (ECI),official
+AC-DL-1993-044,dl,Delhi,1998,11,0,44,Shahdara,,1,108092,53583,49.6,9,Narender Nath,INC,29929,Jyotsna Aggarwal,BJP,20689,Dharmendra Kumar,BSP,1130,9240,17.24,Lok Dhaba (ECI),official
+AC-DL-1993-045,dl,Delhi,1998,11,0,45,Seemapuri,Scheduled Castes,1,93678,47948,51.2,13,Veer Singh,INC,30330,Chander Pal Singh,BJP,13647,Brij Pal Singh,BSP,1813,16683,34.79,Lok Dhaba (ECI),official
+AC-DL-1993-046,dl,Delhi,1998,11,0,46,Nand Nagari,Scheduled Castes,1,116912,55022,47.1,16,Roop Chand,INC,25742,Fateh Singh,BJP,15006,Satish Kumar,BSP,6997,10736,19.51,Lok Dhaba (ECI),official
+AC-DL-1993-047,dl,Delhi,1998,11,0,47,Rohtas Nagar,,1,112596,52669,46.8,12,Radhey Shyam Khanna,INC,22746,Alok Kumar,BJP,22579,Prem Prakash,BSP,3497,167,0.32,Lok Dhaba (ECI),official
+AC-DL-1993-048,dl,Delhi,1998,11,0,48,Babarpur,,1,105653,52615,49.8,15,Naresh Gaur,BJP,22606,Abdul Hameed,INC,21643,Sunil Vashisht,IC(S),4618,963,1.83,Lok Dhaba (ECI),official
+AC-DL-1993-049,dl,Delhi,1998,11,0,49,Seelampur,,1,101550,55110,54.3,18,Ch. Mateen Ahmad,IND,27376,Data Ram,BJP,11001,Salauddin,INC,7497,16375,29.71,Lok Dhaba (ECI),official
+AC-DL-1993-050,dl,Delhi,1998,11,0,50,Ghonda,,1,105105,49157,46.8,18,Bheeshm Sharma,INC,25014,Sarvesh Sharma,BJP,14594,Jai Pal Singh,BSP,2551,10420,21.2,Lok Dhaba (ECI),official
+AC-DL-1993-051,dl,Delhi,1998,11,0,51,Yamuna Vihar,,1,122460,54355,44.4,12,Sahab Singh Chauhan,BJP,24258,Pushkar Singh Rawat,INC,22974,Pramod Nagar,JD,2206,1284,2.36,Lok Dhaba (ECI),official
+AC-DL-1993-052,dl,Delhi,1998,11,0,52,Qarawal Nagar,,1,143979,79494,55.2,17,Mohan Singh Bisht,BJP,23191,Zile Singh,INC,20133,Hazi Mangta,IND,9410,3058,3.85,Lok Dhaba (ECI),official
+AC-DL-1993-053,dl,Delhi,1998,11,0,53,Wazirpur,,1,110747,60331,54.5,10,Bandhu Deep Chand,INC,36010,Shyam Lal Garg,BJP,21132,Rajender Prasad,BSP,1450,14878,24.66,Lok Dhaba (ECI),official
+AC-DL-1993-054,dl,Delhi,1998,11,0,54,Narela,Scheduled Castes,1,92818,50870,54.8,7,Charan Singh Kandera,INC,19143,Laxman Singh,BJP,16549,Om Parkash Ranga,IND,7881,2594,5.1,Lok Dhaba (ECI),official
+AC-DL-1993-055,dl,Delhi,1998,11,0,55,Bhalswa Jahangirpur,,1,141277,76653,54.3,15,J. S. Chauhan,INC,31991,Jitender Kumar,DVP,16749,Roshan Kanshal,BJP,13094,15242,19.88,Lok Dhaba (ECI),official
+AC-DL-1993-056,dl,Delhi,1998,11,0,56,Adarsh Nagar,,1,123510,61248,49.6,11,Mangat Ram,INC,37818,Jai Parkash Yadav,BJP,18300,Shiv Charan Bhaskar,BSP,3620,19518,31.87,Lok Dhaba (ECI),official
+AC-DL-1993-057,dl,Delhi,1998,11,0,57,Pahar Ganj,,1,91494,48619,53.1,12,Anjali Rai,INC,31065,Nirmal Khandelwal,BJP,14217,Iqbal Ahmed,JD,2275,16848,34.65,Lok Dhaba (ECI),official
+AC-DL-1993-058,dl,Delhi,1998,11,0,58,Matia Mahal,,1,78959,44295,56.1,11,Shoaib Iqbal,JD,28872,Aziz Ahmad Siddiqui,INC,8956,Aslam Sadar,BJP,5230,19916,44.96,Lok Dhaba (ECI),official
+AC-DL-1993-059,dl,Delhi,1998,11,0,59,Balli Maran,,1,96148,54397,56.6,9,Haroon Yusuf,INC,38105,Vishwamber Datt Sharma,BJP,14262,Syed Hamid Hussain Khizar,BSP,811,23843,43.83,Lok Dhaba (ECI),official
+AC-DL-1993-060,dl,Delhi,1998,11,0,60,Chandni Chowk,,1,98004,50835,51.9,8,Prahlad Singh Sawhney,INC,24348,Viresh Pratap Chaudhry,BJP,16186,Amod Kumar Sharma,IND,6574,8162,16.06,Lok Dhaba (ECI),official
+AC-DL-1993-061,dl,Delhi,1998,11,0,61,Timarpur,,1,105561,52439,49.7,16,Jagdish Anand,INC,27411,Raghuvansh Singhal,BJP,19559,Surinder Pal Singh,IND,2809,7852,14.97,Lok Dhaba (ECI),official
+AC-DL-1993-062,dl,Delhi,1998,11,0,62,Model Town,,1,111701,57967,51.9,15,Kanwar Karan Singh,INC,32315,Bhola Nath Vij,BJP,21276,M. L. Ram,BSP,1791,11039,19.04,Lok Dhaba (ECI),official
+AC-DL-1993-063,dl,Delhi,1998,11,0,63,Kamla Nagar,,1,105233,53180,50.5,6,Shadi Ram,INC,26326,Prof . P. K. Chandla,BJP,19940,Suresh Gupta,IND,6696,6386,12.01,Lok Dhaba (ECI),official
+AC-DL-1993-064,dl,Delhi,1998,11,0,64,Sadar Bazar,,1,98216,51674,52.6,15,Rajesh Jain,INC,32555,Hari Krishan,BJP,16187,Rajender Singh Mathu,BSP,1072,16368,31.68,Lok Dhaba (ECI),official
+AC-DL-1993-065,dl,Delhi,1998,11,0,65,Moti Nagar,,1,112748,59338,52.6,7,Avinash Sahni,BJP,29589,Kanwaljit Singh,INC,26280,Moti Ram,BSP,2640,3309,5.58,Lok Dhaba (ECI),official
+AC-DL-1993-066,dl,Delhi,1998,11,0,66,Patel Nagar,,1,110626,55162,49.9,12,Rama Kant Goswami,INC,26135,Mewa Ram Arya,BJP,20541,Dilvinder Singh,IND,5861,5594,10.14,Lok Dhaba (ECI),official
+AC-DL-1993-067,dl,Delhi,1998,11,0,67,Rajinder Nagar,,1,126002,56208,44.6,13,Puran Chand Yogi,BJP,21150,Brahm Yadav,IND,19767,Ram Ashish Singh,INC,12189,1383,2.46,Lok Dhaba (ECI),official
+AC-DL-1993-068,dl,Delhi,1998,11,0,68,Karol Bagh,Scheduled Castes,1,99946,51990,52.0,9,Moti Lal Bokolia,INC,26466,Surender Pal Ratawal,BJP,24154,Rohtash,BSP,588,2312,4.45,Lok Dhaba (ECI),official
+AC-DL-1993-069,dl,Delhi,1998,11,0,69,Ram Nagar,Scheduled Castes,1,103706,55900,53.9,9,Darshna,INC,31794,Moti Lal Sodhi,BJP,19811,Nathu Prasad,CPM,2568,11983,21.44,Lok Dhaba (ECI),official
+AC-DL-1993-070,dl,Delhi,1998,11,0,70,Baljit Nagar,Scheduled Castes,1,120351,51642,42.9,6,Krishna,INC,28832,Yogendera Chandoliya,BJP,17047,Jai Singh Bharti,BSP,3611,11785,22.82,Lok Dhaba (ECI),official
+AC-DL-1993-001,dl,Delhi,2003,12,0,1,Sarojini Nagar,,1,92833,40484,43.6,5,Ashok Ahuja,INC,21125,Ram Bhaj,BJP,18370,Mahesh Chand,IND,648,2755,6.81,Lok Dhaba (ECI),official
+AC-DL-1993-002,dl,Delhi,2003,12,0,2,Gole Market,,1,85572,39037,45.6,19,Sheila Dikshit,INC,25156,Poonam Azad,BJP,12221,Kalpana,JD(S),265,12935,33.14,Lok Dhaba (ECI),official
+AC-DL-1993-003,dl,Delhi,2003,12,0,3,Minto Road,,1,99335,44630,44.9,16,Tajdar Babar,INC,29038,Manoj Jain,BJP,10377,Riyazuddin,BSP,2210,18661,41.81,Lok Dhaba (ECI),official
+AC-DL-1993-004,dl,Delhi,2003,12,0,4,Kasturba Nagar,,1,87325,39428,45.1,10,Sushil Choudery,BJP,17949,Ashok Chopra,INC,17266,Om Prakash,BSP,2737,683,1.73,Lok Dhaba (ECI),official
+AC-DL-1993-005,dl,Delhi,2003,12,0,5,Jangpura,,1,93478,47820,51.2,6,Tarvinder Singh Marwah,INC,32937,Kuldeep Singh Bhogal,BJP,12710,Rajan Taneja,IND,1009,20227,42.3,Lok Dhaba (ECI),official
+AC-DL-1993-006,dl,Delhi,2003,12,0,6,Okhla,,1,123595,54491,44.1,11,Parvez Hashmi,INC,29876,Rajpal Singh,BJP,15227,Wasim Ahmad Ghazi,SP,6723,14649,26.88,Lok Dhaba (ECI),official
+AC-DL-1993-007,dl,Delhi,2003,12,0,7,Kalkaji,,1,105496,55703,52.8,9,Subhash Chopra,INC,35721,Purnima Sethi,BJP,18077,Kalpana,SP,654,17644,31.68,Lok Dhaba (ECI),official
+AC-DL-1993-008,dl,Delhi,2003,12,0,8,Malviya Nagar,,1,111032,52903,47.6,8,Dr. Yoganand Shastri,INC,25448,Monika Arora,BJP,20928,Sukhbir Singh Panwar,NCP,3256,4520,8.54,Lok Dhaba (ECI),official
+AC-DL-1993-009,dl,Delhi,2003,12,0,9,Hauz Khas,,1,85855,41660,48.5,11,Kiran Walia,INC,23561,Arti Mehra,BJP,16637,Kamal Kishor,ABJS,420,6924,16.62,Lok Dhaba (ECI),official
+AC-DL-1993-010,dl,Delhi,2003,12,0,10,R.K.Puram,,1,103909,41849,40.3,8,Barkha Singh,INC,22591,Ajit Singh,BJP,17006,Hiren Tokas,IND,1477,5585,13.35,Lok Dhaba (ECI),official
+AC-DL-1993-011,dl,Delhi,2003,12,0,11,Delhi Cantonment,,1,76756,41200,53.7,14,Karan Singh Tanwar,BJP,21638,Kiran Choudhry,INC,17872,Anil Mittar,NCP,695,3766,9.14,Lok Dhaba (ECI),official
+AC-DL-1993-012,dl,Delhi,2003,12,0,12,Janak Puri,,1,101989,59105,58.0,12,Jagdish Mukhi,BJP,35281,Shiv Kumar Sondhi,INC,22390,Anil Jain,SHS,433,12891,21.81,Lok Dhaba (ECI),official
+AC-DL-1993-013,dl,Delhi,2003,12,0,13,Hari Nagar,,1,102537,60102,58.6,7,Harsharan Singh Balli,BJP,32971,"O. P. Wadhwa, Advocate",INC,26180,Ambika,IND,342,6791,11.3,Lok Dhaba (ECI),official
+AC-DL-1993-014,dl,Delhi,2003,12,0,14,Tilak Nagar,,1,102816,62153,60.5,9,O. P. Babbar,BJP,32298,Jaspal Singh,INC,26670,S. Gurcharan Singh,BSP,1397,5628,9.06,Lok Dhaba (ECI),official
+AC-DL-1993-015,dl,Delhi,2003,12,0,15,Rajouri Garden,,1,98852,57242,57.9,11,Ajay Makan,INC,39515,Sarabjit Singh,BJP,15028,Sarup Singh Tur,RSP(U),656,24487,42.78,Lok Dhaba (ECI),official
+AC-DL-1993-016,dl,Delhi,2003,12,0,16,Madipur,Scheduled Castes,1,118490,65406,55.2,7,Mala Ram Gangwal,INC,33329,Kailash,BJP,26990,Radhey Shyam,SP,2328,6339,9.69,Lok Dhaba (ECI),official
+AC-DL-1993-017,dl,Delhi,2003,12,0,17,Tri Nagar,,1,95595,57458,60.1,6,Anil Bhardwaj,INC,32449,Nand Kishore Garg,BJP,23958,Hamayun Khan,IND,393,8491,14.78,Lok Dhaba (ECI),official
+AC-DL-1993-018,dl,Delhi,2003,12,0,18,Shakurbasti,,1,119696,69736,58.3,16,S. C. Vats,INC,39200,Shyam Lal Garg,BJP,25200,Banwari Lal Nagpal,IND,3473,14000,20.08,Lok Dhaba (ECI),official
+AC-DL-1993-019,dl,Delhi,2003,12,0,19,Shalimar Bagh,,1,110501,62703,56.7,9,Ravinder Nath Bansal,BJP,34288,B. S. Walia,INC,27404,Ramji Lal,IND,207,6884,10.98,Lok Dhaba (ECI),official
+AC-DL-1993-020,dl,Delhi,2003,12,0,20,Badli,,1,271032,129748,47.9,13,Jai Bhagwan Aggarwal,BJP,69189,Dharm Vir Yadav,INC,52625,Ramesh Chander,BSP,4340,16564,12.77,Lok Dhaba (ECI),official
+AC-DL-1993-021,dl,Delhi,2003,12,0,21,Sahibabad Daulatpur,,1,188473,101466,53.8,17,Kulwant Rana,BJP,48528,Ramesh Kumar,INC,42672,Asgar Imam,BSP,7054,5856,5.77,Lok Dhaba (ECI),official
+AC-DL-1993-022,dl,Delhi,2003,12,0,22,Bawana,Scheduled Castes,1,186979,99051,53.0,10,Surender Kumar,INC,50327,Rajkumar,BJP,35805,Sanjay Kumar,BSP,5423,14522,14.66,Lok Dhaba (ECI),official
+AC-DL-1993-023,dl,Delhi,2003,12,0,23,Sultanpur Majra,Scheduled Castes,1,117722,69189,58.8,10,Jai Kishan,INC,36164,Satish Kumar,BJP,17243,Bhagwan Dass,BSP,10812,18921,27.35,Lok Dhaba (ECI),official
+AC-DL-1993-024,dl,Delhi,2003,12,0,24,Mangolpuri,Scheduled Castes,1,100254,57282,57.1,4,Rajkumar Chauhan,INC,39147,Megh Singh,BSP,8832,Raju Balmiki,BJP,8670,30315,52.92,Lok Dhaba (ECI),official
+AC-DL-1993-025,dl,Delhi,2003,12,0,25,Nangloi Jat,,1,146862,79921,54.4,10,Bijender Singh,INC,42158,Devinder Singh,BJP,34116,Mohinder Yadav,SP,1937,8042,10.06,Lok Dhaba (ECI),official
+AC-DL-1993-026,dl,Delhi,2003,12,0,26,Vishnu Garden,,1,109408,61464,56.2,9,A. Dayanand Chandila. A,BJP,31211,Mahender Singh Sathi,INC,27951,Harisharan Jeet Singh,NCP,1157,3260,5.3,Lok Dhaba (ECI),official
+AC-DL-1993-027,dl,Delhi,2003,12,0,27,Hastsal,,1,263875,145137,55.0,15,Mukesh Sharma,INC,70495,Rajesh,BJP,51207,Rajender,NCP,14135,19288,13.29,Lok Dhaba (ECI),official
+AC-DL-1993-028,dl,Delhi,2003,12,0,28,Najafgarh,,1,157603,92406,58.6,14,Ranbir Singh,IND,43342,Kanwal Singh,INC,26252,Jai Om Dagar,BJP,7970,17090,18.49,Lok Dhaba (ECI),official
+AC-DL-1993-029,dl,Delhi,2003,12,0,29,Nasirpur,,1,177453,98922,55.8,25,Mahabal Mishra,INC,45948,Vinod Kumar Sharma,IND,40430,Chandrika Thakur,BJP,4660,5518,5.58,Lok Dhaba (ECI),official
+AC-DL-1993-030,dl,Delhi,2003,12,0,30,Palam,,1,186072,90754,48.8,14,Dharam Dev Solanki,BJP,43521,Sumesh,INC,41204,L. C. Sharma,BSP,3496,2317,2.55,Lok Dhaba (ECI),official
+AC-DL-1993-031,dl,Delhi,2003,12,0,31,Mahipalpur,,1,124016,66097,53.3,12,Vijay Singh Lochav,INC,30230,Sat Parkash Rana,BJP,25272,Dinesh Kumar,BSP,5975,4958,7.5,Lok Dhaba (ECI),official
+AC-DL-1993-032,dl,Delhi,2003,12,0,32,Mehrauli,,1,127515,71880,56.4,9,Balram Tanwar,INC,40595,Brahm Singh Tanwar,BJP,28939,Baljeet Singh Deswal,BSP,781,11656,16.22,Lok Dhaba (ECI),official
+AC-DL-1993-033,dl,Delhi,2003,12,0,33,Saket,,1,123463,59487,48.2,19,Vijay Jolly,BJP,17323,Rohit Manchanda,INC,17202,Satish Gupta,IND,13229,121,0.2,Lok Dhaba (ECI),official
+AC-DL-1993-034,dl,Delhi,2003,12,0,34,Dr. Ambedkar Nagar,Scheduled Castes,1,90055,48695,54.1,7,Ch. Prem Singh,INC,25880,Suresh Chand,BJP,17519,Kailash,BSP,3679,8361,17.17,Lok Dhaba (ECI),official
+AC-DL-1993-035,dl,Delhi,2003,12,0,35,Tuglakabad,,1,149172,82885,55.6,18,Ramesh Bidhuri,BJP,41523,Shish Pal Singh,IND,17540,Vir Singh,INC,13001,23983,28.94,Lok Dhaba (ECI),official
+AC-DL-1993-036,dl,Delhi,2003,12,0,36,Badarpur,,1,222622,105005,47.2,15,Rambir Singh Bidhuri,NCP,40224,Ram Singh Netaji,INC,39788,Brahm Singh,BSP,14976,436,0.42,Lok Dhaba (ECI),official
+AC-DL-1993-037,dl,Delhi,2003,12,0,37,Trilokpuri,Scheduled Castes,1,126538,66470,52.5,10,Brahm Pal,INC,26469,Sunil Kumar,BJP,20254,Ganga Ram,BSP,13938,6215,9.35,Lok Dhaba (ECI),official
+AC-DL-1993-038,dl,Delhi,2003,12,0,38,Patpar Ganj,Scheduled Castes,1,146313,69195,47.3,8,Amrish Singh Gautam,INC,36930,Gian Chand,BJP,18932,Dhani Ram Shankhwar,BSP,11322,17998,26.01,Lok Dhaba (ECI),official
+AC-DL-1993-039,dl,Delhi,2003,12,0,39,Mandawali,,1,143887,64278,44.7,14,Meera Bhardwaj,INC,27409,Virender Juyal,BJP,21175,Madan Singh,BSP,9754,6234,9.7,Lok Dhaba (ECI),official
+AC-DL-1993-040,dl,Delhi,2003,12,0,40,Geeta Colony,,1,121543,68097,56.0,13,Dr. Ashok Kumar Walia,INC,45163,Naveen Kumar,BJP,20311,Subhash,BSP,1378,24852,36.49,Lok Dhaba (ECI),official
+AC-DL-1993-041,dl,Delhi,2003,12,0,41,Gandhi Nagar,,1,86635,48677,56.2,11,Arvinder Singh Lovely,INC,35791,Tarjeet Singh,BJP,11806,Ram Partap Yadav,IND,257,23985,49.27,Lok Dhaba (ECI),official
+AC-DL-1993-042,dl,Delhi,2003,12,0,42,Krishna Nagar,,1,96532,59614,61.8,10,Dr. Harsh Vardhan,BJP,35477,Narinder Kumar,INC,21404,Praveen,IND,868,14073,23.61,Lok Dhaba (ECI),official
+AC-DL-1993-043,dl,Delhi,2003,12,0,43,Vishwash Nagar,,1,149835,79443,53.0,10,Naseeb Singh,INC,48897,Madan Lal Gaba,BJP,26948,Rakesh Tyagi,BSP,2852,21949,27.63,Lok Dhaba (ECI),official
+AC-DL-1993-044,dl,Delhi,2003,12,0,44,Shahdara,,1,108399,61646,56.9,9,Narender Nath,INC,26423,Jitender Singh Shunty,IND,13238,Ved Vyas Mahajan,BJP,13155,13185,21.39,Lok Dhaba (ECI),official
+AC-DL-1993-045,dl,Delhi,2003,12,0,45,Seemapuri,Scheduled Castes,1,118225,61495,52.0,11,Veer Singh Dhingan,INC,31051,Kamala,BJP,13961,Jai Bhagwan,BSP,6749,17090,27.79,Lok Dhaba (ECI),official
+AC-DL-1993-046,dl,Delhi,2003,12,0,46,Nand Nagari,Scheduled Castes,1,125471,68109,54.3,12,Baljor Singh,INC,30408,Satish Kumar,BSP,19063,Ranjit Singh,BJP,14950,11345,16.66,Lok Dhaba (ECI),official
+AC-DL-1993-047,dl,Delhi,2003,12,0,47,Rohtas Nagar,,1,101536,61366,60.4,12,Ram Babu Sharma,INC,29886,Alok Kumar,BJP,23523,Surender,BSP,6457,6363,10.37,Lok Dhaba (ECI),official
+AC-DL-1993-048,dl,Delhi,2003,12,0,48,Babarpur,,1,102078,53934,52.8,13,Vinay Sharma,INC,25630,Naresh Gaud,BJP,21371,Mohd. Said,NLP,2617,4259,7.9,Lok Dhaba (ECI),official
+AC-DL-1993-049,dl,Delhi,2003,12,0,49,Seelampur,,1,97504,54413,55.8,13,Chaudhry Mateen Ahmed,INC,34085,Sanjay Kumar Jain,BJP,12373,Haji Ikram Hasan,JD(S),5323,21712,39.9,Lok Dhaba (ECI),official
+AC-DL-1993-050,dl,Delhi,2003,12,0,50,Ghonda,,1,95236,55535,58.3,14,Bheeshma Sharma,INC,26785,Rohtash Kumar,BSP,13177,B. D. Sharma,BJP,12439,13608,24.5,Lok Dhaba (ECI),official
+AC-DL-1993-051,dl,Delhi,2003,12,0,51,Yamuna Vihar,,1,125033,67255,53.8,13,Sahab Singh Chauhan,BJP,31001,Diwan Singh,INC,29442,Manohar Lal,BSP,3431,1559,2.32,Lok Dhaba (ECI),official
+AC-DL-1993-052,dl,Delhi,2003,12,0,52,Qarawal Nagar,,1,189528,105982,55.9,19,Mohan Singh Bisht,BJP,44884,Hasan Ahmed,INC,29657,Sher Khan,BSP,20291,15227,14.37,Lok Dhaba (ECI),official
+AC-DL-1993-053,dl,Delhi,2003,12,0,53,Wazirpur,,1,101046,59730,59.1,20,Mange Ram Garg,BJP,27052,Rattan Chand Jain,INC,24545,Janesh Kumar Bhadana,BSP,5965,2507,4.2,Lok Dhaba (ECI),official
+AC-DL-1993-054,dl,Delhi,2003,12,0,54,Narela,Scheduled Castes,1,130889,75408,57.6,9,Charan Singh Kandera,INC,36501,Laxman Singh,BJP,28698,Ram Phool Jatav,BSP,8018,7803,10.35,Lok Dhaba (ECI),official
+AC-DL-1993-055,dl,Delhi,2003,12,0,55,Bhalswa Jahangirpur,,1,178836,97905,54.8,16,J. S. Chauhan,INC,39356,Jitender Kumar,NCP,27084,Mahesh Chand,BSP,12925,12272,12.53,Lok Dhaba (ECI),official
+AC-DL-1993-056,dl,Delhi,2003,12,0,56,Adarsh Nagar,,1,127344,62159,48.8,12,Mangat Ram,INC,29290,Ravinder Singh,BJP,19958,Rajesh Chauhan,BSP,8296,9332,15.01,Lok Dhaba (ECI),official
+AC-DL-1993-057,dl,Delhi,2003,12,0,57,Pahar Ganj,,1,84613,47456,56.1,14,Anjali Rai,INC,28225,Virender Babbar,BJP,16885,Manoj Narain,JD(S),1176,11340,23.9,Lok Dhaba (ECI),official
+AC-DL-1993-058,dl,Delhi,2003,12,0,58,Matia Mahal,,1,87102,48308,55.5,11,Shoaib Iqbal,JD(S),25222,Azhar Shagufa,INC,17524,Qasim Malik,BJP,3114,7698,15.94,Lok Dhaba (ECI),official
+AC-DL-1993-059,dl,Delhi,2003,12,0,59,Balli Maran,,1,87401,48537,55.5,10,Haroon Yusuf,INC,31357,Satish Chand Jain,IND,8766,Raj Kishore Gupta,BJP,5584,22591,46.54,Lok Dhaba (ECI),official
+AC-DL-1993-060,dl,Delhi,2003,12,0,60,Chandni Chowk,,1,83219,44642,53.6,15,Parlad Singh Sawhney,INC,26744,Dharamvir Sharma,BJP,15878,Iswar Pal Singh,SHS,600,10866,24.34,Lok Dhaba (ECI),official
+AC-DL-1993-061,dl,Delhi,2003,12,0,61,Timarpur,,1,105303,55609,52.8,12,Surinder Pal Singh,INC,29952,Rajendra Gupta,BJP,23978,Anand Singh,ABHM,298,5974,10.74,Lok Dhaba (ECI),official
+AC-DL-1993-062,dl,Delhi,2003,12,0,62,Model Town,,1,106360,54596,51.3,9,Kanwar Karan Singh,INC,24660,Ashok Aggarwal,BJP,19944,Vinod Nagar,LJNSP,6277,4716,8.64,Lok Dhaba (ECI),official
+AC-DL-1993-063,dl,Delhi,2003,12,0,63,Kamla Nagar,,1,86806,51850,59.7,10,Shadi Ram,INC,27789,Surya Parkash,BJP,22627,Taiyab Hussain,SP,459,5162,9.96,Lok Dhaba (ECI),official
+AC-DL-1993-064,dl,Delhi,2003,12,0,64,Sadar Bazar,,1,88627,50168,56.6,14,Rajesh Jain,INC,33144,Prof. Raghuvansh Singhal,BJP,15065,Mohd. Imran Ansari,SP,665,18079,36.04,Lok Dhaba (ECI),official
+AC-DL-1993-065,dl,Delhi,2003,12,0,65,Moti Nagar,,1,96880,60393,62.3,13,Madan Lal Khurana,BJP,37051,Alka Lamba,INC,21861,Anil Kumar Chadha,AB,313,15190,25.15,Lok Dhaba (ECI),official
+AC-DL-1993-066,dl,Delhi,2003,12,0,66,Patel Nagar,,1,106184,54689,51.5,8,Rama Kant Goswami,INC,32833,Mahesh Chadha,BJP,18657,Asha,IND,1043,14176,25.92,Lok Dhaba (ECI),official
+AC-DL-1993-067,dl,Delhi,2003,12,0,67,Rajinder Nagar,,1,104150,52743,50.6,7,Puran Chand Yogi,BJP,22069,Raj Kumar Kohli,INC,21178,Trilok Chand Sharma,IND,8514,891,1.69,Lok Dhaba (ECI),official
+AC-DL-1993-068,dl,Delhi,2003,12,0,68,Karol Bagh,Scheduled Castes,1,85753,46562,54.3,11,Surender Pal Ratawal,BJP,21812,Durgesh Mohanpuria,INC,20953,Y. R. Dhuriya,BSP,2544,859,1.84,Lok Dhaba (ECI),official
+AC-DL-1993-069,dl,Delhi,2003,12,0,69,Ram Nagar,Scheduled Castes,1,91047,49666,54.5,9,Moti Lal Sodi,BJP,22319,Darshna,INC,21221,Nathu Prashad,CPM,3564,1098,2.21,Lok Dhaba (ECI),official
+AC-DL-1993-070,dl,Delhi,2003,12,0,70,Baljit Nagar,Scheduled Castes,1,104233,54443,52.2,10,Krishna Tirath,INC,30132,K. C. Ravi,BJP,19202,Darshan Kumar,BSP,2664,10930,20.08,Lok Dhaba (ECI),official
+AC-DL-1993-015,dl,Delhi,2004,,1,15,Rajourigarden,,1,101255,38422,38.0,11,Ramesh Lamba,INC,19193,Ramesh Khanna,BJP,15544,Virender Kumar,BSP,2776,3649,9.5,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-DL-1993-065,dl,Delhi,2004,,1,65,Motinagar,,1,99319,61698,62.1,12,Subhash Sachdeva,BJP,34908,Ram Maggo,INC,24931,Surya Prakash Navin,BSP,1092,9977,16.17,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-DL-1993-070,dl,Delhi,2004,,1,70,Baljeetnagar,Scheduled Castes,1,109840,39239,35.7,6,Rajesh Lilothia,INC,21480,Raj Mehra,BJP,14768,Daya Ram Chandeliya,BSP,2366,6712,17.11,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-DL-2008-001,dl,Delhi,2008,12,0,1,Nerela,,1,192649,109489,56.8,12,Jaswant Singh,INC,34662,Sharad Kumar,BSP,33827,Ajit Singh,BJP,29752,835,0.76,Lok Dhaba (ECI),official
+AC-DL-2008-002,dl,Delhi,2008,12,0,2,Burari,,1,190130,106326,55.9,24,Shri Krishan,BJP,31997,Deepak Tyagi,INC,27011,Vinod Nagar,LJP,17773,4986,4.69,Lok Dhaba (ECI),official
+AC-DL-2008-003,dl,Delhi,2008,12,0,3,Timarpur,,1,152679,90584,59.3,16,Surinder Pal Singh,INC,39986,Surya Prakash Khatri,BJP,37570,Sanjeev Kumar,BSP,9487,2416,2.67,Lok Dhaba (ECI),official
+AC-DL-2008-004,dl,Delhi,2008,12,0,4,Adarsh Nagar,,1,137442,81247,59.1,13,Mangat Ram,INC,36438,Ravinder Singh (Khurana),BJP,31913,Sanjay Nagpal,BSP,9989,4525,5.57,Lok Dhaba (ECI),official
+AC-DL-2008-005,dl,Delhi,2008,12,0,5,Badli,,1,172304,98376,57.1,14,Devender Yadav,INC,39215,Ajesh Yadav,BSP,25608,Rajesh Yadav,BJP,18743,13607,13.83,Lok Dhaba (ECI),official
+AC-DL-2008-006,dl,Delhi,2008,12,0,6,Rithala,,1,182944,115994,63.4,13,Kulwant Rana,BJP,64446,Shambhu Dayal Sharma,INC,38118,Ranbir Singh Saroha,BSP,11191,26328,22.7,Lok Dhaba (ECI),official
+AC-DL-2008-007,dl,Delhi,2008,12,0,7,Bawana,Scheduled Castes,1,237944,125258,52.6,6,Surender Kumar,INC,60543,Chand Ram,BJP,43392,Ramchander,BSP,17847,17151,13.69,Lok Dhaba (ECI),official
+AC-DL-2008-008,dl,Delhi,2008,12,0,8,Mundka,,1,187622,103313,55.1,16,Manoj Kumar,BJP,47347,Prem Chander Kaushik,INC,32453,Jasbir,BSP,12381,14894,14.42,Lok Dhaba (ECI),official
+AC-DL-2008-009,dl,Delhi,2008,12,0,9,Kirari,,1,158219,91667,57.9,23,Anil Jha,BJP,30003,Pushpraj,NCP,20481,Shabnam,INC,15472,9522,10.39,Lok Dhaba (ECI),official
+AC-DL-2008-010,dl,Delhi,2008,12,0,10,Sultanpur Majra,Scheduled Castes,1,132436,82046,62.0,11,Jai Kishan,INC,39542,Nand Ram Bagri,BJP,20866,Satya Pal Singh,BSP,18559,18676,22.76,Lok Dhaba (ECI),official
+AC-DL-2008-011,dl,Delhi,2008,12,0,11,Nangloi Jat,,1,171798,94762,55.2,11,Bijender Singh,INC,48001,Raj Singh,BJP,30436,Naresh Goel,BSP,13567,17565,18.54,Lok Dhaba (ECI),official
+AC-DL-2008-012,dl,Delhi,2008,12,0,12,Mangol Puri,Scheduled Castes,1,143112,92690,64.8,6,Raj Kumar Chauhan,INC,50440,Yogesh Aatray,BJP,20575,Mukesh Kumar Ahlawat,BSP,19967,29865,32.22,Lok Dhaba (ECI),official
+AC-DL-2008-013,dl,Delhi,2008,12,0,13,Rohini,,1,151701,89151,58.8,7,Jai Bhagwan Aggarwal,BJP,55765,Vijender Jindal,INC,30009,O. P. Malhotra,BSP,2293,25756,28.89,Lok Dhaba (ECI),official
+AC-DL-2008-014,dl,Delhi,2008,12,0,14,Shalimar Bagh,,1,147744,86675,58.7,10,Ravinder Nath Bansal,BJP,49942,Ram Kailash Gupta,INC,30037,Mukesh Rajore,BSP,5100,19905,22.97,Lok Dhaba (ECI),official
+AC-DL-2008-015,dl,Delhi,2008,12,0,15,Shakur Basti,,1,138181,80540,58.3,6,Shyam Lal Garg,BJP,40428,S. C. Vats,INC,36433,Jaideep Dass Gupta,BSP,2683,3995,4.96,Lok Dhaba (ECI),official
+AC-DL-2008-016,dl,Delhi,2008,12,0,16,Tri Nagar,,1,142862,90526,63.4,14,Anil Bhardwaj,INC,41879,Nand Kishore Garg,BJP,39915,Puran Al Goel,BSP,5073,1964,2.17,Lok Dhaba (ECI),official
+AC-DL-2008-017,dl,Delhi,2008,12,0,17,Wazirpur,,1,156477,88635,56.6,11,Hari Shanker Gupta,INC,39934,Mange Ram Garg,BJP,36812,Janesh Kumar Bhadana,BSP,9195,3122,3.52,Lok Dhaba (ECI),official
+AC-DL-2008-018,dl,Delhi,2008,12,0,18,Model Town,,1,145552,85185,58.5,11,Kanwar Karan Singh,INC,39925,Bhola Nath Vij,BJP,36936,Solomon George,BSP,6388,2989,3.51,Lok Dhaba (ECI),official
+AC-DL-2008-019,dl,Delhi,2008,12,0,19,Sadar Bazar,,1,147779,88880,60.1,15,Rajesh Jain,INC,47502,Jai Prakash,BJP,33411,Rajendra Kumar Prajapti,BSP,5004,14091,15.85,Lok Dhaba (ECI),official
+AC-DL-2008-020,dl,Delhi,2008,12,0,20,Chandni Chowk,,1,107953,61840,57.3,16,Parlad Singh Sawhney,INC,28206,Praveen Khandelwal,BJP,20188,Khurrum Iqbal,LJP,9965,8018,12.97,Lok Dhaba (ECI),official
+AC-DL-2008-021,dl,Delhi,2008,12,0,21,Matia Mahal,,1,114178,64386,56.4,19,Shoaib Iqbal,LJP,25474,Mehmood Zia,INC,17867,Abhey Singh Yadav,BSP,11714,7607,11.81,Lok Dhaba (ECI),official
+AC-DL-2008-022,dl,Delhi,2008,12,0,22,Ballimaran,,1,138182,82363,59.6,13,Haroon Yasuf,INC,34659,Moti Lal Sodhi,BJP,28423,Mushrafin,BSP,10331,6236,7.57,Lok Dhaba (ECI),official
+AC-DL-2008-023,dl,Delhi,2008,12,0,23,Karol Bagh,Scheduled Castes,1,142098,84752,59.6,10,Surender Pal Ratawal,BJP,38746,Madan Khorwal,INC,35336,Veena Singh,BSP,7553,3410,4.02,Lok Dhaba (ECI),official
+AC-DL-2008-024,dl,Delhi,2008,12,0,24,Patel Nagar,Scheduled Castes,1,154314,87283,56.6,11,Rajesh Lilothia,INC,44021,Anita Arya,BJP,34513,Madan Lal,BSP,6843,9508,10.89,Lok Dhaba (ECI),official
+AC-DL-2008-025,dl,Delhi,2008,12,0,25,Moti Nagar,,1,138913,85536,61.6,14,Subhash Sachdeva,BJP,46613,Anjali Rai,INC,31612,Virender Kumar Ahajan,BSP,4823,15001,17.54,Lok Dhaba (ECI),official
+AC-DL-2008-026,dl,Delhi,2008,12,0,26,Madipur,Scheduled Castes,1,142787,83467,58.5,6,Mala Ram Gangwal,INC,40690,Kailash Sankla,BJP,32158,Mohan Lal,BSP,9337,8532,10.22,Lok Dhaba (ECI),official
+AC-DL-2008-027,dl,Delhi,2008,12,0,27,Rajouri Garden,,1,133482,82815,62.0,22,A Daya Nand Chandela A,INC,31117,Avtar Singh Hit,SAD(M),31079,Duli Chand,NCP,15434,38,0.05,Lok Dhaba (ECI),official
+AC-DL-2008-028,dl,Delhi,2008,12,0,28,Hari Nagar,,1,143104,81915,57.2,10,Harsharan Singh Balli,BJP,51334,Ramesh Lamba,INC,22598,Prem Sharma,BSP,6463,28736,35.08,Lok Dhaba (ECI),official
+AC-DL-2008-029,dl,Delhi,2008,12,0,29,Tilak Nagar,,1,136870,73220,53.5,14,O P Babbar,BJP,38314,Dr. Anita Babbar,INC,26196,Ajit Singh Chadha,IND,4031,12118,16.55,Lok Dhaba (ECI),official
+AC-DL-2008-030,dl,Delhi,2008,12,0,30,Janakpuri,,1,144614,88598,61.3,10,Prof Jagdish Ukhi,BJP,50624,Deepak Arora,INC,33191,Prem Chand Deswal,BSP,2857,17433,19.68,Lok Dhaba (ECI),official
+AC-DL-2008-031,dl,Delhi,2008,12,0,31,Vikaspuri,,1,245769,136735,55.6,20,Nand Kishore,INC,47810,Krishan Gahlot,BJP,46855,Ashok Kumar Lakra,BSP,16759,955,0.7,Lok Dhaba (ECI),official
+AC-DL-2008-032,dl,Delhi,2008,12,0,32,Uttam Nagar,,1,162590,101581,62.5,14,Mukesh Sharma,INC,46758,Pawan Sharma,BJP,39571,Rajender Bhardwaj,NCP,8064,7187,7.08,Lok Dhaba (ECI),official
+AC-DL-2008-033,dl,Delhi,2008,12,0,33,Dwarka,,1,133515,83322,62.4,14,Mahabal Ishra,INC,43607,Parduymn Rajput,BJP,29625,Babu Ram,BSP,7806,13982,16.78,Lok Dhaba (ECI),official
+AC-DL-2008-034,dl,Delhi,2008,12,0,34,Matiala,,1,222997,130550,58.5,15,Sumesh,INC,52405,Kamal Jeet,BJP,45772,Manoj Bhardwaj,BSP,19441,6633,5.08,Lok Dhaba (ECI),official
+AC-DL-2008-035,dl,Delhi,2008,12,0,35,Najafgarh,,1,173022,102266,59.1,14,Bharat Singh,IND,34015,Kanwal Singh Yadav,INC,22541,Bijander Dutt,BSP,18161,11474,11.22,Lok Dhaba (ECI),official
+AC-DL-2008-036,dl,Delhi,2008,12,0,36,Bijwasan,,1,112205,66350,59.1,5,Sat Prakash Rana,BJP,27418,Vijay Singh Lochav,INC,25415,Vinod Kumar Yadav,BSP,12505,2003,3.02,Lok Dhaba (ECI),official
+AC-DL-2008-037,dl,Delhi,2008,12,0,37,Palam,,1,156896,92238,58.8,9,Dharam Dev Solanki,BJP,40696,Mahender Yadav,INC,28104,Madan Ohan,BSP,21006,12592,13.65,Lok Dhaba (ECI),official
+AC-DL-2008-038,dl,Delhi,2008,12,0,38,Delhi Cantt,,1,75259,42615,56.6,16,Karan Singh Tanwar,BJP,23684,Ashok Ahuja,INC,16429,Shrichand Chauhan,BSP,1492,7255,17.02,Lok Dhaba (ECI),official
+AC-DL-2008-039,dl,Delhi,2008,12,0,39,Rajinder Nagar,,1,137859,72077,52.3,12,Rama Kant Goswami,INC,29394,Asha Yogi,BJP,23988,Trilok Chand Sharma,BSP,15871,5406,7.5,Lok Dhaba (ECI),official
+AC-DL-2008-040,dl,Delhi,2008,12,0,40,New Delhi,,1,135691,76139,56.1,25,Sheila Dikshit,INC,39746,Vijay Jolly,BJP,25769,Rajiv Singh,BSP,6178,13977,18.36,Lok Dhaba (ECI),official
+AC-DL-2008-041,dl,Delhi,2008,12,0,41,Jangpura,,1,109526,65363,59.7,10,Tarvinder Singh Arwah,INC,37258,Manjinder Singh Sirsa,BJP,23302,Gaje Singh,BSP,3192,13956,21.35,Lok Dhaba (ECI),official
+AC-DL-2008-042,dl,Delhi,2008,12,0,42,Kasturba Nagar,,1,142978,76127,53.2,9,Neeraj Basoya,INC,33792,Sushil Choudhary,BJP,31318,Satish Basoya,BSP,9773,2474,3.25,Lok Dhaba (ECI),official
+AC-DL-2008-043,dl,Delhi,2008,12,0,43,Malviya Nagar,,1,120171,67196,55.9,10,Kiran Walia,INC,31280,Ram Bhaj,BJP,27550,Shri Pal Saini,BSP,6831,3730,5.55,Lok Dhaba (ECI),official
+AC-DL-2008-044,dl,Delhi,2008,12,0,44,R K Puram,,1,127177,67033,52.7,9,Barkha Singh,INC,35860,Radhey Shyam Sharma,BJP,26546,Kulbir Singh,BSP,3298,9314,13.89,Lok Dhaba (ECI),official
+AC-DL-2008-045,dl,Delhi,2008,12,0,45,Mehrauli,,1,144263,66211,45.9,13,Dr. Yoganand Shastri,INC,21736,Sher Singh Dagar,BJP,20630,Satbir Singh,IND,14947,1106,1.67,Lok Dhaba (ECI),official
+AC-DL-2008-046,dl,Delhi,2008,12,0,46,Chhatarpur,,1,155484,87060,56.0,11,Balram Tanwar,INC,32401,Brahm Singh Tanwar,BJP,27370,Kanwar Singh Tanwar,BSP,25486,5031,5.78,Lok Dhaba (ECI),official
+AC-DL-2008-047,dl,Delhi,2008,12,0,47,Deoli,Scheduled Castes,1,169220,95566,56.5,6,Arvinder Singh,INC,41486,Shri Lal,BSP,24868,Bhim Singh,BJP,22653,16618,17.39,Lok Dhaba (ECI),official
+AC-DL-2008-048,dl,Delhi,2008,12,0,48,Ambedkar Nagar,Scheduled Castes,1,122869,70515,57.4,6,Ch. Prem Singh,INC,30460,Suresh Chand,BJP,25616,Prahlad Kumar Alviya,BSP,12360,4844,6.87,Lok Dhaba (ECI),official
+AC-DL-2008-049,dl,Delhi,2008,12,0,49,Sangam Vihar,,1,144463,74279,51.4,16,Dr. S. C. L. Gupta,BJP,20332,Amod Kumar Kanth,INC,16743,Ranjit Singh,BSP,11687,3589,4.83,Lok Dhaba (ECI),official
+AC-DL-2008-050,dl,Delhi,2008,12,0,50,Greater Kailash,,1,146465,79703,54.4,11,Vijay Kumar Alhotra,BJP,42197,Jitender Kumar Kocher,INC,30979,Rajendra Kumar Gupta,BSP,4485,11218,14.07,Lok Dhaba (ECI),official
+AC-DL-2008-051,dl,Delhi,2008,12,0,51,Kalkaji,,1,143886,73894,51.4,7,Subhash Chopra,INC,38358,Jai Gopal Abrol,BJP,24963,Avinash Kaur,BSP,9455,13395,18.13,Lok Dhaba (ECI),official
+AC-DL-2008-052,dl,Delhi,2008,12,0,52,Tughlakabad,,1,143204,79597,55.6,13,Ramesh Bidhuri,BJP,32629,Sahi Ram,BSP,24398,Shish Pal Singh,INC,20689,8231,10.34,Lok Dhaba (ECI),official
+AC-DL-2008-053,dl,Delhi,2008,12,0,53,Badarpur,,1,199209,112909,56.7,8,Ram Singh Netaji,BSP,53406,Rambir Singh Bidhuri,INC,40105,Khem Chand,BJP,15617,13301,11.78,Lok Dhaba (ECI),official
+AC-DL-2008-054,dl,Delhi,2008,12,0,54,Okhla,,1,209643,102707,49.0,19,Parvez Hashmi,INC,29296,Asif Ohd. Khan,RJD,28756,Braham Singh,BSP,22061,540,0.53,Lok Dhaba (ECI),official
+AC-DL-2008-055,dl,Delhi,2008,12,0,55,Trilokpuri,Scheduled Castes,1,137655,82539,60.0,8,Sunil Kumar,BJP,30772,Anjana,INC,30137,Ganga Ram,BSP,19413,635,0.77,Lok Dhaba (ECI),official
+AC-DL-2008-056,dl,Delhi,2008,12,0,56,Kondli,Scheduled Castes,1,135606,80793,59.6,12,Amrish Singh Gautam,INC,36576,Dushyant Gautam,BJP,21593,Chander Pal Singh,BSP,19885,14983,18.54,Lok Dhaba (ECI),official
+AC-DL-2008-057,dl,Delhi,2008,12,0,57,Patparganj,,1,159909,87235,54.5,10,Anil Kumar,INC,36984,Nakul Bhardwaj,BJP,36323,Madan Singh,BSP,12028,661,0.76,Lok Dhaba (ECI),official
+AC-DL-2008-058,dl,Delhi,2008,12,0,58,Laxmi Nagar,,1,161136,91001,56.5,10,Dr. Ashok Kumar Walia,INC,54224,Murari Singh Panwar,BJP,31844,Avinash Sharma,BSP,3517,22380,24.59,Lok Dhaba (ECI),official
+AC-DL-2008-059,dl,Delhi,2008,12,0,59,Vishwas Nagar,,1,162644,95477,58.7,13,Naseeb Singh,INC,48784,Om Prakash Sharma,BJP,39151,Narendra Kumar Pandey,BSP,5819,9633,10.09,Lok Dhaba (ECI),official
+AC-DL-2008-060,dl,Delhi,2008,12,0,60,Krishna Nagar,,1,170590,105146,61.6,18,Harsh Vardhan,BJP,47837,Deepika Khullar,INC,44637,Kamruddin,BSP,10015,3200,3.04,Lok Dhaba (ECI),official
+AC-DL-2008-061,dl,Delhi,2008,12,0,61,Gandhi Nagar,,1,146577,93067,63.5,9,Arvinder Singh Lovely,INC,59791,Kamal Kumar Jain,BJP,27868,Sanjay Gaur,BSP,4024,31923,34.3,Lok Dhaba (ECI),official
+AC-DL-2008-062,dl,Delhi,2008,12,0,62,Shahdara,,1,152797,87301,57.1,14,Dr. Narender Nath,INC,39188,Jitender Singh Shunty,BJP,37652,Vijay Pal,BSP,8100,1536,1.76,Lok Dhaba (ECI),official
+AC-DL-2008-063,dl,Delhi,2008,12,0,63,Seema Puri,Scheduled Castes,1,143184,89251,62.3,12,Veer Singh Dhingan,INC,43855,Chandra Pal Singh,BJP,24587,Lallan Prasad,BSP,14819,19268,21.59,Lok Dhaba (ECI),official
+AC-DL-2008-064,dl,Delhi,2008,12,0,64,Rohtas Nagar,,1,161333,98613,61.1,12,Ram Babu Sharma,INC,45791,Alok Kumar,BJP,32517,Lokesh Dixit,BSP,16810,13274,13.46,Lok Dhaba (ECI),official
+AC-DL-2008-065,dl,Delhi,2008,12,0,65,Seelampur,,1,147481,87474,59.3,15,Chaudhary Ateen Ahmad,INC,47810,Sita Ram Gupta,BJP,21533,Hazi Afzzal,BSP,13443,26277,30.04,Lok Dhaba (ECI),official
+AC-DL-2008-066,dl,Delhi,2008,12,0,66,Ghonda,,1,159175,91519,57.5,3,Sahab Singh Chauhan,BJP,35177,Bheeshma Sharma,INC,34631,Rohtash Kumar,BSP,21711,546,0.6,Lok Dhaba (ECI),official
+AC-DL-2008-067,dl,Delhi,2008,12,0,67,Babarpur,,1,152258,91006,59.8,13,Naresh Gaur,BJP,31935,Hazi Dilshad Ali,BSP,28125,Anil Kuamr Vashishth,INC,21628,3810,4.19,Lok Dhaba (ECI),official
+AC-DL-2008-068,dl,Delhi,2008,12,0,68,Gokalpur,Scheduled Castes,1,154438,95123,61.6,10,Surendra Kumar,BSP,27476,Balzor Singh,INC,24437,Ranjeet Singh,BJP,23348,3039,3.19,Lok Dhaba (ECI),official
+AC-DL-2008-069,dl,Delhi,2008,12,0,69,Mustafabad,,1,168508,97885,58.1,17,Hasan Ahmed,INC,39836,Yogender Kumar Sharma,BJP,38853,Sher Khan Alik,BSP,14107,983,1.0,Lok Dhaba (ECI),official
+AC-DL-2008-070,dl,Delhi,2008,12,0,70,Karawal Nagar,,1,192851,102730,53.3,23,Mohan Singh Bisht,BJP,43968,Satan Pal Dayma,IND,22850,Diwan Singh Nayal,INC,15179,21118,20.56,Lok Dhaba (ECI),official
+AC-DL-2008-033,dl,Delhi,2009,,1,33,Dwarka,,1,133515,65418,49.0,13,Parduymn Rajput,BJP,35891,Tilotma Chod.,INC,24526,Madan Mohan,IND,3178,11365,17.37,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-DL-2008-054,dl,Delhi,2009,,1,54,Okhla,,1,209643,80719,38.5,11,Asif Md. Khan,RJD,23394,Braham Singh,BSP,18387,Farhad Suri,INC,17804,5007,6.2,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-DL-2008-064,dl,Delhi,2009,,1,64,Rohtas Nagar,,1,161333,100671,62.4,8,Vipin Sharma,INC,57848,Divy Jayaswal,BJP,34299,Jai Chand Sharma,BSP,7191,23549,23.39,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-DL-2008-001,dl,Delhi,2013,12,0,1,Nerela,,1,211953,143937,67.9,14,Neel Daman Khatri,BJP,54622,Virender,BSP,31077,Jaswant Singh,INC,26311,23545,16.36,Lok Dhaba (ECI),official
+AC-DL-2008-002,dl,Delhi,2013,12,0,2,Burari,,1,246405,162318,65.9,23,Sanjeev Jha,AAAP,60164,Shri Krishan,BJP,49813,Deepak Tyagi,INC,31649,10351,6.38,Lok Dhaba (ECI),official
+AC-DL-2008-003,dl,Delhi,2013,12,0,3,Timarpur,,1,171551,113184,66.0,12,Harish Khanna,AAAP,39650,Rajni Abbi,BJP,36267,Surinder Pal Singh,INC,32825,3383,2.99,Lok Dhaba (ECI),official
+AC-DL-2008-004,dl,Delhi,2013,12,0,4,Adarsh Nagar,,1,145657,96703,66.4,9,Ram Kishan Singhal,BJP,36765,Jagdeep Rana,AAAP,26842,Mangat Ram,INC,25467,9923,10.26,Lok Dhaba (ECI),official
+AC-DL-2008-005,dl,Delhi,2013,12,0,5,Badli,,1,198118,121898,61.5,11,Devender Yadav,INC,54372,Vijay Kumar Bhagat,BJP,31263,Mohan Krishan,AAAP,31098,23109,18.96,Lok Dhaba (ECI),official
+AC-DL-2008-006,dl,Delhi,2013,12,0,6,Rithala,,1,223118,144180,64.6,9,Kulwant Rana,BJP,73961,Harish Awasthi,AAAP,48135,Inderjeet Singh,INC,18107,25826,17.91,Lok Dhaba (ECI),official
+AC-DL-2008-007,dl,Delhi,2013,12,0,7,Bawana,Scheduled Castes,1,272811,166455,61.0,11,Gugan Singh,BJP,68407,Manoj,AAAP,42768,Surender Kumar,INC,42054,25639,15.4,Lok Dhaba (ECI),official
+AC-DL-2008-008,dl,Delhi,2013,12,0,8,Mundka,,1,242717,153392,63.2,18,Rambir Shokeen,IND,52564,Azad Singh,BJP,45430,Krishan Kumar,AAAP,23872,7134,4.65,Lok Dhaba (ECI),official
+AC-DL-2008-009,dl,Delhi,2013,12,0,9,Kirari,,1,215955,138617,64.2,18,Anil Jha,BJP,72283,Rajan Prakash,AAAP,23757,Amit Malik,INC,18515,48526,35.01,Lok Dhaba (ECI),official
+AC-DL-2008-010,dl,Delhi,2013,12,0,10,Sultanpur Majra,Scheduled Castes,1,159858,105582,66.0,7,Jai Kishan,INC,31458,Sandeep Kumar,AAAP,30346,Mukesh Kumar Ahlawat,BSP,25424,1112,1.05,Lok Dhaba (ECI),official
+AC-DL-2008-011,dl,Delhi,2013,12,0,11,Nangloi Jat,,1,220636,135765,61.5,13,Manoj Kumar Shokeen,BJP,57449,Dr. Bijender Singh,INC,46434,Naveen Mehta,AAAP,25743,11015,8.11,Lok Dhaba (ECI),official
+AC-DL-2008-012,dl,Delhi,2013,12,0,12,Mangol Puri,Scheduled Castes,1,165962,115532,69.6,7,Rakhi Birla,AAAP,44383,Raj Kumar Chauhan,INC,33798,Ram Kishor Navariya,BJP,31232,10585,9.16,Lok Dhaba (ECI),official
+AC-DL-2008-013,dl,Delhi,2013,12,0,13,Rohini,,1,161913,109980,67.9,5,Rajesh Garg,AAAP,47890,Jai Bhagwan Aggarwal,BJP,46018,K. K. Wadhwa,INC,13954,1872,1.7,Lok Dhaba (ECI),official
+AC-DL-2008-014,dl,Delhi,2013,12,0,14,Shalimar Bagh,,1,161126,107322,66.6,7,Bandana Kumari,AAAP,47235,Ravinder Nath Bansal,BJP,36584,Naresh Kumar Gupta,INC,15659,10651,9.92,Lok Dhaba (ECI),official
+AC-DL-2008-015,dl,Delhi,2013,12,0,15,Shakur Basti,,1,134433,95116,70.8,11,Satyender Kumar Jain,AAAP,40232,Shyam Lal Garg,BJP,33170,S C Vats,INC,18799,7062,7.42,Lok Dhaba (ECI),official
+AC-DL-2008-016,dl,Delhi,2013,12,0,16,Tri Nagar,,1,146296,103335,70.6,17,Nand Kishore Garg,BJP,36970,Jitender Singh Tomar,AAAP,34161,Anil Bhardwaj,INC,24962,2809,2.72,Lok Dhaba (ECI),official
+AC-DL-2008-017,dl,Delhi,2013,12,0,17,Wazirpur,,1,153591,102909,67.0,13,Dr Mahander Nagpal,BJP,37306,Praveen Kumar,AAAP,31732,Hari Shanker Gupta,INC,24750,5574,5.42,Lok Dhaba (ECI),official
+AC-DL-2008-018,dl,Delhi,2013,12,0,18,Model Town,,1,141303,96610,68.4,11,Akhilesh Pati Tripathi,AAAP,38492,Ashok Goel,BJP,30617,Kanwar Karan Singh,INC,23983,7875,8.15,Lok Dhaba (ECI),official
+AC-DL-2008-019,dl,Delhi,2013,12,0,19,Sadar Bazar,,1,153248,109076,71.2,14,Som Dutt,AAAP,34079,Jai Parkash,BJP,33283,Rajesh Jain,INC,31094,796,0.73,Lok Dhaba (ECI),official
+AC-DL-2008-020,dl,Delhi,2013,12,0,20,Chandni Chowk,,1,106559,69729,65.4,14,Parlad Singh Sawhney,INC,26335,Suman Kumar Gupta,BJP,18092,Vikram Badhwar,AAAP,15312,8243,11.82,Lok Dhaba (ECI),official
+AC-DL-2008-021,dl,Delhi,2013,12,0,21,Matia Mahal,,1,109130,71670,65.7,19,Shoaib Iqbal,JD(U),22732,Mirza Javed Ali,INC,19841,Shakeel Anjum,AAAP,18668,2891,4.03,Lok Dhaba (ECI),official
+AC-DL-2008-022,dl,Delhi,2013,12,0,22,Ballimaran,,1,131574,88749,67.5,17,Haroon Yusuf,INC,32105,Moti Lal Sodhi,BJP,24012,Imran Hussain,BSP,16267,8093,9.12,Lok Dhaba (ECI),official
+AC-DL-2008-023,dl,Delhi,2013,12,0,23,Karol Bagh,Scheduled Castes,1,151950,102169,67.2,9,Vishesh Ravi,AAAP,35818,Surender Pal Ratawal,BJP,34068,Madan Khorwal,INC,29358,1750,1.71,Lok Dhaba (ECI),official
+AC-DL-2008-024,dl,Delhi,2013,12,0,24,Patel Nagar,Scheduled Castes,1,155635,102614,65.9,4,Veena Anand,AAAP,38899,Poornima Vidyarthi,BJP,32637,Rajesh Lilothia,INC,25016,6262,6.1,Lok Dhaba (ECI),official
+AC-DL-2008-025,dl,Delhi,2013,12,0,25,Moti Nagar,,1,145640,100420,69.0,13,Subhash Sachdeva,BJP,42599,Kuldeep Singh Channa,AAAP,26578,Dr. Sushil Gupta,INC,25393,16021,15.95,Lok Dhaba (ECI),official
+AC-DL-2008-026,dl,Delhi,2013,12,0,26,Madipur,Scheduled Castes,1,148659,101168,68.0,7,Girish Soni,AAAP,36393,Kailash Sankla,BJP,35290,Mala Ram Gangwal,INC,25545,1103,1.09,Lok Dhaba (ECI),official
+AC-DL-2008-027,dl,Delhi,2013,12,0,27,Rajouri Garden,,1,147899,101925,68.9,12,Manjinder Singh Sirsa,SAD,41721,A Dhanwati Chandela A,INC,30713,Prit Pal Singh,AAAP,17022,11008,10.8,Lok Dhaba (ECI),official
+AC-DL-2008-028,dl,Delhi,2013,12,0,28,Hari Nagar,,1,150396,100260,66.7,7,Jagdeep Singh,AAAP,38912,Shyam Sharma,SAD,30036,Harsharan Singh Balli,INC,23111,8876,8.85,Lok Dhaba (ECI),official
+AC-DL-2008-029,dl,Delhi,2013,12,0,29,Tilak Nagar,,1,132754,87830,66.2,10,Jarnail Singh,AAAP,34493,Rajiv Babbar,BJP,32405,Amrita Dhawan,INC,19117,2088,2.38,Lok Dhaba (ECI),official
+AC-DL-2008-030,dl,Delhi,2013,12,0,30,Janakpuri,,1,155873,107552,69.0,11,Prof. Jagdish Mukhi,BJP,42886,Rajesh Rishi,AAAP,40242,Ragini Nayak,INC,17191,2644,2.46,Lok Dhaba (ECI),official
+AC-DL-2008-031,dl,Delhi,2013,12,0,31,Vikaspuri,,1,285994,180713,63.2,10,Mahinder Yadav,AAAP,62032,Krishan Gahlot,BJP,61627,Nand Kishore,INC,47331,405,0.22,Lok Dhaba (ECI),official
+AC-DL-2008-032,dl,Delhi,2013,12,0,32,Uttam Nagar,,1,191460,132983,69.5,10,Pawan Sharma,BJP,48377,Mukesh Sharma,INC,42031,Desh Raj Raghav,AAAP,33619,6346,4.77,Lok Dhaba (ECI),official
+AC-DL-2008-033,dl,Delhi,2013,12,0,33,Dwarka,,1,174884,114564,65.5,10,Parduymn Rajput,BJP,42734,Ravi Kumar Suryan,AAAP,37537,Tasveer Solanki,INC,23487,5197,4.54,Lok Dhaba (ECI),official
+AC-DL-2008-034,dl,Delhi,2013,12,0,34,Matiala,,1,302877,193991,64.0,19,Rajesh Gahlot,BJP,70053,Gulab Singh,AAAP,66051,Sumesh Shokeen,INC,48358,4002,2.06,Lok Dhaba (ECI),official
+AC-DL-2008-035,dl,Delhi,2013,12,0,35,Najafgarh,,1,212116,143822,67.8,11,Ajeet Singh Kharkhari,BJP,54358,Bharat Singh,INLD,44590,Mukesh Kumar Dagar,AAAP,22798,9768,6.79,Lok Dhaba (ECI),official
+AC-DL-2008-036,dl,Delhi,2013,12,0,36,Bijwasan,,1,164573,103875,63.1,8,Sat Prakash Rana,BJP,35988,Colonel Devinder Sehrawat,AAAP,33574,Vijay Singh Lochav,INC,18173,2414,2.32,Lok Dhaba (ECI),official
+AC-DL-2008-037,dl,Delhi,2013,12,0,37,Palam,,1,204035,128626,63.0,11,Dharm Dev Solanki,BJP,42833,Bhawna Gaur,AAAP,34461,Madan Mohan,BSP,24862,8372,6.51,Lok Dhaba (ECI),official
+AC-DL-2008-038,dl,Delhi,2013,12,0,38,Delhi Cantt,,1,109420,65861,60.2,11,Surender Singh,AAAP,26124,Karan Singh Tanwar,BJP,25769,Ashok Kumar Jain,INC,11988,355,0.54,Lok Dhaba (ECI),official
+AC-DL-2008-039,dl,Delhi,2013,12,0,39,Rajinder Nagar,,1,164868,99705,60.5,16,R. P. Singh,BJP,35713,Vijender Garg Vijay,AAAP,33917,Rama Kant Goswami,INC,20817,1796,1.8,Lok Dhaba (ECI),official
+AC-DL-2008-040,dl,Delhi,2013,12,0,40,New Delhi,,1,124107,82802,66.7,17,Arvind Kejriwal,AAAP,44269,Sheila Dikshit,INC,18405,Vijender Kumar,BJP,17952,25864,31.24,Lok Dhaba (ECI),official
+AC-DL-2008-041,dl,Delhi,2013,12,0,41,Jangpura,,1,129053,80375,62.3,11,Maninder Singh Dhir,AAAP,29701,Tarvinder Singh Marwah,INC,27957,Pankaj Jain,BJP,18978,1744,2.17,Lok Dhaba (ECI),official
+AC-DL-2008-042,dl,Delhi,2013,12,0,42,Kasturba Nagar,,1,134828,88385,65.5,8,Madan Lal,AAAP,33609,Shikha Roy,BJP,28935,Neeraj Basoya,INC,24227,4674,5.29,Lok Dhaba (ECI),official
+AC-DL-2008-043,dl,Delhi,2013,12,0,43,Malviya Nagar,,1,124575,81814,65.7,16,Shri Somnath Bharti,AAAP,32258,Ms. Arti Mehra,BJP,24486,Ms. Kiran Walia,INC,20500,7772,9.5,Lok Dhaba (ECI),official
+AC-DL-2008-044,dl,Delhi,2013,12,0,44,R K Puram,,1,133302,84468,63.4,12,Anil Kumar Sharma,BJP,28017,Shazia Ilmi Malik,AAAP,27691,Barkha Shukla Singh,INC,19679,326,0.39,Lok Dhaba (ECI),official
+AC-DL-2008-045,dl,Delhi,2013,12,0,45,Mehrauli,,1,156039,96794,62.0,8,Parvesh Sahib Singh,BJP,37481,Narinder Singh Sejwal,AAAP,32917,Dr. Yoganand Shastri,INC,21494,4564,4.72,Lok Dhaba (ECI),official
+AC-DL-2008-046,dl,Delhi,2013,12,0,46,Chhatarpur,,1,167686,110876,66.1,8,Brahm Singh Tanwar,BJP,49975,Balram Tanwar,INC,33851,Rishi Pal,AAAP,22285,16124,14.54,Lok Dhaba (ECI),official
+AC-DL-2008-047,dl,Delhi,2013,12,0,47,Deoli,Scheduled Castes,1,184309,118320,64.2,5,Prakash,AAAP,51646,Gagan Rana @ Gagan Shri Lal Pradhan,BJP,34538,Arvinder Singh,INC,26140,17108,14.46,Lok Dhaba (ECI),official
+AC-DL-2008-048,dl,Delhi,2013,12,0,48,Ambedkar Nagar,Scheduled Castes,1,124523,85429,68.6,9,Ashok Kumar,AAAP,36239,Khushi Ram Chunar,BJP,24569,Ch. Prem Singh,INC,19753,11670,13.66,Lok Dhaba (ECI),official
+AC-DL-2008-049,dl,Delhi,2013,12,0,49,Sangam Vihar,,1,137295,89167,65.0,17,Dinesh Mohaniya,AAAP,24851,Shiv Charan Lal Gupta,BJP,24074,Jag Parvesh,INC,16435,777,0.87,Lok Dhaba (ECI),official
+AC-DL-2008-050,dl,Delhi,2013,12,0,50,Greater Kailash,,1,144016,95220,66.1,6,Saurabh Bharadwaj,AAAP,43097,Ajay Kumar Malhotra,BJP,30005,Virender Kasana,INC,19714,13092,13.75,Lok Dhaba (ECI),official
+AC-DL-2008-051,dl,Delhi,2013,12,0,51,Kalkaji,,1,144009,90861,63.1,12,Harmeet Singh,BJP,30683,Dharambir Singh,AAAP,28639,Subhash Chopra,INC,25787,2044,2.25,Lok Dhaba (ECI),official
+AC-DL-2008-052,dl,Delhi,2013,12,0,52,Tughlakabad,,1,131858,87240,66.2,12,Ramesh Bidhuri,BJP,34009,Sahi Ram,BSP,28063,Manoj Kumar Ray,AAAP,12465,5946,6.82,Lok Dhaba (ECI),official
+AC-DL-2008-053,dl,Delhi,2013,12,0,53,Badarpur,,1,206380,132460,64.2,15,Rambir Singh Bidhuri,BJP,45344,Ram Singh Netaji,INC,31490,Nar Singh Shah,BSP,30346,13854,10.46,Lok Dhaba (ECI),official
+AC-DL-2008-054,dl,Delhi,2013,12,0,54,Okhla,,1,235966,137590,58.3,18,Asif Mohd Khan,INC,50004,Irfanullah Khan,AAAP,23459,Dhir Singh Bidhuri,BJP,23358,26545,19.29,Lok Dhaba (ECI),official
+AC-DL-2008-055,dl,Delhi,2013,12,0,55,Trilokpuri,Scheduled Castes,1,163933,113245,69.1,12,Raju,AAAP,44082,Sunil Kumar,BJP,26397,Harnam Singh,INC,19774,17685,15.62,Lok Dhaba (ECI),official
+AC-DL-2008-056,dl,Delhi,2013,12,0,56,Kondli,Scheduled Castes,1,159331,107894,67.7,9,Manoj Kumar,AAAP,36863,Dushyant Kumar Gautam,BJP,29373,Amrish Singh Gautam,INC,24730,7490,6.94,Lok Dhaba (ECI),official
+AC-DL-2008-057,dl,Delhi,2013,12,0,57,Patparganj,,1,189183,120906,63.9,11,Manish Sisodia,AAAP,50211,Nakul Bhardwaj,BJP,38735,Anil Kumar,INC,28067,11476,9.49,Lok Dhaba (ECI),official
+AC-DL-2008-058,dl,Delhi,2013,12,0,58,Laxmi Nagar,,1,182858,118240,64.7,13,Vinod Kumar Binny,AAAP,43052,Ashok Kumar Walia,INC,35300,Abhay Kumar Verma,BJP,33849,7752,6.56,Lok Dhaba (ECI),official
+AC-DL-2008-059,dl,Delhi,2013,12,0,59,Vishwas Nagar,,1,175883,117908,67.0,7,Om Prakash Sharma,BJP,44801,Naseeb Singh,INC,37002,Dr. Atul Gupta,AAAP,30388,7799,6.61,Lok Dhaba (ECI),official
+AC-DL-2008-060,dl,Delhi,2013,12,0,60,Krishna Nagar,,1,175153,118664,67.8,9,Dr. Harsh Vardhan,BJP,69222,Dr Vinod Kumar Monga,INC,26072,Ishrat Ali Ansari,AAAP,17498,43150,36.36,Lok Dhaba (ECI),official
+AC-DL-2008-061,dl,Delhi,2013,12,0,61,Gandhi Nagar,,1,153167,100877,65.9,13,Arvinder Singh Lovely,INC,48897,Ramesh Chand Jain,BJP,31936,Anil Kumar Bajpai,AAAP,16546,16961,16.81,Lok Dhaba (ECI),official
+AC-DL-2008-062,dl,Delhi,2013,12,0,62,Shahdara,,1,156148,105607,67.6,11,Jitender Singh Shunty,BJP,45364,Narender Nath,INC,30247,Balbir Singh,AAAP,23512,15117,14.31,Lok Dhaba (ECI),official
+AC-DL-2008-063,dl,Delhi,2013,12,0,63,Seema Puri,Scheduled Castes,1,157639,114405,72.6,11,Dharmender Singh,AAAP,43199,Veer Singh Dhingan,INC,31223,Ram Pal Singh,BJP,24356,11976,10.47,Lok Dhaba (ECI),official
+AC-DL-2008-064,dl,Delhi,2013,12,0,64,Rohtas Nagar,,1,175409,120756,68.8,9,Jitender Kumar,BJP,49916,Mukesh Hooda,AAAP,34973,Vipin Sharma,INC,32156,14943,12.37,Lok Dhaba (ECI),official
+AC-DL-2008-065,dl,Delhi,2013,12,0,65,Seelampur,,1,145781,99845,68.5,8,Chaudhary Mateen Ahmad,INC,46452,Kaushal Kumar Mishra,BJP,24724,Abdul Rehman,BSP,13352,21728,21.76,Lok Dhaba (ECI),official
+AC-DL-2008-066,dl,Delhi,2013,12,0,66,Ghonda,,1,184840,121098,65.5,15,Sahab Singh Chauhan,BJP,47531,Bhisham Sharma,INC,35599,Dataram,AAAP,23621,11932,9.85,Lok Dhaba (ECI),official
+AC-DL-2008-067,dl,Delhi,2013,12,0,67,Babarpur,,1,174496,114976,65.9,11,Naresh Gaur,BJP,34180,Zakir Khan,INC,29673,Gopal Rai,AAAP,25723,4507,3.92,Lok Dhaba (ECI),official
+AC-DL-2008-068,dl,Delhi,2013,12,0,68,Gokalpur,Scheduled Castes,1,178740,128054,71.6,12,Ranjeet Singh,BJP,34888,Surendra Kumar,IND,32966,Devi Dayal,AAAP,29633,1922,1.5,Lok Dhaba (ECI),official
+AC-DL-2008-069,dl,Delhi,2013,12,0,69,Mustafabad,,1,204982,147082,71.8,13,Hasan Ahmed,INC,56250,Jagdish Pradhan,BJP,54354,Kapil Dhama,AAAP,19759,1896,1.29,Lok Dhaba (ECI),official
+AC-DL-2008-070,dl,Delhi,2013,12,0,70,Karawal Nagar,,1,207924,142209,68.4,13,Mohan Singh Bisht,BJP,49262,Kapil Mishra,AAAP,46179,Begraj Singh,INC,20950,3083,2.17,Lok Dhaba (ECI),official
+AC-DL-2008-001,dl,Delhi,2015,2,0,1,Nerela,,1,241032,160316,66.5,8,Sharad Kumar,AAAP,96143,Neel Daman Khatri,BJP,55851,Praveen Kumar Bhugra,INC,4643,40292,25.13,Lok Dhaba (ECI),official
+AC-DL-2008-002,dl,Delhi,2015,2,0,2,Burari,,1,288420,195427,67.8,18,Sanjeev Jha,AAAP,124724,Gopal Jha,BJP,56774,J S Chauhan,INC,6750,67950,34.77,Lok Dhaba (ECI),official
+AC-DL-2008-003,dl,Delhi,2015,2,0,3,Timarpur,,1,188992,126297,66.8,13,Pankaj Pushkar,AAAP,64477,Rajni Abbi,BJP,43830,Surinder Pal Singh,INC,14642,20647,16.35,Lok Dhaba (ECI),official
+AC-DL-2008-004,dl,Delhi,2015,2,0,4,Adarsh Nagar,,1,157749,105183,66.7,10,Pawan Kumar Sharma,AAAP,54026,Ram Kishan Singhal,BJP,33285,Mukesh Kumar Goel,INC,15341,20741,19.72,Lok Dhaba (ECI),official
+AC-DL-2008-005,dl,Delhi,2015,2,0,5,Badli,,1,223268,142350,63.8,10,Ajesh Yadav,AAAP,72795,Devender Yadav,INC,37419,Rajesh Yadav,BJP,28238,35376,24.85,Lok Dhaba (ECI),official
+AC-DL-2008-006,dl,Delhi,2015,2,0,6,Rithala,,1,248480,165066,66.4,9,Mohinder Goyal,AAAP,93470,Kulwant Rana,BJP,64219,Jagdish Yadav,INC,5367,29251,17.72,Lok Dhaba (ECI),official
+AC-DL-2008-007,dl,Delhi,2015,2,0,7,Bawana,Scheduled Castes,1,303108,187344,61.8,6,Ved Parkash,AAAP,108928,Gugan Singh,BJP,58371,Surender Kumar,INC,14749,50557,26.99,Lok Dhaba (ECI),official
+AC-DL-2008-008,dl,Delhi,2015,2,0,8,Mundka,,1,261341,164632,63.0,15,Sukhvir Singh,AAAP,94206,Azad Singh,BJP,53380,Reeta,INC,13446,40826,24.8,Lok Dhaba (ECI),official
+AC-DL-2008-009,dl,Delhi,2015,2,0,9,Kirari,,1,242830,158485,65.3,10,Rituraj Govind,AAAP,97727,Anil Jha,BJP,52555,Pratyush Kanth,INC,2086,45172,28.5,Lok Dhaba (ECI),official
+AC-DL-2008-010,dl,Delhi,2015,2,0,10,Sultanpur Majra,Scheduled Castes,1,169933,115500,68.0,7,Sandeep Kumar,AAAP,80269,Parbhu Dayal,BJP,15830,Jai Kishan,INC,15036,64439,55.79,Lok Dhaba (ECI),official
+AC-DL-2008-011,dl,Delhi,2015,2,0,11,Nangloi Jat,,1,239203,152375,63.7,15,Raghuvinder Shokeen,AAAP,83259,Manoj Kumar Shokeen,BJP,46235,Dr. Bijender Singh,INC,15756,37024,24.3,Lok Dhaba (ECI),official
+AC-DL-2008-012,dl,Delhi,2015,2,0,12,Mangol Puri,Scheduled Castes,1,178940,128960,72.1,6,Rakhi Birla,AAAP,60534,Raj Kumar Chauhan,INC,37835,Surjeet Kumar,BJP,27889,22699,17.6,Lok Dhaba (ECI),official
+AC-DL-2008-013,dl,Delhi,2015,2,0,13,Rohini,,1,174653,120142,68.8,6,Vijender Gupta,BJP,59866,C. L. Gupta Advocate,AAAP,54499,Sukhbir Sharma,INC,3399,5367,4.47,Lok Dhaba (ECI),official
+AC-DL-2008-014,dl,Delhi,2015,2,0,14,Shalimar Bagh,,1,174417,120164,68.9,9,Bandana Kumari,AAAP,62656,Rekha Gupta,BJP,51678,Sulekh Aggarwal,INC,3200,10978,9.14,Lok Dhaba (ECI),official
+AC-DL-2008-015,dl,Delhi,2015,2,0,15,Shakur Basti,,1,147262,105887,71.9,8,Satyendar Jain,AAAP,51530,S C Vats,BJP,48397,Chaman Lal Sharma,INC,4812,3133,2.96,Lok Dhaba (ECI),official
+AC-DL-2008-016,dl,Delhi,2015,2,0,16,Tri Nagar,,1,158887,113118,71.2,13,Jitender Singh Tomar,AAAP,63012,Nand Kishore Garg,BJP,40701,Anil Bhardwaj,INC,7939,22311,19.72,Lok Dhaba (ECI),official
+AC-DL-2008-017,dl,Delhi,2015,2,0,17,Wazirpur,,1,163100,111585,68.4,11,Rajesh Gupta,AAAP,61208,Dr. Mahander Nagpal,BJP,39164,Hari Shanker Gupta,INC,8371,22044,19.76,Lok Dhaba (ECI),official
+AC-DL-2008-018,dl,Delhi,2015,2,0,18,Model Town,,1,153672,104284,67.9,7,Akhilesh Pati Tripathi,AAAP,54628,Vivek Garg,BJP,37922,Kanwar Karan Singh,INC,8992,16706,16.02,Lok Dhaba (ECI),official
+AC-DL-2008-019,dl,Delhi,2015,2,0,19,Sadar Bazar,,1,165889,119276,71.9,13,Som Dutt,AAAP,67507,Parveen Kumar Jain,BJP,33192,Ajay Makan,INC,16331,34315,28.77,Lok Dhaba (ECI),official
+AC-DL-2008-020,dl,Delhi,2015,2,0,20,Chandni Chowk,,1,113784,74476,65.5,13,Alka Lamba,AAAP,36756,Suman Kumar Gupta,BJP,18469,Parlad Singh Sawhney,INC,17930,18287,24.55,Lok Dhaba (ECI),official
+AC-DL-2008-021,dl,Delhi,2015,2,0,21,Matia Mahal,,1,115944,80335,69.3,17,Asim Ahmed Khan,AAAP,47584,Shoaib Iqbal,INC,21488,Shakeel Anjum Dehlvi,BJP,9105,26096,32.48,Lok Dhaba (ECI),official
+AC-DL-2008-022,dl,Delhi,2015,2,0,22,Ballimaran,,1,140776,95656,68.0,12,Imran Hussain,AAAP,57118,Shayam Lal Morwal,BJP,23241,Haroon Yusuf,INC,13205,33877,35.42,Lok Dhaba (ECI),official
+AC-DL-2008-023,dl,Delhi,2015,2,0,23,Karol Bagh,Scheduled Castes,1,164742,112751,68.4,11,Vishesh Ravi,AAAP,67429,Yogender Chandoliya,BJP,34549,Madan Khorwal,INC,9144,32880,29.16,Lok Dhaba (ECI),official
+AC-DL-2008-024,dl,Delhi,2015,2,0,24,Patel Nagar,Scheduled Castes,1,171213,116620,68.1,6,Hazari Lal Chauhan,AAAP,68868,Krishna Tirath,BJP,34230,Rajesh Lilothia,INC,10766,34638,29.7,Lok Dhaba (ECI),official
+AC-DL-2008-025,dl,Delhi,2015,2,0,25,Moti Nagar,,1,162955,113360,69.6,6,Shiv Charan Goel,AAAP,60223,Subhash Sachdeva,BJP,45002,Raj Kumar Maggo,INC,6111,15221,13.43,Lok Dhaba (ECI),official
+AC-DL-2008-026,dl,Delhi,2015,2,0,26,Madipur,Scheduled Castes,1,163108,116295,71.3,6,Girish Soni,AAAP,66571,Raj Kumar,BJP,37184,Mala Ram Gangwal,INC,10350,29387,25.27,Lok Dhaba (ECI),official
+AC-DL-2008-027,dl,Delhi,2015,2,0,27,Rajouri Garden,,1,163042,117971,72.4,14,Jarnail Singh,AAAP,54916,Manjinder Singh Sirsa,SAD,44880,A Meenakshi Chandela A,INC,14167,10036,8.51,Lok Dhaba (ECI),official
+AC-DL-2008-028,dl,Delhi,2015,2,0,28,Hari Nagar,,1,163708,111781,68.3,5,Jagdeep Singh,AAAP,65398,Avtar Singh Hit,BJP,38954,Chander Parkash,INC,6152,26444,23.66,Lok Dhaba (ECI),official
+AC-DL-2008-029,dl,Delhi,2015,2,0,29,Tilak Nagar,,1,146940,103781,70.6,11,Jarnail Singh,AAAP,57180,Rajiv Babbar,BJP,37290,Duli Chand Lohia,INC,7303,19890,19.17,Lok Dhaba (ECI),official
+AC-DL-2008-030,dl,Delhi,2015,2,0,30,Janakpuri,,1,174133,124388,71.4,9,Rajesh Rishi,AAAP,71802,Prof. Jagdish Mukhi,BJP,46222,Suresh Kumar,INC,4699,25580,20.56,Lok Dhaba (ECI),official
+AC-DL-2008-031,dl,Delhi,2015,2,0,31,Vikaspuri,,1,325246,211802,65.1,9,Mahinder Yadav,AAAP,132437,Sanjay Singh,BJP,54772,Nand Kishore,INC,19540,77665,36.67,Lok Dhaba (ECI),official
+AC-DL-2008-032,dl,Delhi,2015,2,0,32,Uttam Nagar,,1,232267,165180,71.1,11,Naresh Balyan,AAAP,85881,Pawan Sharma,BJP,55462,Mukesh Sharma,INC,20703,30419,18.42,Lok Dhaba (ECI),official
+AC-DL-2008-033,dl,Delhi,2015,2,0,33,Dwarka,,1,199223,134952,67.7,14,Adarsh Shastri,AAAP,79729,Parduymn Rajput,BJP,40363,Mahabal Mishra,INC,12532,39366,29.17,Lok Dhaba (ECI),official
+AC-DL-2008-034,dl,Delhi,2015,2,0,34,Matiala,,1,347396,232481,66.9,13,Gulab Singh,AAAP,127665,Rajesh Gahlot,BJP,80661,Sumesh Shokeen,INC,20284,47004,20.22,Lok Dhaba (ECI),official
+AC-DL-2008-035,dl,Delhi,2015,2,0,35,Najafgarh,,1,232919,160582,68.9,13,Kailash Gahlot,AAAP,55598,Bharat Singh,INLD,54043,Ajeet Singh Kharkhari,BJP,39462,1555,0.97,Lok Dhaba (ECI),official
+AC-DL-2008-036,dl,Delhi,2015,2,0,36,Bijwasan,,1,186529,118218,63.4,6,Col Devinder Sehrawat,AAAP,65006,Sat Prakash Rana,BJP,45470,Vijay Singh Lochav,INC,5258,19536,16.53,Lok Dhaba (ECI),official
+AC-DL-2008-037,dl,Delhi,2015,2,0,37,Palam,,1,227210,147671,65.0,9,Bhavna Gaur,AAAP,82637,Dharm Dev Solanki,BJP,51788,Madan Mohan,INC,10529,30849,20.89,Lok Dhaba (ECI),official
+AC-DL-2008-038,dl,Delhi,2015,2,0,38,Delhi Cantt,,1,132233,77444,58.6,10,Surender Singh,AAAP,40133,Karan Singh Tanwar,BJP,28935,Sandeep Tanwar,INC,7087,11198,14.46,Lok Dhaba (ECI),official
+AC-DL-2008-039,dl,Delhi,2015,2,0,39,Rajinder Nagar,,1,182530,114907,63.0,10,Vijender Garg Vijay,AAAP,61354,R. P. Singh,BJP,41303,Brahm Yadav,INC,8971,20051,17.45,Lok Dhaba (ECI),official
+AC-DL-2008-040,dl,Delhi,2015,2,0,40,New Delhi,,1,137924,89207,64.7,13,Arvind Kejriwal,AAAP,57213,Nupur Sharma,BJP,25630,Kiran Walia,INC,4781,31583,35.4,Lok Dhaba (ECI),official
+AC-DL-2008-041,dl,Delhi,2015,2,0,41,Jangpura,,1,142038,91304,64.3,9,Praveen Kumar,AAAP,43927,Maninder Singh Dhir,BJP,23477,Tarvinder Singh Marwah,INC,22662,20450,22.4,Lok Dhaba (ECI),official
+AC-DL-2008-042,dl,Delhi,2015,2,0,42,Kasturba Nagar,,1,148043,98470,66.5,12,Madan Lal,AAAP,50766,Ravinder Choudhry,BJP,34870,Neeraj Basoya,INC,11233,15896,16.14,Lok Dhaba (ECI),official
+AC-DL-2008-043,dl,Delhi,2015,2,0,43,Malviya Nagar,,1,139987,93105,66.5,7,Somnath Bharti,AAAP,51196,Dr. Nandani Sharma,BJP,35299,Dr. Yoganand Shastri,INC,5555,15897,17.07,Lok Dhaba (ECI),official
+AC-DL-2008-044,dl,Delhi,2015,2,0,44,R K Puram,,1,150141,96256,64.1,12,Parmila Tokas,AAAP,54645,Anil Kumar Sharma,BJP,35577,Lila Dhar Bhatt,INC,4042,19068,19.81,Lok Dhaba (ECI),official
+AC-DL-2008-045,dl,Delhi,2015,2,0,45,Mehrauli,,1,181393,113830,62.8,6,Naresh Yadav,AAAP,58125,Sarita Chaudhary,BJP,41174,Satbir Singh,INC,12065,16951,14.89,Lok Dhaba (ECI),official
+AC-DL-2008-046,dl,Delhi,2015,2,0,46,Chhatarpur,,1,185092,124602,67.3,8,Kartar Singh Tanwar,AAAP,67645,Brahm Singh Tanwar,BJP,45405,Balram Tanwar,INC,9339,22240,17.85,Lok Dhaba (ECI),official
+AC-DL-2008-047,dl,Delhi,2015,2,0,47,Deoli,Scheduled Castes,1,202275,136703,67.6,6,Prakash,AAAP,96530,Arvind Kumar,BJP,32593,Rajesh Chauhan,INC,4968,63937,46.77,Lok Dhaba (ECI),official
+AC-DL-2008-048,dl,Delhi,2015,2,0,48,Ambedkar Nagar,Scheduled Castes,1,139676,97436,69.8,4,Ajay Dutt,AAAP,66632,Ashok Kumar,BJP,24172,Ch. Prem Singh,INC,5336,42460,43.58,Lok Dhaba (ECI),official
+AC-DL-2008-049,dl,Delhi,2015,2,0,49,Sangam Vihar,,1,164019,109358,66.7,15,Dinesh Mohaniya,AAAP,72131,Shiv Charan Lal Gupta,BJP,28143,Vishan Swaroop Aggarwal,INC,3423,43988,40.22,Lok Dhaba (ECI),official
+AC-DL-2008-050,dl,Delhi,2015,2,0,50,Greater Kailash,,1,162072,108037,66.7,8,Saurabh Bharadwaj,AAAP,57589,Rakesh Kumar Gullaiya,BJP,43006,Sharmistha Mukherjee,INC,6102,14583,13.5,Lok Dhaba (ECI),official
+AC-DL-2008-051,dl,Delhi,2015,2,0,51,Kalkaji,,1,164319,106544,64.8,10,Avtar Singh Kalkaji,AAAP,55104,Harmeet Singh Kalka,BJP,35335,Subhash Chopra,INC,13552,19769,18.55,Lok Dhaba (ECI),official
+AC-DL-2008-052,dl,Delhi,2015,2,0,52,Tughlakabad,,1,155327,103057,66.3,10,Sahi Ram,AAAP,64311,Vikram Bidhuri,BJP,30610,Sachin,INC,4269,33701,32.7,Lok Dhaba (ECI),official
+AC-DL-2008-053,dl,Delhi,2015,2,0,53,Badarpur,,1,260887,170401,65.3,8,Narayan Dutt Sharma,AAAP,94242,Ramvir Singh Bidhuri,BJP,46659,Ram Singh Netaji,INC,18930,47583,27.92,Lok Dhaba (ECI),official
+AC-DL-2008-054,dl,Delhi,2015,2,0,54,Okhla,,1,273543,166658,60.9,9,Amanatullah Khan,AAAP,104271,Braham Singh,BJP,39739,Asif Mohd. Khan,INC,20135,64532,38.72,Lok Dhaba (ECI),official
+AC-DL-2008-055,dl,Delhi,2015,2,0,55,Trilokpuri,Scheduled Castes,1,178214,127778,71.7,8,Raju Dhingan,AAAP,74907,Kiran Vaidya,BJP,45153,Brahm Pal,INC,4149,29754,23.29,Lok Dhaba (ECI),official
+AC-DL-2008-056,dl,Delhi,2015,2,0,56,Kondli,Scheduled Castes,1,177791,124719,70.2,7,Manoj Kumar,AAAP,63185,Hukam Singh,BJP,38426,Amrish Singh Gautam,INC,13562,24759,19.85,Lok Dhaba (ECI),official
+AC-DL-2008-057,dl,Delhi,2015,2,0,57,Patparganj,,1,214368,140267,65.4,7,Manish Sisodia,AAAP,75243,Vinod Kumar Binny,BJP,46452,Anil Kumar,INC,16177,28791,20.53,Lok Dhaba (ECI),official
+AC-DL-2008-058,dl,Delhi,2015,2,0,58,Laxmi Nagar,,1,203726,136849,67.2,7,Nitin Tyagi,AAAP,58229,B. B. Tyagi,BJP,53383,Dr. Ashok Kumar Walia,INC,23627,4846,3.54,Lok Dhaba (ECI),official
+AC-DL-2008-059,dl,Delhi,2015,2,0,59,Vishwas Nagar,,1,186871,128720,68.9,8,Om Prakash Sharma,BJP,58124,Dr. Atul Gupta,AAAP,47966,Naseeb Singh,INC,20634,10158,7.89,Lok Dhaba (ECI),official
+AC-DL-2008-060,dl,Delhi,2015,2,0,60,Krishna Nagar,,1,190152,137365,72.2,10,"S K Bagga, Advocate",AAAP,65919,Kiran Bedi,BJP,63642,Bansi Lal,INC,6189,2277,1.66,Lok Dhaba (ECI),official
+AC-DL-2008-061,dl,Delhi,2015,2,0,61,Gandhi Nagar,,1,168799,112603,66.7,9,Anil Kumar Bajpai,AAAP,50946,Jitender,BJP,43464,Surender Prakash Sharma,INC,16228,7482,6.64,Lok Dhaba (ECI),official
+AC-DL-2008-062,dl,Delhi,2015,2,0,62,Shahdara,,1,169959,118256,69.6,10,Ram Niwas Goel,AAAP,58523,Jitender Singh Shunty,BJP,46792,Narender Nath,INC,9423,11731,9.92,Lok Dhaba (ECI),official
+AC-DL-2008-063,dl,Delhi,2015,2,0,63,Seema Puri,Scheduled Castes,1,172790,126541,73.2,6,Rajendra Pal Gautam,AAAP,79777,Karamvir,BJP,30956,Veer Singh Dhingan,INC,10674,48821,38.58,Lok Dhaba (ECI),official
+AC-DL-2008-064,dl,Delhi,2015,2,0,64,Rohtas Nagar,,1,191586,135354,70.7,10,Sarita Singh,AAAP,62209,Jitender Mahajan,BJP,54335,Vipin Sharma,INC,15548,7874,5.82,Lok Dhaba (ECI),official
+AC-DL-2008-065,dl,Delhi,2015,2,0,65,Seelampur,,1,155741,111797,71.8,7,Mohd. Ishraque,AAAP,57302,Sanjay Jain,BJP,29415,Chaudhary Mateen Ahmad,INC,23791,27887,24.94,Lok Dhaba (ECI),official
+AC-DL-2008-066,dl,Delhi,2015,2,0,66,Ghonda,,1,202799,135474,66.8,7,Shri Dutt Sharma,AAAP,60906,Sahab Singh Chauhan,BJP,52813,Bhisham Sharma,INC,18892,8093,5.97,Lok Dhaba (ECI),official
+AC-DL-2008-067,dl,Delhi,2015,2,0,67,Babarpur,,1,192358,128822,67.0,13,Gopal Rai,AAAP,76179,Naresh Gaur,BJP,40908,Zakir Khan,INC,9952,35271,27.38,Lok Dhaba (ECI),official
+AC-DL-2008-068,dl,Delhi,2015,2,0,68,Gokalpur,Scheduled Castes,1,197112,146240,74.2,7,Fateh Singh,AAAP,71240,Ranjeet Singh,BJP,39272,Surendra Kumar,BSP,30080,31968,21.86,Lok Dhaba (ECI),official
+AC-DL-2008-069,dl,Delhi,2015,2,0,69,Mustafabad,,1,233445,165269,70.8,9,Jagdish Pradhan,BJP,58388,Hasan Ahmed,INC,52357,Mohd Yunus,AAAP,49791,6031,3.65,Lok Dhaba (ECI),official
+AC-DL-2008-070,dl,Delhi,2015,2,0,70,Karawal Nagar,,1,243774,170205,69.8,12,Kapil Mishra,AAAP,101865,Mohan Singh Bisht,BJP,57434,Satan Pal Dayma,INC,5362,44431,26.1,Lok Dhaba (ECI),official
+AC-DL-2008-027,dl,Delhi,2017,,1,27,Rajouri Garden,,1,163042,77450,47.5,6,Manjinder Singh Sirsa,BJP,40602,A Meenakshi Chandelaa,INC,25950,Harjeet Singh,AAP,10243,14652,18.92,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-DL-2008-001,dl,Delhi,2020,2,0,1,Nerela,,1,253982,165694,65.2,11,Sharad Kumar,AAAP,86262,Neel Daman Khatri,BJP,68833,Siddharth Kundu,INC,6270,17429,10.52,Lok Dhaba (ECI),official
+AC-DL-2008-002,dl,Delhi,2020,2,0,2,Burari,,1,361703,222256,61.5,22,Sanjeev Jha,AAAP,139598,Shailendra Kumar,JD(U),51440,Dharam Veer,SHS,18044,88158,39.67,Lok Dhaba (ECI),official
+AC-DL-2008-003,dl,Delhi,2020,2,0,3,Timarpur,,1,203599,124011,60.9,14,Dilip Pandey,AAAP,71432,Surinder Pal Singh (Bittoo),BJP,47288,Amar Lata Sangwan,INC,3102,24144,19.47,Lok Dhaba (ECI),official
+AC-DL-2008-004,dl,Delhi,2020,2,0,4,Adarsh Nagar,,1,173416,103752,59.8,7,Pawan Sharma,AAAP,46892,Raj Kumar Bhatia,BJP,45303,Mukesh Kumar Goel,INC,10014,1589,1.53,Lok Dhaba (ECI),official
+AC-DL-2008-005,dl,Delhi,2020,2,0,5,Badli,,1,219941,139638,63.5,13,Ajesh Yadav,AAAP,69357,Vijay Kumar Bhagat,BJP,40234,Devender Yadav,INC,27449,29123,20.86,Lok Dhaba (ECI),official
+AC-DL-2008-006,dl,Delhi,2020,2,0,6,Rithala,,1,279653,167079,59.8,12,Mohinder Goyal,AAAP,87940,Manish Chaudhary,BJP,74067,Pradeep Kumar Pandey,INC,2651,13873,8.3,Lok Dhaba (ECI),official
+AC-DL-2008-007,dl,Delhi,2020,2,0,7,Bawana,Scheduled Castes,1,319559,197842,61.9,6,Jai Bhagwan,AAAP,95715,Ravinder Kumar,BJP,84189,Surender Kumar,INC,12803,11526,5.83,Lok Dhaba (ECI),official
+AC-DL-2008-008,dl,Delhi,2020,2,0,8,Mundka,,1,282984,167905,59.3,5,Dharampal Lakra,AAAP,90293,Azad Singh,BJP,71135,Naresh Kumar,INC,5082,19158,11.41,Lok Dhaba (ECI),official
+AC-DL-2008-009,dl,Delhi,2020,2,0,9,Kirari,,1,273856,173432,63.3,11,Rituraj Govind,AAAP,86312,Anil Jha,BJP,80658,Kaushal Mishra,IND,1830,5654,3.26,Lok Dhaba (ECI),official
+AC-DL-2008-010,dl,Delhi,2020,2,0,10,Sultanpur Majra,Scheduled Castes,1,175622,112125,63.8,7,Mukesh Kumar Ahlawat,AAAP,74573,Ram Chander Chawriya,BJP,26521,Jai Kishan,INC,9033,48052,42.86,Lok Dhaba (ECI),official
+AC-DL-2008-011,dl,Delhi,2020,2,0,11,Nangloi Jat,,1,266339,151272,56.8,11,Raghuvinder Shokeen,AAAP,74444,Suman Lata,BJP,62820,Mandeep Singh,INC,9761,11624,7.68,Lok Dhaba (ECI),official
+AC-DL-2008-012,dl,Delhi,2020,2,0,12,Mangol Puri,Scheduled Castes,1,190728,126685,66.4,6,Rakhi Birla,AAAP,74154,Karam Singh Karma,BJP,44038,Rajesh Lilothia,INC,4073,30116,23.77,Lok Dhaba (ECI),official
+AC-DL-2008-013,dl,Delhi,2020,2,0,13,Rohini,,1,183092,115840,63.3,7,Vijender Gupta,BJP,62174,Rajesh Nama Bansiwala,AAAP,49526,Sumesh Gupta,INC,1963,12648,10.92,Lok Dhaba (ECI),official
+AC-DL-2008-014,dl,Delhi,2020,2,0,14,Shalimar Bagh,,1,189373,116803,61.7,12,Bandana Kumari,AAAP,57707,Rekha Gupta,BJP,54267,J S Nayol,INC,2491,3440,2.95,Lok Dhaba (ECI),official
+AC-DL-2008-015,dl,Delhi,2020,2,0,15,Shakur Basti,,1,146226,99165,67.8,5,Satyendar Jain,AAAP,51165,Dr. S. C. Vats,BJP,43573,Dev Raj Arora,INC,3382,7592,7.66,Lok Dhaba (ECI),official
+AC-DL-2008-016,dl,Delhi,2020,2,0,16,Tri Nagar,,1,167978,111697,66.5,8,Preeti Tomar,AAAP,58504,Tilak Ram Gupta,BJP,47794,Kamal Kant Sharma,INC,4075,10710,9.59,Lok Dhaba (ECI),official
+AC-DL-2008-017,dl,Delhi,2020,2,0,17,Wazirpur,,1,181241,108911,60.1,14,Rajesh Gupta,AAAP,57331,Dr. Mahender Nagpal,BJP,45641,Harikishan Jindal,INC,3501,11690,10.73,Lok Dhaba (ECI),official
+AC-DL-2008-018,dl,Delhi,2020,2,0,18,Model Town,,1,168355,100163,59.5,8,Akhilesh Pati Tripathi,AAAP,52665,Kapil Mishra,BJP,41532,Akanksha Ola,INC,4085,11133,11.11,Lok Dhaba (ECI),official
+AC-DL-2008-019,dl,Delhi,2020,2,0,19,Sadar Bazar,,1,184903,123478,66.8,10,Som Dutt,AAAP,68790,Jai Parkash (J. P),BJP,43146,Satbir Sharma,INC,9857,25644,20.77,Lok Dhaba (ECI),official
+AC-DL-2008-020,dl,Delhi,2020,2,0,20,Chandni Chowk,,1,125717,77199,61.4,12,Parlad Singh Sawhney,AAAP,50891,Suman Kumar Gupta,BJP,21307,Alka Lamba,INC,3881,29584,38.32,Lok Dhaba (ECI),official
+AC-DL-2008-021,dl,Delhi,2020,2,0,21,Matia Mahal,,1,125793,88570,70.4,8,Shoaib Iqbal,AAAP,67282,Ravinder Gupta,BJP,17041,Mirza Javed Ali,INC,3409,50241,56.72,Lok Dhaba (ECI),official
+AC-DL-2008-022,dl,Delhi,2020,2,0,22,Ballimaran,,1,141744,101532,71.6,9,Imran Hussain,AAAP,65644,Lata,BJP,29472,Haroon Yusuf,INC,4802,36172,35.63,Lok Dhaba (ECI),official
+AC-DL-2008-023,dl,Delhi,2020,2,0,23,Karol Bagh,Scheduled Castes,1,177413,108461,61.1,9,Vishesh Ravi,AAAP,67494,Yogender Chandoliya,BJP,35734,Gourav Kumar,INC,3365,31760,29.28,Lok Dhaba (ECI),official
+AC-DL-2008-024,dl,Delhi,2020,2,0,24,Patel Nagar,Scheduled Castes,1,198185,120814,61.0,4,Raaj Kumar Anand,AAAP,73463,Pravesh Ratn,BJP,42528,Krishna Tirath,INC,3382,30935,25.61,Lok Dhaba (ECI),official
+AC-DL-2008-025,dl,Delhi,2020,2,0,25,Moti Nagar,,1,181883,112616,61.9,9,Shiv Charan Goel,AAAP,60622,Subhash Sachdeva,BJP,46550,Ramesh Popli,INC,3152,14072,12.5,Lok Dhaba (ECI),official
+AC-DL-2008-026,dl,Delhi,2020,2,0,26,Madipur,Scheduled Castes,1,175048,115074,65.7,9,Girish Soni,AAAP,64440,Kailash Sankla,BJP,41721,Jai Prakash Panwar,INC,6788,22719,19.74,Lok Dhaba (ECI),official
+AC-DL-2008-027,dl,Delhi,2020,2,0,27,Rajouri Garden,,1,180248,111688,62.0,10,A Dhanwati Chandela A,AAAP,62212,Ramesh Khanna,BJP,39240,Sukhpal Singh,IND,5218,22972,20.57,Lok Dhaba (ECI),official
+AC-DL-2008-028,dl,Delhi,2020,2,0,28,Hari Nagar,,1,175191,108232,61.8,14,Raj Kumari Dhillon,AAAP,58087,Tajinder Pal Singh Bagga,BJP,37956,Surinder Kumar Setia,INC,10394,20131,18.6,Lok Dhaba (ECI),official
+AC-DL-2008-029,dl,Delhi,2020,2,0,29,Tilak Nagar,,1,156949,100385,64.0,8,Jarnail Singh,AAAP,62436,Rajiv Babbar,BJP,34407,Raminder Singh,INC,1807,28029,27.92,Lok Dhaba (ECI),official
+AC-DL-2008-030,dl,Delhi,2020,2,0,30,Janakpuri,,1,189818,124881,65.8,6,Rajesh Rishi,AAAP,67968,Ashish Sood,BJP,53051,Radhika Khera,INC,2084,14917,11.94,Lok Dhaba (ECI),official
+AC-DL-2008-031,dl,Delhi,2020,2,0,31,Vikaspuri,,1,402599,239316,59.4,10,Mahinder Yadav,AAAP,133898,Sanjay Singh,BJP,91840,Mukesh Sharma,INC,8319,42058,17.57,Lok Dhaba (ECI),official
+AC-DL-2008-032,dl,Delhi,2020,2,0,32,Uttam Nagar,,1,284770,182547,64.1,8,Naresh Balyan,AAAP,99622,Krishan Gahlot,BJP,79863,Deepak Rajput,BSP,878,19759,10.82,Lok Dhaba (ECI),official
+AC-DL-2008-033,dl,Delhi,2020,2,0,33,Dwarka,,1,220001,136338,62.0,10,Vinay Mishra,AAAP,71003,Parduymn Rajput,BJP,56616,Adarsh Shastri,INC,6757,14387,10.55,Lok Dhaba (ECI),official
+AC-DL-2008-034,dl,Delhi,2020,2,0,34,Matiala,,1,424924,261315,61.5,9,Gulab Singh,AAAP,139010,Rajesh Gahlot,BJP,110935,Sumesh Shokeen,INC,7317,28075,10.74,Lok Dhaba (ECI),official
+AC-DL-2008-035,dl,Delhi,2020,2,0,35,Najafgarh,,1,251833,163480,64.9,9,Kailash Gahlot,AAAP,81507,Ajeet Singh Kharkhari,BJP,75276,Sahab Singh,INC,2379,6231,3.81,Lok Dhaba (ECI),official
+AC-DL-2008-036,dl,Delhi,2020,2,0,36,Bijwasan,,1,201630,124972,62.0,13,Bhupinder Singh Joon,AAAP,57271,Sat Prakash Rana,BJP,56518,Parveen Rana,INC,5937,753,0.6,Lok Dhaba (ECI),official
+AC-DL-2008-037,dl,Delhi,2020,2,0,37,Palam,,1,247721,156851,63.3,12,Bhavna Gaur,AAAP,92775,Vijay Pandit,BJP,60010,Geeta,BSP,786,32765,20.89,Lok Dhaba (ECI),official
+AC-DL-2008-038,dl,Delhi,2020,2,0,38,Delhi Cantt,,1,129703,58926,45.4,12,Virender Singh Kadian,AAAP,28971,Manish Singh,BJP,18381,Sandeep Tanwar,INC,7954,10590,17.97,Lok Dhaba (ECI),official
+AC-DL-2008-039,dl,Delhi,2020,2,0,39,Rajinder Nagar,,1,177222,103643,58.5,6,Raghav Chadha,AAAP,59135,Sardar R P Singh,BJP,39077,Rocky Tuseed,INC,3941,20058,19.35,Lok Dhaba (ECI),official
+AC-DL-2008-040,dl,Delhi,2020,2,0,40,New Delhi,,1,146122,76530,52.4,28,Arvind Kejriwal,AAAP,46758,Sunil Kumar Yadav,BJP,25061,Romesh Sabharwal,INC,3220,21697,28.35,Lok Dhaba (ECI),official
+AC-DL-2008-041,dl,Delhi,2020,2,0,41,Jangpura,,1,146383,88703,60.6,6,Praveen Kumar,AAAP,45133,Impreet Singh Bakshi,BJP,29070,Tarvinder Singh Marwah,INC,13565,16063,18.11,Lok Dhaba (ECI),official
+AC-DL-2008-042,dl,Delhi,2020,2,0,42,Kasturba Nagar,,1,153485,91710,59.8,5,Madan Lal,AAAP,37100,Ravinder Choudhry,BJP,33935,Abhishek Dutt,INC,19648,3165,3.45,Lok Dhaba (ECI),official
+AC-DL-2008-043,dl,Delhi,2020,2,0,43,Malviya Nagar,,1,152442,89778,58.9,6,Somnath Bharti,AAAP,52043,Shailender Singh,BJP,33899,Neetu Verma Soin,INC,2856,18144,20.21,Lok Dhaba (ECI),official
+AC-DL-2008-044,dl,Delhi,2020,2,0,44,R K Puram,,1,157876,90004,57.0,7,Pramila Tokas,AAAP,47208,Anil Kumar Sharma,BJP,36839,Priyanka Singh,INC,3237,10369,11.52,Lok Dhaba (ECI),official
+AC-DL-2008-045,dl,Delhi,2020,2,0,45,Mehrauli,,1,203804,115007,56.4,6,Naresh Yadav,AAAP,62417,Kusum Khatri,BJP,44256,A A Mahender Chaudhary,INC,6952,18161,15.79,Lok Dhaba (ECI),official
+AC-DL-2008-046,dl,Delhi,2020,2,0,46,Chhatarpur,,1,218736,141283,64.6,12,Kartar Singh Tanwar,AAAP,69411,Brahm Singh Tanwar,BJP,65691,Satish Lohia,INC,3874,3720,2.63,Lok Dhaba (ECI),official
+AC-DL-2008-047,dl,Delhi,2020,2,0,47,Deoli,Scheduled Castes,1,236728,150316,63.5,6,Prakash @ Prakash Jarwal,AAAP,92575,Arvind Kumar,BJP,52402,Arvinder Singh,INC,2711,40173,26.73,Lok Dhaba (ECI),official
+AC-DL-2008-048,dl,Delhi,2020,2,0,48,Ambedkar Nagar,Scheduled Castes,1,157223,101003,64.2,6,Ajay Dutt,AAAP,62871,Khushiram Chunar,BJP,34544,Yaduraj Choudhary,INC,2138,28327,28.05,Lok Dhaba (ECI),official
+AC-DL-2008-049,dl,Delhi,2020,2,0,49,Sangam Vihar,,1,189041,116666,61.7,9,Dinesh Mohaniya,AAAP,75345,Shiv Charan Lal Gupta,JD(U),32823,Suresh Choudhary,BSP,2930,42522,36.45,Lok Dhaba (ECI),official
+AC-DL-2008-050,dl,Delhi,2020,2,0,50,Greater Kailash,,1,180653,108548,60.1,7,Saurabh Bharadwaj,AAAP,60372,Shikha Roy,BJP,43563,Sukhbir Singh Panwar,INC,3339,16809,15.49,Lok Dhaba (ECI),official
+AC-DL-2008-051,dl,Delhi,2020,2,0,51,Kalkaji,,1,185910,106910,57.5,6,Atishi,AAAP,55897,Dharambir Singh,BJP,44504,Shivani Chopra,INC,4965,11393,10.66,Lok Dhaba (ECI),official
+AC-DL-2008-052,dl,Delhi,2020,2,0,52,Tughlakabad,,1,177672,108072,60.8,10,Sahiram,AAAP,58905,Vikram Bidhuri,BJP,45147,Shubham Sharma,INC,1342,13758,12.73,Lok Dhaba (ECI),official
+AC-DL-2008-053,dl,Delhi,2020,2,0,53,Badarpur,,1,321556,191460,59.5,10,Ramvir Singh Bidhuri,BJP,90082,Ram Singh Netaji,AAAP,86363,Narayan Dutt Sharma,BSP,10436,3719,1.94,Lok Dhaba (ECI),official
+AC-DL-2008-054,dl,Delhi,2020,2,0,54,Okhla,,1,335147,197431,58.9,15,Amanatullah Khan,AAAP,130367,Braham Singh,BJP,58540,Parvez Hashmi,INC,5123,71827,36.38,Lok Dhaba (ECI),official
+AC-DL-2008-055,dl,Delhi,2020,2,0,55,Trilokpuri,Scheduled Castes,1,200540,133591,66.6,10,Rohit Kumar,AAAP,69947,Kiran,BJP,57461,Vijay Kumar,INC,3262,12486,9.35,Lok Dhaba (ECI),official
+AC-DL-2008-056,dl,Delhi,2020,2,0,56,Kondli,Scheduled Castes,1,191383,128680,67.2,7,Kuldeep Kumar,AAAP,68348,Raj Kumar,BJP,50441,Amrish Singh Gautam,INC,5861,17907,13.92,Lok Dhaba (ECI),official
+AC-DL-2008-057,dl,Delhi,2020,2,0,57,Patparganj,,1,231461,142246,61.5,13,Manish Sisodia,AAAP,70163,Ravinder Singh Negi,BJP,66956,Laxman Rawat,INC,2802,3207,2.25,Lok Dhaba (ECI),official
+AC-DL-2008-058,dl,Delhi,2020,2,0,58,Laxmi Nagar,,1,221792,136820,61.7,8,Abhay Verma,BJP,65735,Nitin Tyagi,AAAP,64855,Hari Dutt Sharma,INC,4872,880,0.64,Lok Dhaba (ECI),official
+AC-DL-2008-059,dl,Delhi,2020,2,0,59,Vishwas Nagar,,1,200047,125233,62.6,9,Om Prakash Sharma,BJP,65830,Deepak Singla,AAAP,49373,Gurcharan Singh,INC,7881,16457,13.14,Lok Dhaba (ECI),official
+AC-DL-2008-060,dl,Delhi,2020,2,0,60,Krishna Nagar,,1,217431,146855,67.5,7,S. K. Bagga (Advocate),AAAP,72111,Dr. Anil Goyal,BJP,68116,Dr. Ashok Kumar Walia,INC,5079,3995,2.72,Lok Dhaba (ECI),official
+AC-DL-2008-061,dl,Delhi,2020,2,0,61,Gandhi Nagar,,1,182831,114507,62.6,7,Anil Kumar Bajpai,BJP,48824,Naveen Chaudhary,AAAP,42745,Arvinder Singh Lovely,INC,21913,6079,5.31,Lok Dhaba (ECI),official
+AC-DL-2008-062,dl,Delhi,2020,2,0,62,Shahdara,,1,189407,125383,66.2,8,Ram Niwas Goel,AAAP,62103,Sanjay Goyal,BJP,56809,Dr. Narender Nath,INC,4474,5294,4.22,Lok Dhaba (ECI),official
+AC-DL-2008-063,dl,Delhi,2020,2,0,63,Seema Puri,Scheduled Castes,1,196306,134291,68.4,10,Rajendra Pal Gautam,AAAP,88392,Sant Lal,LJP,32284,Veer Singh Dhingan,INC,7661,56108,41.78,Lok Dhaba (ECI),official
+AC-DL-2008-064,dl,Delhi,2020,2,0,64,Rohtas Nagar,,1,210943,142227,67.4,9,Jitender Mahajan,BJP,73873,Sarita Singh,AAAP,60632,Vipin Sharma,INC,5572,13241,9.31,Lok Dhaba (ECI),official
+AC-DL-2008-065,dl,Delhi,2020,2,0,65,Seelampur,,1,181756,129704,71.4,6,Abdul Rehman,AAAP,72694,Kaushal Kumar Mishra,BJP,35774,Chaudhary Mateen Ahmad,INC,20247,36920,28.46,Lok Dhaba (ECI),official
+AC-DL-2008-066,dl,Delhi,2020,2,0,66,Ghonda,,1,222398,142137,63.9,12,Ajay Mahawar,BJP,81797,Shridutt Sharma,AAAP,53427,Bhisham Sharma,INC,5484,28370,19.96,Lok Dhaba (ECI),official
+AC-DL-2008-067,dl,Delhi,2020,2,0,67,Babarpur,,1,217243,142736,65.7,10,Gopal Rai,AAAP,84776,Naresh Gaur,BJP,51714,Anveeksha Jain,INC,5131,33062,23.16,Lok Dhaba (ECI),official
+AC-DL-2008-068,dl,Delhi,2020,2,0,68,Gokalpur,Scheduled Castes,1,234779,166196,70.8,8,Surendra Kumar,AAAP,88452,Ranjeet Singh,BJP,68964,Praveen Kumar,BSP,4599,19488,11.73,Lok Dhaba (ECI),official
+AC-DL-2008-069,dl,Delhi,2020,2,0,69,Mustafabad,,1,262750,185792,70.7,15,Haji Yunus,AAAP,98850,Jagdish Pradhan,BJP,78146,Ali Mehdi,INC,5363,20704,11.14,Lok Dhaba (ECI),official
+AC-DL-2008-070,dl,Delhi,2020,2,0,70,Karawal Nagar,,1,283203,191186,67.5,18,Mohan Singh Bisht,BJP,96721,Durgesh Pathak,AAAP,88498,Arbind Singh,INC,2242,8223,4.3,Lok Dhaba (ECI),official
+AC-DL-2008-039,dl,Delhi,2022,6,1,39,Rajinder Nagar,,1,164767,72283,43.9,14,Durgesh Pathak,AAAP,40319,Rajesh Bhatia,BJP,28851,Prem Lata,INC,2014,11468,15.87,in-rolls (ECI),official
+AC-DL-2008-001,dl,Delhi,2025,2,0,1,Nerela,,1,281212,174746,62.1,7,Raj Karan Khatri,BJP,87215,Sharad Kumar,AAAP,78619,Aruna,INC,6782,8596,4.92,in-rolls (ECI),official
+AC-DL-2008-002,dl,Delhi,2025,2,0,2,Burari,,1,426451,254737,59.7,14,Sanjeev Jha,AAAP,121181,Shailendra Kumar,JD(U),100580,Mangesh Tyagi,INC,19920,20601,8.09,in-rolls (ECI),official
+AC-DL-2008-003,dl,Delhi,2025,2,0,3,Timarpur,,1,216184,121541,56.2,12,Surya Prakash Khatri,BJP,55941,Surinder Pal Singh (Bittoo),AAAP,54773,Lokendra Kalyan Singh,INC,8361,1168,0.96,in-rolls (ECI),official
+AC-DL-2008-004,dl,Delhi,2025,2,0,4,Adarsh Nagar,,1,177458,100460,56.6,14,Raj Kumar Bhatia,BJP,52510,Mukesh Kumar Goel,AAAP,41028,Shivank Singal,INC,5460,11482,11.43,in-rolls (ECI),official
+AC-DL-2008-005,dl,Delhi,2025,2,0,5,Badli,,1,238865,150866,63.2,12,Aahir Deepak Chaudharyy,BJP,61192,Ajesh Yadav,AAAP,46029,Devender Yadav,INC,41071,15163,10.05,in-rolls (ECI),official
+AC-DL-2008-006,dl,Delhi,2025,2,0,6,Rithala,,1,322320,187164,58.1,11,Kulwant Rana,BJP,104371,Mohinder Goyal,AAAP,74755,Sushant Mishra,INC,5258,29616,15.82,in-rolls (ECI),official
+AC-DL-2008-007,dl,Delhi,2025,2,0,7,Bawana,Scheduled Castes,1,385153,229856,59.7,7,Ravinder Indraj Singh,BJP,119515,Jai Bhagwan Upkar,AAAP,88040,Surender Kumar,INC,18713,31475,13.69,in-rolls (ECI),official
+AC-DL-2008-008,dl,Delhi,2025,2,0,8,Mundka,,1,315101,190853,60.6,13,Gajender Drall,BJP,89839,Jasbir Karala,AAAP,79289,Dharampal Lakra,INC,10290,10550,5.53,in-rolls (ECI),official
+AC-DL-2008-009,dl,Delhi,2025,2,0,9,Kirari,,1,324103,202413,62.5,9,Anil Jha,AAAP,105780,Bajrang Shukla,BJP,83909,Rajesh Kumar Gupta,INC,6864,21871,10.81,in-rolls (ECI),official
+AC-DL-2008-010,dl,Delhi,2025,2,0,10,Sultanpur Majra,Scheduled Castes,1,186990,112825,60.3,12,Mukesh Kumar Ahlawat,AAAP,58767,Karam Singh Karma,BJP,41641,Jai Kishan,INC,8688,17126,15.18,in-rolls (ECI),official
+AC-DL-2008-011,dl,Delhi,2025,2,0,11,Nangloi Jat,,1,268969,159322,59.2,9,Manoj Kumar Shokeen,BJP,75272,Raghuvinder Shokeen,AAAP,49021,Rohit Choudhary,INC,32028,26251,16.48,in-rolls (ECI),official
+AC-DL-2008-012,dl,Delhi,2025,2,0,12,Mangol Puri,Scheduled Castes,1,190095,123450,64.9,6,Raj Kumar Chauhan,BJP,62007,Dharam Rakshak Alias Rakesh Jatav,AAAP,55752,Hanuman Sahay Alias Hanuman Chauhan,INC,3784,6255,5.07,in-rolls (ECI),official
+AC-DL-2008-013,dl,Delhi,2025,2,0,13,Rohini,,1,173272,108233,62.5,8,Vijender Gupta,BJP,70365,Pardeep Mittal,AAAP,32549,Sumesh Gupta,INC,3765,37816,34.94,in-rolls (ECI),official
+AC-DL-2008-014,dl,Delhi,2025,2,0,14,Shalimar Bagh,,1,194398,113764,58.5,9,Rekha Gupta,BJP,68200,Bandana Kumari,AAAP,38605,Parveen Kumar Jain,INC,4892,29595,26.01,in-rolls (ECI),official
+AC-DL-2008-015,dl,Delhi,2025,2,0,15,Shakur Basti,,1,157011,99652,63.5,7,Karnail Singh,BJP,56869,Satyendar Jain,AAAP,35871,Satish Kumar Luthra,INC,5784,20998,21.07,in-rolls (ECI),official
+AC-DL-2008-016,dl,Delhi,2025,2,0,16,Tri Nagar,,1,177417,110697,62.4,6,Tilak Ram Gupta,BJP,59073,Preeti Jitender Tomar,AAAP,43177,Satender Sharma,INC,6897,15896,14.36,in-rolls (ECI),official
+AC-DL-2008-017,dl,Delhi,2025,2,0,17,Wazirpur,,1,191145,106788,55.9,9,Poonam Sharma,BJP,54721,Rajesh Gupta,AAAP,43296,Ragini Nayak,INC,6348,11425,10.7,in-rolls (ECI),official
+AC-DL-2008-018,dl,Delhi,2025,2,0,18,Model Town,,1,179000,96318,53.8,9,Ashok Goel,BJP,52108,Akhilesh Pati Tripathi,AAAP,38693,Kanwar Karan Singh,INC,3908,13415,13.93,in-rolls (ECI),official
+AC-DL-2008-019,dl,Delhi,2025,2,0,19,Sadar Bazar,,1,195174,118400,60.7,11,Som Dutt,AAAP,56177,Manoj Kumar Jindal,BJP,49870,Anil Bhardwaj,INC,10057,6307,5.33,in-rolls (ECI),official
+AC-DL-2008-020,dl,Delhi,2025,2,0,20,Chandni Chowk,,1,126943,71173,56.1,7,Punardeep Singh Sawhney (Sabby),AAAP,38993,Satish Jain,BJP,22421,Mudit Agarwal,INC,9065,16572,23.28,in-rolls (ECI),official
+AC-DL-2008-021,dl,Delhi,2025,2,0,21,Matia Mahal,,1,129536,84475,65.2,11,Aaley Mohammed Iqbal,AAAP,58120,Deepti Indora,BJP,15396,Asim Ahmed Khan,INC,10295,42724,50.58,in-rolls (ECI),official
+AC-DL-2008-022,dl,Delhi,2025,2,0,22,Ballimaran,,1,153571,98277,64.0,9,Imran Hussain,AAAP,57004,Kamal Bagri,BJP,27181,Haroon Yusuf,INC,13059,29823,30.35,in-rolls (ECI),official
+AC-DL-2008-023,dl,Delhi,2025,2,0,23,Karol Bagh,Scheduled Castes,1,187987,102794,54.7,6,Vishesh Ravi,AAAP,52297,Dushyant Gautam,BJP,44867,Rahul Kumar,INC,4252,7430,7.23,in-rolls (ECI),official
+AC-DL-2008-024,dl,Delhi,2025,2,0,24,Patel Nagar,Scheduled Castes,1,201667,117370,58.2,5,Pravesh Ratn,AAAP,57512,Raaj Kumar Anand,BJP,53463,Krishna Tirath,INC,4654,4049,3.45,in-rolls (ECI),official
+AC-DL-2008-025,dl,Delhi,2025,2,0,25,Moti Nagar,,1,185619,109361,58.9,12,Harish Khurana,BJP,57565,Shivcharan Goel,AAAP,45908,Rajender Singh,INC,3334,11657,10.66,in-rolls (ECI),official
+AC-DL-2008-026,dl,Delhi,2025,2,0,26,Madipur,Scheduled Castes,1,177913,112890,63.5,9,Kailash Gangwal,BJP,52019,Rakhi Birla,AAAP,41120,J. P. Panwar,INC,17958,10899,9.65,in-rolls (ECI),official
+AC-DL-2008-027,dl,Delhi,2025,2,0,27,Rajouri Garden,,1,181549,114806,63.2,8,Manjinder Singh Sirsa,BJP,64132,A Dhanwati Chandela A,AAAP,45942,Dharam Pal Chandela,INC,3198,18190,15.84,in-rolls (ECI),official
+AC-DL-2008-028,dl,Delhi,2025,2,0,28,Hari Nagar,,1,169464,103040,60.8,10,Shyam Sharma,BJP,50179,Surinder Kumar Setia,AAAP,43547,Prem Ballabh,INC,4252,6632,6.44,in-rolls (ECI),official
+AC-DL-2008-029,dl,Delhi,2025,2,0,29,Tilak Nagar,,1,160038,96503,60.3,6,Jarnail Singh,AAAP,52134,Shveta Saini,BJP,40478,Parvinder Singh Alias P S Bawa,INC,2747,11656,12.08,in-rolls (ECI),official
+AC-DL-2008-030,dl,Delhi,2025,2,0,30,Janakpuri,,1,198396,124819,62.9,16,Ashish Sood,BJP,68986,Parveen Kumar,AAAP,50220,Harbani Kaur,INC,3345,18766,15.03,in-rolls (ECI),official
+AC-DL-2008-031,dl,Delhi,2025,2,0,31,Vikaspuri,,1,464659,273648,58.9,13,Pankaj Kumar Singh,BJP,135564,Mahinder Yadav,AAAP,122688,Jitender Solanki,INC,8465,12876,4.71,in-rolls (ECI),official
+AC-DL-2008-032,dl,Delhi,2025,2,0,32,Uttam Nagar,,1,317118,196093,61.8,9,Pawan Sharma,BJP,103613,Posh Balyan,AAAP,73873,Mukesh Sharma,INC,15565,29740,15.17,in-rolls (ECI),official
+AC-DL-2008-033,dl,Delhi,2025,2,0,33,Dwarka,,1,224528,139504,62.1,13,Parduymn Singh Rajput,BJP,69137,Vinay Mishra,AAAP,61308,Adarsh Shastri,INC,6773,7829,5.61,in-rolls (ECI),official
+AC-DL-2008-034,dl,Delhi,2025,2,0,34,Matiala,,1,456137,278894,61.1,13,Sandeep Sehrawat,BJP,146295,Sumesh Shokeen,AAAP,117572,Raghvinder Singh,INC,9685,28723,10.3,in-rolls (ECI),official
+AC-DL-2008-035,dl,Delhi,2025,2,0,35,Najafgarh,,1,278988,180334,64.6,9,Neelam Pahalwan,BJP,101708,Tarun Kumar,AAAP,72699,Sushma Devi Yadav,INC,2902,29009,16.09,in-rolls (ECI),official
+AC-DL-2008-036,dl,Delhi,2025,2,0,36,Bijwasan,,1,212804,130504,61.3,12,Kailash Gahlot,BJP,64951,Surender Bhardwaj,AAAP,53675,Col Devinder Kumar Sehrawat,INC,9409,11276,8.64,in-rolls (ECI),official
+AC-DL-2008-037,dl,Delhi,2025,2,0,37,Palam,,1,259806,162615,62.6,7,Kuldeep Solanki,BJP,82046,Joginder Solanki,AAAP,73094,Mange Ram,INC,4697,8952,5.51,in-rolls (ECI),official
+AC-DL-2008-038,dl,Delhi,2025,2,0,38,Delhi Cantt,,1,80041,47458,59.3,7,Virender Singh Kadian,AAAP,22191,Bhuvan Tanwar,BJP,20162,Pradeep Kumar Upmanyu,INC,4252,2029,4.28,in-rolls (ECI),official
+AC-DL-2008-039,dl,Delhi,2025,2,0,39,Rajinder Nagar,,1,158029,97211,61.5,7,Umang Bajaj,BJP,46671,Durgesh Pathak,AAAP,45440,Vineet Yadav,INC,4015,1231,1.27,in-rolls (ECI),official
+AC-DL-2008-040,dl,Delhi,2025,2,0,40,New Delhi,,1,108788,61636,56.7,23,Parvesh Sahib Singh,BJP,30088,Arvind Kejriwal,AAAP,25999,Sandeep Dikshit,INC,4568,4089,6.63,in-rolls (ECI),official
+AC-DL-2008-041,dl,Delhi,2025,2,0,41,Jangpura,,1,148236,85511,57.7,9,Tarvinder Singh Marwah,BJP,38859,Manish Sisodia,AAAP,38184,Farhad Suri,INC,7350,675,0.79,in-rolls (ECI),official
+AC-DL-2008-042,dl,Delhi,2025,2,0,42,Kasturba Nagar,,1,155607,84483,54.3,5,Neeraj Basoya,BJP,38067,Abhishek Dutt,INC,27019,Ramesh Pahelwan,AAAP,18617,11048,13.08,in-rolls (ECI),official
+AC-DL-2008-043,dl,Delhi,2025,2,0,43,Malviya Nagar,,1,156372,85035,54.4,7,Satish Upadhyay,BJP,39564,Somnath Bharti,AAAP,37433,Jitender Kumar Kochar,INC,6770,2131,2.51,in-rolls (ECI),official
+AC-DL-2008-044,dl,Delhi,2025,2,0,44,R. K. Puram,,1,141016,76503,54.2,13,Anil Kumar Sharma,BJP,43260,Pramila Tokas,AAAP,28807,Vishesh Kumar,INC,3079,14453,18.89,in-rolls (ECI),official
+AC-DL-2008-045,dl,Delhi,2025,2,0,45,Mehrauli,,1,217863,116034,53.3,8,Gajender Singh Yadav,BJP,48349,Mahender Chaudhary,AAAP,46567,Balyogi Baba Balaknath,IND,9731,1782,1.54,in-rolls (ECI),official
+AC-DL-2008-046,dl,Delhi,2025,2,0,46,Chhatarpur,,1,260835,164299,63.0,11,Kartar Singh Tanwar,BJP,80469,Brahm Singh Tanwar,AAAP,74230,Rajender Singh Tanwar,INC,6601,6239,3.8,in-rolls (ECI),official
+AC-DL-2008-047,dl,Delhi,2025,2,0,47,Deoli,Scheduled Castes,1,264359,157734,59.7,7,Prem Chauhan,AAAP,86889,Deepak Tanwar,LJPRV,50209,Rajesh Chauhan,INC,12211,36680,23.25,in-rolls (ECI),official
+AC-DL-2008-048,dl,Delhi,2025,2,0,48,Ambedkar Nagar,Scheduled Castes,1,162952,97189,59.6,9,Dr. Ajay Dutt,AAAP,46285,Khushi Ram Chunar,BJP,42055,Jai Prakash,INC,7172,4230,4.35,in-rolls (ECI),official
+AC-DL-2008-049,dl,Delhi,2025,2,0,49,Sangam Vihar,,1,205647,125714,61.1,11,Chandan Kumar Choudhary,BJP,54049,Dinesh Mohaniya,AAAP,53705,Harsh Choudhary,INC,15863,344,0.27,in-rolls (ECI),official
+AC-DL-2008-050,dl,Delhi,2025,2,0,50,Greater Kailash,,1,188445,103884,55.1,6,Shikha Roy,BJP,49594,Saurabh Bharadwaj,AAAP,46406,Garvit Singhvi,INC,6711,3188,3.07,in-rolls (ECI),official
+AC-DL-2008-051,dl,Delhi,2025,2,0,51,Kalkaji,,1,195339,106876,54.7,13,Atishi,AAAP,52154,Ramesh Bidhuri,BJP,48633,Alka Lamba,INC,4392,3521,3.29,in-rolls (ECI),official
+AC-DL-2008-052,dl,Delhi,2025,2,0,52,Tughlakabad,,1,204867,114938,56.1,9,Sahi Ram,AAAP,62155,Rohtash Kumar,BJP,47444,Virender Singh,INC,2313,14711,12.8,in-rolls (ECI),official
+AC-DL-2008-053,dl,Delhi,2025,2,0,53,Badarpur,,1,364900,208095,57.0,12,Ram Singh Netaji,AAAP,112991,Narayan Dutt Sharma,BJP,87103,Arjun Singh Bhadana,INC,3145,25888,12.44,in-rolls (ECI),official
+AC-DL-2008-054,dl,Delhi,2025,2,0,54,Okhla,,1,380354,209522,55.1,14,Amanatullah Khan,AAAP,88943,Manish Chaudhary,BJP,65304,Shifa Ur Rehman Khan,AIMIM,39558,23639,11.28,in-rolls (ECI),official
+AC-DL-2008-055,dl,Delhi,2025,2,0,55,Trilokpuri,Scheduled Castes,1,192949,126283,65.5,7,Ravi Kant,BJP,58217,Anjana Parcha,AAAP,57825,Amardeep,INC,6147,392,0.31,in-rolls (ECI),official
+AC-DL-2008-056,dl,Delhi,2025,2,0,56,Kondli,Scheduled Castes,1,203721,128730,63.2,9,Kuldeep Kumar (Monu),AAAP,61792,Priyanka Gautam,BJP,55499,Akshay Kumar,INC,7230,6293,4.89,in-rolls (ECI),official
+AC-DL-2008-057,dl,Delhi,2025,2,0,57,Patparganj,,1,227373,138652,61.0,9,Ravinder Singh Negi (Ravi Negi),BJP,74060,Avadh Ojha,AAAP,45988,Anil Kumar,INC,16549,28072,20.25,in-rolls (ECI),official
+AC-DL-2008-058,dl,Delhi,2025,2,0,58,Laxmi Nagar,,1,206920,126382,61.1,15,Abhay Verma,BJP,65858,B B Tyagi,AAAP,54316,Sumit Sharma,INC,4316,11542,9.13,in-rolls (ECI),official
+AC-DL-2008-059,dl,Delhi,2025,2,0,59,Vishwas Nagar,,1,204910,125022,61.0,10,Om Prakash Sharma,BJP,72141,Deepak Singhal,AAAP,47099,Rajiv Chaudhary,INC,3627,25042,20.03,in-rolls (ECI),official
+AC-DL-2008-060,dl,Delhi,2025,2,0,60,Krishna Nagar,,1,223266,143405,64.2,7,Dr Anil Goyal,BJP,75922,Vikas Bagga Ca,AAAP,56424,Gurcharan Singh (Raju),INC,9393,19498,13.6,in-rolls (ECI),official
+AC-DL-2008-061,dl,Delhi,2025,2,0,61,Gandhi Nagar,,1,172366,105404,61.1,6,Arvinder Singh Lovely,BJP,56858,Naveen Chaudhary (Deepu),AAAP,44110,Kamal Arora (Dabbu),INC,3453,12748,12.09,in-rolls (ECI),official
+AC-DL-2008-062,dl,Delhi,2025,2,0,62,Shahdara,,1,201435,126517,62.8,10,Sanjay Goyal,BJP,62788,Jitender Singh Shunty,AAAP,57610,Jagat Singh,INC,3862,5178,4.09,in-rolls (ECI),official
+AC-DL-2008-063,dl,Delhi,2025,2,0,63,Seemapuri,Scheduled Castes,1,209320,136957,65.4,11,Veer Singh Dhingan,AAAP,66353,Ku. Rinku,BJP,55985,Rajesh Lilothia,INC,11823,10368,7.57,in-rolls (ECI),official
+AC-DL-2008-064,dl,Delhi,2025,2,0,64,Rohtas Nagar,,1,219836,144317,65.7,15,Jitender Mahajan,BJP,82896,Sarita Singh,AAAP,54994,Sureshvati,INC,3639,27902,19.33,in-rolls (ECI),official
+AC-DL-2008-065,dl,Delhi,2025,2,0,65,Seelam Pur,,1,193741,133440,68.9,13,Chaudhary Zubair Ahmad,AAAP,79009,Anil Kumar Sharma (Gaur),BJP,36532,Abdul Rehman,INC,16551,42477,31.83,in-rolls (ECI),official
+AC-DL-2008-066,dl,Delhi,2025,2,0,66,Ghonda,,1,229547,140420,61.2,9,Ajay Mahawar,BJP,79987,Gaurav Sharma,AAAP,53929,Bhisham Sharma,INC,4883,26058,18.56,in-rolls (ECI),official
+AC-DL-2008-067,dl,Delhi,2025,2,0,67,Babarpur,,1,216616,143244,66.1,8,Gopal Rai,AAAP,76192,Anil Kumar Vashisht,BJP,57198,Mohd Ishraq Khan,INC,8797,18994,13.26,in-rolls (ECI),official
+AC-DL-2008-068,dl,Delhi,2025,2,0,68,Gokalpur,Scheduled Castes,1,241729,166051,68.7,12,Surendra Kumar,AAAP,80504,Praveen Nimesh,BJP,72297,Ishwar Singh,INC,5905,8207,4.94,in-rolls (ECI),official
+AC-DL-2008-069,dl,Delhi,2025,2,0,69,Mustafabad,,1,290851,201161,69.2,12,Mohan Singh Bisht,BJP,85215,Adeel Ahmad Khan,AAAP,67637,Mohd. Tahir Hussain,AIMIM,33474,17578,8.74,in-rolls (ECI),official
+AC-DL-2008-070,dl,Delhi,2025,2,0,70,Karawal Nagar,,1,311465,201084,64.6,15,Kapil Mishra,BJP,107367,Manoj Kumar Tyagi,AAAP,84012,Dr. P. K. Mishra,INC,3921,23355,11.61,in-rolls (ECI),official

@@ -1,0 +1,934 @@
+seat_id,state_code,state,year,month,by_election,seat_no,seat_name,reserved_for,seats_in_constituency,registered_voters,valid_votes,turnout_pct,candidates,winner,winner_party,winner_votes,second,second_party,second_votes,third,third_party,third_votes,margin_votes,margin_pct,source,confidence
+AC-HP-1952-001,hp,Himachal Pradesh,1952,,0,1,Solan,,2,28409,17304,,7,Hira Singh Pal,IND,3707,Ram Dass,SCF,3092,Chinta Mani,IND,3132,-40,-0.23,TCPD 1951-62,"official, a figure or the month is missing"
+AC-HP-1952-002,hp,Himachal Pradesh,1952,,0,2,Kasumpti,,1,15607,6660,42.7,7,Hitendra Sen,IND,2637,Tara Singh,IND,1810,Bhaskra Nand,IND,1184,827,12.42,TCPD 1951-62,"official, a figure or the month is missing"
+AC-HP-1952-003,hp,Himachal Pradesh,1952,,0,3,Suni,,1,14160,3230,22.8,4,Sita Ram,INC,1545,Lila Dass Verma,IND,803,Tara Singh,IND,516,742,22.97,TCPD 1951-62,"official, a figure or the month is missing"
+AC-HP-1952-004,hp,Himachal Pradesh,1952,,0,4,Kumarsain,,1,16088,4875,30.3,5,Ram Dayal,IND,1513,Jianu,SCF,1180,Gobind Ram,INC,787,333,6.83,TCPD 1951-62,"official, a figure or the month is missing"
+AC-HP-1952-005,hp,Himachal Pradesh,1952,,0,5,Theog,,2,32139,11763,,12,Devi Ram,INC,1658,Jiwanoo,KMPP,1359,Kamal Chand,KMPP,1523,-164,-1.39,TCPD 1951-62,"official, a figure or the month is missing"
+AC-HP-1952-006,hp,Himachal Pradesh,1952,,0,6,Jubbal,,1,14750,6300,42.7,4,Bala Nand,INC,3006,Bhag Mal Sautha,KMPP,1541,Huma Nand,IND,1105,1465,23.25,TCPD 1951-62,"official, a figure or the month is missing"
+AC-HP-1952-007,hp,Himachal Pradesh,1952,,0,7,Rohru,,1,12138,4098,33.8,5,Padam Dev,INC,1387,Noopa,SCF,937,Rameshwar Dass,IND,665,450,10.98,TCPD 1951-62,"official, a figure or the month is missing"
+AC-HP-1952-008,hp,Himachal Pradesh,1952,,0,8,Rajgarh,,1,13926,3468,24.9,4,Ghan Shyam,IND,1585,Bhagat Chand,INC,830,Sat Dev,KMPP,720,755,21.77,TCPD 1951-62,"official, a figure or the month is missing"
+AC-HP-1952-009,hp,Himachal Pradesh,1952,,0,9,Rampur,,2,30154,9939,,7,Hardayal Singh,INC,2903,Bhagat Ram,INC,2837,Basant Ram,SCF,1420,1417,14.26,TCPD 1951-62,"official, a figure or the month is missing"
+AC-HP-1952-010,hp,Himachal Pradesh,1952,,0,10,Chini,,1,12235,2058,16.8,2,Gopal Chand,IND,1146,Bahadur Chand,INC,912,,,,234,11.37,TCPD 1951-62,"official, a figure or the month is missing"
+AC-HP-1952-011,hp,Himachal Pradesh,1952,,0,11,Bhamla,,1,14310,3545,24.8,6,Sarju Singh,INC,1376,Kanshi Nath Alias Kanshi Ram,IND,1309,Tikka Udaibhan Chand,IND,273,67,1.89,TCPD 1951-62,"official, a figure or the month is missing"
+AC-HP-1952-012,hp,Himachal Pradesh,1952,,0,12,Rawalsar,,1,14037,6445,45.9,5,Gori Parshad,INC,3332,Masat Ram,KMPP,1984,Besar Ram,BJS,484,1348,20.92,TCPD 1951-62,"official, a figure or the month is missing"
+AC-HP-1952-013,hp,Himachal Pradesh,1952,,0,13,Mahadev,,1,12022,3811,31.7,4,Karam Singh,INC,3311,Jai Ram,IND,294,Tej Singh,KMPP,133,3017,79.17,TCPD 1951-62,"official, a figure or the month is missing"
+AC-HP-1952-014,hp,Himachal Pradesh,1952,,0,14,Chachiot,,2,28591,9458,,7,Krishna Chandar,INC,2151,Piru,INC,1653,Ram Singh,KMPP,1663,-10,-0.11,TCPD 1951-62,"official, a figure or the month is missing"
+AC-HP-1952-015,hp,Himachal Pradesh,1952,,0,15,Kersog,,1,16853,2595,15.4,2,Rattan Singh,INC,2305,Achhari Ram,BJS,290,,,,2015,77.65,TCPD 1951-62,"official, a figure or the month is missing"
+AC-HP-1952-016,hp,Himachal Pradesh,1952,,0,16,Sunder Nagar,,1,12891,3697,28.7,2,Baldev Chand,INC,2915,Chet Ram,BJS,782,,,,2133,57.7,TCPD 1951-62,"official, a figure or the month is missing"
+AC-HP-1952-017,hp,Himachal Pradesh,1952,,0,17,Sadar Mandi,,1,13282,6336,47.7,6,Krishna Nand Swami,IND,2345,Purna Nand,INC,2180,Gulab Singh,HMS,937,165,2.6,TCPD 1951-62,"official, a figure or the month is missing"
+AC-HP-1952-018,hp,Himachal Pradesh,1952,,0,18,Joginder Nagar,,1,14788,4883,33.0,6,Besar Ram,INC,3337,Lajpat Rai,KMPP,722,Som Dev,BJS,288,2615,53.55,TCPD 1951-62,"official, a figure or the month is missing"
+AC-HP-1952-019,hp,Himachal Pradesh,1952,,0,19,Sandhol,,2,34057,15761,,7,Kashmir Singh,KMPP,3878,Hari Singh,KMPP,3323,Rama,INC,3312,11,0.07,TCPD 1951-62,"official, a figure or the month is missing"
+AC-HP-1952-020,hp,Himachal Pradesh,1952,,0,20,Churah,,2,29186,11294,,7,Avtar Chand,INC,3555,Vidya Dhar,INC,3009,Gulab Singh,IND,1921,1088,9.63,TCPD 1951-62,"official, a figure or the month is missing"
+AC-HP-1952-021,hp,Himachal Pradesh,1952,,0,21,Chamba,,1,16494,4200,25.5,4,Chattar Singh,INC,2567,Mangat Ram,BJS,1010,Manhat Pal,IND,315,1557,37.07,TCPD 1951-62,"official, a figure or the month is missing"
+AC-HP-1952-022,hp,Himachal Pradesh,1952,,0,22,Bhattiyat,,1,15692,3407,21.7,4,Jaiwant Ram,INC,1832,Madho Ram,IND,949,Madho Ram,IND,361,883,25.92,TCPD 1951-62,"official, a figure or the month is missing"
+AC-HP-1952-023,hp,Himachal Pradesh,1952,,0,23,Bharmour,,1,15995,1831,11.4,4,Gurditta Mal,IND,948,Satya Parshad,INC,601,Devi Chand,KMPP,141,347,18.95,TCPD 1951-62,"official, a figure or the month is missing"
+AC-HP-1952-024,hp,Himachal Pradesh,1952,,0,24,Pangi,,1,14588,3745,25.7,3,Daulat Ram,INC,2057,Mahajan,KMPP,1252,Narain Singh,IND,436,805,21.5,TCPD 1951-62,"official, a figure or the month is missing"
+AC-HP-1952-025,hp,Himachal Pradesh,1952,,0,25,Nahan,,1,15484,6643,42.9,3,Tapinder Singh,INC,4479,Mohan Lall,IND,1353,Bishan Singh,IND,811,3126,47.06,TCPD 1951-62,"official, a figure or the month is missing"
+AC-HP-1952-026,hp,Himachal Pradesh,1952,,0,26,Paonta,,1,15701,6006,38.3,2,Shiva Nand,INC,3742,Sher Jang,KMPP,2264,,,,1478,24.61,TCPD 1951-62,"official, a figure or the month is missing"
+AC-HP-1952-027,hp,Himachal Pradesh,1952,,0,27,Pachhad,,2,27613,10094,,3,Yashwant Singh Parmar,INC,8644,Jiwnu,INC,0,Kalawati Lall,IND,1450,-1450,-14.36,TCPD 1951-62,"official, a figure or the month is missing"
+AC-HP-1952-028,hp,Himachal Pradesh,1952,,0,28,Reinka,,2,29828,6069,,3,Dharam Singh,IND,3267,Partap Singh,INC,0,Yashwant Singh Parmar,INC,2802,-2802,-46.17,TCPD 1951-62,"official, a figure or the month is missing"
+AC-HP-1967-001,hp,Himachal Pradesh,1967,2,0,1,Kinnaur,Scheduled Tribes,1,22957,15356,66.9,2,T. S. Negi,IND,13559,G. Singh,INC,1797,,,,11762,76.6,Lok Dhaba (ECI),official
+AC-HP-1967-002,hp,Himachal Pradesh,1967,2,0,2,Rampur,Scheduled Castes,1,23375,10042,43.0,3,N. Ram,IND,5423,B. Ram,INC,4482,S. Dass,IND,137,941,9.37,Lok Dhaba (ECI),official
+AC-HP-1967-003,hp,Himachal Pradesh,1967,2,0,3,Rohru,,1,26934,12795,47.5,4,P. Dev,INC,6590,N. Singh,IND,3754,S. Ram,IND,1554,2836,22.16,Lok Dhaba (ECI),official
+AC-HP-1967-004,hp,Himachal Pradesh,1967,2,0,4,Jubbal,,1,22142,13187,59.6,4,R. Lal,INC,10496,R. Singh,IND,1492,S. Nand,IND,689,9004,68.28,Lok Dhaba (ECI),official
+AC-HP-1967-005,hp,Himachal Pradesh,1967,2,0,5,Chopal,,1,29250,16957,58.0,2,K. Ram,IND,8818,S. Ram,INC,8139,,,,679,4.0,Lok Dhaba (ECI),official
+AC-HP-1967-006,hp,Himachal Pradesh,1967,2,0,6,Theog,,1,26783,15881,59.3,5,J. B. L. Khachi,IND,10451,B. R. Bhalaik,INC,4422,G. Dass,BJS,590,6029,37.96,Lok Dhaba (ECI),official
+AC-HP-1967-007,hp,Himachal Pradesh,1967,2,0,7,Kasumpti,,1,28637,13054,45.6,3,S. Ram,INC,4571,H. Singh,IND,4459,B. Nand,IND,4024,112,0.86,Lok Dhaba (ECI),official
+AC-HP-1967-008,hp,Himachal Pradesh,1967,2,0,8,Simla,,1,23212,10986,47.3,8,D. Ram,BJS,6718,G. Chand,INC,2931,C. Singh,RPI,466,3787,34.47,Lok Dhaba (ECI),official
+AC-HP-1967-009,hp,Himachal Pradesh,1967,2,0,9,Arki,,1,24678,15848,64.2,2,H. S. Pal,IND,11778,H. Dass,INC,4070,,,,7708,48.64,Lok Dhaba (ECI),official
+AC-HP-1967-010,hp,Himachal Pradesh,1967,2,0,10,Nalagarh,,1,24455,16847,68.9,6,A. Singh,IND,4295,R. Ram,IND,3830,I. Ram,IND,3339,465,2.76,Lok Dhaba (ECI),official
+AC-HP-1967-011,hp,Himachal Pradesh,1967,2,0,11,Doon,,1,23096,15203,65.8,4,L. Ram,IND,5782,S. Ram,INC,4570,L. Madhur,IND,4528,1212,7.97,Lok Dhaba (ECI),official
+AC-HP-1967-012,hp,Himachal Pradesh,1967,2,0,12,Solan,Scheduled Castes,1,22690,9838,43.4,4,K. Ram,INC,4578,K. Datt,IND,2186,P. C. Premi,CPI,1965,2392,24.31,Lok Dhaba (ECI),official
+AC-HP-1967-013,hp,Himachal Pradesh,1967,2,0,13,Kandaghat,Scheduled Castes,1,23754,9078,38.2,7,N. Ram,INC,4699,A. Ram,CPI,2605,R. Singh,IND,1215,2094,23.07,Lok Dhaba (ECI),official
+AC-HP-1967-014,hp,Himachal Pradesh,1967,2,0,14,Pachhad,Scheduled Castes,1,27335,9828,36.0,2,Z. Singh,INC,7860,M. Ram,IND,1968,,,,5892,59.95,Lok Dhaba (ECI),official
+AC-HP-1967-015,hp,Himachal Pradesh,1967,2,0,15,Rainka,,1,28973,12402,42.8,2,Y. S. Parmar,INC,10010,N. Singh,BJS,2392,,,,7618,61.43,Lok Dhaba (ECI),official
+AC-HP-1967-016,hp,Himachal Pradesh,1967,2,0,16,Paonta,,1,29970,15732,52.5,2,G. S. Chauhan,INC,11601,V. Singh,BJS,4131,,,,7470,47.48,Lok Dhaba (ECI),official
+AC-HP-1967-017,hp,Himachal Pradesh,1967,2,0,17,Nahan,,1,24984,13945,55.8,2,T. Singh,INC,7312,J. Singh,IND,6633,,,,679,4.87,Lok Dhaba (ECI),official
+AC-HP-1967-018,hp,Himachal Pradesh,1967,2,0,18,Bilaspur,,1,29859,14452,48.4,6,D. R. Shankhyan,INC,6815,D. Nath,SWA,5157,T. Ram,IND,1140,1658,11.47,Lok Dhaba (ECI),official
+AC-HP-1967-019,hp,Himachal Pradesh,1967,2,0,19,Geharwin,Scheduled Castes,1,29557,12876,43.6,6,N. Ram,INC,6085,R. N. Giri,BJS,4043,B. Singh,IND,1157,2042,15.86,Lok Dhaba (ECI),official
+AC-HP-1967-020,hp,Himachal Pradesh,1967,2,0,20,Ghumarwin,,1,29649,13278,44.8,4,K. Singh,INC,6090,J. Ram,BJS,5623,K. Ram,IND,1416,467,3.52,Lok Dhaba (ECI),official
+AC-HP-1967-021,hp,Himachal Pradesh,1967,2,0,21,Bhota,,1,25016,12785,51.1,4,D. Singh,BJS,5790,C. Ram,INC,5554,G. Dass,CPI,811,236,1.85,Lok Dhaba (ECI),official
+AC-HP-1967-022,hp,Himachal Pradesh,1967,2,0,22,Mewa,Scheduled Castes,1,26430,11351,43.0,3,A. Singh,BJS,6933,R. Phul,INC,3023,M. Ram,RPI,1395,3910,34.45,Lok Dhaba (ECI),official
+AC-HP-1967-023,hp,Himachal Pradesh,1967,2,0,23,Hamirpur,,1,25187,12194,48.4,5,K. Ram,BJS,6264,B. Dev,INC,4498,R. Chand,IND,580,1766,14.48,Lok Dhaba (ECI),official
+AC-HP-1967-024,hp,Himachal Pradesh,1967,2,0,24,Nadaunta,,1,24597,12299,50.0,6,A. Chand,INC,6021,P. Singh,BJS,2790,A. Nath,IND,1326,3231,26.27,Lok Dhaba (ECI),official
+AC-HP-1967-025,hp,Himachal Pradesh,1967,2,0,25,Kutlehar,,1,24920,14439,57.9,6,R. Singh,IND,6929,S. Devi,INC,4062,O. Singh,IND,1399,2867,19.86,Lok Dhaba (ECI),official
+AC-HP-1967-026,hp,Himachal Pradesh,1967,2,0,26,Santokhgarh,,1,31547,18199,57.7,3,V. Sagar,IND,8437,S. Nath,INC,7695,S. Sarup,BJS,2067,742,4.08,Lok Dhaba (ECI),official
+AC-HP-1967-027,hp,Himachal Pradesh,1967,2,0,27,Una,,1,32897,17317,52.6,5,P. Chand,IND,5643,S. Chand,INC,5587,L. Dass,IND,2803,56,0.32,Lok Dhaba (ECI),official
+AC-HP-1967-028,hp,Himachal Pradesh,1967,2,0,28,Amb,,1,31820,15625,49.1,11,H. Ram,INC,4927,H. Raj,IND,4403,B. Bal,IND,1378,524,3.35,Lok Dhaba (ECI),official
+AC-HP-1967-029,hp,Himachal Pradesh,1967,2,0,29,Gagret,Scheduled Castes,1,27732,10885,39.2,6,M. Singh,INC,4311,G. Dass,BJS,2577,M. Ram,IND,1563,1734,15.93,Lok Dhaba (ECI),official
+AC-HP-1967-030,hp,Himachal Pradesh,1967,2,0,30,Nadaun,,1,26031,13042,50.1,5,B. Ram,IND,4409,M. Singh,INC,3267,A. Ram,BJS,3143,1142,8.76,Lok Dhaba (ECI),official
+AC-HP-1967-031,hp,Himachal Pradesh,1967,2,0,31,Jaswan,,1,29563,15472,52.3,4,P. Ram,CPI,8446,B. Ram,INC,5318,B. Ram,IND,932,3128,20.22,Lok Dhaba (ECI),official
+AC-HP-1967-032,hp,Himachal Pradesh,1967,2,0,32,Guler,,1,27700,16589,59.9,6,Churamani,IND,8472,R. Lal,INC,3224,K. Vir,IND,2920,5248,31.64,Lok Dhaba (ECI),official
+AC-HP-1967-033,hp,Himachal Pradesh,1967,2,0,33,Dehra,,1,24821,13380,53.9,5,V. Bhushan,IND,4653,M. Ram,INC,4310,G. Ram,IND,2902,343,2.56,Lok Dhaba (ECI),official
+AC-HP-1967-034,hp,Himachal Pradesh,1967,2,0,34,Sullah,,1,25758,14225,55.2,4,D. Chand,BJS,9169,P. Singh,INC,4135,D. Singh,IND,629,5034,35.39,Lok Dhaba (ECI),official
+AC-HP-1967-035,hp,Himachal Pradesh,1967,2,0,35,Rajgir,Scheduled Castes,1,28200,10540,37.4,6,Wazir,INC,3877,S. Ram,BJS,3034,H. Singh,IND,1484,843,8.0,Lok Dhaba (ECI),official
+AC-HP-1967-036,hp,Himachal Pradesh,1967,2,0,36,Baijnath,,1,27954,13032,46.6,8,B. Ram,CPI,3415,K. Devi,INC,3232,S. Ram,IND,2734,183,1.4,Lok Dhaba (ECI),official
+AC-HP-1967-037,hp,Himachal Pradesh,1967,2,0,37,Palampur,,1,21805,11890,54.5,4,K. B. Lal,INC,5644,S. Kumar,BJS,4725,K. Chand,CPI,1137,919,7.73,Lok Dhaba (ECI),official
+AC-HP-1967-038,hp,Himachal Pradesh,1967,2,0,38,Nagrota,,1,27729,14617,52.7,3,Hardyal,INC,8433,S. Parkash,BJS,3937,G. Chand,IND,2247,4496,30.76,Lok Dhaba (ECI),official
+AC-HP-1967-039,hp,Himachal Pradesh,1967,2,0,39,Kangra,,1,21417,11760,54.9,4,H. Ram,INC,7603,J. Nath,BJS,1920,T. Ram,CPI,1824,5683,48.32,Lok Dhaba (ECI),official
+AC-HP-1967-040,hp,Himachal Pradesh,1967,2,0,40,Dharamsala,,1,24904,11651,46.8,6,R. K. Chand,INC,4351,N. Singh,BJS,4162,P. Nabh,IND,1129,189,1.62,Lok Dhaba (ECI),official
+AC-HP-1967-041,hp,Himachal Pradesh,1967,2,0,41,Nurpur,,1,23535,12323,52.4,6,K. Singh,INC,5878,R. Rattan,BJS,2591,B. Singh,IND,2239,3287,26.67,Lok Dhaba (ECI),official
+AC-HP-1967-042,hp,Himachal Pradesh,1967,2,0,42,Jawali,,1,25695,16972,66.0,5,R. Chandra,INC,8229,V. Singh,IND,6764,R. Chand,CPM,795,1465,8.63,Lok Dhaba (ECI),official
+AC-HP-1967-043,hp,Himachal Pradesh,1967,2,0,43,Gangath,Scheduled Castes,1,24545,12072,49.2,6,D. Ram,INC,3825,D. Dass,SWA,2821,O. Parkash,IND,2162,1004,8.32,Lok Dhaba (ECI),official
+AC-HP-1967-044,hp,Himachal Pradesh,1967,2,0,44,Bhattiyat,,1,22330,8452,37.9,4,I. Singh,BJS,3008,D. Chand,INC,2430,K. Kishore,IND,1953,578,6.84,Lok Dhaba (ECI),official
+AC-HP-1967-045,hp,Himachal Pradesh,1967,2,0,45,Banikhet,,1,24420,10431,42.7,3,D. Raj,INC,5564,G. Chand,BJS,4371,M. Singh,CPM,496,1193,11.44,Lok Dhaba (ECI),official
+AC-HP-1967-046,hp,Himachal Pradesh,1967,2,0,46,Rajnagar,Scheduled Castes,1,27422,6716,24.5,2,V. Dhar,INC,4144,C. Lal,SWA,2572,,,,1572,23.41,Lok Dhaba (ECI),official
+AC-HP-1967-047,hp,Himachal Pradesh,1967,2,0,47,Chamba,,1,27517,11265,40.9,3,K. Lal,BJS,7783,K. Chand,INC,3261,N. Lal,IND,221,4522,40.14,Lok Dhaba (ECI),official
+AC-HP-1967-048,hp,Himachal Pradesh,1967,2,0,48,Bharmour,Scheduled Tribes,1,20812,9563,46.0,3,R. Chand,SWA,3661,S. Ram,INC,3563,D. Ram,IND,2339,98,1.02,Lok Dhaba (ECI),official
+AC-HP-1967-049,hp,Himachal Pradesh,1967,2,0,49,Lahaul Spiti,Scheduled Tribes,1,21553,13744,63.8,3,D. Singh,IND,7066,N. Chand,INC,5987,D. Datt,IND,691,1079,7.85,Lok Dhaba (ECI),official
+AC-HP-1967-050,hp,Himachal Pradesh,1967,2,0,50,Kulu,,1,24657,10455,42.4,8,L. Chand,INC,4756,N. Kishore,IND,2097,B. Ram,BJS,1244,2659,25.43,Lok Dhaba (ECI),official
+AC-HP-1967-051,hp,Himachal Pradesh,1967,2,0,51,Inner Seraj,,1,27031,13300,49.2,6,D. Ram,INC,4327,B. Ram,IND,4189,M. Singh,IND,4187,138,1.04,Lok Dhaba (ECI),official
+AC-HP-1967-052,hp,Himachal Pradesh,1967,2,0,52,Outer Seraj,Scheduled Castes,1,26397,6628,25.1,2,I. Dass,INC,6256,J. Ram,IND,372,,,,5884,88.77,Lok Dhaba (ECI),official
+AC-HP-1967-053,hp,Himachal Pradesh,1967,2,0,53,Karsog,Scheduled Castes,1,27735,8047,29.0,4,Mansa,IND,4204,Nakbinhoo,INC,2629,Zalam,IND,794,1575,19.57,Lok Dhaba (ECI),official
+AC-HP-1967-054,hp,Himachal Pradesh,1967,2,0,54,Chachiot,,1,29447,14662,49.8,2,K. Singh,INC,8095,M. Ram,IND,6567,,,,1528,10.42,Lok Dhaba (ECI),official
+AC-HP-1967-055,hp,Himachal Pradesh,1967,2,0,55,Sundernagar,,1,28291,11070,39.1,3,L. Datt,INC,4660,G. Singh,IND,3965,D. Datt,IND,2445,695,6.28,Lok Dhaba (ECI),official
+AC-HP-1967-056,hp,Himachal Pradesh,1967,2,0,56,Balh,Scheduled Castes,1,24606,11346,46.1,3,P. Ram,INC,5795,T. Ram,IND,4663,B. Singh,IND,888,1132,9.98,Lok Dhaba (ECI),official
+AC-HP-1967-057,hp,Himachal Pradesh,1967,2,0,57,Gopalpur,,1,26401,12245,46.4,4,H. Singh,IND,6206,S. Singh,INC,4963,S. Dass,IND,613,1243,10.15,Lok Dhaba (ECI),official
+AC-HP-1967-058,hp,Himachal Pradesh,1967,2,0,58,Dharampur,,1,31990,12816,40.1,6,K. Singh,INC,5980,K. Singh,IND,3636,N. Singh,IND,1399,2344,18.29,Lok Dhaba (ECI),official
+AC-HP-1967-059,hp,Himachal Pradesh,1967,2,0,59,Joginder Nagar,Scheduled Castes,1,29089,9362,32.2,9,G. Ram,INC,4702,R. Dass,IND,1282,R. Singh,IND,825,3420,36.53,Lok Dhaba (ECI),official
+AC-HP-1967-060,hp,Himachal Pradesh,1967,2,0,60,Mandi,,1,30312,15773,52.0,5,S. Ram,INC,8808,T. Singh,IND,3207,M. Lal,IND,2834,5601,35.51,Lok Dhaba (ECI),official
+AC-HP-1972-001,hp,Himachal Pradesh,1972,3,0,1,Kinnaur,Scheduled Tribes,1,25595,18057,70.5,2,Thakur Sen Negi,LRP,12896,Gyan Singh,INC,5161,,,,7735,42.84,Lok Dhaba (ECI),official
+AC-HP-1972-002,hp,Himachal Pradesh,1972,3,0,2,Rampur,Scheduled Castes,1,25125,10898,43.4,4,Nek Ram Negi,INC,7980,Basant Ram,NCO,1153,Ninzoo Ram,LRP,1033,6827,62.64,Lok Dhaba (ECI),official
+AC-HP-1972-003,hp,Himachal Pradesh,1972,3,0,3,Rohru,,1,29184,10121,34.7,3,Amrit Singh Rathore,INC,4588,Satya Dev Bushahri,NCO,4036,Balbir Singh Dhawan,IND,1497,552,5.45,Lok Dhaba (ECI),official
+AC-HP-1972-004,hp,Himachal Pradesh,1972,3,0,4,Jubbal Kotkhai,,1,25029,16201,64.7,3,Ram Lal,INC,15201,Prem Singh Mehta,BJS,760,Padam Singh Jhina,IND,240,14441,89.14,Lok Dhaba (ECI),official
+AC-HP-1972-005,hp,Himachal Pradesh,1972,3,0,5,Chopal,,1,24326,10559,43.4,3,Kewal Ram Chauhan,INC,8717,Shyam Singh,IND,1035,Radha Raman Shastri,IND,807,7682,72.75,Lok Dhaba (ECI),official
+AC-HP-1972-006,hp,Himachal Pradesh,1972,3,0,6,Kumarsain,,1,22613,14678,64.9,3,Jai Bihari Lal Khachi,IND,7336,Beli Ram Bhalaik,INC,7218,Kishori Lal,CPI,124,118,0.8,Lok Dhaba (ECI),official
+AC-HP-1972-007,hp,Himachal Pradesh,1972,3,0,7,Theog,,1,23875,14044,58.8,4,Lal Chand Stokes,INC,7003,Meher Singh Chauhan,IND,4230,Tara Dutt,IND,2664,2773,19.75,Lok Dhaba (ECI),official
+AC-HP-1972-008,hp,Himachal Pradesh,1972,3,0,8,Kasumpti,Scheduled Castes,1,24800,9482,38.2,4,Shonkia Ram Kashyap,INC,7437,Phulma Devi,BJS,1430,Heru Ram,IND,466,6007,63.35,Lok Dhaba (ECI),official
+AC-HP-1972-009,hp,Himachal Pradesh,1972,3,0,9,Arki,,1,23853,11724,49.1,5,Hira Singh Pal,LRP,3876,Bali Ram Thakur,INC,3266,Hari Dass,NCO,2199,610,5.2,Lok Dhaba (ECI),official
+AC-HP-1972-010,hp,Himachal Pradesh,1972,3,0,10,Solan,Scheduled Castes,1,27039,10602,39.2,5,Krishan Datt,IND,5089,Daropti Devi,INC,4105,Itwari Lal,BJS,865,984,9.28,Lok Dhaba (ECI),official
+AC-HP-1972-011,hp,Himachal Pradesh,1972,3,0,11,Doon,,1,25414,16236,63.9,5,Lekh Ram,INC,8965,Laxaman Singh,IND,3597,Hari Dass,NCO,1728,5368,33.06,Lok Dhaba (ECI),official
+AC-HP-1972-012,hp,Himachal Pradesh,1972,3,0,12,Nalagarh,,1,26760,15978,59.7,4,Arjan Singh,INC,9021,Kala Ram,CPI,5045,Kashmiri Lal,IND,1495,3976,24.88,Lok Dhaba (ECI),official
+AC-HP-1972-013,hp,Himachal Pradesh,1972,3,0,13,Simla,,1,31314,14147,45.2,9,Daulat Ram Chauhan,BJS,5990,Shiv Dutt Bhardwaj,INC,5435,Prithi Chand,IND,1880,555,3.92,Lok Dhaba (ECI),official
+AC-HP-1972-014,hp,Himachal Pradesh,1972,3,0,14,Kandaghat,Scheduled Castes,1,25038,9639,38.5,7,Bhagwan Singh,INC,5963,Anokhi Ram Betab,CPI,1930,Tulsi Ram,IND,655,4033,41.84,Lok Dhaba (ECI),official
+AC-HP-1972-015,hp,Himachal Pradesh,1972,3,0,15,Pachhad,Scheduled Castes,1,26349,10636,40.4,3,Zalam Singh,INC,8046,Uchhbu Ram,IND,2282,Mandu Ram,CPM,308,5764,54.19,Lok Dhaba (ECI),official
+AC-HP-1972-016,hp,Himachal Pradesh,1972,3,0,16,Rainka,,1,26317,13000,49.4,2,Yeshwant Singh Parmar,INC,12140,Narain Singh,BJS,860,,,,11280,86.77,Lok Dhaba (ECI),official
+AC-HP-1972-017,hp,Himachal Pradesh,1972,3,0,17,Shillai,,1,26917,13262,49.3,2,Guman Singh Chauhan,INC,10805,Partap Singh,LRP,2457,,,,8348,62.95,Lok Dhaba (ECI),official
+AC-HP-1972-018,hp,Himachal Pradesh,1972,3,0,18,Paonta Doon,,1,24235,14253,58.8,2,Hirendra Singh,INC,8304,Milkh Raj,BJS,5949,,,,2355,16.52,Lok Dhaba (ECI),official
+AC-HP-1972-019,hp,Himachal Pradesh,1972,3,0,19,Nahan,,1,23000,12150,52.8,3,Sunder Singh Thakar,INC,8621,Gyan Chand Chauhan,BJS,2328,Ishwar Chandra Gupta,LRP,1201,6293,51.79,Lok Dhaba (ECI),official
+AC-HP-1972-020,hp,Himachal Pradesh,1972,3,0,20,Kotkehloor,,1,21443,10562,49.3,6,Kuldeep Singh,INC,5029,Daulat Ram Sankhyayan,IND,4334,Bohra,IND,510,695,6.58,Lok Dhaba (ECI),official
+AC-HP-1972-021,hp,Himachal Pradesh,1972,3,0,21,Bilaspur,,1,25932,10855,41.9,9,Kishori Lal,INC,5431,Sant Ram,LRP,2477,Kanshi Ram Bhandari,IND,756,2954,27.21,Lok Dhaba (ECI),official
+AC-HP-1972-022,hp,Himachal Pradesh,1972,3,0,22,Geharwin,Scheduled Castes,1,24864,9418,37.9,3,Nikku Ram,INC,4994,Bachittar Sigh,LRP,4132,Durga Dass,BJS,292,862,9.15,Lok Dhaba (ECI),official
+AC-HP-1972-023,hp,Himachal Pradesh,1972,3,0,23,Ghumarwin,,1,28405,12791,45.0,5,Sita Ram,INC,8370,Ram Singh,IND,3267,Jeet Ram,BJS,575,5103,39.9,Lok Dhaba (ECI),official
+AC-HP-1972-024,hp,Himachal Pradesh,1972,3,0,24,Hamirpur,,1,26981,14155,52.5,5,Ramesh Chand Verma,INC,7092,Jagdev Chand,BJS,5970,Rattan Chand,IND,577,1122,7.93,Lok Dhaba (ECI),official
+AC-HP-1972-025,hp,Himachal Pradesh,1972,3,0,25,Bamsan,,1,22614,12868,56.9,4,Chandresh Kumari,INC,5965,Bhumi Dev,IND,4399,Karam Sigh,IND,2335,1566,12.17,Lok Dhaba (ECI),official
+AC-HP-1972-026,hp,Himachal Pradesh,1972,3,0,26,Mewa,Scheduled Castes,1,29445,13551,46.0,3,Dharam Singh,INC,7173,Rup Singh Phul,IND,4104,Amar Singh,BJS,2274,3069,22.65,Lok Dhaba (ECI),official
+AC-HP-1972-027,hp,Himachal Pradesh,1972,3,0,27,Nadaunta,,1,26232,14353,54.7,7,Bishan Dutt Lakhan Pal,INC,8528,Basant Ram,IND,3008,Joginder Singh,IND,1443,5520,38.46,Lok Dhaba (ECI),official
+AC-HP-1972-028,hp,Himachal Pradesh,1972,3,0,28,Nadaun,,1,26730,15556,58.2,4,Babu Ram,INC,7424,Gurdhian Singh,IND,5797,Durga Singh,IND,1802,1627,10.46,Lok Dhaba (ECI),official
+AC-HP-1972-029,hp,Himachal Pradesh,1972,3,0,29,Kutlehar,,1,29010,17243,59.4,2,Sarla Sharma,INC,10750,Ranjit Singh,LRP,6493,,,,4257,24.69,Lok Dhaba (ECI),official
+AC-HP-1972-030,hp,Himachal Pradesh,1972,3,0,30,Santokhgarh,,1,26098,16126,61.8,2,Ram Rakha,INC,8584,Surinder Nath,IND,7542,,,,1042,6.46,Lok Dhaba (ECI),official
+AC-HP-1972-031,hp,Himachal Pradesh,1972,3,0,31,Beet,,1,28120,15363,54.6,4,Kashmiri Lal,INC,12214,Hoshiar Singh,IND,2359,Attar Chand,IND,416,9855,64.15,Lok Dhaba (ECI),official
+AC-HP-1972-032,hp,Himachal Pradesh,1972,3,0,32,Una,,1,27831,15412,55.4,4,Parkash Chand,INC,9796,Hazari Lal,IND,4238,Suresh Chander,IND,1070,5558,36.06,Lok Dhaba (ECI),official
+AC-HP-1972-033,hp,Himachal Pradesh,1972,3,0,33,Gagret,Scheduled Castes,1,30700,14226,46.3,5,Mehnga Singh,INC,10838,Rajinder Nath,BJS,2162,Rattan Dev Singh,IND,658,8676,60.99,Lok Dhaba (ECI),official
+AC-HP-1972-034,hp,Himachal Pradesh,1972,3,0,34,Chintpurni,,1,29168,13623,46.7,5,Onkar Chand,INC,5683,Hans Raj,NCO,3866,Birbal,IND,3314,1817,13.34,Lok Dhaba (ECI),official
+AC-HP-1972-035,hp,Himachal Pradesh,1972,3,0,35,Jawalamukhi,,1,28713,18508,64.5,5,Mela Ram,IND,10981,Ved Bhushan,IND,5529,Karam Chand Uppal,INC,1440,5452,29.46,Lok Dhaba (ECI),official
+AC-HP-1972-036,hp,Himachal Pradesh,1972,3,0,36,Garli,Scheduled Castes,1,25128,11176,44.5,6,Dalip Singh,INC,4033,Mangat Ram,IND,3770,Yog Raj,IND,1655,263,2.35,Lok Dhaba (ECI),official
+AC-HP-1972-037,hp,Himachal Pradesh,1972,3,0,37,Jaswan,,1,28939,11310,39.1,6,Salig Ram,INC,5668,Paras Ram,CPI,3444,Nikka Ram,IND,1139,2224,19.66,Lok Dhaba (ECI),official
+AC-HP-1972-038,hp,Himachal Pradesh,1972,3,0,38,Mangwal,,1,27417,11883,43.3,9,Churamani,INC,4058,Hoshiar Singh Prasher,IND,2818,Munshi Ram,IND,1655,1240,10.44,Lok Dhaba (ECI),official
+AC-HP-1972-039,hp,Himachal Pradesh,1972,3,0,39,Jawali,,1,24619,13820,56.1,4,Vikram Singh,INC,11136,Punjab Singh,IND,1937,Randhir Singh,IND,469,9199,66.56,Lok Dhaba (ECI),official
+AC-HP-1972-040,hp,Himachal Pradesh,1972,3,0,40,Gangath,Scheduled Castes,1,24472,13627,55.7,5,Dhinoo Ram,INC,8002,Om Prakash,IND,4100,Durga Dass,BJS,1361,3902,28.63,Lok Dhaba (ECI),official
+AC-HP-1972-041,hp,Himachal Pradesh,1972,3,0,41,Nurpur,,1,23514,14215,60.5,3,Kewal Singh,IND,7079,Satya Prakash,INC,5949,Shankar Singh,CPI,1187,1130,7.95,Lok Dhaba (ECI),official
+AC-HP-1972-042,hp,Himachal Pradesh,1972,3,0,42,Shahpur,,1,25424,10329,40.6,6,Kultar Chand Rana,INC,3474,Bishan Dass,IND,3400,Rajinder Paul,IND,1214,74,0.72,Lok Dhaba (ECI),official
+AC-HP-1972-043,hp,Himachal Pradesh,1972,3,0,43,Dharamsala,,1,20946,10225,48.8,8,Chander Verker,INC,3032,Brij Lal,IND,2842,Bhagat Ram,IND,1539,190,1.86,Lok Dhaba (ECI),official
+AC-HP-1972-044,hp,Himachal Pradesh,1972,3,0,44,Kangra,,1,25153,10979,43.6,3,Hari Ram,INC,5430,Jagdish Chand,IND,4457,Chandu Lal,BJS,1092,973,8.86,Lok Dhaba (ECI),official
+AC-HP-1972-045,hp,Himachal Pradesh,1972,3,0,45,Nagrota,,1,26895,10737,39.9,4,Hardayal,INC,5633,Tuls Ram,IND,2764,Gian Chand,IND,2080,2869,26.72,Lok Dhaba (ECI),official
+AC-HP-1972-046,hp,Himachal Pradesh,1972,3,0,46,Palampur,,1,21648,8219,38.0,5,Kunj Behari Lal,INC,5296,Bal Singh Guleria,IND,880,Bir Singh,IND,777,4416,53.73,Lok Dhaba (ECI),official
+AC-HP-1972-047,hp,Himachal Pradesh,1972,3,0,47,Sulah,,1,24722,9107,36.8,5,Durga Chand,BJS,4765,Shambhoo Singh,INC,2810,Prakash Chand,IND,948,1955,21.47,Lok Dhaba (ECI),official
+AC-HP-1972-048,hp,Himachal Pradesh,1972,3,0,48,Rajgir,Scheduled Castes,1,25956,8261,31.8,6,Wazir,INC,3852,Guler Chand,IND,2776,Shambhoo Ram,BJS,824,1076,13.03,Lok Dhaba (ECI),official
+AC-HP-1972-049,hp,Himachal Pradesh,1972,3,0,49,Khera,,1,25383,11852,46.7,3,Shanta Kumar,BJS,5166,Kamla Devi,INC,4151,Karma Chand,CPI,2535,1015,8.56,Lok Dhaba (ECI),official
+AC-HP-1972-050,hp,Himachal Pradesh,1972,3,0,50,Baijnath,,1,25678,11088,43.2,4,Sant Ram,INC,8487,Bidhi Chand,CPI,1747,Mona,IND,680,6740,60.79,Lok Dhaba (ECI),official
+AC-HP-1972-051,hp,Himachal Pradesh,1972,3,0,51,Bhattiyat,,1,25178,6840,27.2,4,Padma,INC,3272,Jagdish,NCO,2466,Amar Singh,IND,961,806,11.78,Lok Dhaba (ECI),official
+AC-HP-1972-052,hp,Himachal Pradesh,1972,3,0,52,Banikhet,,1,28205,12842,45.5,3,Des Raj,INC,9682,Jagdish Mitter,IND,2231,Daulat Ram,BJS,929,7451,58.02,Lok Dhaba (ECI),official
+AC-HP-1972-053,hp,Himachal Pradesh,1972,3,0,53,Rajnagar,Scheduled Castes,1,31065,10521,33.9,3,Vidhya Dhar,INC,8545,Amar Nath,BJS,1621,Chuni Lal,NCO,355,6924,65.81,Lok Dhaba (ECI),official
+AC-HP-1972-054,hp,Himachal Pradesh,1972,3,0,54,Chamba,,1,31495,16465,52.3,3,Kishori Lal,BJS,7314,Sagar Chand,INC,7070,Kuldip Chand,IND,2081,244,1.48,Lok Dhaba (ECI),official
+AC-HP-1972-055,hp,Himachal Pradesh,1972,3,0,55,Bharmour,Scheduled Tribes,1,18872,10026,53.1,3,Shiri Ram,INC,8554,Ram Chand,LRP,1138,Daulat Ram,IND,334,7416,73.97,Lok Dhaba (ECI),official
+AC-HP-1972-056,hp,Himachal Pradesh,1972,3,0,56,Lahaul Spiti,Scheduled Tribes,1,12305,9624,78.2,2,Lata,INC,5351,Devi Singh,IND,4273,,,,1078,11.2,Lok Dhaba (ECI),official
+AC-HP-1972-057,hp,Himachal Pradesh,1972,3,0,57,Kulu,,1,34090,17847,52.4,6,Lal Chand Prarthi,INC,9116,Kunj Lal,BJS,4946,Nawal Thakur,IND,1669,4170,23.37,Lok Dhaba (ECI),official
+AC-HP-1972-058,hp,Himachal Pradesh,1972,3,0,58,Inner Seraj,,1,33104,17310,52.3,7,Dile Ram Shabab,INC,8043,Beli Ram Thakur,IND,5329,Rma Prashad,IND,1900,2714,15.68,Lok Dhaba (ECI),official
+AC-HP-1972-059,hp,Himachal Pradesh,1972,3,0,59,Outer Seraj,Scheduled Castes,1,32755,12018,36.7,3,Islhar Dass,INC,7000,Talku Ram,CPI,3213,Daru Rass,LRP,1805,3787,31.51,Lok Dhaba (ECI),official
+AC-HP-1972-060,hp,Himachal Pradesh,1972,3,0,60,Karsog,Scheduled Castes,1,30930,11270,36.4,4,Mansha Ram,INC,6951,Joginder Pal,IND,2355,Katru Ram,IND,1870,4596,40.78,Lok Dhaba (ECI),official
+AC-HP-1972-061,hp,Himachal Pradesh,1972,3,0,61,Chachiot,,1,29717,14276,48.0,3,Karam Singh,INC,9374,Moti Ram,IND,3853,Jai Chand,IND,1049,5521,38.67,Lok Dhaba (ECI),official
+AC-HP-1972-062,hp,Himachal Pradesh,1972,3,0,62,Sundernagar,,1,39102,21519,55.0,7,Ganga Singh,BJS,6886,Lachmi Datt,INC,5286,Dila Ram Chauhan,LRP,3841,1600,7.44,Lok Dhaba (ECI),official
+AC-HP-1972-063,hp,Himachal Pradesh,1972,3,0,63,Balh,Scheduled Castes,1,29315,15123,51.6,3,Tulsi Ram,CPM,7738,Nek Ram,INC,7221,Ram Dass,IND,164,517,3.42,Lok Dhaba (ECI),official
+AC-HP-1972-064,hp,Himachal Pradesh,1972,3,0,64,Gopalpur,,1,27839,14524,52.2,5,Rangila Ram,IND,8692,Hari Singh,INC,4435,Rajindera Singh,IND,757,4257,29.31,Lok Dhaba (ECI),official
+AC-HP-1972-065,hp,Himachal Pradesh,1972,3,0,65,Dharampur,,1,26854,13089,48.7,5,Bhikhamram,IND,6431,Kashmir Singh,INC,5374,Om Chand,LRP,730,1057,8.08,Lok Dhaba (ECI),official
+AC-HP-1972-066,hp,Himachal Pradesh,1972,3,0,66,Chauntra,Scheduled Castes,1,23298,8579,36.8,4,Ram Singh,IND,6494,Dharam Chand,IND,1108,Gopi Ram,INC,610,5386,62.78,Lok Dhaba (ECI),official
+AC-HP-1972-067,hp,Himachal Pradesh,1972,3,0,67,Joginder Nagar,,1,22478,9878,44.0,6,Prakash Chandra,INC,2638,Rattan Lal,IND,2246,Ghanshyam,IND,2094,392,3.97,Lok Dhaba (ECI),official
+AC-HP-1972-068,hp,Himachal Pradesh,1972,3,0,68,Mandi,,1,33883,19389,57.2,3,Sukh Ram,INC,10772,Bhagat Ram,IND,7722,Anant Ram,IND,895,3050,15.73,Lok Dhaba (ECI),official
+AC-HP-1977-001,hp,Himachal Pradesh,1977,10,0,1,Kinnaur,Scheduled Tribes,1,26689,15687,58.8,3,Thakur Sen Negi,IND,10543,Gyan Singh,IND,2937,Balwant Singh,JNP,2207,7606,48.49,Lok Dhaba (ECI),official
+AC-HP-1977-002,hp,Himachal Pradesh,1977,10,0,2,Rampur,Scheduled Castes,1,27627,12381,44.8,6,Ninzoo Ram,JNP,5572,Mangat Ram,IND,2974,Puran Sukh,IND,1342,2598,20.98,Lok Dhaba (ECI),official
+AC-HP-1977-003,hp,Himachal Pradesh,1977,10,0,3,Rohru,,1,30710,17726,57.7,3,Satya Dev,JNP,9785,Nehar Singh,IND,7113,Amrit Singh Rathore,INC,828,2672,15.07,Lok Dhaba (ECI),official
+AC-HP-1977-004,hp,Himachal Pradesh,1977,10,0,4,Jubbal-Kotkhai,,1,26783,18465,68.9,6,Ram Lal,INC,11115,Padam Singh Jhina,JNP,5799,Guman Singh,IND,1114,5316,28.79,Lok Dhaba (ECI),official
+AC-HP-1977-005,hp,Himachal Pradesh,1977,10,0,5,Chopal,,1,25210,14307,56.8,8,Radha Raman,JNP,6466,Sant Ram,IND,3313,Mangal Singh,IND,1901,3153,22.04,Lok Dhaba (ECI),official
+AC-HP-1977-006,hp,Himachal Pradesh,1977,10,0,6,Kumarsain,,1,28464,19573,68.8,6,Bhaskera Nand,IND,7199,Jai Bihari Lal Khachi,INC,5762,Sunder Lal,JNP,3574,1437,7.34,Lok Dhaba (ECI),official
+AC-HP-1977-007,hp,Himachal Pradesh,1977,10,0,7,Theog,,1,27905,18920,67.8,2,Mehar Singh Chauhan,JNP,13081,Vidya,INC,5839,,,,7242,38.28,Lok Dhaba (ECI),official
+AC-HP-1977-008,hp,Himachal Pradesh,1977,10,0,8,Simla,,1,38625,19961,51.7,5,Daulat Ram Chauhan,JNP,14105,Usha Malhotra,INC,3658,Sunder Lal,IND,2026,10447,52.34,Lok Dhaba (ECI),official
+AC-HP-1977-009,hp,Himachal Pradesh,1977,10,0,9,Kasumpti,Scheduled Castes,1,28740,14352,49.9,5,Roopdas Kashyap,IND,6526,Shonkia Ram Kashyap,INC,4060,Surender Singh Banolta,JNP,3131,2466,17.18,Lok Dhaba (ECI),official
+AC-HP-1977-010,hp,Himachal Pradesh,1977,10,0,10,Arki,,1,25072,14278,57.0,3,Nagin Chandra Pall,JNP,10976,Kameshwar,CPI,2659,Kanshi Ram,IND,643,8317,58.25,Lok Dhaba (ECI),official
+AC-HP-1977-011,hp,Himachal Pradesh,1977,10,0,11,Doon,,1,25689,19144,74.5,5,Ram Pratap,IND,7827,Krishna Mohini,JNP,5583,Kekh Ram,INC,4778,2244,11.72,Lok Dhaba (ECI),official
+AC-HP-1977-012,hp,Himachal Pradesh,1977,10,0,12,Nalagarh,,1,30023,21026,70.0,4,Vijayendra Singh,JNP,14684,Arjun Singh,IND,3756,Gurucharan Singh,CPI,2514,10928,51.97,Lok Dhaba (ECI),official
+AC-HP-1977-013,hp,Himachal Pradesh,1977,10,0,13,Kasauli,Scheduled Castes,1,24588,13931,56.7,7,Chaman Lal,JNP,5197,Krishan Datt,INC,4718,Pat Ram Gulhari,IND,1477,479,3.44,Lok Dhaba (ECI),official
+AC-HP-1977-014,hp,Himachal Pradesh,1977,10,0,14,Solan,,1,28315,15327,54.1,8,Gauri Shankar,JNP,7422,Ishwar Singh,IND,2809,Dayal Dutt,INC,2530,4613,30.1,Lok Dhaba (ECI),official
+AC-HP-1977-015,hp,Himachal Pradesh,1977,10,0,15,Pachhad,Scheduled Castes,1,27456,14775,53.8,4,Shri Ram Jakhmi,JNP,6512,Vidya Nand,IND,3837,Sada Nand,INC,2602,2675,18.1,Lok Dhaba (ECI),official
+AC-HP-1977-016,hp,Himachal Pradesh,1977,10,0,16,Rainka,Scheduled Castes,1,29328,13964,47.6,3,Roop Singh,JNP,8568,Nain Singh Tomar,INC,4416,Pratap Singh,IND,980,4152,29.73,Lok Dhaba (ECI),official
+AC-HP-1977-017,hp,Himachal Pradesh,1977,10,0,17,Shillai,,1,28078,14810,52.8,5,Guman Singh Chauhan,INC,5994,Jagat Singh,JNP,5899,Jaggi Ram,IND,1607,95,0.64,Lok Dhaba (ECI),official
+AC-HP-1977-018,hp,Himachal Pradesh,1977,10,0,18,Paonta Doon,,1,27237,19444,71.4,6,Milkh Raj,IND,7643,Rattan Singh,INC,5081,Chander Mohan,JNP,4078,2562,13.18,Lok Dhaba (ECI),official
+AC-HP-1977-019,hp,Himachal Pradesh,1977,10,0,19,Nahan,,1,26006,16506,63.5,3,Shyama Sharma,JNP,11874,Sunder Singh,INC,4481,Gian Chand Chauhan,IND,151,7393,44.79,Lok Dhaba (ECI),official
+AC-HP-1977-020,hp,Himachal Pradesh,1977,10,0,20,Kotkehloor,,1,27731,17398,62.7,3,Daulat Ram Sankhyan,JNP,12074,Kuldip Singh,INC,4546,Dharam Das,IND,778,7528,43.27,Lok Dhaba (ECI),official
+AC-HP-1977-021,hp,Himachal Pradesh,1977,10,0,21,Bilaspur,,1,26026,16219,62.3,2,Anand Chand,IND,8821,Sant Ram Sant,JNP,7398,,,,1423,8.77,Lok Dhaba (ECI),official
+AC-HP-1977-022,hp,Himachal Pradesh,1977,10,0,22,Ghumarwin,,1,30292,19580,64.6,3,Narayan Singh Swami,JNP,11188,Sita Ram,INC,7728,Daya Ram,IND,664,3460,17.67,Lok Dhaba (ECI),official
+AC-HP-1977-023,hp,Himachal Pradesh,1977,10,0,23,Geharwin,Scheduled Castes,1,27457,14762,53.8,3,Bachittar Singh,JNP,10466,Rikhi Ram,INC,2484,Narain Das,IND,1812,7982,54.07,Lok Dhaba (ECI),official
+AC-HP-1977-024,hp,Himachal Pradesh,1977,10,0,24,Nadaun,,1,28294,18357,64.9,6,Narain Chand,INC,8361,Prem Singh,JNP,6197,Mandal Lal,IND,2798,2164,11.79,Lok Dhaba (ECI),official
+AC-HP-1977-025,hp,Himachal Pradesh,1977,10,0,25,Hamirpur,,1,28979,17132,59.1,4,Jagdev Chand,JNP,9322,Ramesh Chand Verma,INC,6686,Roop Singh Phool,IND,702,2636,15.39,Lok Dhaba (ECI),official
+AC-HP-1977-026,hp,Himachal Pradesh,1977,10,0,26,Bamsan,,1,30053,17090,56.9,6,Ranjit Singh Verma,JNP,7623,Bhumi Dev,INC,5002,Karam Singh,IND,4105,2621,15.34,Lok Dhaba (ECI),official
+AC-HP-1977-027,hp,Himachal Pradesh,1977,10,0,27,Mewa,Scheduled Castes,1,31736,16603,52.3,3,Amar Singh Choudhry,JNP,8533,Dharam Singh,INC,7512,Mela Ram,IND,558,1021,6.15,Lok Dhaba (ECI),official
+AC-HP-1977-028,hp,Himachal Pradesh,1977,10,0,28,Nadaunta,,1,32495,17727,54.5,5,Udho Ram,JNP,9380,Pramodh Singh,INC,3810,Bishan Datt,IND,3130,5570,31.42,Lok Dhaba (ECI),official
+AC-HP-1977-029,hp,Himachal Pradesh,1977,10,0,29,Gagret,Scheduled Castes,1,32828,15725,47.9,4,Sadhu Ram,JNP,7520,Milkhi Ram,INC,6959,Sandhya Dass,IND,963,561,3.57,Lok Dhaba (ECI),official
+AC-HP-1977-030,hp,Himachal Pradesh,1977,10,0,30,Chintpurni,,1,33444,17101,51.1,6,Hans Raj,JNP,7636,Onkar Chand,INC,6055,Roshan Lal,IND,2045,1581,9.25,Lok Dhaba (ECI),official
+AC-HP-1977-031,hp,Himachal Pradesh,1977,10,0,31,Santokgarh,,1,44901,25049,55.8,7,Vijay Kumar Joshi,JNP,14058,Kashmiri Lal Joshi,INC,7111,Wattan Chand,CPI,2877,6947,27.73,Lok Dhaba (ECI),official
+AC-HP-1977-032,hp,Himachal Pradesh,1977,10,0,32,Una,,1,39943,23537,58.9,6,Des Raj,JNP,8001,Surendar Nath,IND,5314,Ram Rakha,INC,4808,2687,11.42,Lok Dhaba (ECI),official
+AC-HP-1977-033,hp,Himachal Pradesh,1977,10,0,33,Kutlehar,,1,30234,18366,60.8,8,Ram Nath Sharma,JNP,9836,Sarla Devi,INC,6000,Onkar Singh,IND,1784,3836,20.89,Lok Dhaba (ECI),official
+AC-HP-1977-034,hp,Himachal Pradesh,1977,10,0,34,Nurpur,,1,33221,24697,74.3,8,Sant Mahajan,INC,12617,Kewal Singh,JNP,11105,Balwant Singh,IND,383,1512,6.12,Lok Dhaba (ECI),official
+AC-HP-1977-035,hp,Himachal Pradesh,1977,10,0,35,Gangath,Scheduled Castes,1,26426,17749,67.2,6,Durga Dass,JNP,9416,Shankar Singh,CPI,7261,Bansi Lal,IND,593,2155,12.14,Lok Dhaba (ECI),official
+AC-HP-1977-036,hp,Himachal Pradesh,1977,10,0,36,Jawali,,1,29649,20522,69.2,8,Sujan Singh Pathania,JNP,9965,Vikram Singh,INC,5075,Shiv Raj Kaundal,IND,3548,4890,23.83,Lok Dhaba (ECI),official
+AC-HP-1977-037,hp,Himachal Pradesh,1977,10,0,37,Guler,,1,22910,14757,64.4,6,Harbans Singh,JNP,6649,Chander Kumar,IND,5905,Kuldip Singh,INC,1718,744,5.04,Lok Dhaba (ECI),official
+AC-HP-1977-038,hp,Himachal Pradesh,1977,10,0,38,Jaswan,,1,30684,14741,48.0,6,Agya Ram,JNP,8504,Paras Ram,CPI,4760,Joginder Singh,IND,507,3744,25.4,Lok Dhaba (ECI),official
+AC-HP-1977-039,hp,Himachal Pradesh,1977,10,0,39,Pragpur,Scheduled Castes,1,30721,14917,48.6,2,Yog Raj,JNP,9881,Dalip Singh,INC,5036,,,,4845,32.48,Lok Dhaba (ECI),official
+AC-HP-1977-040,hp,Himachal Pradesh,1977,10,0,40,Jawalamukhi,,1,27300,18089,66.3,8,Kashmir Singh Rana,JNP,6992,Ishwar Chand,IND,4827,Mela Ram Saver,IND,4778,2165,11.97,Lok Dhaba (ECI),official
+AC-HP-1977-041,hp,Himachal Pradesh,1977,10,0,41,Thural,,1,30248,15792,52.2,11,Gian Chand,JNP,8705,Tara Chand,IND,1922,Parkash Chand,INC,1538,6783,42.95,Lok Dhaba (ECI),official
+AC-HP-1977-042,hp,Himachal Pradesh,1977,10,0,42,Rajgir,Scheduled Castes,1,27704,14206,51.3,8,Guler Chand,JNP,6571,Milkhi Ram Goma,INC,4729,Piaru,CPI,1519,1842,12.97,Lok Dhaba (ECI),official
+AC-HP-1977-043,hp,Himachal Pradesh,1977,10,0,43,Baijnath,,1,29752,17174,57.7,4,Sant Ram,INC,9200,Om Prakash Kauda,JNP,7175,Bhim Sain,IND,455,2025,11.79,Lok Dhaba (ECI),official
+AC-HP-1977-044,hp,Himachal Pradesh,1977,10,0,44,Palampur,,1,28115,17563,62.5,2,Sarvan Kumar,JNP,9930,Bidhi Chand,INC,7633,,,,2297,13.08,Lok Dhaba (ECI),official
+AC-HP-1977-045,hp,Himachal Pradesh,1977,10,0,45,Sulah,,1,28807,17517,60.8,2,Shanta Kumar,JNP,11832,Bidhi Chand,CPI,5685,,,,6147,35.09,Lok Dhaba (ECI),official
+AC-HP-1977-046,hp,Himachal Pradesh,1977,10,0,46,Nagrota,,1,28130,19014,67.6,3,Hardyal,INC,11652,Saminder Prakash,JNP,6687,Jai Kishen,IND,675,4965,26.11,Lok Dhaba (ECI),official
+AC-HP-1977-047,hp,Himachal Pradesh,1977,10,0,47,Shahpur,,1,28545,17205,60.3,4,Ram Rattan,JNP,9812,Kultar Chand Rana,INC,4796,Bishan Dass,IND,1382,5016,29.15,Lok Dhaba (ECI),official
+AC-HP-1977-048,hp,Himachal Pradesh,1977,10,0,48,Dharamsala,,1,24920,14740,59.1,5,Brij Lal,JNP,8576,Chander Verkar,INC,5649,Sital Ram,IND,346,2927,19.86,Lok Dhaba (ECI),official
+AC-HP-1977-049,hp,Himachal Pradesh,1977,10,0,49,Kangra,,1,30655,18705,61.0,7,Pratap Chaudhary,JNP,8739,Surinder Paul,INC,6839,Jagdish Chand Patarwal,IND,1797,1900,10.16,Lok Dhaba (ECI),official
+AC-HP-1977-050,hp,Himachal Pradesh,1977,10,0,50,Bhattiyat,,1,27166,11868,43.7,3,Shiv Kumar,JNP,8881,Jagdish Chand,IND,1710,Digti Ram `,IND,1277,7171,60.42,Lok Dhaba (ECI),official
+AC-HP-1977-051,hp,Himachal Pradesh,1977,10,0,51,Banikhet,,1,36048,19813,55.0,4,Gian Chand,JNP,13235,Des Raj,INC,5681,Prithvi Raj,IND,532,7554,38.13,Lok Dhaba (ECI),official
+AC-HP-1977-052,hp,Himachal Pradesh,1977,10,0,52,Rajnagar,Scheduled Castes,1,30762,14307,46.5,3,Mohan Lal,JNP,9848,Vidya Dhar,INC,4367,Chuni Lal,IND,92,5481,38.31,Lok Dhaba (ECI),official
+AC-HP-1977-053,hp,Himachal Pradesh,1977,10,0,53,Chamba,,1,29474,18632,63.2,2,Kishori Lal,JNP,11239,Sagar Chand,INC,7393,,,,3846,20.64,Lok Dhaba (ECI),official
+AC-HP-1977-054,hp,Himachal Pradesh,1977,10,0,54,Bharmour,Scheduled Tribes,1,25347,12280,48.5,4,Ram Chand,JNP,7223,Thakar Singh,IND,3903,Siri Ram,INC,756,3320,27.04,Lok Dhaba (ECI),official
+AC-HP-1977-055,hp,Himachal Pradesh,1977,10,0,55,Lahaul And Spiti,Scheduled Tribes,1,13759,7408,53.8,3,Devi Singh,JNP,5649,Shiv Chand,IND,1548,Phunchog Rai,IND,211,4101,55.36,Lok Dhaba (ECI),official
+AC-HP-1977-056,hp,Himachal Pradesh,1977,10,0,56,Kulu,,1,39037,22651,58.0,6,Kunj Lal,JNP,9688,Raj Krishan Gour,INC,6324,Bhagat Ram,IND,3558,3364,14.85,Lok Dhaba (ECI),official
+AC-HP-1977-057,hp,Himachal Pradesh,1977,10,0,57,Banjar,,1,36344,19873,54.7,6,Maheshwar Singh,JNP,10478,Dile Ram Shabab,INC,6495,Mohar Singh,IND,1902,3983,20.04,Lok Dhaba (ECI),official
+AC-HP-1977-058,hp,Himachal Pradesh,1977,10,0,58,Ani,Scheduled Castes,1,36524,14327,39.2,4,Ishar Dass,INC,5573,Sharda Devi,JNP,4486,Paru Dass,IND,3050,1087,7.59,Lok Dhaba (ECI),official
+AC-HP-1977-059,hp,Himachal Pradesh,1977,10,0,59,Karsog,Scheduled Castes,1,26888,12645,47.0,3,Joginder Pal,JNP,7582,Sangat Ram,IND,3200,Mansha Ram,IND,1863,4382,34.65,Lok Dhaba (ECI),official
+AC-HP-1977-060,hp,Himachal Pradesh,1977,10,0,60,Chachiot,,1,27789,16149,58.1,3,Moti Ram,JNP,10423,Karam Singh,INC,4588,Khem Singh,IND,1138,5835,36.13,Lok Dhaba (ECI),official
+AC-HP-1977-061,hp,Himachal Pradesh,1977,10,0,61,Nachan,Scheduled Castes,1,25561,12781,50.0,5,Dile Ram,JNP,7222,Tehal Dass,INC,3751,Dile Ram,IND,1617,3471,27.16,Lok Dhaba (ECI),official
+AC-HP-1977-062,hp,Himachal Pradesh,1977,10,0,62,Sundernagar,,1,28734,15272,53.1,6,Roop Singh,JNP,5105,Ajit Ram,IND,4278,Dharam Dutt,INC,4245,827,5.42,Lok Dhaba (ECI),official
+AC-HP-1977-063,hp,Himachal Pradesh,1977,10,0,63,Balh,Scheduled Castes,1,29424,18619,63.3,5,Tulsi Ram,JNP,8157,Piroo Ram,INC,7765,Nek Ram,IND,2531,392,2.11,Lok Dhaba (ECI),official
+AC-HP-1977-064,hp,Himachal Pradesh,1977,10,0,64,Gopalpur,,1,29405,19325,65.7,4,Rangila Ram,INC,12735,Hari Singh,IND,2925,Prabhu Ram,JNP,2786,9810,50.76,Lok Dhaba (ECI),official
+AC-HP-1977-065,hp,Himachal Pradesh,1977,10,0,65,Dharampur,,1,27714,17441,62.9,5,Om Chand,JNP,9139,Bhikha Ram,INC,5908,Mehar Chand,IND,1822,3231,18.53,Lok Dhaba (ECI),official
+AC-HP-1977-066,hp,Himachal Pradesh,1977,10,0,66,Joginder Nagar,,1,28226,15542,55.1,6,Ghulab Singh,JNP,5705,Rattan Lal,INC,4815,Himan Singh,IND,3701,890,5.73,Lok Dhaba (ECI),official
+AC-HP-1977-067,hp,Himachal Pradesh,1977,10,0,67,Darang,,1,29519,14666,49.7,6,Kaul Singh,JNP,6588,Dina Nath Gautam,IND,6057,Prakash Chand,INC,1634,531,3.62,Lok Dhaba (ECI),official
+AC-HP-1977-068,hp,Himachal Pradesh,1977,10,0,68,Mandi,,1,34863,21861,62.7,4,Sukh Ram,INC,12150,Lila Devi,JNP,6917,Amar Chand,IND,2331,5233,23.94,Lok Dhaba (ECI),official
+AC-HP-1977-001,hp,Himachal Pradesh,1982,5,0,1,Kinnaur,Scheduled Tribes,1,30721,21777,70.9,2,Thakur Sen Negi,IND,12580,Gopi Chand,INC,9197,,,,3383,15.53,Lok Dhaba (ECI),official
+AC-HP-1977-002,hp,Himachal Pradesh,1982,5,0,2,Rampur,Scheduled Castes,1,32289,21981,68.1,7,Singhi Ram,INC,12776,Ninzoo Ram,IND,6285,Mangat Ram Taman,BJP,2338,6491,29.53,Lok Dhaba (ECI),official
+AC-HP-1977-003,hp,Himachal Pradesh,1982,5,0,3,Rohru,,1,35736,23689,66.3,5,Satya Dev Bushehari,INC,11890,Pratap Singh Mukhia,BJP,6743,Bhagat Chand,IND,2927,5147,21.73,Lok Dhaba (ECI),official
+AC-HP-1977-004,hp,Himachal Pradesh,1982,5,0,4,Jubbal-Kotkhai,,1,30642,24332,79.4,4,Ram Lal,INC,20765,Shyam Lal Pirta,BJP,3340,Rajinder Singh,IND,178,17425,71.61,Lok Dhaba (ECI),official
+AC-HP-1977-005,hp,Himachal Pradesh,1982,5,0,5,Chopal,,1,29238,21247,72.7,4,Kewal Ram Chauhan,INC,12307,Radha Raman Shastri,BJP,8013,Attar Singh Tahkur,IND,598,4294,20.21,Lok Dhaba (ECI),official
+AC-HP-1977-006,hp,Himachal Pradesh,1982,5,0,6,Kumarsain,,1,32015,24013,75.0,10,Jai Bihari Lal Khachi,INC,9641,Bhagat Ram Chauhan,BJP,4902,Dharam Singh Thakur,IND,4623,4739,19.74,Lok Dhaba (ECI),official
+AC-HP-1977-007,hp,Himachal Pradesh,1982,5,0,7,Theog,,1,30240,23843,78.8,5,Vidya Stokes,INC,12947,Mehar Singh Chauhan,JNP,8052,Durga Singh Verma,BJP,2429,4895,20.53,Lok Dhaba (ECI),official
+AC-HP-1977-008,hp,Himachal Pradesh,1982,5,0,8,Simla,,1,38057,24913,65.5,24,Daulat Ram,BJP,12314,Anand Sharma,INC,9369,Jagdish Chander Joshi,IND,988,2945,11.82,Lok Dhaba (ECI),official
+AC-HP-1977-009,hp,Himachal Pradesh,1982,5,0,9,Kasumpti,Scheduled Castes,1,34822,22540,64.7,4,Balak Ram,BJP,8594,Roop Dass Kashyap,INC,7236,Shonkia Ram Kashyap,IND,6578,1358,6.02,Lok Dhaba (ECI),official
+AC-HP-1977-010,hp,Himachal Pradesh,1982,5,0,10,Arki,,1,28424,20259,71.3,6,Nagin Chander Pal,BJP,8764,Hira Singh,INC,6545,Hari Dass,IND,4291,2219,10.95,Lok Dhaba (ECI),official
+AC-HP-1977-011,hp,Himachal Pradesh,1982,5,0,11,Doon,,1,29128,23200,79.7,7,Ram Partap Chandel,INC,12236,Narain Dass,BJP,5239,Lekh Ram,IND,4415,6997,30.16,Lok Dhaba (ECI),official
+AC-HP-1977-012,hp,Himachal Pradesh,1982,5,0,12,Nalagarh,,1,34699,26494,76.3,6,Vijayander Singh,INC,16500,Arjun Singh,IND,7259,Randeep Singh,CPI,1267,9241,34.88,Lok Dhaba (ECI),official
+AC-HP-1977-013,hp,Himachal Pradesh,1982,5,0,13,Kasauli,Scheduled Castes,1,28255,18001,63.7,6,Raghu Raj,INC,9672,Kirpal Singh,JNP,3268,Sat Pal,BJP,3064,6404,35.58,Lok Dhaba (ECI),official
+AC-HP-1977-014,hp,Himachal Pradesh,1982,5,0,14,Solan,,1,32073,20872,65.1,17,Rama Nand,BJP,6253,Guru Dutt,IND,3437,Kul Rakesh,JNP,3418,2816,13.49,Lok Dhaba (ECI),official
+AC-HP-1977-015,hp,Himachal Pradesh,1982,5,0,15,Pachhad,Scheduled Castes,1,31407,20552,65.4,4,Gangu Ram,IND,9805,Uchhbu Ram,BJP,5143,Sada Nand,INC,4973,4662,22.68,Lok Dhaba (ECI),official
+AC-HP-1977-016,hp,Himachal Pradesh,1982,5,0,16,Raindka,Scheduled Castes,1,31916,17900,56.1,5,Prem Singh,INC,10466,Mohan Lal,JNP,4910,Gorakh Ram,BJP,2170,5556,31.04,Lok Dhaba (ECI),official
+AC-HP-1977-017,hp,Himachal Pradesh,1982,5,0,17,Shillai,,1,31322,23540,75.2,3,Guman Singh Chauhan,INC,12042,Jagat Singh,LKD,9381,Jagpal Singh,BJP,2117,2661,11.3,Lok Dhaba (ECI),official
+AC-HP-1977-018,hp,Himachal Pradesh,1982,5,0,18,Paonta Doon,,1,33018,25892,78.4,8,Kush Parmar,INC,10099,Milk Raj,BJP,7747,Rattan Singh,IND,5942,2352,9.08,Lok Dhaba (ECI),official
+AC-HP-1977-019,hp,Himachal Pradesh,1982,5,0,19,Nahan,,1,29762,21256,71.4,7,Shyama Sharma,JNP,12926,Sunder Singh,INC,6032,Ved Mittar,BJP,1598,6894,32.43,Lok Dhaba (ECI),official
+AC-HP-1977-020,hp,Himachal Pradesh,1982,5,0,20,Kotkehloor,,1,31409,21059,67.0,8,Daulat Ram Sankhyan,INC,6400,Daulat Ram Sharma,BJP,5861,Krishan Kumar,CPI,5271,539,2.56,Lok Dhaba (ECI),official
+AC-HP-1977-021,hp,Himachal Pradesh,1982,5,0,21,Bilaspur,,1,29704,20863,70.2,10,Sada Ram Thakur,BJP,10445,Partap Singh,INC,8957,Amar Singh Maratha,IND,482,1488,7.13,Lok Dhaba (ECI),official
+AC-HP-1977-022,hp,Himachal Pradesh,1982,5,0,22,Ghumarwin,,1,32857,24159,73.5,8,Narayan Singh Swami,BJP,11836,Sita Ram Sharma,INC,11350,Daya Ram,IND,321,486,2.01,Lok Dhaba (ECI),official
+AC-HP-1977-023,hp,Himachal Pradesh,1982,5,0,23,Geharwin,Scheduled Castes,1,30251,20475,67.7,5,Ganu Ram,BJP,7477,Rikhi Ram Kaundal,IND,6901,Niku Ram,INC,5074,576,2.81,Lok Dhaba (ECI),official
+AC-HP-1977-024,hp,Himachal Pradesh,1982,5,0,24,Nadaun,,1,31375,20681,65.9,8,Dhani Ram,BJP,9308,Prem Dass Sharma,INC,7478,Madan Lal Rattan,IND,2272,1830,8.85,Lok Dhaba (ECI),official
+AC-HP-1977-025,hp,Himachal Pradesh,1982,5,0,25,Hamirpur,,1,32893,22879,69.6,4,Jagdev Chand,BJP,14471,Babu Ram,INC,7857,Puran Singh,CPI,485,6614,28.91,Lok Dhaba (ECI),official
+AC-HP-1977-026,hp,Himachal Pradesh,1982,5,0,26,Bamsan,,1,32177,23107,71.8,5,Lashkari Ram,BJP,12862,Ranjit Singh,INC,9788,Salig Ram,IND,238,3074,13.3,Lok Dhaba (ECI),official
+AC-HP-1977-027,hp,Himachal Pradesh,1982,5,0,27,Mewa,Scheduled Castes,1,35077,22926,65.4,4,Dharam Singh,INC,11814,Amar Singh,BJP,9924,Gian Chand,IND,1059,1890,8.24,Lok Dhaba (ECI),official
+AC-HP-1977-028,hp,Himachal Pradesh,1982,5,0,28,Nadaunta,,1,37402,23970,64.1,9,Ram Rattan Sharma,BJP,10365,Prem Chand Verma,INC,8622,Bishan Dutt,JNP,3457,1743,7.27,Lok Dhaba (ECI),official
+AC-HP-1977-029,hp,Himachal Pradesh,1982,5,0,29,Gagret,Scheduled Castes,1,33580,21548,64.2,3,Sadhu Ram,BJP,11377,Mehnga Singh,INC,9906,Gurdas Ram,JNP,265,1471,6.83,Lok Dhaba (ECI),official
+AC-HP-1977-030,hp,Himachal Pradesh,1982,5,0,30,Chintpurni,,1,34465,21633,62.8,8,Hans Raj Akrot,INC,9904,Romesh Chander,BJP,8199,Onkar Chand,JNP,1938,1705,7.88,Lok Dhaba (ECI),official
+AC-HP-1977-031,hp,Himachal Pradesh,1982,5,0,31,Santokgarh,,1,44145,29283,66.3,8,Vijay Kumar Joshi,INC,10589,Kashmiri Lal Joshi,IND,9371,Mohinder Singh,BJP,5657,1218,4.16,Lok Dhaba (ECI),official
+AC-HP-1977-032,hp,Himachal Pradesh,1982,5,0,32,Una,,1,42085,28604,68.0,5,Des Raj,BJP,14707,Ram Rakha,INC,9515,Sarbjot Singh Bedi,JNP,3851,5192,18.15,Lok Dhaba (ECI),official
+AC-HP-1977-033,hp,Himachal Pradesh,1982,5,0,33,Kutlehar,,1,33194,21571,65.0,6,Ranjit Singh,JNP,7022,Ram Nath Sharma,INC,6244,Ved Rattan Arya,BJP,6147,778,3.61,Lok Dhaba (ECI),official
+AC-HP-1977-034,hp,Himachal Pradesh,1982,5,0,34,Nurpur,,1,37065,30437,82.1,11,Sat Mahajan,INC,15384,Kewal Singh,JNP,12085,Megh Raj,BJP,2192,3299,10.84,Lok Dhaba (ECI),official
+AC-HP-1977-035,hp,Himachal Pradesh,1982,5,0,35,Gangath,Scheduled Castes,1,30431,24140,79.3,6,Des Raj,BJP,11751,Dhinoo Ram,INC,9048,Duni Chand,IND,2083,2703,11.2,Lok Dhaba (ECI),official
+AC-HP-1977-036,hp,Himachal Pradesh,1982,5,0,36,Jawali,,1,32253,24693,76.6,8,Rajan Sushant,BJP,11669,Sujan Singh Pathaania,INC,11141,Shiv Raj,IND,620,528,2.14,Lok Dhaba (ECI),official
+AC-HP-1977-037,hp,Himachal Pradesh,1982,5,0,37,Guler,,1,25598,19538,76.3,7,Chander Kumar,INC,8867,Harbans Singh Rana,IND,5775,Raghubir Singh,BJP,4035,3092,15.83,Lok Dhaba (ECI),official
+AC-HP-1977-038,hp,Himachal Pradesh,1982,5,0,38,Jaswan,,1,27976,19906,71.2,5,Agya Ram Thakur,BJP,10147,Sarla Sharma,INC,8598,Suram Singh,CPI,711,1549,7.78,Lok Dhaba (ECI),official
+AC-HP-1977-039,hp,Himachal Pradesh,1982,5,0,39,Pragpur,Scheduled Castes,1,30836,22518,73.0,7,Virender Kumar,BJP,9241,Yog Raj,IND,7503,Dalip Singh,INC,5296,1738,7.72,Lok Dhaba (ECI),official
+AC-HP-1977-040,hp,Himachal Pradesh,1982,5,0,40,Jawalamukhi,,1,30383,23035,75.8,9,Kashmir Singh Rana,BJP,9350,Mela Ram Saver,INC,7472,Ishwar Chand,IND,5199,1878,8.15,Lok Dhaba (ECI),official
+AC-HP-1977-041,hp,Himachal Pradesh,1982,5,0,41,Thural,,1,30271,20268,67.0,8,Chandresh Kumari,INC,7423,Santosh Kumar,BJP,6742,Durga Chand,LKD,4337,681,3.36,Lok Dhaba (ECI),official
+AC-HP-1977-042,hp,Himachal Pradesh,1982,5,0,42,Rajgir,Scheduled Castes,1,28310,19187,67.8,6,Milkhi Ram Goma,INC,9358,Shambhu Ram,BJP,6717,Piar Chand,CPI,1583,2641,13.76,Lok Dhaba (ECI),official
+AC-HP-1977-043,hp,Himachal Pradesh,1982,5,0,43,Baijnath,,1,30908,22533,72.9,9,Sant Ram,INC,10346,Milkhi Ram,IND,4202,D. D. Khanoria,BJP,4065,6144,27.27,Lok Dhaba (ECI),official
+AC-HP-1977-044,hp,Himachal Pradesh,1982,5,0,44,Palampur,,1,31358,22500,71.8,8,Sarwan Kumar,BJP,10508,Kunj Bihari Lal,INC,8762,Mehar Chand,IND,1171,1746,7.76,Lok Dhaba (ECI),official
+AC-HP-1977-045,hp,Himachal Pradesh,1982,5,0,45,Sulah,,1,28297,20848,73.7,5,Shanta Kumar,BJP,11857,Man Chand,INC,8708,Kashmir Singh,IND,175,3149,15.1,Lok Dhaba (ECI),official
+AC-HP-1977-046,hp,Himachal Pradesh,1982,5,0,46,Nagrota,,1,31816,24803,78.0,4,Ram Chand,BJP,12618,Hardyal,INC,9254,Bidhi Chand,CPI,1889,3364,13.56,Lok Dhaba (ECI),official
+AC-HP-1977-047,hp,Himachal Pradesh,1982,5,0,47,Shahpur,,1,31782,24085,75.8,6,Vijai Singh,IND,11301,Ajit Paul,INC,6386,Ram Rattan,BJP,6022,4915,20.41,Lok Dhaba (ECI),official
+AC-HP-1977-048,hp,Himachal Pradesh,1982,5,0,48,Dharamsala,,1,27477,20549,74.8,11,Brij Lal,BJP,9513,Mool Raj Sharma,INC,6971,Chanderverkar,IND,2511,2542,12.37,Lok Dhaba (ECI),official
+AC-HP-1977-049,hp,Himachal Pradesh,1982,5,0,49,Kangra,,1,33816,24725,73.1,9,Vidya Sagar,BJP,15097,Surendar Paul,INC,7388,Himal Chand,CPI,1287,7709,31.18,Lok Dhaba (ECI),official
+AC-HP-1977-050,hp,Himachal Pradesh,1982,5,0,50,Bhattiyat,,1,30932,18971,61.3,3,Shiv Kumar,INC,10796,Amar Singh,BJP,7480,Jagdish,LKD,695,3316,17.48,Lok Dhaba (ECI),official
+AC-HP-1977-051,hp,Himachal Pradesh,1982,5,0,51,Banikhet,,1,40711,25376,62.3,7,Des Raj Mahajan,INC,12663,Daulat Ram,CPI,6154,Gian Chand,BJP,5183,6509,25.65,Lok Dhaba (ECI),official
+AC-HP-1977-052,hp,Himachal Pradesh,1982,5,0,52,Rajnagar,Scheduled Castes,1,35898,24175,67.3,4,Mohan Lal,BJP,11927,Vidya Dhar,INC,11885,Chuni Lal,JNP,256,42,0.17,Lok Dhaba (ECI),official
+AC-HP-1977-053,hp,Himachal Pradesh,1982,5,0,53,Chamba,,1,32697,23342,71.4,5,Sagar Chand,INC,12744,Kishori Lal,BJP,9983,Kirpa Ram,JNP,271,2761,11.83,Lok Dhaba (ECI),official
+AC-HP-1977-054,hp,Himachal Pradesh,1982,5,0,54,Bharmour,Scheduled Tribes,1,28004,18250,65.2,5,Thakur Singh,INC,7285,Ram Charan,IND,5474,Bansi Dhar,BJP,2749,1811,9.92,Lok Dhaba (ECI),official
+AC-HP-1977-055,hp,Himachal Pradesh,1982,5,0,55,Lahaul And Spiti,Scheduled Tribes,1,14864,10555,71.0,4,Devi Singh,INC,5636,Surinder Chand,BJP,3446,Bir Singh,IND,768,2190,20.75,Lok Dhaba (ECI),official
+AC-HP-1977-056,hp,Himachal Pradesh,1982,5,0,56,Kullu,,1,45451,32677,71.9,6,Kunj Lal,BJP,14967,Raj Krishan Gaor,INC,13425,Lal Chand Prarthi,IND,3522,1542,4.72,Lok Dhaba (ECI),official
+AC-HP-1977-057,hp,Himachal Pradesh,1982,5,0,57,Banjar,,1,43321,31786,73.4,5,Maheshwar Singh,BJP,19243,Dile Ram Shabab,INC,11872,Paras Ram,IND,335,7371,23.19,Lok Dhaba (ECI),official
+AC-HP-1977-058,hp,Himachal Pradesh,1982,5,0,58,Ani,Scheduled Castes,1,42964,26841,62.5,3,Khub Ram,BJP,14599,Isher Dass,INC,11926,Talku Ram,CPI,316,2673,9.96,Lok Dhaba (ECI),official
+AC-HP-1977-059,hp,Himachal Pradesh,1982,5,0,59,Karsog,Scheduled Castes,1,31463,19421,61.7,3,Mansha Ram,IND,8992,Sunder Singh,BJP,7422,Mast Ram,INC,3007,1570,8.08,Lok Dhaba (ECI),official
+AC-HP-1977-060,hp,Himachal Pradesh,1982,5,0,60,Chachiot,,1,32416,24627,76.0,5,Moti Ram,IND,10733,Karam Singh,INC,10252,Lal Singh,BJP,2098,481,1.95,Lok Dhaba (ECI),official
+AC-HP-1977-061,hp,Himachal Pradesh,1982,5,0,61,Nachan,Scheduled Castes,1,30387,20981,69.0,3,Dile Ram,BJP,11873,Tek Chand,INC,8745,Minku Ram,JNP,363,3128,14.91,Lok Dhaba (ECI),official
+AC-HP-1977-062,hp,Himachal Pradesh,1982,5,0,62,Sundarnagar,,1,27731,19660,70.9,6,Roop Singh,BJP,11560,Lachhami Dutt,INC,6520,Sher Singh,IND,569,5040,25.64,Lok Dhaba (ECI),official
+AC-HP-1977-063,hp,Himachal Pradesh,1982,5,0,63,Balh,Scheduled Castes,1,34696,24751,71.3,4,Piru Ram,INC,12334,Damodar Dass,BJP,11828,Narpat Ram,IND,369,506,2.04,Lok Dhaba (ECI),official
+AC-HP-1977-064,hp,Himachal Pradesh,1982,5,0,64,Gopalpur,,1,34092,25692,75.4,6,Rangila Ram,INC,17812,Lila Devi Sharma,BJP,7130,Punya,IND,298,10682,41.58,Lok Dhaba (ECI),official
+AC-HP-1977-065,hp,Himachal Pradesh,1982,5,0,65,Dharampur,,1,32353,20929,64.7,11,Bhikham Ram,INC,10310,Om Chand,BJP,8782,Jai Singh,IND,504,1528,7.3,Lok Dhaba (ECI),official
+AC-HP-1977-066,hp,Himachal Pradesh,1982,5,0,66,Joginder Nagar,,1,33304,23590,70.8,9,Gulab Singh,IND,8586,Rattan Lal,INC,7928,Ganga Singh,BJP,3692,658,2.79,Lok Dhaba (ECI),official
+AC-HP-1977-067,hp,Himachal Pradesh,1982,5,0,67,Darang,,1,34589,22736,65.7,3,Kaul Singh,INC,12989,Dina Nath,BJP,9189,Vipat Ram,LKD,558,3800,16.71,Lok Dhaba (ECI),official
+AC-HP-1977-068,hp,Himachal Pradesh,1982,5,0,68,Mandi,,1,32696,23112,70.7,5,Sukh Ram,INC,12517,Kanhaya Lal,BJP,9845,Sant Ram,IND,415,2672,11.56,Lok Dhaba (ECI),official
+AC-HP-1977-039,hp,Himachal Pradesh,1984,,1,39,Pragpur,Scheduled Castes,1,30836,25204,81.7,4,Y. Raj,INC,13315,V. Kumar,BJP,11650,R. Lal,IND,137,1665,6.61,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-HP-1977-065,hp,Himachal Pradesh,1984,,1,65,Dharampur,,1,32353,22310,69.0,3,N. Singh,INC,17366,B. Dev,BJP,4755,H. Singh,LKD,189,12611,56.53,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-HP-1977-001,hp,Himachal Pradesh,1985,5,0,1,Kinnaur,Scheduled Tribes,1,32078,23702,73.9,2,Dev Raj Negi,INC,12859,Thakursen Negi,IND,10843,,,,2016,8.51,Lok Dhaba (ECI),official
+AC-HP-1977-002,hp,Himachal Pradesh,1985,5,0,2,Rampur,Scheduled Castes,1,34206,23494,68.7,2,Singhi Ram,INC,19033,Ninzoo Ram,LKD,4461,,,,14572,62.02,Lok Dhaba (ECI),official
+AC-HP-1977-003,hp,Himachal Pradesh,1985,5,0,3,Rohru,,1,37930,25603,67.5,2,Nehar Singh,INC,22282,Partap Singh Mukhiya,BJP,3321,,,,18961,74.06,Lok Dhaba (ECI),official
+AC-HP-1977-004,hp,Himachal Pradesh,1985,5,0,4,Jubbal-Kotkhai,,1,32299,23959,74.2,3,Virbhadra Singh,INC,20125,Prakash Chand,IND,2667,Shyam Lal Pirta,BJP,1167,17458,72.87,Lok Dhaba (ECI),official
+AC-HP-1977-005,hp,Himachal Pradesh,1985,5,0,5,Chopal,,1,30648,22797,74.4,4,Yogindra Chand,INC,16221,Kewal Ram Chauhan,IND,6229,Bhopinder Singh,IND,271,9992,43.83,Lok Dhaba (ECI),official
+AC-HP-1977-006,hp,Himachal Pradesh,1985,5,0,6,Kumarsain,,1,33851,23743,70.1,4,Jai Bihari Lal Khachi,INC,14016,Bhagat Ram Chauhan,BJP,9456,Jagbandhan Lal,IND,162,4560,19.21,Lok Dhaba (ECI),official
+AC-HP-1977-007,hp,Himachal Pradesh,1985,5,0,7,Theog,,1,31355,24357,77.7,2,Vidya Stokes,INC,13941,Mehar Singh Chauhan,JNP,10416,,,,3525,14.47,Lok Dhaba (ECI),official
+AC-HP-1977-008,hp,Himachal Pradesh,1985,5,0,8,Simla,,1,44049,22552,51.2,9,Harbhajan Singh,INC,8825,Radha Raman Shastri,BJP,8195,Rakesh Singha,CPM,5368,630,2.79,Lok Dhaba (ECI),official
+AC-HP-1977-009,hp,Himachal Pradesh,1985,5,0,9,Kasumpti,Scheduled Castes,1,36949,21833,59.1,3,Shonkia Ram Kashyap,INC,12801,Balak Ram,BJP,8819,Parma Nand,IND,213,3982,18.24,Lok Dhaba (ECI),official
+AC-HP-1977-010,hp,Himachal Pradesh,1985,5,0,10,Arki,,1,30124,21626,71.8,4,Hira Singh Pal,INC,13554,Nagin Chander Pal,BJP,7142,Harish Chander,CPI,862,6412,29.65,Lok Dhaba (ECI),official
+AC-HP-1977-011,hp,Himachal Pradesh,1985,5,0,11,Doon,,1,31503,25121,79.7,5,Ram Pratap Chandel,INC,11878,Lekh Ram,IND,10494,Brijayendra Sharma,BJP,1137,1384,5.51,Lok Dhaba (ECI),official
+AC-HP-1977-012,hp,Himachal Pradesh,1985,5,0,12,Nalagarh,,1,36675,27654,75.4,3,Vijayendra Singh,INC,22284,Kehar Singh,IND,5237,Krishan Chand,IND,133,17047,61.64,Lok Dhaba (ECI),official
+AC-HP-1977-013,hp,Himachal Pradesh,1985,5,0,13,Kasauli,Scheduled Castes,1,30055,18496,61.5,6,Raghu Raj,INC,9514,Chaman Lal,IND,6593,Kripal Dharampuri,JNP,1880,2921,15.79,Lok Dhaba (ECI),official
+AC-HP-1977-014,hp,Himachal Pradesh,1985,5,0,14,Solan,,1,33867,20570,60.7,5,Gian Chand Totu,INC,15117,Rama Nand,BJP,4995,Harbans Lal Sharma,IND,263,10122,49.21,Lok Dhaba (ECI),official
+AC-HP-1977-015,hp,Himachal Pradesh,1985,5,0,15,Pachhad,Scheduled Castes,1,32896,22765,69.2,2,Gangu Ram,INC,17485,Shiv Ram,BJP,5280,,,,12205,53.61,Lok Dhaba (ECI),official
+AC-HP-1977-016,hp,Himachal Pradesh,1985,5,0,16,Rainka,Scheduled Castes,1,32726,20109,61.5,3,Prem Singh,INC,13968,Mohan Lal,BJP,5564,Atma Ram,JNP,577,8404,41.79,Lok Dhaba (ECI),official
+AC-HP-1977-017,hp,Himachal Pradesh,1985,5,0,17,Shillai,,1,32595,22171,68.0,2,Guman Singh Chauhan,INC,15852,Jagat Singh Negi,LKD,6319,,,,9533,43.0,Lok Dhaba (ECI),official
+AC-HP-1977-018,hp,Himachal Pradesh,1985,5,0,18,Paonta Doon,,1,34743,27712,79.8,5,Kush Parmar,INC,15203,Karam Chand,BJP,10429,Malu Ram,IND,1497,4774,17.23,Lok Dhaba (ECI),official
+AC-HP-1977-019,hp,Himachal Pradesh,1985,5,0,19,Nahan,,1,31770,23929,75.3,2,Ajay Bahadur Singh,INC,12864,Shyama Sharma,JNP,11065,,,,1799,7.52,Lok Dhaba (ECI),official
+AC-HP-1977-020,hp,Himachal Pradesh,1985,5,0,20,Kotkehloor,,1,33448,25396,75.9,3,Ram Lal Thakur,INC,11183,Krishan Kumar Kaushal,CPI,10739,Daulat Ram Sharma,BJP,3474,444,1.75,Lok Dhaba (ECI),official
+AC-HP-1977-021,hp,Himachal Pradesh,1985,5,0,21,Bilaspur,,1,32147,22751,70.8,6,Babu Ram Gautam,INC,11125,Sada Ram Thakur,BJP,10757,Jai Kumar,IND,545,368,1.62,Lok Dhaba (ECI),official
+AC-HP-1977-022,hp,Himachal Pradesh,1985,5,0,22,Ghumarwin,,1,34964,25402,72.7,7,Kashmir Singh,INC,13694,Jagdish Ram Sharma,BJP,10528,Roop Singh,IND,469,3166,12.46,Lok Dhaba (ECI),official
+AC-HP-1977-023,hp,Himachal Pradesh,1985,5,0,23,Geharwin,Scheduled Castes,1,31704,23076,72.8,5,Rikhi Ram Kondal,BJP,12477,Biru Ram Kishore,INC,9856,Bachittar Singh,IND,499,2621,11.36,Lok Dhaba (ECI),official
+AC-HP-1977-024,hp,Himachal Pradesh,1985,5,0,24,Nadaun,,1,32499,21598,66.5,3,Prem Dass Pakhrolvi,INC,12788,Dhani Ram,BJP,8512,Prem Chand,IND,298,4276,19.8,Lok Dhaba (ECI),official
+AC-HP-1977-025,hp,Himachal Pradesh,1985,5,0,25,Hamirpur,,1,35361,24197,68.4,3,Jagdev Chand,BJP,12753,Bidhi Chand,INC,11286,Kashmir Singh Parmar,IND,158,1467,6.06,Lok Dhaba (ECI),official
+AC-HP-1977-026,hp,Himachal Pradesh,1985,5,0,26,Bamsan,,1,34413,22744,66.1,5,Karam Singh,INC,12513,Pirthi Singh,BJP,9837,Bhandari Ram Golohda,CPM,199,2676,11.77,Lok Dhaba (ECI),official
+AC-HP-1977-027,hp,Himachal Pradesh,1985,5,0,27,Mewa,Scheduled Castes,1,36542,25387,69.5,4,Dharam Singh,INC,13437,Mela Ram,BJP,11512,Om Prakash,IND,296,1925,7.58,Lok Dhaba (ECI),official
+AC-HP-1977-028,hp,Himachal Pradesh,1985,5,0,28,Nadaunta,,1,37738,25742,68.2,6,Manjit Singh,INC,14692,Ram Rattan Sharma,BJP,10387,Prem Chand,IND,342,4305,16.72,Lok Dhaba (ECI),official
+AC-HP-1977-029,hp,Himachal Pradesh,1985,5,0,29,Gagret,Scheduled Castes,1,36225,22559,62.3,5,Milkhi Ram,INC,13664,Sadhu Ram,BJP,8460,Ram Chand,IND,205,5204,23.07,Lok Dhaba (ECI),official
+AC-HP-1977-030,hp,Himachal Pradesh,1985,5,0,30,Chintpurni,,1,37205,23312,62.7,10,Ganesh Dutt,INC,9864,Gulwant Singh,BJP,7839,Hans Raj,IND,3216,2025,8.69,Lok Dhaba (ECI),official
+AC-HP-1977-031,hp,Himachal Pradesh,1985,5,0,31,Santokgarh,,1,46819,32104,68.6,3,Vijay Kumar Joshi,INC,15591,Kashmiri Lal,BJP,15062,Dharam Singh,CPM,1451,529,1.65,Lok Dhaba (ECI),official
+AC-HP-1977-032,hp,Himachal Pradesh,1985,5,0,32,Una,,1,45323,31091,68.6,8,Virender Gautam,INC,13463,Des Raj,BJP,11826,Gian Chand,IND,4387,1637,5.27,Lok Dhaba (ECI),official
+AC-HP-1977-033,hp,Himachal Pradesh,1985,5,0,33,Kutlehar,,1,35272,24600,69.7,5,Ramnath Sharma,INC,13766,Ranjit Singh,JNP,9714,Saran Dass,IND,468,4052,16.47,Lok Dhaba (ECI),official
+AC-HP-1977-034,hp,Himachal Pradesh,1985,5,0,34,Nurpur,,1,40877,31673,77.5,4,Sat Mahajan,INC,19643,Megh Raj,BJP,11460,Kamal Kishore,IND,306,8183,25.84,Lok Dhaba (ECI),official
+AC-HP-1977-035,hp,Himachal Pradesh,1985,5,0,35,Gangath,Scheduled Castes,1,34091,25947,76.1,7,Girdhari Lal,INC,10711,Des Raj,BJP,9074,Duni Chand,IND,3239,1637,6.31,Lok Dhaba (ECI),official
+AC-HP-1977-036,hp,Himachal Pradesh,1985,5,0,36,Jawali,,1,35841,28218,78.7,3,Rajan Sushant,BJP,14040,Sujan Singh Pathania,INC,13684,Mast Ram,IND,494,356,1.26,Lok Dhaba (ECI),official
+AC-HP-1977-037,hp,Himachal Pradesh,1985,5,0,37,Guler,,1,28271,21834,77.2,4,Chander Kumar,INC,12223,Harbans Singh Rana,BJP,9022,Joginder Singh Pathania,IND,310,3201,14.66,Lok Dhaba (ECI),official
+AC-HP-1977-038,hp,Himachal Pradesh,1985,5,0,38,Jaswan,,1,30009,21120,70.4,5,Viplove Thakur,INC,15163,Gian Singh,BJP,5674,Surinder Singh Bihal,IND,139,9489,44.93,Lok Dhaba (ECI),official
+AC-HP-1977-039,hp,Himachal Pradesh,1985,5,0,39,Pragpur,Scheduled Castes,1,33713,24813,73.6,3,Yog Raj,INC,12272,Varinder Kumar,BJP,11512,Dalip Singh,IND,1029,760,3.06,Lok Dhaba (ECI),official
+AC-HP-1977-040,hp,Himachal Pradesh,1985,5,0,40,Jawalamukhi,,1,32528,24467,75.2,5,Ishwar Chand,IND,8050,Sushil Chand,INC,8041,Kashmir Singh Rana,BJP,7776,9,0.04,Lok Dhaba (ECI),official
+AC-HP-1977-041,hp,Himachal Pradesh,1985,5,0,41,Thural,,1,32604,20505,62.9,5,Durga Chand,LKD,12775,Kartar Singh,INC,5295,Dhari Ram,IND,1562,7480,36.48,Lok Dhaba (ECI),official
+AC-HP-1977-042,hp,Himachal Pradesh,1985,5,0,42,Rajgir,Scheduled Castes,1,30736,20522,66.8,5,Milkhi Ram Goma,INC,10646,Atma Ram,BJP,7306,Bhagat Ram,CPI,2028,3340,16.28,Lok Dhaba (ECI),official
+AC-HP-1977-043,hp,Himachal Pradesh,1985,5,0,43,Baijnath,,1,35781,23416,65.4,3,Sant Ram,INC,13767,Dulo Ram,BJP,9462,Kuldip Chand Katoch,IND,187,4305,18.38,Lok Dhaba (ECI),official
+AC-HP-1977-044,hp,Himachal Pradesh,1985,5,0,44,Palampur,,1,34495,23027,66.8,6,Brij Behari Lal,INC,11722,Sarwan Kumar,BJP,9137,Gulbir Singh,IND,1027,2585,11.23,Lok Dhaba (ECI),official
+AC-HP-1977-045,hp,Himachal Pradesh,1985,5,0,45,Sulah,,1,30745,22185,72.2,4,Man Chand,INC,11018,Shanta Kumar,BJP,10557,Pritam Paharia,CPI,488,461,2.08,Lok Dhaba (ECI),official
+AC-HP-1977-046,hp,Himachal Pradesh,1985,5,0,46,Nagrota,,1,34181,26428,77.3,5,Ram Chand,BJP,12530,Hardyal,INC,12158,Madan Lal,CPI,1359,372,1.41,Lok Dhaba (ECI),official
+AC-HP-1977-047,hp,Himachal Pradesh,1985,5,0,47,Shahpur,,1,35021,25558,73.0,6,Vijay Singh,INC,15956,Ram Rattan,BJP,9094,Piaju Ram,IND,206,6862,26.85,Lok Dhaba (ECI),official
+AC-HP-1977-048,hp,Himachal Pradesh,1985,5,0,48,Dharamsala,,1,30347,21787,71.8,5,Mool Raj Padha,INC,10663,Kishan Chand,BJP,9580,Dil Vikram Singh,IND,914,1083,4.97,Lok Dhaba (ECI),official
+AC-HP-1977-049,hp,Himachal Pradesh,1985,5,0,49,Kangra,,1,36460,25650,70.3,6,Vidya Sagar,BJP,13443,Pushpa Chaudhary,INC,10800,Himal Chand,CPI,1004,2643,10.3,Lok Dhaba (ECI),official
+AC-HP-1977-050,hp,Himachal Pradesh,1985,5,0,50,Bhattiyat,,1,32316,21690,67.1,4,Kuldip Singh Pathania,INC,10374,Shiv Kumar,IND,8430,Amar Singh,BJP,2853,1944,8.96,Lok Dhaba (ECI),official
+AC-HP-1977-051,hp,Himachal Pradesh,1985,5,0,51,Banikhet,,1,42561,25605,60.2,4,Asha Kumari,INC,12891,Daulat Ram Nirdoshi,CPI,5236,Bimla Mahajan,IND,3808,7655,29.9,Lok Dhaba (ECI),official
+AC-HP-1977-052,hp,Himachal Pradesh,1985,5,0,52,Rajnagar,Scheduled Castes,1,37084,24132,65.1,6,Nand Kumar Chauhan,INC,13026,Mohan Lal,BJP,10759,Kartar Singh Yadav,IND,232,2267,9.39,Lok Dhaba (ECI),official
+AC-HP-1977-053,hp,Himachal Pradesh,1985,5,0,53,Chamba,,1,35786,24332,68.0,4,Sagar Chand Nayar,INC,13278,Kishori Lal,BJP,9946,Rattan Chand,CPI,909,3332,13.69,Lok Dhaba (ECI),official
+AC-HP-1977-054,hp,Himachal Pradesh,1985,5,0,54,Bharmour,Scheduled Tribes,1,28768,18948,65.9,5,Thakur Singh,INC,10689,Tulsi Ram,BJP,7030,Parshotam Kumar Attar,CPI,783,3659,19.31,Lok Dhaba (ECI),official
+AC-HP-1977-055,hp,Himachal Pradesh,1985,5,0,55,Lahaul And Spiti,Scheduled Tribes,1,15175,8977,59.2,2,Devi Singh,INC,8646,Shiv Chand Thakur,IND,331,,,,8315,92.63,Lok Dhaba (ECI),official
+AC-HP-1977-056,hp,Himachal Pradesh,1985,5,0,56,Kulu,,1,47448,33542,70.7,3,Raj Krishan Gour,INC,20685,Chander Sain Thakur,BJP,12542,Nawal Thakur,IND,315,8143,24.28,Lok Dhaba (ECI),official
+AC-HP-1977-057,hp,Himachal Pradesh,1985,5,0,57,Banjar,,1,45437,34330,75.6,4,Satya Parkash Thakur,INC,17383,Maheshwar Singh,BJP,16816,Nawal Thakur,IND,97,567,1.65,Lok Dhaba (ECI),official
+AC-HP-1977-058,hp,Himachal Pradesh,1985,5,0,58,Ani,Scheduled Castes,1,44614,28521,63.9,3,Ishwar Dass,INC,16106,Khub Ram,BJP,12123,Taluku Ram,CPI,292,3983,13.97,Lok Dhaba (ECI),official
+AC-HP-1977-059,hp,Himachal Pradesh,1985,5,0,59,Karsog,Scheduled Castes,1,32870,21930,66.7,3,Joginder Pal,BJP,11925,Mansha Ram,INC,8540,Sangat Ram,IND,1465,3385,15.44,Lok Dhaba (ECI),official
+AC-HP-1977-060,hp,Himachal Pradesh,1985,5,0,60,Chachiot,,1,34306,25592,74.6,5,Shiv Lal,INC,12958,Moti Ram,IND,11074,Bale Ram,BJP,837,1884,7.36,Lok Dhaba (ECI),official
+AC-HP-1977-061,hp,Himachal Pradesh,1985,5,0,61,Nachan,Scheduled Castes,1,32341,23959,74.1,3,Tek Chand,INC,14039,Dile Ram (Mahadev),BJP,8332,Deli Ram (Chachiot),IND,1588,5707,23.82,Lok Dhaba (ECI),official
+AC-HP-1977-062,hp,Himachal Pradesh,1985,5,0,62,Sundernagar,,1,28359,18843,66.4,3,Roop Singh,BJP,10220,Dharm Dutt,INC,8492,Sher Singh,IND,131,1728,9.17,Lok Dhaba (ECI),official
+AC-HP-1977-063,hp,Himachal Pradesh,1985,5,0,63,Balh,Scheduled Castes,1,36798,27579,75.0,7,Piru Ram,INC,12719,Damoder Dass,BJP,12440,Nek Ram,IND,1541,279,1.01,Lok Dhaba (ECI),official
+AC-HP-1977-064,hp,Himachal Pradesh,1985,5,0,64,Gopalpur,,1,36609,26009,71.0,2,Rangila Ram,INC,18423,Leela Sharma,BJP,7586,,,,10837,41.67,Lok Dhaba (ECI),official
+AC-HP-1977-065,hp,Himachal Pradesh,1985,5,0,65,Dharampur,,1,35413,23257,65.7,5,Natha Singh,INC,13713,Om Chand,BJP,6023,Sangara Singh,IND,3142,7690,33.07,Lok Dhaba (ECI),official
+AC-HP-1977-066,hp,Himachal Pradesh,1985,5,0,66,Joginder Nagar,,1,34186,24572,71.9,5,Ratan Lal,IND,12790,Gulab Singh,INC,10075,Kashmir Singh,BJP,1172,2715,11.05,Lok Dhaba (ECI),official
+AC-HP-1977-067,hp,Himachal Pradesh,1985,5,0,67,Darang,,1,36879,25914,70.3,3,Kaul Singh,INC,17344,Dina Nath,BJP,8498,Nawal Thakur,IND,72,8846,34.14,Lok Dhaba (ECI),official
+AC-HP-1977-068,hp,Himachal Pradesh,1985,5,0,68,Mandi,,1,34303,23893,69.7,6,Durga Dutt,INC,12166,Kanhya Lal,BJP,10884,Amar Chand,CPI,395,1282,5.37,Lok Dhaba (ECI),official
+AC-HP-1977-001,hp,Himachal Pradesh,1990,3,0,1,Kinnaur,Scheduled Tribes,1,41008,29712,72.5,4,Thakur Sen Negi,BJP,17653,Gopi Chand Negi,IND,11187,Harish Chandra Negi,IND,633,6466,21.76,Lok Dhaba (ECI),official
+AC-HP-1977-002,hp,Himachal Pradesh,1990,3,0,2,Rampur,Scheduled Castes,1,44609,28831,64.6,4,Singhi Ram,INC,18777,Ninzoo Ram,IND,6921,Kewal Ram,BJP,3072,11856,41.12,Lok Dhaba (ECI),official
+AC-HP-1977-003,hp,Himachal Pradesh,1990,3,0,3,Rohru,,1,46445,30993,66.7,3,Virbhadra Singh,INC,27602,Satya Dev Bushehari,JD,2976,Dewal Ram Nagi,IND,415,24626,79.46,Lok Dhaba (ECI),official
+AC-HP-1977-004,hp,Himachal Pradesh,1990,3,0,4,Jubbal-Kotkhai,,1,40718,31252,76.8,3,Ram Lal,JD,16209,Virbhadra Singh,INC,14723,Bela Ram Chauhan,JNP(JP),320,1486,4.75,Lok Dhaba (ECI),official
+AC-HP-1977-005,hp,Himachal Pradesh,1990,3,0,5,Chopal,,1,36534,24616,67.4,4,Radha Raman Shastri,BJP,17124,Yogendra Chandra,INC,7027,Kripa Ram Thakur Chopali,JNP(JP),377,10097,41.02,Lok Dhaba (ECI),official
+AC-HP-1977-006,hp,Himachal Pradesh,1990,3,0,6,Kumarsain,,1,43290,30238,69.8,4,Bhagat Ram Chauhan,BJP,16078,Jai Bihari Lal Khachi,INC,13892,Jagbandhan Lal,IND,213,2186,7.23,Lok Dhaba (ECI),official
+AC-HP-1977-007,hp,Himachal Pradesh,1990,3,0,7,Theog,,1,39638,30368,76.6,2,Vidya Stokes,INC,15586,Keshav Ram Kashyap,JD,14782,,,,804,2.65,Lok Dhaba (ECI),official
+AC-HP-1977-008,hp,Himachal Pradesh,1990,3,0,8,Simla,,1,62302,26470,42.5,7,Suresh Bharadwaj,BJP,12701,Rakesh Singha,CPM,6857,Harbhajan Singh Bhajji,INC,6738,5844,22.08,Lok Dhaba (ECI),official
+AC-HP-1977-009,hp,Himachal Pradesh,1990,3,0,9,Kasumpti,Scheduled Castes,1,50828,28743,56.5,4,Roop Dass Kashyap,BJP,20770,Shonkia Ram Kashyap,INC,7493,Bimla Rani,DDP,399,13277,46.19,Lok Dhaba (ECI),official
+AC-HP-1977-010,hp,Himachal Pradesh,1990,3,0,10,Arki,,1,38518,22830,59.3,9,Nagin Chander Pal,BJP,15350,Amar Chand Pal,INC,4352,Amar Singh Thakur,IND,1018,10998,48.17,Lok Dhaba (ECI),official
+AC-HP-1977-011,hp,Himachal Pradesh,1990,3,0,11,Doon,,1,41324,30269,73.2,11,Chaudhary Lajja Ram,JD,13974,Lekh Ram,INC,6485,Ram Pratap Chandel,IND,6467,7489,24.74,Lok Dhaba (ECI),official
+AC-HP-1977-012,hp,Himachal Pradesh,1990,3,0,12,Nalagarh,,1,47035,34583,73.5,5,Vijayandra Singh,INC,19774,Kehar Singh,JD,13428,Manjeet Singh,BSP,801,6346,18.35,Lok Dhaba (ECI),official
+AC-HP-1977-013,hp,Himachal Pradesh,1990,3,0,13,Kasauli,Scheduled Castes,1,39853,20005,50.2,8,Satya Pal Kamboj,BJP,11333,Raghu Raj,INC,7301,Chhitroo Ram Chandel,JNP(JP),836,4032,20.15,Lok Dhaba (ECI),official
+AC-HP-1977-014,hp,Himachal Pradesh,1990,3,0,14,Solan,,1,44193,25233,57.1,9,Mahender Nath Sofat,BJP,11882,Gian Chand,INC,9147,Rama Nand,IND,2581,2735,10.84,Lok Dhaba (ECI),official
+AC-HP-1977-015,hp,Himachal Pradesh,1990,3,0,15,Pachhad,Scheduled Castes,1,40460,29425,72.7,3,Ganguram Musafir,INC,17006,Kali Dass,BJP,11835,Lekh Ram,IND,584,5171,17.57,Lok Dhaba (ECI),official
+AC-HP-1977-016,hp,Himachal Pradesh,1990,3,0,16,Rainka,Scheduled Castes,1,38253,25460,66.6,3,Roop Singh,JD,13836,Prem Singh,INC,11147,Rati Ram Sirmauri,IND,477,2689,10.56,Lok Dhaba (ECI),official
+AC-HP-1977-017,hp,Himachal Pradesh,1990,3,0,17,Shillai,,1,37522,29207,77.8,3,Jagat Singh Negi,JD,13375,Harshvardhan Singh Chauhan,INC,9907,Sobha Ram Chauhan,IND,5925,3468,11.87,Lok Dhaba (ECI),official
+AC-HP-1977-018,hp,Himachal Pradesh,1990,3,0,18,Paonta Doon,,1,46675,37164,79.6,10,Fateh Singh,BJP,19750,Kush Parmar,INC,13854,Madhu Sobha,IND,1054,5896,15.86,Lok Dhaba (ECI),official
+AC-HP-1977-019,hp,Himachal Pradesh,1990,3,0,19,Nahan,,1,40725,30457,74.8,8,Shyama Sharma,JD,15810,Ajay Bahadur Singh,INC,8516,Din Dayal,IND,4057,7294,23.95,Lok Dhaba (ECI),official
+AC-HP-1977-020,hp,Himachal Pradesh,1990,3,0,20,Kotkehloor,,1,43371,32670,75.3,8,K. K. Kaushal,CPI,18437,Ramlal Thakur,INC,12846,Daulat Ram Sankhyam,JD,818,5591,17.11,Lok Dhaba (ECI),official
+AC-HP-1977-021,hp,Himachal Pradesh,1990,3,0,21,Bilaspur,,1,42288,29802,70.5,7,Sadaram Thakur,BJP,18309,Shiv Ram,INC,10547,Diwakar Sharma,PBI,400,7762,26.05,Lok Dhaba (ECI),official
+AC-HP-1977-022,hp,Himachal Pradesh,1990,3,0,22,Ghumarwin,,1,46318,31200,67.4,9,Karamdev Dharmani,BJP,16336,Kashmir Singh,INC,10843,Naryana Singh Swami,IND,1795,5493,17.61,Lok Dhaba (ECI),official
+AC-HP-1977-023,hp,Himachal Pradesh,1990,3,0,23,Geharwin,Scheduled Castes,1,42090,29244,69.5,7,Rikhi Ram Kondal,BJP,15784,Beeru Ram Kisore,INC,12833,Shankari Devi Kutal,IND,361,2951,10.09,Lok Dhaba (ECI),official
+AC-HP-1977-024,hp,Himachal Pradesh,1990,3,0,24,Nadaun,,1,42435,27889,65.7,11,Narain Chand Prashar,INC,12198,Babu Ram Mandial,JD,9860,Raghubir Singh Thakur,IND,5096,2338,8.38,Lok Dhaba (ECI),official
+AC-HP-1977-025,hp,Himachal Pradesh,1990,3,0,25,Hamirpur,,1,47856,30513,63.8,6,Jagdev Chand,BJP,18554,Anita Verma,IND,9667,Kashmir Singh Thakur,IND,1756,8887,29.13,Lok Dhaba (ECI),official
+AC-HP-1977-026,hp,Himachal Pradesh,1990,3,0,26,Bamsan,,1,44563,28340,63.6,8,Lashkari Ram,BJP,16450,Karam Singh,INC,7131,Ranjit Singh Verma,ICS(SCS),4295,9319,32.88,Lok Dhaba (ECI),official
+AC-HP-1977-027,hp,Himachal Pradesh,1990,3,0,27,Mewa,Scheduled Castes,1,48101,31730,66.0,5,Ishwar Dass,BJP,20832,Dharam Singh,INC,8908,Mukesh Kumar,CPI,934,11924,37.58,Lok Dhaba (ECI),official
+AC-HP-1977-028,hp,Himachal Pradesh,1990,3,0,28,Nadaunta,,1,49092,31774,64.7,4,Ram Rattan Sharma,BJP,19626,Manjit Singh,INC,11536,Bhagi Rath Sharma,ICS(SCS),456,8090,25.46,Lok Dhaba (ECI),official
+AC-HP-1977-029,hp,Himachal Pradesh,1990,3,0,29,Gagret,Scheduled Castes,1,45956,29096,63.3,6,Sadhu Ram,BJP,17815,Kuldip Kumar,INC,10351,Balwant Singh,BSP,649,7464,25.65,Lok Dhaba (ECI),official
+AC-HP-1977-030,hp,Himachal Pradesh,1990,3,0,30,Chintpurni,,1,49138,30045,61.1,10,Sushma Sharma,BJP,13619,Hari Dutt Sharma,INC,10718,Desh Deep,BSP,4265,2901,9.66,Lok Dhaba (ECI),official
+AC-HP-1977-031,hp,Himachal Pradesh,1990,3,0,31,Santokgarh,,1,60862,40555,66.6,9,Kashmiri Lal Joshi,BJP,21240,Vijay Kumar Joshi,INC,12451,Mool Raj,IND,3178,8789,21.67,Lok Dhaba (ECI),official
+AC-HP-1977-032,hp,Himachal Pradesh,1990,3,0,32,Una,,1,62665,41919,66.9,8,Desraj,BJP,22585,Virender Gautam,INC,14759,Gurbax Singh,BSP,2579,7826,18.67,Lok Dhaba (ECI),official
+AC-HP-1977-033,hp,Himachal Pradesh,1990,3,0,33,Kutlehar,,1,46887,30788,65.7,7,Ranjit Singh,JD,15994,Ram Nath Sharma,INC,11988,Mahinder Ram,IND,1714,4006,13.01,Lok Dhaba (ECI),official
+AC-HP-1977-034,hp,Himachal Pradesh,1990,3,0,34,Nurpur,,1,55855,41577,74.4,9,Kewal Singh,JD,21879,Sat Mahajan,INC,18436,Gobind Ram Hitor,IND,395,3443,8.28,Lok Dhaba (ECI),official
+AC-HP-1977-035,hp,Himachal Pradesh,1990,3,0,35,Gangath,Scheduled Castes,1,46045,30664,66.6,6,Des Raj,BJP,20944,Girdhari Lal,INC,7345,Sham Lal,CPI,1186,13599,44.35,Lok Dhaba (ECI),official
+AC-HP-1977-036,hp,Himachal Pradesh,1990,3,0,36,Jawali,,1,49919,38580,77.3,7,Sujan Singh Pathania,INC,19508,Rajan Sushant,BJP,17787,Balbir Singh,CPI,675,1721,4.46,Lok Dhaba (ECI),official
+AC-HP-1977-037,hp,Himachal Pradesh,1990,3,0,37,Guler,,1,38314,28139,73.4,5,Harbans Singh Rana,BJP,15140,Chander Kumar,INC,12099,Gurcharan Dass,BSP,499,3041,10.81,Lok Dhaba (ECI),official
+AC-HP-1977-038,hp,Himachal Pradesh,1990,3,0,38,Jaswan,,1,37230,25846,69.4,6,Kashmir Singh Rana,BJP,14155,Viplove Thakur,INC,11036,Parkash Chand,DDP,286,3119,12.07,Lok Dhaba (ECI),official
+AC-HP-1977-039,hp,Himachal Pradesh,1990,3,0,39,Pragpur,Scheduled Castes,1,43548,32038,73.6,7,Virender Kumar,BJP,20197,Yog Raj,INC,11359,Amar Singh Azad,BSP,139,8838,27.59,Lok Dhaba (ECI),official
+AC-HP-1977-040,hp,Himachal Pradesh,1990,3,0,40,Jawalamukhi,,1,41600,28851,69.3,11,Dhani Ram,BJP,19152,Sushil Chand Rattan,INC,7037,Ishwar Chand,ICS(SCS),1341,12115,41.99,Lok Dhaba (ECI),official
+AC-HP-1977-041,hp,Himachal Pradesh,1990,3,0,41,Thural,,1,38784,24290,62.6,10,Kanwar Durga Chand,JD,12626,Aditya Dev Chand,INC,5730,Amar Singh,IND,2359,6896,28.39,Lok Dhaba (ECI),official
+AC-HP-1977-042,hp,Himachal Pradesh,1990,3,0,42,Rajgir,Scheduled Castes,1,38909,25014,64.3,7,Atma Ram,BJP,13517,Milkh Ram Goma,INC,7861,Piar Chand,CPI,2930,5656,22.61,Lok Dhaba (ECI),official
+AC-HP-1977-043,hp,Himachal Pradesh,1990,3,0,43,Baijnath,,1,44657,29625,66.3,8,Dulo Ram,BJP,16371,Sant Ram,INC,12576,Diwan Chand,DDP,173,3795,12.81,Lok Dhaba (ECI),official
+AC-HP-1977-044,hp,Himachal Pradesh,1990,3,0,44,Palampur,,1,45360,30850,68.0,9,Shanta Kumar,BJP,18012,Brij Bihari Lal,INC,12050,Jagir Chand Katoch,IND,288,5962,19.33,Lok Dhaba (ECI),official
+AC-HP-1977-045,hp,Himachal Pradesh,1990,3,0,45,Sulah,,1,38512,26419,68.6,5,Shanta Kumar,BJP,14930,Man Chand Rana,INC,10664,Pritam Paharia,CPI,610,4266,16.15,Lok Dhaba (ECI),official
+AC-HP-1977-046,hp,Himachal Pradesh,1990,3,0,46,Nagrota,,1,44547,32417,72.8,8,Ram Chand Bhatia,BJP,17346,Hardyal,INC,12489,Madan Lal,CPI,1904,4857,14.98,Lok Dhaba (ECI),official
+AC-HP-1977-047,hp,Himachal Pradesh,1990,3,0,47,Shahpur,,1,44477,30938,69.6,11,Vijai Singh Mankotia,JD,17130,Ajit Pal,INC,12677,Dwarika Prasad,IND,317,4453,14.39,Lok Dhaba (ECI),official
+AC-HP-1977-048,hp,Himachal Pradesh,1990,3,0,48,Dharamsala,,1,41660,26876,64.5,11,Kishan Chand,BJP,18666,Mool Raj Padha,INC,5003,Kamlesh Kumar,IND,1264,13663,50.84,Lok Dhaba (ECI),official
+AC-HP-1977-049,hp,Himachal Pradesh,1990,3,0,49,Kangra,,1,48119,33462,69.5,7,Vidya Sagar,BJP,24729,Hari Krishan Chand,INC,7899,Virender Kumar,BSP,241,16830,50.3,Lok Dhaba (ECI),official
+AC-HP-1977-050,hp,Himachal Pradesh,1990,3,0,50,Bhattiyat,,1,40751,25219,61.9,4,Shiv Kumar,JD,15620,Kuldip Singh,INC,8589,Bishamber Das,IND,840,7031,27.88,Lok Dhaba (ECI),official
+AC-HP-1977-051,hp,Himachal Pradesh,1990,3,0,51,Banikhet,,1,55412,31062,56.1,7,Gandharv Singh,BJP,11962,Asha Kumari,INC,10464,Daulat Ram Nirdoshi,CPI,8158,1498,4.82,Lok Dhaba (ECI),official
+AC-HP-1977-052,hp,Himachal Pradesh,1990,3,0,52,Rajnagar,Scheduled Castes,1,44768,27504,61.4,5,Mohan Lal,BJP,17127,Nand Kumar,INC,9549,Sukh Dev,CPI,657,7578,27.55,Lok Dhaba (ECI),official
+AC-HP-1977-053,hp,Himachal Pradesh,1990,3,0,53,Chamba,,1,45528,30716,67.5,5,Kishori Lal,BJP,17938,Sagar Chand,INC,12189,Daya Sheel,DDP,232,5749,18.72,Lok Dhaba (ECI),official
+AC-HP-1977-054,hp,Himachal Pradesh,1990,3,0,54,Bharmour,Scheduled Tribes,1,36846,25029,67.9,5,Tulsi Ram,BJP,15727,Thakur Singh,INC,8106,Parshotam,CPI,709,7621,30.45,Lok Dhaba (ECI),official
+AC-HP-1977-055,hp,Himachal Pradesh,1990,3,0,55,Lahaul And Spiti,Scheduled Tribes,1,18134,12923,71.3,4,Phunchog Rai,INC,6533,Hishe Dogia,BJP,5082,Amar Singh,CPM,1254,1451,11.23,Lok Dhaba (ECI),official
+AC-HP-1977-057,hp,Himachal Pradesh,1990,3,0,57,Banjar,,1,59382,43501,73.3,8,Karan Singh,BJP,22084,Satya Prakash Thakur,INC,16948,Dile Ram Shabab,ICS(SCS),3990,5136,11.81,Lok Dhaba (ECI),official
+AC-HP-1977-058,hp,Himachal Pradesh,1990,3,0,58,Ani,Scheduled Castes,1,55575,33238,59.8,3,Khub Ram,BJP,22407,Diwan Singh,INC,9569,Talku Ram,CPI,1262,12838,38.62,Lok Dhaba (ECI),official
+AC-HP-1977-059,hp,Himachal Pradesh,1990,3,0,59,Karsog,Scheduled Castes,1,42317,23627,55.8,6,Joginder Pal,BJP,15855,Mansa Ram,INC,3995,Mast Ram,IND,2220,11860,50.2,Lok Dhaba (ECI),official
+AC-HP-1977-060,hp,Himachal Pradesh,1990,3,0,60,Chachiot,,1,43047,30448,70.7,7,Moti Ram,JD,12654,Vir Singh,IND,7072,Shiv Lal,INC,5822,5582,18.33,Lok Dhaba (ECI),official
+AC-HP-1977-061,hp,Himachal Pradesh,1990,3,0,61,Nachan,Scheduled Castes,1,42126,29468,70.0,7,Dile Ram,BJP,16334,Tek Chand,INC,11858,Ramji Dass,CPM,571,4476,15.19,Lok Dhaba (ECI),official
+AC-HP-1977-062,hp,Himachal Pradesh,1990,3,0,62,Sundernagar,,1,35147,25096,71.4,5,Roop Singh,BJP,15778,Sher Singh,INC,8641,Bhup Chand,BSP,441,7137,28.44,Lok Dhaba (ECI),official
+AC-HP-1977-063,hp,Himachal Pradesh,1990,3,0,63,Balh,Scheduled Castes,1,49402,36243,73.4,6,Damodar Dass,BJP,24088,Piru Ram,INC,10900,Kanshi Ram,BSP,711,13188,36.39,Lok Dhaba (ECI),official
+AC-HP-1977-064,hp,Himachal Pradesh,1990,3,0,64,Gopalpur,,1,48832,34720,71.1,8,Leela,BJP,17021,Rangila Ram,INC,16581,Teg Singh,IND,417,440,1.27,Lok Dhaba (ECI),official
+AC-HP-1977-065,hp,Himachal Pradesh,1990,3,0,65,Dharampur,,1,44992,29629,65.8,5,Mahender Singh,IND,11970,Priya Brat,BJP,8248,Natha Singh,INC,8168,3722,12.56,Lok Dhaba (ECI),official
+AC-HP-1977-066,hp,Himachal Pradesh,1990,3,0,66,Joginder Nagar,,1,45215,29384,65.0,13,Gulab Singh,INC,15924,Rattan Lal,JD,11571,Karam Chand,IND,671,4353,14.81,Lok Dhaba (ECI),official
+AC-HP-1977-067,hp,Himachal Pradesh,1990,3,0,67,Darang,,1,49415,35329,71.5,6,Dina Nath,BJP,18980,Kaul Singh,INC,15699,Puran Singh,DDP,245,3281,9.29,Lok Dhaba (ECI),official
+AC-HP-1977-068,hp,Himachal Pradesh,1990,3,0,68,Mandi,,1,47722,31643,66.3,6,Kanhaiya Lal,BJP,19732,Durga Dutt Thakur,INC,10842,Sant Ram,BSP,443,8890,28.09,Lok Dhaba (ECI),official
+AC-HP-1977-001,hp,Himachal Pradesh,1993,9,0,1,Kinnaur,Scheduled Tribes,1,40923,26938,65.8,4,Dev Raj Negi,INC,13746,Thakur Sen Negi,BJP,12864,Akal Jeet Negi,BSP,225,882,3.27,Lok Dhaba (ECI),official
+AC-HP-1977-002,hp,Himachal Pradesh,1993,9,0,2,Rampur,Scheduled Castes,1,48340,34102,70.5,3,Singhi Ram,INC,24116,Ninzoo Ram,BJP,9638,Hari Dass,BSP,348,14478,42.45,Lok Dhaba (ECI),official
+AC-HP-1977-003,hp,Himachal Pradesh,1993,9,0,3,Rohru,,1,49435,34988,70.8,5,Virbhadra Singh,INC,26976,Khushi Ram Balnath,BJP,7030,Bihari Lal,IND,509,19946,57.01,Lok Dhaba (ECI),official
+AC-HP-1977-004,hp,Himachal Pradesh,1993,9,0,4,Jubbal-Kotkhai,,1,44260,31547,71.3,3,Ram Lal,INC,21745,Rajpal Singh Chauhan,IND,4922,Narinder Bragta,BJP,4880,16823,53.33,Lok Dhaba (ECI),official
+AC-HP-1977-005,hp,Himachal Pradesh,1993,9,0,5,Chopal,,1,39787,28765,72.3,4,Yogendra Chandra,IND,16796,Kanwar Uday Singh,INC,6490,Radha Raman Shastri,BJP,5304,10306,35.83,Lok Dhaba (ECI),official
+AC-HP-1977-006,hp,Himachal Pradesh,1993,9,0,6,Kumarsain,,1,45110,32599,72.3,2,Jai Bihari Lal Khachi,INC,21612,Bhagat Ram Chauhan,BJP,10987,,,,10625,32.59,Lok Dhaba (ECI),official
+AC-HP-1977-007,hp,Himachal Pradesh,1993,9,0,7,Theog,,1,42452,34772,81.9,2,Rakesh Verma,BJP,18088,Vidya Stokes,INC,16684,,,,1404,4.04,Lok Dhaba (ECI),official
+AC-HP-1977-008,hp,Himachal Pradesh,1993,9,0,8,Simla,,1,58614,35105,59.9,7,Rakesh Singha,CPM,11854,Harbhajan Singh Bhajji,INC,11695,Suresh Bhardwaj,BJP,11363,159,0.45,Lok Dhaba (ECI),official
+AC-HP-1977-009,hp,Himachal Pradesh,1993,9,0,9,Kasumpti,Scheduled Castes,1,59799,35435,59.3,3,Charanjiv Lal Kashyap,INC,20688,Roup Dass Kashyap,BJP,14455,Chet Ram Kashyap,IND,292,6233,17.59,Lok Dhaba (ECI),official
+AC-HP-1977-010,hp,Himachal Pradesh,1993,9,0,10,Arki,,1,42454,28842,67.9,6,Dharam Pal,INC,17077,Nagin Chander Pal,BJP,11350,Devender Sharma,DDP,170,5727,19.86,Lok Dhaba (ECI),official
+AC-HP-1977-011,hp,Himachal Pradesh,1993,9,0,11,Doon,,1,49492,38209,77.2,9,Lajja Ram,INC,14622,Ram Partap Chandel,IND,14059,Inder Pal Singh,BJP,4768,563,1.47,Lok Dhaba (ECI),official
+AC-HP-1977-012,hp,Himachal Pradesh,1993,9,0,12,Nalagarh,,1,50846,39038,76.8,7,Vijyendra Singh,INC,17969,Kehar Singh,BJP,12273,Hari Naryan Singh Saini,BSP,6166,5696,14.59,Lok Dhaba (ECI),official
+AC-HP-1977-013,hp,Himachal Pradesh,1993,9,0,13,Kasauli,Scheduled Castes,1,43881,28829,65.7,4,Raghu Raj,INC,16750,Virender Kashyap,BJP,10956,Kirpal Dharampuri,JD,775,5794,20.1,Lok Dhaba (ECI),official
+AC-HP-1977-014,hp,Himachal Pradesh,1993,9,0,14,Solan,,1,50283,35996,71.6,11,Krishna Mohini,INC,23177,Mohinder Nath Sofat,BJP,11583,Nagdish Bhardwaj,CPI,598,11594,32.21,Lok Dhaba (ECI),official
+AC-HP-1977-015,hp,Himachal Pradesh,1993,9,0,15,Pachhad,Scheduled Castes,1,43695,33086,75.7,4,Gangu Ram Musafir,INC,19021,Ram Parkash,BJP,12649,Naresh Kumar,CPI,1322,6372,19.26,Lok Dhaba (ECI),official
+AC-HP-1977-016,hp,Himachal Pradesh,1993,9,0,16,Rainka,Scheduled Castes,1,39724,27917,70.3,5,Prem Singh,INC,15500,Mohan Lal Azad,BJP,11786,Rati Ram,IND,371,3714,13.3,Lok Dhaba (ECI),official
+AC-HP-1977-017,hp,Himachal Pradesh,1993,9,0,17,Shillai,,1,40302,31346,77.8,2,Harsh Vardhan,INC,19092,Jagat Singh Negi,BJP,12254,,,,6838,21.81,Lok Dhaba (ECI),official
+AC-HP-1977-018,hp,Himachal Pradesh,1993,9,0,18,Paonta Doon,,1,53149,43125,81.1,5,Rattan Singh,INC,21238,Fateh Singh,BJP,15648,Kirnesh Jung,JD,5183,5590,12.96,Lok Dhaba (ECI),official
+AC-HP-1977-019,hp,Himachal Pradesh,1993,9,0,19,Nahan,,1,44050,32745,74.3,6,Kush Parmar,INC,15922,Shyam Sharma,JD,9070,Vinay Kumar,BJP,6769,6852,20.93,Lok Dhaba (ECI),official
+AC-HP-1977-020,hp,Himachal Pradesh,1993,9,0,20,Kotkehloor,,1,46460,36211,77.9,6,Ram Lal Thakur,INC,18985,Krishan Kumar Kaushal,CPI,10245,Sada Ram Thakur,BJP,6289,8740,24.14,Lok Dhaba (ECI),official
+AC-HP-1977-021,hp,Himachal Pradesh,1993,9,0,21,Bilaspur,,1,46229,33741,73.0,10,Jagat Prakash Nadda,BJP,17500,Babu Ram Gautam,INC,15274,Madan Lal,BSP,475,2226,6.6,Lok Dhaba (ECI),official
+AC-HP-1977-022,hp,Himachal Pradesh,1993,9,0,22,Ghumarwin,,1,50602,36496,72.1,5,Kashmir Singh,INC,20603,Karam Dev Dharmani,BJP,15019,Z. A. Bhutto,CPI,725,5584,15.3,Lok Dhaba (ECI),official
+AC-HP-1977-023,hp,Himachal Pradesh,1993,9,0,23,Geharwin,Scheduled Castes,1,46571,34437,74.0,5,Beeru Ram Kishore,INC,20604,Kondal Rihi Ram,BJP,13304,Pyar Singh,BSP,280,7300,21.2,Lok Dhaba (ECI),official
+AC-HP-1977-024,hp,Himachal Pradesh,1993,9,0,24,Nadaun,,1,46952,31289,66.6,11,Narain Chand Prashar,INC,15571,Raghubir Singh,BJP,14506,Atam Parkash,IND,540,1065,3.4,Lok Dhaba (ECI),official
+AC-HP-1977-025,hp,Himachal Pradesh,1993,9,0,25,Hamirpur,,1,49919,35093,70.3,7,Jagdev Chand,BJP,17559,Anita Verma,INC,16413,Kashmir Singh,CPM,696,1146,3.27,Lok Dhaba (ECI),official
+AC-HP-1977-026,hp,Himachal Pradesh,1993,9,0,26,Bamsan,,1,47188,29534,62.6,13,Kuldeep Singh Pathania,INC,13657,Lashkari Ram,BJP,13442,Nambardar Balbir Singh,IND,796,215,0.73,Lok Dhaba (ECI),official
+AC-HP-1977-027,hp,Himachal Pradesh,1993,9,0,27,Mewa,Scheduled Castes,1,50796,34520,68.0,6,Ishwar Dass Dhiman,BJP,17134,Neeraj Kumar,INC,16687,Zulfi Ram,BSP,338,447,1.29,Lok Dhaba (ECI),official
+AC-HP-1977-028,hp,Himachal Pradesh,1993,9,0,28,Nadaunta,,1,52256,35216,67.4,10,Manjit Singh,IND,11821,Ram Rattan Sharma,BJP,11650,Rajindra Zar,INC,8656,171,0.49,Lok Dhaba (ECI),official
+AC-HP-1977-029,hp,Himachal Pradesh,1993,9,0,29,Gagret,Scheduled Castes,1,48400,30650,63.3,4,Kuldeep Kumar,INC,18059,Sadhu Ram,BJP,10871,Usha Devi,BSP,1412,7188,23.45,Lok Dhaba (ECI),official
+AC-HP-1977-030,hp,Himachal Pradesh,1993,9,0,30,Chintpurni,,1,50238,33298,66.3,8,Hari Datt,IND,14060,Ganesh Datt Bharwal,INC,8247,Sushma Shamra,BJP,8074,5813,17.46,Lok Dhaba (ECI),official
+AC-HP-1977-031,hp,Himachal Pradesh,1993,9,0,31,Santokgarh,,1,62419,39231,62.9,7,Vijay Kumar Joshi,INC,13292,Kashmiri Lal Joshi,BJP,10061,Kashmiri Lal Vahati,BSP,9036,3231,8.24,Lok Dhaba (ECI),official
+AC-HP-1977-032,hp,Himachal Pradesh,1993,9,0,32,Una,,1,63077,45170,71.6,5,O. P. Rattan,INC,14014,Virender Gautam,IND,13212,Vaiya Das Raj,BJP,11669,802,1.78,Lok Dhaba (ECI),official
+AC-HP-1977-033,hp,Himachal Pradesh,1993,9,0,33,Kutlehar,,1,48010,32069,66.8,5,Ram Dass Malangar,BJP,14846,Ram Nath Sharma,INC,13874,Ranjeet Singh,JD,2188,972,3.03,Lok Dhaba (ECI),official
+AC-HP-1977-034,hp,Himachal Pradesh,1993,9,0,34,Nurpur,,1,58598,45744,78.1,7,Sat Mahajan,INC,28961,Megh Raj Awasthi,BJP,13870,Karan Chand (Kc),BSP,2437,15091,32.99,Lok Dhaba (ECI),official
+AC-HP-1977-035,hp,Himachal Pradesh,1993,9,0,35,Gangath,Scheduled Castes,1,50866,37296,73.3,8,Durga Dass,INC,16036,Des Raj,BJP,13448,Pyare Lal,IND,5315,2588,6.94,Lok Dhaba (ECI),official
+AC-HP-1977-036,hp,Himachal Pradesh,1993,9,0,36,Jawali,,1,52062,39216,75.3,7,Sujan Singh Pathania,INC,19409,Rajan Sushant,BJP,17773,Fouza Singh Sombal,IND,994,1636,4.17,Lok Dhaba (ECI),official
+AC-HP-1977-037,hp,Himachal Pradesh,1993,9,0,37,Guler,,1,39548,31101,78.6,6,Chander Kumar,INC,19051,Harbans Rana,BJP,10308,Gulshan,IND,941,8743,28.11,Lok Dhaba (ECI),official
+AC-HP-1977-038,hp,Himachal Pradesh,1993,9,0,38,Jaswan,,1,39825,27800,69.8,9,Viplove Thakur,INC,16283,Kashmir Singh Rana,BJP,8523,Dasaundhi Ram,IND,1184,7760,27.91,Lok Dhaba (ECI),official
+AC-HP-1977-039,hp,Himachal Pradesh,1993,9,0,39,Pragpur,Scheduled Castes,1,44691,32148,71.9,6,Virender Kumar,BJP,13685,Yog Raj,IND,11968,Pritam Chand Sheria,INC,5520,1717,5.34,Lok Dhaba (ECI),official
+AC-HP-1977-040,hp,Himachal Pradesh,1993,9,0,40,Jawalamukhi,,1,45173,31802,70.4,9,Kewal Singh,INC,16558,Dhani Ram,BJP,13569,Parkash Chand,BSP,499,2989,9.4,Lok Dhaba (ECI),official
+AC-HP-1977-041,hp,Himachal Pradesh,1993,9,0,41,Thural,,1,40462,27967,69.1,7,Ravinder Singh Ravi,BJP,13685,Kanwar Durga Chand,IND,12764,Dhari Ram,BSP,992,921,3.29,Lok Dhaba (ECI),official
+AC-HP-1977-042,hp,Himachal Pradesh,1993,9,0,42,Rajgir,Scheduled Castes,1,40846,28654,70.2,7,Milkhi Ram Goma,INC,16035,Atma Ram,BJP,11090,Sher Singh,CPI,671,4945,17.26,Lok Dhaba (ECI),official
+AC-HP-1977-043,hp,Himachal Pradesh,1993,9,0,43,Baijnath,,1,55458,33143,59.8,7,Sant Ram,INC,18276,Dulo Ram,BJP,13477,Anand Bhanwal,JD,660,4799,14.48,Lok Dhaba (ECI),official
+AC-HP-1977-044,hp,Himachal Pradesh,1993,9,0,44,Palampur,,1,48754,37126,76.2,5,Brij Bihari Lal,INC,21212,Shiv Kumar,BJP,14702,Ramesh Chand,CPI,972,6510,17.53,Lok Dhaba (ECI),official
+AC-HP-1977-045,hp,Himachal Pradesh,1993,9,0,45,Sulah,,1,39317,30328,77.1,4,Man Chand Rana,INC,16745,Shanta Kumar,BJP,13478,Subhash,HKP,62,3267,10.77,Lok Dhaba (ECI),official
+AC-HP-1977-046,hp,Himachal Pradesh,1993,9,0,46,Nagrota,,1,49249,37122,75.4,9,Hardyal Choudhary,IND,19085,Chaudhary Ram Chand,BJP,10366,Parshotam Lal Choudhary,INC,4651,8719,23.49,Lok Dhaba (ECI),official
+AC-HP-1977-047,hp,Himachal Pradesh,1993,9,0,47,Shahpur,,1,46776,35974,76.9,8,Vijay Singh Mankotia,INC,17972,Sarveen Choudhary,BJP,16691,Parveen Singh,JD,476,1281,3.56,Lok Dhaba (ECI),official
+AC-HP-1977-048,hp,Himachal Pradesh,1993,9,0,48,Dharamsala,,1,43576,31881,73.2,12,Kishan Kapoor,BJP,11950,Chandresh Kumari,INC,11533,Mool Raj Padha,IND,4457,417,1.31,Lok Dhaba (ECI),official
+AC-HP-1977-049,hp,Himachal Pradesh,1993,9,0,49,Kangra,,1,52314,37803,72.3,8,Daulat Ram,INC,20658,Vidya Sagar,BJP,14342,Pushpa Choudhary,IND,1503,6316,16.71,Lok Dhaba (ECI),official
+AC-HP-1977-050,hp,Himachal Pradesh,1993,9,0,50,Bhattiyat,,1,42825,30059,70.2,4,Kuldeep Singh,IND,13595,Brij Lal,BJP,8681,Shiv Kumar,INC,7596,4914,16.35,Lok Dhaba (ECI),official
+AC-HP-1977-051,hp,Himachal Pradesh,1993,9,0,51,Banikhet,,1,57720,39336,68.2,3,Asha Kumari,INC,19079,Gandharv Singh,BJP,13673,Daulat Ram,CPI,6584,5406,13.74,Lok Dhaba (ECI),official
+AC-HP-1977-052,hp,Himachal Pradesh,1993,9,0,52,Rajnagar,Scheduled Castes,1,47626,32482,68.2,2,Vidhya Dhar,INC,18563,Mohan Lal,BJP,13919,,,,4644,14.3,Lok Dhaba (ECI),official
+AC-HP-1977-053,hp,Himachal Pradesh,1993,9,0,53,Chamba,,1,47699,34309,71.9,4,Harsh Mahajan,INC,20435,Kishori Lal,BJP,13585,Puran Chand,IND,168,6850,19.97,Lok Dhaba (ECI),official
+AC-HP-1977-054,hp,Himachal Pradesh,1993,9,0,54,Bharmour,Scheduled Tribes,1,39486,24015,60.8,6,Thakar Singh,IND,10225,Tulshi Ram,BJP,8948,Brahmanand,INC,4194,1277,5.32,Lok Dhaba (ECI),official
+AC-HP-1977-055,hp,Himachal Pradesh,1993,9,0,55,Lahaul And Spiti,Scheduled Tribes,1,18784,11740,62.5,3,Phunchog Rai,INC,6509,Hishe Dogia,BJP,5067,Shiv Chand,IND,164,1442,12.28,Lok Dhaba (ECI),official
+AC-HP-1977-056,hp,Himachal Pradesh,1993,9,0,56,Kulu,,1,70806,51496,72.7,8,Raj Krishan Gour,INC,29077,Kunj Lal,BJP,20423,Sar Chand,CPM,786,8654,16.81,Lok Dhaba (ECI),official
+AC-HP-1977-057,hp,Himachal Pradesh,1993,9,0,57,Banjar,,1,64922,48614,74.9,6,Satya Parkash Thakur,INC,24539,Karan Singh,BJP,22518,Rupender Singh,JD,764,2021,4.16,Lok Dhaba (ECI),official
+AC-HP-1977-058,hp,Himachal Pradesh,1993,9,0,58,Ani,Scheduled Castes,1,61417,40147,65.4,5,Ishwar Dass,INC,20436,Tej Ram,BJP,18320,Talku Ram,CPI,846,2116,5.27,Lok Dhaba (ECI),official
+AC-HP-1977-059,hp,Himachal Pradesh,1993,9,0,59,Karsog,Scheduled Castes,1,46177,28759,62.3,4,Mast Ram,INC,19371,Joginder Pal,BJP,9144,Man Dass,JD,132,10227,35.56,Lok Dhaba (ECI),official
+AC-HP-1977-060,hp,Himachal Pradesh,1993,9,0,60,Chachiot,,1,47556,34592,72.7,9,Moti Ram,INC,9944,Jai Ram,BJP,7993,Vir Singh,IND,5592,1951,5.64,Lok Dhaba (ECI),official
+AC-HP-1977-061,hp,Himachal Pradesh,1993,9,0,61,Nachan,Scheduled Castes,1,47556,36322,76.4,5,Tek Chand,IND,20120,Dile Ram,BJP,12814,Sohan Lal,INC,3021,7306,20.11,Lok Dhaba (ECI),official
+AC-HP-1977-062,hp,Himachal Pradesh,1993,9,0,62,Sundernagar,,1,36684,27889,76.0,4,Sher Singh,INC,16380,Roop Singh,BJP,10843,Chander Mani,BSP,536,5537,19.85,Lok Dhaba (ECI),official
+AC-HP-1977-063,hp,Himachal Pradesh,1993,9,0,63,Balh,Scheduled Castes,1,55406,38855,70.1,10,Nek Ram,INC,19050,Damodar Dass,BJP,14860,Narpat Ram Chauhan,BSP,1651,4190,10.78,Lok Dhaba (ECI),official
+AC-HP-1977-064,hp,Himachal Pradesh,1993,9,0,64,Gopalpur,,1,51389,39060,76.0,5,Rangila Ram Rao,INC,25960,Randhir Singh Chamdel,BJP,12552,Dina Nath Panchal,BSP,320,13408,34.33,Lok Dhaba (ECI),official
+AC-HP-1977-065,hp,Himachal Pradesh,1993,9,0,65,Dharampur,,1,46808,33026,70.6,6,Mahender Singh,INC,20065,Preay Brat,BJP,11737,Roshan Lal,IND,545,8328,25.22,Lok Dhaba (ECI),official
+AC-HP-1977-066,hp,Himachal Pradesh,1993,9,0,66,Joginder Nagar,,1,46951,34028,72.5,7,Gulab Singh,INC,18412,Ganga Ram Jamwal,BJP,11070,Kishori Lal,CPM,2282,7342,21.58,Lok Dhaba (ECI),official
+AC-HP-1977-067,hp,Himachal Pradesh,1993,9,0,67,Darang,,1,53547,39722,74.2,6,Kaul Singh,INC,22482,Dina Nath,BJP,15848,Kanshi Ram,BSP,636,6634,16.7,Lok Dhaba (ECI),official
+AC-HP-1977-068,hp,Himachal Pradesh,1993,9,0,68,Mandi,,1,51038,35343,69.2,6,Anil Sharma,INC,23134,Kanhaiya Lal,BJP,10712,Sant Ram Badhan,BSP,806,12422,35.15,Lok Dhaba (ECI),official
+AC-HP-1977-025,hp,Himachal Pradesh,1994,,1,25,Hamirpur,,1,49919,35217,70.5,2,Anita Verma,INC,17955,Narinder Thakur,BJP,17262,,,,693,1.97,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-HP-1977-001,hp,Himachal Pradesh,1995,,1,1,Kinnaur,Scheduled Tribes,1,40923,31619,77.3,2,Jagat Singh Negi,INC,17056,Chet Ram Negi,BJP,14563,,,,2493,7.88,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-HP-1977-045,hp,Himachal Pradesh,1995,,1,45,Sulah,,1,39317,27051,68.8,2,K. Durga Chand,INC,15154,B. S. Parmar,BJP,11897,,,,3257,12.04,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-HP-1977-008,hp,Himachal Pradesh,1996,,1,8,Shimla,,1,70841,34943,49.3,6,Adarsh Kumar,INC,14211,Suresh Bhardwaj,BJP,11433,Om Prakash,CPM,8584,2778,7.95,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-HP-1977-034,hp,Himachal Pradesh,1996,,1,34,Nurpur,,1,63176,42900,67.9,4,Ranjit Singh Bakshashi,INC,20511,Rakesh Pathania,BJP,19422,Karan Chand,BSP,2847,1089,2.54,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-HP-1977-043,hp,Himachal Pradesh,1998,,1,43,Baijnath,,1,55318,36489,66.0,6,Dulo Ram,BJP,21092,Sudhir Sharma,INC,14195,Udho Ram,BSP,619,6897,18.9,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-HP-1977-001,hp,Himachal Pradesh,1998,6,0,1,Kinnaur,Scheduled Tribes,1,47263,33619,71.1,4,Chet Ram Negi,BJP,16667,Jagat Singh Negi,INC,13347,Sambub Chhosfale Negi,HVC,2473,3320,9.88,Lok Dhaba (ECI),official
+AC-HP-1977-002,hp,Himachal Pradesh,1998,6,0,2,Rampur,Scheduled Castes,1,56687,39745,70.1,4,Singhi Ram,INC,23338,Ninzoo Ram,BJP,8773,Vishesher Lal,IND,7388,14565,36.65,Lok Dhaba (ECI),official
+AC-HP-1977-003,hp,Himachal Pradesh,1998,6,0,3,Rohru,,1,57149,41571,72.7,4,Virbhadra Singh,INC,33637,Khushi Ram,BJP,7489,Goverdhan,JD,297,26148,62.9,Lok Dhaba (ECI),official
+AC-HP-1977-004,hp,Himachal Pradesh,1998,6,0,4,Jubbal-Kotkhai,,1,49777,34269,68.8,4,Ram Lal,INC,23762,Raj Pal,JD,5728,Suresh Chauhan,BJP,4062,18034,52.62,Lok Dhaba (ECI),official
+AC-HP-1977-005,hp,Himachal Pradesh,1998,6,0,5,Chopal,,1,45157,32460,71.9,4,Yogendra Chandar,INC,18972,Kewal Rama Chauhan,HVC,6735,Radha Raman Shastri,BJP,6276,12237,37.7,Lok Dhaba (ECI),official
+AC-HP-1977-006,hp,Himachal Pradesh,1998,6,0,6,Kumarsain,,1,49913,35488,71.1,3,Jai Bihari Lal Khachi,INC,19492,Ghanshyam Dass,IND,9917,Sandeep Kumar,BJP,6079,9575,26.98,Lok Dhaba (ECI),official
+AC-HP-1977-007,hp,Himachal Pradesh,1998,6,0,7,Theog,,1,49058,38517,78.5,4,Vidya Stokes,INC,21926,Rakesh Varma,BJP,15844,Chandan Jogi,IND,384,6082,15.79,Lok Dhaba (ECI),official
+AC-HP-1977-008,hp,Himachal Pradesh,1998,6,0,8,Simla,,1,73148,31236,42.7,3,Narinder Bragta,BJP,14758,Harbhajan Singh Bhajji,INC,12155,Om Prakash,CPM,4323,2603,8.33,Lok Dhaba (ECI),official
+AC-HP-1977-009,hp,Himachal Pradesh,1998,6,0,9,Kasumpti,Scheduled Castes,1,72588,38981,53.7,3,Roop Dass Kashyap,BJP,19700,Shonkia Ram Kashyap,INC,17786,Tarsem Bharti,HVC,1495,1914,4.91,Lok Dhaba (ECI),official
+AC-HP-1977-010,hp,Himachal Pradesh,1998,6,0,10,Arki,,1,48716,34147,70.1,5,Dharam Pal Thakur,INC,14327,Nagin Chandra Pal,BJP,13749,Inder Singh Thakur,HVC,3850,578,1.69,Lok Dhaba (ECI),official
+AC-HP-1977-011,hp,Himachal Pradesh,1998,6,0,11,Doon,,1,54383,41762,76.8,6,Lajja Ram,INC,16002,Vinod Kumari Chander,IND,12854,Bhagwan Dass,IND,6028,3148,7.54,Lok Dhaba (ECI),official
+AC-HP-1977-012,hp,Himachal Pradesh,1998,6,0,12,Nalagarh,,1,55936,43061,77.0,5,Hari Narayan Singh,BJP,23435,Vijayendra Singh,INC,18105,Khaminder Singh,CPI,770,5330,12.38,Lok Dhaba (ECI),official
+AC-HP-1977-013,hp,Himachal Pradesh,1998,6,0,13,Kasauli,Scheduled Castes,1,49780,31600,63.5,5,Raghu Raj,INC,14113,Chaman Lall,HVC,8541,Satya Pal Kamboj,BJP,8418,5572,17.63,Lok Dhaba (ECI),official
+AC-HP-1977-014,hp,Himachal Pradesh,1998,6,0,14,Solan,,1,55805,36378,65.2,7,Krishna Mohini,INC,12210,Mohinder Nath Sofat,BJP,12184,Haminder Singh Thakur,IND,9739,26,0.07,Lok Dhaba (ECI),official
+AC-HP-1977-015,hp,Himachal Pradesh,1998,6,0,15,Pachhad,Scheduled Castes,1,49481,37513,75.8,3,Gangu Ram Musafir,INC,24208,Kali Dass Kashyap,BJP,9832,Subhash Chand,HVC,3473,14376,38.32,Lok Dhaba (ECI),official
+AC-HP-1977-016,hp,Himachal Pradesh,1998,6,0,16,Rainka,Scheduled Castes,1,43280,31049,71.7,4,Prem Singh,INC,20590,Roop Singh,BJP,9352,Chander Sain,HVC,632,11238,36.19,Lok Dhaba (ECI),official
+AC-HP-1977-017,hp,Himachal Pradesh,1998,6,0,17,Shillai,,1,44048,34083,77.4,4,Harsh Wardhan,INC,21234,Jagat Singh,BJP,11646,Sita Ram,HVC,693,9588,28.13,Lok Dhaba (ECI),official
+AC-HP-1977-018,hp,Himachal Pradesh,1998,6,0,18,Paonta Doon,,1,61228,46466,75.9,8,Rattan Singh,INC,15569,Sukh Ram,BJP,13149,Kirnesh Jung,IND,12697,2420,5.21,Lok Dhaba (ECI),official
+AC-HP-1977-019,hp,Himachal Pradesh,1998,6,0,19,Nahan,,1,50223,35099,69.9,6,Kush Parmar,INC,14798,Shyama Sharma,BJP,11808,Sada Nand Chauhan,JD,7230,2990,8.52,Lok Dhaba (ECI),official
+AC-HP-1977-020,hp,Himachal Pradesh,1998,6,0,20,Kotkehloor,,1,51629,40126,77.7,6,Ram Lal Thakur,INC,20381,Krishan Kumar,BJP,17321,Hari Lal,CPI,1337,3060,7.63,Lok Dhaba (ECI),official
+AC-HP-1977-021,hp,Himachal Pradesh,1998,6,0,21,Bilaspur,,1,52333,37844,72.3,6,Jagat Prakash Nadda,BJP,21189,Babu Ram Gautam,INC,13140,Sada Ram Thakur,HVC,2195,8049,21.27,Lok Dhaba (ECI),official
+AC-HP-1977-022,hp,Himachal Pradesh,1998,6,0,22,Ghumarwin,,1,57326,40507,70.7,5,Kashmir Singh,INC,18066,Karam Dev,BJP,16527,Gian Chand,HVC,5105,1539,3.8,Lok Dhaba (ECI),official
+AC-HP-1977-023,hp,Himachal Pradesh,1998,6,0,23,Geharwin,Scheduled Castes,1,50336,36710,72.9,7,Rikhi Ram,BJP,18268,Beeru Ram,INC,16682,Bachiter Singh,HVC,1443,1586,4.32,Lok Dhaba (ECI),official
+AC-HP-1977-024,hp,Himachal Pradesh,1998,6,0,24,Nadaun,,1,50696,34648,68.3,6,Babu Ram Mandial,BJP,16917,Narain Chand Prashar,INC,16337,Prem Dass Pakhrolvi,HVC,790,580,1.67,Lok Dhaba (ECI),official
+AC-HP-1977-025,hp,Himachal Pradesh,1998,6,0,25,Hamirpur,,1,55352,38010,68.7,6,Urmila Thakur,BJP,20577,Anita Verma,INC,16387,Deepak Sharma,HVC,474,4190,11.02,Lok Dhaba (ECI),official
+AC-HP-1977-026,hp,Himachal Pradesh,1998,6,0,26,Bamsan,,1,48398,34329,70.9,6,Prem Kumar Dhumal,BJP,20715,Kuldeep Singh Pathania,INC,11887,Ranjit Singh Verma,HVC,1329,8828,25.72,Lok Dhaba (ECI),official
+AC-HP-1977-027,hp,Himachal Pradesh,1998,6,0,27,Mewa,Scheduled Castes,1,52727,37255,70.7,5,Ishwar Dass Dhiman,BJP,19949,Prem Kaushal,INC,14532,Dharam Dass,HVC,1486,5417,14.54,Lok Dhaba (ECI),official
+AC-HP-1977-028,hp,Himachal Pradesh,1998,6,0,28,Nadaunta,,1,54780,39295,71.7,7,Baldev Sharma,BJP,20706,Manjit Singh,INC,16021,Capt. Sri Ram,HVC,1314,4685,11.92,Lok Dhaba (ECI),official
+AC-HP-1977-029,hp,Himachal Pradesh,1998,6,0,29,Gagret,Scheduled Castes,1,48572,34231,70.5,6,Kuldeep Kumar,INC,17984,Satpaul,BJP,14480,Dharampaul,BSP,781,3504,10.24,Lok Dhaba (ECI),official
+AC-HP-1977-030,hp,Himachal Pradesh,1998,6,0,30,Chintpurni,,1,50192,34393,68.5,8,Parveen Sharma,BJP,12764,Hari Dutt,INC,12111,Ganesh Dutt Bherwal,BSP,7606,653,1.9,Lok Dhaba (ECI),official
+AC-HP-1977-031,hp,Himachal Pradesh,1998,6,0,31,Santokgarh,,1,61984,41371,66.7,7,Jai Krishan Sharma,BJP,13136,Onkar Sharma,INC,10825,Kashmiri Lal Bharwal,BSP,7992,2311,5.59,Lok Dhaba (ECI),official
+AC-HP-1977-032,hp,Himachal Pradesh,1998,6,0,32,Una,,1,66947,47498,71.0,7,Virender Gautam,INC,18201,Subhash Sahore,BJP,12427,O. P. Rattan,HVC,12283,5774,12.16,Lok Dhaba (ECI),official
+AC-HP-1977-033,hp,Himachal Pradesh,1998,6,0,33,Kutlehar,,1,49732,34722,69.8,8,Ram Dass Malangar,BJP,11660,Mahendra Pal,INC,11657,Ram Nath Sharma,IND,7977,3,0.01,Lok Dhaba (ECI),official
+AC-HP-1977-034,hp,Himachal Pradesh,1998,6,0,34,Nurpur,,1,65232,48710,74.7,7,Rakesh Pathania,BJP,24516,Ranjeet Singh Bakshi,INC,22110,Karan Chand (Kc),BSP,1633,2406,4.94,Lok Dhaba (ECI),official
+AC-HP-1977-035,hp,Himachal Pradesh,1998,6,0,35,Gangath,Scheduled Castes,1,54022,39423,73.0,5,Des Raj,BJP,18771,Bodh Raj,INC,18623,Karan Dass,BSP,1109,148,0.38,Lok Dhaba (ECI),official
+AC-HP-1977-036,hp,Himachal Pradesh,1998,6,0,36,Jawali,,1,56220,41699,74.2,5,Rajan Sushant,BJP,24041,Sujan Singh,INC,17014,Ramesh Chand,SP,292,7027,16.85,Lok Dhaba (ECI),official
+AC-HP-1977-037,hp,Himachal Pradesh,1998,6,0,37,Guler,,1,44800,32952,73.5,6,Chander Kumar,INC,18674,Harbans Singh Rana,BJP,13806,Azad Kumar,CPI,194,4868,14.77,Lok Dhaba (ECI),official
+AC-HP-1977-038,hp,Himachal Pradesh,1998,6,0,38,Jaswan,,1,43263,29856,69.0,5,Viplove Thakur,INC,14944,Bikram Singh,BJP,9081,Ramel Singh,HVC,5211,5863,19.64,Lok Dhaba (ECI),official
+AC-HP-1977-039,hp,Himachal Pradesh,1998,6,0,39,Pragpur,Scheduled Castes,1,48506,34955,72.1,4,Virender Kumar,BJP,17513,Yog Raj,INC,16241,Gurdas Ram,HVC,983,1272,3.64,Lok Dhaba (ECI),official
+AC-HP-1977-040,hp,Himachal Pradesh,1998,6,0,40,Jawalamukhi,,1,48530,35196,72.5,5,Ramesh Chand,IND,11517,Kewal Singh,INC,10456,Kashmir Singh Rana,BJP,10348,1061,3.01,Lok Dhaba (ECI),official
+AC-HP-1977-041,hp,Himachal Pradesh,1998,6,0,41,Thural,,1,45845,31167,68.0,6,Ravinder Singh Ravi,BJP,17132,Aishwarya Dev Chand,INC,12262,Sansar Chand,HVC,988,4870,15.63,Lok Dhaba (ECI),official
+AC-HP-1977-042,hp,Himachal Pradesh,1998,6,0,42,Rajgir,Scheduled Castes,1,46862,30469,65.0,5,Atma Ram,BJP,13708,Milkhi Ram Goma,INC,10276,K. C. Kalyan,HVC,4968,3432,11.26,Lok Dhaba (ECI),official
+AC-HP-1977-043,hp,Himachal Pradesh,1998,6,0,43,Baijnath,,1,53992,35774,66.3,6,Sant Ram,INC,15684,Dulo Ram,BJP,14782,Kishori Lal,HVC,4911,902,2.52,Lok Dhaba (ECI),official
+AC-HP-1977-044,hp,Himachal Pradesh,1998,6,0,44,Palampur,,1,56048,38211,68.2,7,Brij Behari Lal Butail,INC,18450,Shiv Kumar,BJP,17658,Mukesh Kumar,BSP,889,792,2.07,Lok Dhaba (ECI),official
+AC-HP-1977-045,hp,Himachal Pradesh,1998,6,0,45,Sulah,,1,44927,30742,68.4,4,Bipan Singh Parmar,BJP,14690,Jagjiwan Paul,INC,14565,Kamlesh Kumar Sharma,HVC,1251,125,0.41,Lok Dhaba (ECI),official
+AC-HP-1977-046,hp,Himachal Pradesh,1998,6,0,46,Nagrota,,1,53705,39653,73.8,6,G. S. Bali,INC,17538,Ram Chand Bhatia,BJP,16314,Purushotam Choudhary,HVC,3717,1224,3.09,Lok Dhaba (ECI),official
+AC-HP-1977-047,hp,Himachal Pradesh,1998,6,0,47,Shahpur,,1,51637,39517,76.5,3,Sarveen Choudhary,BJP,20919,Major Vijai Singh Mankotia,INC,18101,Kishan Singh,HVC,497,2818,7.13,Lok Dhaba (ECI),official
+AC-HP-1977-048,hp,Himachal Pradesh,1998,6,0,48,Dharamsala,,1,48849,33760,69.1,9,Kishan Chand Kapoor,BJP,16522,Ram Swaroop,INC,13167,Kapoor Singh Sapahya,CPM,1550,3355,9.94,Lok Dhaba (ECI),official
+AC-HP-1977-049,hp,Himachal Pradesh,1998,6,0,49,Kangra,,1,58397,40968,70.2,6,Vidya Sagar Chaudhary,BJP,21695,Daulat Chaudhary,INC,14484,Hari Krishan Chaand,HVC,3870,7211,17.6,Lok Dhaba (ECI),official
+AC-HP-1977-050,hp,Himachal Pradesh,1998,6,0,50,Bhattiyat,,1,47162,34404,73.0,5,Kishori Lal,BJP,20387,Kuldip Singh Pathania,INC,12578,Kalu Ram,HVC,862,7809,22.7,Lok Dhaba (ECI),official
+AC-HP-1977-051,hp,Himachal Pradesh,1998,6,0,51,Banikhet,,1,65412,45851,70.1,4,Asha Kumari,INC,22509,Renu Chadha,BJP,22088,D. R. Nirdosh,CPI,963,421,0.92,Lok Dhaba (ECI),official
+AC-HP-1977-052,hp,Himachal Pradesh,1998,6,0,52,Rajnagar,Scheduled Castes,1,51165,35288,69.0,6,Mohan Lal,BJP,16064,Vidya Dhar,INC,12739,Nand Kumar,IND,4987,3325,9.42,Lok Dhaba (ECI),official
+AC-HP-1977-053,hp,Himachal Pradesh,1998,6,0,53,Chamba,,1,51908,36179,69.7,9,Harsh Mahajan,INC,19562,Kewal Krishan,BJP,14411,Ashok Kumar,HVC,898,5151,14.24,Lok Dhaba (ECI),official
+AC-HP-1977-054,hp,Himachal Pradesh,1998,6,0,54,Bharmour,Scheduled Tribes,1,41965,30521,72.7,5,Tulsi Ram,BJP,16068,Thakar Singh,INC,12244,Lalit Kumar,SHS,1241,3824,12.53,Lok Dhaba (ECI),official
+AC-HP-1977-055,hp,Himachal Pradesh,1998,6,0,55,Lahaul And Spiti,Scheduled Tribes,1,20645,14629,70.9,4,Ram Lal Markanda,HVC,5113,Raghubir Singh,INC,4467,Ravi Thakur,IND,4415,646,4.42,Lok Dhaba (ECI),official
+AC-HP-1977-056,hp,Himachal Pradesh,1998,6,0,56,Kulu,,1,79908,51103,64.0,4,Chander Sain Thakur,BJP,24467,Raj Krishan Gaur,INC,24429,Gopal Dass,HVC,1519,38,0.07,Lok Dhaba (ECI),official
+AC-HP-1977-057,hp,Himachal Pradesh,1998,6,0,57,Banjar,,1,77183,54813,71.0,6,Karan Singh,BJP,25696,Satya Prakash Thakur,INC,22961,Dalip Singh,HVC,5439,2735,4.99,Lok Dhaba (ECI),official
+AC-HP-1977-058,hp,Himachal Pradesh,1998,6,0,58,Ani,Scheduled Castes,1,66414,46386,69.8,4,Ishwar Dass,INC,23780,Tej Ram,BJP,21310,Khub Ram,HVC,805,2470,5.32,Lok Dhaba (ECI),official
+AC-HP-1977-059,hp,Himachal Pradesh,1998,6,0,59,Karsog,Scheduled Castes,1,51492,36581,71.0,4,Mansa Ram,HVC,13009,Joginder Pal,BJP,11077,Mast Ram,INC,10997,1932,5.28,Lok Dhaba (ECI),official
+AC-HP-1977-060,hp,Himachal Pradesh,1998,6,0,60,Chachiot,,1,52042,39588,76.1,8,Jai Ram Thakur,BJP,15337,Moti Ram,INC,9558,Shiv Lal,HVC,9553,5779,14.6,Lok Dhaba (ECI),official
+AC-HP-1977-061,hp,Himachal Pradesh,1998,6,0,61,Nachan,Scheduled Castes,1,52390,39818,76.0,5,Tek Chand,INC,14390,Dile Ram,BJP,13631,Damodar,HVC,9182,759,1.91,Lok Dhaba (ECI),official
+AC-HP-1977-062,hp,Himachal Pradesh,1998,6,0,62,Sundernagar,,1,43634,31225,71.6,5,Roop Singh,BJP,13136,Sher Singh,INC,12367,Ajit Ram,HVC,5088,769,2.46,Lok Dhaba (ECI),official
+AC-HP-1977-063,hp,Himachal Pradesh,1998,6,0,63,Balh,Scheduled Castes,1,59374,44649,75.2,7,Parkash,HVC,20594,Damodar Dass,BJP,13295,Gangbir,INC,7170,7299,16.35,Lok Dhaba (ECI),official
+AC-HP-1977-064,hp,Himachal Pradesh,1998,6,0,64,Gopalpur,,1,57219,40736,71.2,5,Rangila Ram Rao,INC,20574,Teg Singh,HVC,12532,Inder Singh,BJP,6854,8042,19.74,Lok Dhaba (ECI),official
+AC-HP-1977-065,hp,Himachal Pradesh,1998,6,0,65,Dharampur,,1,53532,36776,68.7,5,Mahender Singh,HVC,14562,Natha Singh,INC,13596,Karmvir Verma,BJP,7548,966,2.63,Lok Dhaba (ECI),official
+AC-HP-1977-066,hp,Himachal Pradesh,1998,6,0,66,Joginder Nagar,,1,53652,37237,69.4,8,Gulab Singh,INC,13862,Ganga Ram Jamwal,BJP,12171,Rattan Lal,HVC,6315,1691,4.54,Lok Dhaba (ECI),official
+AC-HP-1977-067,hp,Himachal Pradesh,1998,6,0,67,Darang,,1,60782,44853,73.8,6,Kaul Sing,INC,23616,Jawahar Lal,HVC,10598,Romesh Chand,BJP,9087,13018,29.02,Lok Dhaba (ECI),official
+AC-HP-1977-068,hp,Himachal Pradesh,1998,6,0,68,Mandi,,1,57526,39697,69.0,4,Sukh Ram,HVC,25656,Kanhaiya Lal,BJP,6667,Durga Dutt,INC,6285,18989,47.83,Lok Dhaba (ECI),official
+AC-HP-1977-014,hp,Himachal Pradesh,2000,,1,14,Solanudivada,,1,91466,69777,76.3,5,Jogeswar Doley,AGP,22989,Rajib Lochan Pegu,INC,17495,Durgeswar Doley,BJP,17063,5494,7.87,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-HP-1977-001,hp,Himachal Pradesh,2003,6,0,1,Kinnaur,Scheduled Tribes,1,48513,35064,72.3,4,Jagat Singh,INC,19052,Tejwant Singh,BJP,11646,S. C. Negi,HVC,2728,7406,21.12,Lok Dhaba (ECI),official
+AC-HP-1977-002,hp,Himachal Pradesh,2003,6,0,2,Rampur,Scheduled Castes,1,61092,42167,69.0,4,Singhi Ram,INC,27757,Brij Lal,BJP,10510,Gurdyal,CPM,2202,17247,40.9,Lok Dhaba (ECI),official
+AC-HP-1977-003,hp,Himachal Pradesh,2003,6,0,3,Rohru,,1,63033,47945,76.1,2,Virbhadra Singh,INC,32617,Khushi Ram Balnahta,BJP,15328,,,,17289,36.06,Lok Dhaba (ECI),official
+AC-HP-1977-004,hp,Himachal Pradesh,2003,6,0,4,Jubbal-Kotkhai,,1,52009,40362,77.6,4,Rohit Thakur,INC,21884,Narinder Singh,BJP,15040,Rajpal Singh,HVC,1817,6844,16.96,Lok Dhaba (ECI),official
+AC-HP-1977-005,hp,Himachal Pradesh,2003,6,0,5,Chopal,,1,49546,38852,78.4,8,Subhash Chand,IND,10910,Yogendra Chandra,INC,8339,Sanjay Shashtri,BJP,6919,2571,6.62,Lok Dhaba (ECI),official
+AC-HP-1977-006,hp,Himachal Pradesh,2003,6,0,6,Kumarsain,,1,56594,40874,72.2,4,Vidya Stokes,INC,17600,Parmod Kumar Sharma,IND,13329,Sandeep Kumar,BJP,8173,4271,10.45,Lok Dhaba (ECI),official
+AC-HP-1977-007,hp,Himachal Pradesh,2003,6,0,7,Theog,,1,53830,42916,79.7,5,Rakesh Verma,IND,19869,Rajinder Verma,INC,16510,Gian Singh Chandel,BJP,3743,3359,7.83,Lok Dhaba (ECI),official
+AC-HP-1977-008,hp,Himachal Pradesh,2003,6,0,8,Simla,,1,68562,31615,46.1,4,Harbhajan Singh Bhajji,INC,12060,Sanjay Chauhan,CPM,9949,Ganesh Dutt,BJP,9283,2111,6.68,Lok Dhaba (ECI),official
+AC-HP-1977-009,hp,Himachal Pradesh,2003,6,0,9,Kasumpti,Scheduled Castes,1,83523,46606,55.8,7,Sohan Lal,IND,16972,Roop Dass Kashyap,BJP,13487,Chiranjiv Lal,INC,9652,3485,7.48,Lok Dhaba (ECI),official
+AC-HP-1977-010,hp,Himachal Pradesh,2003,6,0,10,Arki,,1,55717,39777,71.4,13,Dharam Pal Thakur,INC,15933,Govind Ram Sharma,BJP,14890,Gurdas Ram,IND,3694,1043,2.62,Lok Dhaba (ECI),official
+AC-HP-1977-011,hp,Himachal Pradesh,2003,6,0,11,Doon,,1,58230,47658,81.8,6,Lajja Ram,INC,17297,Vinod Kumari,LMHP,14877,Dhian Singh,BJP,8278,2420,5.08,Lok Dhaba (ECI),official
+AC-HP-1977-012,hp,Himachal Pradesh,2003,6,0,12,Nalagarh,,1,63126,54216,85.9,3,Hari Naraian Singh,BJP,22892,Sukriti Kumari,INC,19809,Lakhvinder Singh Rana,IND,11515,3083,5.69,Lok Dhaba (ECI),official
+AC-HP-1977-013,hp,Himachal Pradesh,2003,6,0,13,Kasauli,Scheduled Castes,1,56284,38557,68.5,7,Raghu Raj,INC,17886,Virender Kashyap,BJP,14127,Vinod Kumar,HVC,3491,3759,9.75,Lok Dhaba (ECI),official
+AC-HP-1977-014,hp,Himachal Pradesh,2003,6,0,14,Solan,,1,65204,44800,68.7,8,Dr. Rajeev Bindal,BJP,15332,Mohinder Nath Sofat,IND,13973,Major Krishna Mohini,INC,10665,1359,3.03,Lok Dhaba (ECI),official
+AC-HP-1977-015,hp,Himachal Pradesh,2003,6,0,15,Pachhad,Scheduled Castes,1,55380,43946,79.3,3,Gangu Ram Musafir,INC,21671,Ram Prakash,BJP,20385,Surinder Singh,IND,1890,1286,2.93,Lok Dhaba (ECI),official
+AC-HP-1977-016,hp,Himachal Pradesh,2003,6,0,16,Rainka,Scheduled Castes,1,46915,36302,77.4,5,Dr. Prem Singh,INC,19948,Balbir Singh,BJP,13614,Madhu Ram,HVC,1079,6334,17.45,Lok Dhaba (ECI),official
+AC-HP-1977-017,hp,Himachal Pradesh,2003,6,0,17,Shillai,,1,49220,38712,78.7,4,Harsh Wardhan,INC,17326,Jagat Singh,IND,9902,Dalip Singh,BJP,8379,7424,19.18,Lok Dhaba (ECI),official
+AC-HP-1977-018,hp,Himachal Pradesh,2003,6,0,18,Paonta Doon,,1,68911,56935,82.6,4,Sukh Ram,BJP,22647,Kirnesh Jung,LMHP,16785,Rattan Singh,INC,16044,5862,10.3,Lok Dhaba (ECI),official
+AC-HP-1977-019,hp,Himachal Pradesh,2003,6,0,19,Nahan,,1,53303,41655,78.2,7,Sadanand Chauhan,LJNSP,14551,Kush Parmar,INC,13360,Shyama Sharma,BJP,10079,1191,2.86,Lok Dhaba (ECI),official
+AC-HP-1977-020,hp,Himachal Pradesh,2003,6,0,20,Kotkehloor,,1,59321,47348,79.8,6,Thakur Ram Lal,INC,19509,Randheer Kumar,BJP,16507,Krishan Kumar,HVC,8276,3002,6.34,Lok Dhaba (ECI),official
+AC-HP-1977-021,hp,Himachal Pradesh,2003,6,0,21,Bilaspur,,1,57958,44919,77.5,5,Tilak Raj,INC,22868,Jagat Prakash Nadda,BJP,20142,Baldev Singh Thakur,HVC,1167,2726,6.07,Lok Dhaba (ECI),official
+AC-HP-1977-022,hp,Himachal Pradesh,2003,6,0,22,Ghumarwin,,1,66165,47821,72.3,5,Karam Dev Dharmani,BJP,20609,Kashmir Singh,INC,17202,Gian Chand Rattan,HVC,8736,3407,7.12,Lok Dhaba (ECI),official
+AC-HP-1977-023,hp,Himachal Pradesh,2003,6,0,23,Geharwin,Scheduled Castes,1,58340,45118,77.3,5,Dr. Beeru Ram Kishore,IND,21512,Rikhi Ram Kondal,BJP,19958,Roop Rani,INC,1693,1554,3.44,Lok Dhaba (ECI),official
+AC-HP-1977-024,hp,Himachal Pradesh,2003,6,0,24,Nadaun,,1,58023,42486,73.2,7,Sukhvinder Singh,INC,14379,Prabhat Chand,IND,9794,Babu Ram,BJP,8657,4585,10.79,Lok Dhaba (ECI),official
+AC-HP-1977-025,hp,Himachal Pradesh,2003,6,0,25,Hamirpur,,1,65723,46391,70.6,5,Anita Verma,INC,20749,Urmil Thakur,BJP,13884,Narender Thakur (Guddu),IND,10290,6865,14.8,Lok Dhaba (ECI),official
+AC-HP-1977-026,hp,Himachal Pradesh,2003,6,0,26,Bamsan,,1,59018,43944,74.5,4,Prem Kumar Dhumal,BJP,29325,Kuldeep Singh Pathania,INC,13627,Piar Chand Jasrotia,IND,537,15698,35.72,Lok Dhaba (ECI),official
+AC-HP-1977-027,hp,Himachal Pradesh,2003,6,0,27,Mewa,Scheduled Castes,1,62416,46302,74.2,6,Ishwar Dass Dhiman,BJP,22778,Suresh Kumar,INC,21449,Amin Chand,IND,943,1329,2.87,Lok Dhaba (ECI),official
+AC-HP-1977-028,hp,Himachal Pradesh,2003,6,0,28,Nadaunta,,1,65394,47478,72.6,6,Baldev Sharma,BJP,23796,Vidya Kumari,INC,11235,Manjit Singh,IND,10568,12561,26.46,Lok Dhaba (ECI),official
+AC-HP-1977-029,hp,Himachal Pradesh,2003,6,0,29,Gagret,Scheduled Castes,1,55881,41122,73.6,6,Kuldeep Kumar,INC,23297,Balbir Singh,BJP,16119,Tarsem Lal,ABHM,524,7178,17.46,Lok Dhaba (ECI),official
+AC-HP-1977-030,hp,Himachal Pradesh,2003,6,0,30,Chintpurni,,1,59314,44048,74.3,7,Rakesh Kalia,INC,26581,Praveen Sharma,BJP,15640,Thakur Ram Dass Katwal,BSP,522,10941,24.84,Lok Dhaba (ECI),official
+AC-HP-1977-031,hp,Himachal Pradesh,2003,6,0,31,Santokgarh,,1,70531,49712,70.5,9,Mukesh Agnihotri,INC,16360,Jagroop Singh,IND,11336,Jai Krishan Sharma,BJP,10634,5024,10.11,Lok Dhaba (ECI),official
+AC-HP-1977-032,hp,Himachal Pradesh,2003,6,0,32,Una,,1,77877,57015,73.2,4,Satpal Singh Satti,BJP,27651,Virender Gautam,INC,27600,Hem Raj,BSP,1018,51,0.09,Lok Dhaba (ECI),official
+AC-HP-1977-033,hp,Himachal Pradesh,2003,6,0,33,Kutlehar,,1,59480,42941,72.2,6,Virender Kumar,BJP,12380,Saroj Thakur,INC,8464,Ram Dass Malangar,IND,8062,3916,9.12,Lok Dhaba (ECI),official
+AC-HP-1977-034,hp,Himachal Pradesh,2003,6,0,34,Nurpur,,1,76740,60244,78.5,8,Sat Mahajan,INC,32049,Rakesh Pathania,BJP,22450,Ranjit Singh Bakhshi,IND,2852,9599,15.93,Lok Dhaba (ECI),official
+AC-HP-1977-035,hp,Himachal Pradesh,2003,6,0,35,Gangath,Scheduled Castes,1,65349,50401,77.1,7,Bodh Raj,INC,24499,Des Raj,BJP,22220,Ex. Naib Suberdar Hans Raj Jassal,BSP,1243,2279,4.52,Lok Dhaba (ECI),official
+AC-HP-1977-036,hp,Himachal Pradesh,2003,6,0,36,Jawali,,1,67440,52185,77.4,6,Sujan Singh,INC,27147,Rajan Sushant,BJP,21314,Krishan Kumar,HVC,2452,5833,11.18,Lok Dhaba (ECI),official
+AC-HP-1977-037,hp,Himachal Pradesh,2003,6,0,37,Guler,,1,51987,40254,77.4,7,Chander Kumar,INC,21936,Harbans Singh,BJP,16002,Joginder Singh Pathania,SP,903,5934,14.74,Lok Dhaba (ECI),official
+AC-HP-1977-038,hp,Himachal Pradesh,2003,6,0,38,Jaswan,,1,50367,36323,72.1,6,Bikram Singh,BJP,17180,Viplove Thakur,INC,14994,Ramel Singh,LJNSP,2445,2186,6.02,Lok Dhaba (ECI),official
+AC-HP-1977-039,hp,Himachal Pradesh,2003,6,0,39,Pragpur,Scheduled Castes,1,56945,41215,72.4,7,Naveen Dhiman,IND,16585,Yog Raj,IND,12359,Pardeep Kumar,INC,5749,4226,10.25,Lok Dhaba (ECI),official
+AC-HP-1977-040,hp,Himachal Pradesh,2003,6,0,40,Jawalamukhi,,1,59027,44643,75.6,11,Ramesh Chand,BJP,22459,Sanjay Rattan,IND,8730,Kewal Singh Pathania,INC,7786,13729,30.75,Lok Dhaba (ECI),official
+AC-HP-1977-041,hp,Himachal Pradesh,2003,6,0,41,Thural,,1,53883,38450,71.4,5,Ravinder Singh,BJP,19278,Jagdish Chand Sepehia,INC,16467,Balwant Singh,IND,1774,2811,7.31,Lok Dhaba (ECI),official
+AC-HP-1977-042,hp,Himachal Pradesh,2003,6,0,42,Rajgir,Scheduled Castes,1,50790,35906,70.7,6,Atma Ram,BJP,15018,Dr. Milkhi Ram Goma,INC,13763,Pritam Chand,IND,6005,1255,3.5,Lok Dhaba (ECI),official
+AC-HP-1977-043,hp,Himachal Pradesh,2003,6,0,43,Baijnath,,1,57622,41507,72.0,9,Sudhir Sharma,INC,22371,Dulo Ram,BJP,16132,Kashmir Singh,BSP,715,6239,15.03,Lok Dhaba (ECI),official
+AC-HP-1977-044,hp,Himachal Pradesh,2003,6,0,44,Palampur,,1,60378,45225,74.9,10,Brij Behari Lal,INC,24333,Parveen Kumar,BJP,17090,Ramesh Bhau,IND,734,7243,16.02,Lok Dhaba (ECI),official
+AC-HP-1977-045,hp,Himachal Pradesh,2003,6,0,45,Sulah,,1,50569,37820,74.8,6,Jagjiwan Paul,INC,23851,Bipan Singh Parmar,BJP,12921,Kuldeep Singh,IND,353,10930,28.9,Lok Dhaba (ECI),official
+AC-HP-1977-046,hp,Himachal Pradesh,2003,6,0,46,Nagrota,,1,61659,48438,78.6,8,G. S. Bali,INC,27925,Ch. Ram Chand Bhatia,BJP,17531,Ramesh Kumar,HVC,835,10394,21.46,Lok Dhaba (ECI),official
+AC-HP-1977-047,hp,Himachal Pradesh,2003,6,0,47,Shahpur,,1,61206,48728,79.6,5,Major Vijay Singh Mankotia,INC,24572,Sarveen Chaudhary,BJP,20276,Kamal Kishore,IND,2837,4296,8.82,Lok Dhaba (ECI),official
+AC-HP-1977-048,hp,Himachal Pradesh,2003,6,0,48,Dharamsala,,1,56459,42623,75.5,6,Chandresh Kumari,INC,22181,Kishan Kapoor,BJP,17063,Ram Swaroop,HVC,2473,5118,12.01,Lok Dhaba (ECI),official
+AC-HP-1977-049,hp,Himachal Pradesh,2003,6,0,49,Kangra,,1,67394,48419,71.8,8,Surinder Kumar,INC,18836,Rattan Lal Jagtamba,BJP,13803,Chaudhary Vidya Sagar,IND,9882,5033,10.39,Lok Dhaba (ECI),official
+AC-HP-1977-050,hp,Himachal Pradesh,2003,6,0,50,Bhattiyat,,1,53020,40371,76.1,4,Kuldip Singh Pathania,IND,13948,Bhupinder Singh Chauhan,IND,11722,Kishori Lal,BJP,7957,2226,5.51,Lok Dhaba (ECI),official
+AC-HP-1977-051,hp,Himachal Pradesh,2003,6,0,51,Banikhet,,1,70122,51546,73.5,7,Asha Kumari,INC,24348,Renu Chadha,BJP,23488,Rajender Kumar,CPI,1266,860,1.67,Lok Dhaba (ECI),official
+AC-HP-1977-052,hp,Himachal Pradesh,2003,6,0,52,Rajnagar,Scheduled Castes,1,56130,42565,75.8,5,Surinder Bhardwaj,INC,20613,Mohan Lal,BJP,17301,Nand Kumar,HVC,2186,3312,7.78,Lok Dhaba (ECI),official
+AC-HP-1977-053,hp,Himachal Pradesh,2003,6,0,53,Chamba,,1,56344,43625,77.4,5,Harsh Mahajan,INC,21829,B. K. Chauhan,BJP,19642,Chandra Mani,IND,850,2187,5.01,Lok Dhaba (ECI),official
+AC-HP-1977-054,hp,Himachal Pradesh,2003,6,0,54,Bharmour,Scheduled Tribes,1,48298,35511,73.5,5,Thakar Singh,INC,21869,Tulsi Ram,BJP,12177,Kartar Singh,HVC,626,9692,27.29,Lok Dhaba (ECI),official
+AC-HP-1977-055,hp,Himachal Pradesh,2003,6,0,55,Lahaul And Spiti,Scheduled Tribes,1,21471,16682,77.7,8,Raghbir Singh,INC,9458,Dr. Ram Lal Markanda,HVC,4690,Yuv Raj Bodh,BJP,1961,4768,28.58,Lok Dhaba (ECI),official
+AC-HP-1977-056,hp,Himachal Pradesh,2003,6,0,56,Kulu,,1,83947,63941,76.2,6,Raj Krishan Gour,INC,21547,Govind Singh Thakur,IND,14277,Karan Singh,BJP,13033,7270,11.37,Lok Dhaba (ECI),official
+AC-HP-1977-057,hp,Himachal Pradesh,2003,6,0,57,Banjar,,1,83572,65713,78.6,4,Khimi Ram,BJP,30842,Satya Parkash Thakur,INC,26300,Achhar Singh,IND,6364,4542,6.91,Lok Dhaba (ECI),official
+AC-HP-1977-058,hp,Himachal Pradesh,2003,6,0,58,Ani,Scheduled Castes,1,72572,51677,71.2,8,Ishwar Dass,INC,22978,Tej Ram,BJP,15385,Khub Ram Anand,IND,8544,7593,14.69,Lok Dhaba (ECI),official
+AC-HP-1977-059,hp,Himachal Pradesh,2003,6,0,59,Karsog,Scheduled Castes,1,59067,44067,74.6,3,Mast Ram,INC,19124,Joginder Pal,BJP,13213,Mansa Ram,HVC,11730,5911,13.41,Lok Dhaba (ECI),official
+AC-HP-1977-060,hp,Himachal Pradesh,2003,6,0,60,Chachiot,,1,58562,48221,82.3,5,Jai Ram Thakur,BJP,21040,Shiv Lal,HVC,13452,Chet Ram,INC,9158,7588,15.74,Lok Dhaba (ECI),official
+AC-HP-1977-061,hp,Himachal Pradesh,2003,6,0,61,Nachan,Scheduled Castes,1,61267,48676,79.5,6,Tek Chand,INC,17479,Dile Ram,BJP,15869,Damodar Singh,HVC,11295,1610,3.31,Lok Dhaba (ECI),official
+AC-HP-1977-062,hp,Himachal Pradesh,2003,6,0,62,Sundernagar,,1,47606,37082,77.9,4,Sohan Lal Thakur,INC,20248,Roop Singh,BJP,15610,Devender Kumar Salwani,HVC,763,4638,12.51,Lok Dhaba (ECI),official
+AC-HP-1977-063,hp,Himachal Pradesh,2003,6,0,63,Balh,Scheduled Castes,1,71419,56054,78.5,8,Damodar Dass,BJP,18392,Prakash Chaudhary,HVC,18204,Mahant Ram,IND,9143,188,0.34,Lok Dhaba (ECI),official
+AC-HP-1977-064,hp,Himachal Pradesh,2003,6,0,64,Gopalpur,,1,65822,48011,72.9,8,Rangila Ram Rao,INC,20959,Col. Inder Singh,BJP,18440,Teg Singh Thakur,HVC,5639,2519,5.25,Lok Dhaba (ECI),official
+AC-HP-1977-065,hp,Himachal Pradesh,2003,6,0,65,Dharampur,,1,61963,45250,73.0,7,Mohinder Singh,LMHP,16854,Karamvir,BJP,12944,Thakur Natha Singh,INC,9702,3910,8.64,Lok Dhaba (ECI),official
+AC-HP-1977-066,hp,Himachal Pradesh,2003,6,0,66,Joginder Nagar,,1,62312,45495,73.0,7,Surender Pal,INC,24518,Gulab Singh,BJP,17981,Prem Nath,LMHP,1012,6537,14.37,Lok Dhaba (ECI),official
+AC-HP-1977-067,hp,Himachal Pradesh,2003,6,0,67,Darang,,1,71052,53631,75.5,5,Kaul Singh,INC,27508,Ramesh Chand,BJP,20668,Dina Nath,HVC,3502,6840,12.75,Lok Dhaba (ECI),official
+AC-HP-1977-068,hp,Himachal Pradesh,2003,6,0,68,Mandi,,1,64299,45899,71.4,5,Sukh Ram,HVC,23816,Durga Dutt,INC,11426,Kiran Kumari,BJP,7687,12390,26.99,Lok Dhaba (ECI),official
+AC-HP-1977-037,hp,Himachal Pradesh,2004,,1,37,Guler,,1,53010,38873,73.3,6,Harbans Singh Rana,BJP,18806,Neeraj Bharti,INC,17699,Bhanu Parkash Choudhary,IND,958,1107,2.85,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-HP-1977-001,hp,Himachal Pradesh,2007,12,0,1,Kinnaur,Scheduled Tribes,1,49125,34731,70.7,4,Tejwant Singh,BJP,17873,Jagat Singh Negi,INC,15384,Susheel Sagar,BSP,1009,2489,7.17,Lok Dhaba (ECI),official
+AC-HP-1977-002,hp,Himachal Pradesh,2007,12,0,2,Rampur,Scheduled Castes,1,68429,47448,69.3,3,Nand Lal,INC,26430,Brij Lal,BJP,19960,Kewal Ram,BSP,1058,6470,13.64,Lok Dhaba (ECI),official
+AC-HP-1977-003,hp,Himachal Pradesh,2007,12,0,3,Rohru,,1,71215,49655,69.7,4,Virbhadra Singh,INC,30079,Khushi Ram Balnatah,BJP,15942,Randhir Ranta,BSP,1849,14137,28.47,Lok Dhaba (ECI),official
+AC-HP-1977-004,hp,Himachal Pradesh,2007,12,0,4,Jubbal-Kotkhai,,1,58990,45136,76.5,3,Narinder Bragta,BJP,23714,Rohit,INC,20890,Bobby Sawant,BSP,532,2824,6.26,Lok Dhaba (ECI),official
+AC-HP-1977-005,hp,Himachal Pradesh,2007,12,0,5,Chopal,,1,55342,39761,71.8,5,Subhash Chand Manglate,INC,20785,Radha Raman Shastri,BJP,16453,Hari Chand,BSP,1440,4332,10.9,Lok Dhaba (ECI),official
+AC-HP-1977-006,hp,Himachal Pradesh,2007,12,0,6,Kumarsain,,1,62280,42527,68.3,5,Vidya,INC,17375,Pramod Kumar Sharma,IND,16125,Bhagat Ram,BJP,7982,1250,2.94,Lok Dhaba (ECI),official
+AC-HP-1977-007,hp,Himachal Pradesh,2007,12,0,7,Theog,,1,58246,45110,77.5,4,Rakesh Verma,IND,21907,Rajinder Singh,INC,16623,Daulat Ram,BJP,5498,5284,11.71,Lok Dhaba (ECI),official
+AC-HP-1977-008,hp,Himachal Pradesh,2007,12,0,8,Simla,,1,68722,32408,47.2,8,Suresh Bhardwaj,BJP,12443,Sanjay Chauhan,CPM,9855,Harbhajan Singh Bhajji,INC,8330,2588,7.99,Lok Dhaba (ECI),official
+AC-HP-1977-009,hp,Himachal Pradesh,2007,12,0,9,Kasumpti,Scheduled Castes,1,100023,53097,53.1,8,Sohan Lal,INC,22931,Tarsem Bharti,BJP,15632,Roop Dass Kashyap,IND,10250,7299,13.75,Lok Dhaba (ECI),official
+AC-HP-1977-010,hp,Himachal Pradesh,2007,12,0,10,Arki,,1,61161,46315,75.7,9,Gobind Ram,BJP,21168,Dharam Pal Thakur,IND,14481,Parkash Chand,INC,7569,6687,14.44,Lok Dhaba (ECI),official
+AC-HP-1977-011,hp,Himachal Pradesh,2007,12,0,11,Doon,,1,62178,50914,81.9,4,Vinod Kumari,BJP,22470,Ch. Lajja Ram,INC,18974,Darshan Singh,BSP,8726,3496,6.87,Lok Dhaba (ECI),official
+AC-HP-1977-012,hp,Himachal Pradesh,2007,12,0,12,Nalagarh,,1,68414,56859,83.1,5,Hari Narayan Singh,BJP,28929,Lakhwinder Singh Rana (Papu),INC,25108,Vinod Thakur,BSP,1233,3821,6.72,Lok Dhaba (ECI),official
+AC-HP-1977-013,hp,Himachal Pradesh,2007,12,0,13,Kasauli,Scheduled Castes,1,58856,39456,67.0,4,Dr. Rajiv Saizal,BJP,21396,Raghu Raj,INC,15022,Kamlesh Kumari,CPI,1782,6374,16.15,Lok Dhaba (ECI),official
+AC-HP-1977-014,hp,Himachal Pradesh,2007,12,0,14,Solan,,1,73356,45277,61.7,4,Dr. Rajeev Bindal,BJP,23597,Dr. Kailash Prashar,INC,19881,Rajesh Kumar Jindal,BSP,1387,3716,8.21,Lok Dhaba (ECI),official
+AC-HP-1977-015,hp,Himachal Pradesh,2007,12,0,15,Pachhad,Scheduled Castes,1,61491,49296,80.2,3,Gangu Ram Musafir,INC,25383,Suresh Kumar Kashyap,BJP,22674,Parkash Dutt Bhatia,BSP,1239,2709,5.5,Lok Dhaba (ECI),official
+AC-HP-1977-016,hp,Himachal Pradesh,2007,12,0,16,Rainka,Scheduled Castes,1,52812,39842,75.4,3,Dr. Prem Singh,INC,20756,Balbir Singh,BJP,17477,Prithvi Singh,BSP,1609,3279,8.23,Lok Dhaba (ECI),official
+AC-HP-1977-017,hp,Himachal Pradesh,2007,12,0,17,Shillai,,1,55050,43112,78.3,6,Harshwardhan Chauhan,INC,20247,Amar Singh Chauhan,IND,16783,Baldev Singh Tomar,BJP,3616,3464,8.03,Lok Dhaba (ECI),official
+AC-HP-1977-018,hp,Himachal Pradesh,2007,12,0,18,Paonta Doon,,1,79721,62797,78.8,5,Sukh Ram,BJP,29322,Kirnesh Jung,INC,24460,Manjinder Singh,BSP,7377,4862,7.74,Lok Dhaba (ECI),official
+AC-HP-1977-019,hp,Himachal Pradesh,2007,12,0,19,Nahan,,1,59823,45723,76.4,6,Kush Parmar,INC,15714,Shyama Sharma,BJP,14968,Sada Nand Chauhan,LJP,13741,746,1.63,Lok Dhaba (ECI),official
+AC-HP-1977-020,hp,Himachal Pradesh,2007,12,0,20,Kotkehloor,,1,65765,52160,79.3,4,Randhir Sharma,BJP,26828,Thakur Ram Lal,INC,21874,Dr. Sukh Ram Chauhan,SP,2394,4954,9.5,Lok Dhaba (ECI),official
+AC-HP-1977-021,hp,Himachal Pradesh,2007,12,0,21,Bilaspur,,1,64468,47039,73.0,6,Jagat Prakash Nadda,BJP,24634,Bamber Thakur,IND,13453,Tilak Raj,INC,7438,11181,23.77,Lok Dhaba (ECI),official
+AC-HP-1977-022,hp,Himachal Pradesh,2007,12,0,22,Ghumarwin,,1,74139,48388,65.3,5,Rajesh Dharmani,INC,24194,Karam Dev Dharmani,LJP,22263,Naveen Kumar,IND,1135,1931,3.99,Lok Dhaba (ECI),official
+AC-HP-1977-023,hp,Himachal Pradesh,2007,12,0,23,Geharwin,Scheduled Castes,1,66003,46643,70.7,4,Rikhi Ram Kaundal,BJP,24411,Beeru Ram Kishore,INC,19777,Sukh Dev,SP,1942,4634,9.94,Lok Dhaba (ECI),official
+AC-HP-1977-024,hp,Himachal Pradesh,2007,12,0,24,Nadaun,,1,65391,45958,70.3,6,Sukhvinder Singh Sukhu,INC,17727,Vijay Agnihotri,BJP,17141,Prabhat Chaudhary,BSP,10401,586,1.28,Lok Dhaba (ECI),official
+AC-HP-1977-025,hp,Himachal Pradesh,2007,12,0,25,Hamirpur,,1,72940,47549,65.2,6,Urmil Thakur,BJP,26378,Anita K Verma,INC,19417,Parveen Thakur,BSP,699,6961,14.64,Lok Dhaba (ECI),official
+AC-HP-1977-026,hp,Himachal Pradesh,2007,12,0,26,Bamsan,,1,68894,45975,66.7,4,Prof. Prem Kumar Dhumal,BJP,35054,Col. Bidhi Chand,INC,9047,Surinder Kumar,BSP,1474,26007,56.57,Lok Dhaba (ECI),official
+AC-HP-1977-027,hp,Himachal Pradesh,2007,12,0,27,Mewa,Scheduled Castes,1,71833,47030,65.5,5,Ishwar Dass Dhiman,BJP,24421,Suresh Kumar,INC,14046,Prem Kaushal,IND,6836,10375,22.06,Lok Dhaba (ECI),official
+AC-HP-1977-028,hp,Himachal Pradesh,2007,12,0,28,Nadaunta,,1,75166,47560,63.3,6,Baldev Sharma,BJP,25634,Vidya Kumari Jar,INC,10070,Arvinder Rani,IND,5629,15564,32.72,Lok Dhaba (ECI),official
+AC-HP-1977-029,hp,Himachal Pradesh,2007,12,0,29,Gagret,Scheduled Castes,1,64063,46604,72.8,5,Balbir Singh,BJP,23914,Kuldeep Kumar,INC,20843,Lekh Raj Katnoria,BSP,1238,3071,6.59,Lok Dhaba (ECI),official
+AC-HP-1977-030,hp,Himachal Pradesh,2007,12,0,30,Chintpurni,,1,66985,48082,71.8,6,Rakesh Kalia,INC,26737,Narender Sharma,BJP,10602,Shadi Lal,IND,7204,16135,33.56,Lok Dhaba (ECI),official
+AC-HP-1977-031,hp,Himachal Pradesh,2007,12,0,31,Santokgarh,,1,79554,59252,74.5,5,Mukesh Agnihotri,INC,31267,Jagroop Singh,BJP,24643,Vijay Kumar Joshi,BSP,2414,6624,11.18,Lok Dhaba (ECI),official
+AC-HP-1977-032,hp,Himachal Pradesh,2007,12,0,32,Una,,1,85288,62022,72.7,3,Satpal Singh 'Satti',BJP,33050,Virender Gautam,INC,21198,Dr. Som Datt Bherwal,BSP,7774,11852,19.11,Lok Dhaba (ECI),official
+AC-HP-1977-033,hp,Himachal Pradesh,2007,12,0,33,Kutlehar,,1,66629,45752,68.7,4,Virender Kanwar,BJP,24677,Ram Nath Sharma,INC,17734,Roshan Lal (Retd Principal),BSP,2640,6943,15.18,Lok Dhaba (ECI),official
+AC-HP-1977-034,hp,Himachal Pradesh,2007,12,0,34,Nurpur,,1,88170,65344,74.1,6,Rakesh Pathania,IND,29128,Ajay Mahajan,INC,24963,Kewal Singh Pathania,BSP,6570,4165,6.37,Lok Dhaba (ECI),official
+AC-HP-1977-035,hp,Himachal Pradesh,2007,12,0,35,Gangath,Scheduled Castes,1,73456,52962,72.1,3,Des Raj,BJP,24520,Anita Kumari,IND,23830,Nb. /sub. Hans Raj,BSP,4612,690,1.3,Lok Dhaba (ECI),official
+AC-HP-1977-036,hp,Himachal Pradesh,2007,12,0,36,Jawali,,1,76749,55604,72.5,5,Rajan Sushant,BJP,26729,Sujan Singh Pathania,INC,21548,Vicky (Rajan Mankotia),BSP,3229,5181,9.32,Lok Dhaba (ECI),official
+AC-HP-1977-037,hp,Himachal Pradesh,2007,12,0,37,Guler,,1,60276,43214,71.7,4,Neeraj Bharti,INC,21500,Harbans Singh,BJP,17499,Bhikham Singh,BSP,3616,4001,9.26,Lok Dhaba (ECI),official
+AC-HP-1977-038,hp,Himachal Pradesh,2007,12,0,38,Jaswan,,1,56794,38178,67.2,3,Nikhil Rajour (Manu Sharma),INC,17692,Bikram Singh,BJP,17574,Hari Om,BSP,2912,118,0.31,Lok Dhaba (ECI),official
+AC-HP-1977-039,hp,Himachal Pradesh,2007,12,0,39,Pragpur,Scheduled Castes,1,63459,43255,68.2,3,Yog Raj,INC,21253,Naveen Dhiman,BJP,20911,Rajinder Kumar,BSP,1091,342,0.79,Lok Dhaba (ECI),official
+AC-HP-1977-040,hp,Himachal Pradesh,2007,12,0,40,Jawalamukhi,,1,66261,46526,70.2,5,Ramesh Chand,BJP,22562,Sanjay Rattan,IND,17798,Rooma Koundal,INC,4441,4764,10.24,Lok Dhaba (ECI),official
+AC-HP-1977-041,hp,Himachal Pradesh,2007,12,0,41,Thural,,1,61275,39143,63.9,8,Ravinder Singh,BJP,18627,Jagdish Chand Sapehia,IND,11985,Sanjay Rana,INC,4075,6642,16.97,Lok Dhaba (ECI),official
+AC-HP-1977-042,hp,Himachal Pradesh,2007,12,0,42,Rajgir,Scheduled Castes,1,59191,38228,64.6,4,Atma Ram,BJP,18829,Dr. Milkhi Ram Goma,INC,17611,Vidya Devi,BSP,1200,1218,3.19,Lok Dhaba (ECI),official
+AC-HP-1977-043,hp,Himachal Pradesh,2007,12,0,43,Baijnath,,1,64582,44827,69.4,8,Sudhir Sharma,INC,19921,Dulo Ram,BJP,16666,Suresh Kumar,BSP,4131,3255,7.26,Lok Dhaba (ECI),official
+AC-HP-1977-044,hp,Himachal Pradesh,2007,12,0,44,Palampur,,1,70460,50098,71.1,6,Parveen Kumar,BJP,25121,Brij Behari Lal Butail,INC,22533,Vinod Kumar,BSP,1676,2588,5.17,Lok Dhaba (ECI),official
+AC-HP-1977-045,hp,Himachal Pradesh,2007,12,0,45,Sulah,,1,57426,39894,69.5,7,Vipin Singh Parmar,BJP,19375,Jagjiwan Paul,INC,18376,Charan Dev Singh Guleria,BSP,776,999,2.5,Lok Dhaba (ECI),official
+AC-HP-1977-046,hp,Himachal Pradesh,2007,12,0,46,Nagrota,,1,71131,52932,74.4,4,G. S. Bali,INC,28381,Mangal Singh Chaudhary,BJP,22630,Bhag Singh Chaudhary,BSP,991,5751,10.86,Lok Dhaba (ECI),official
+AC-HP-1977-047,hp,Himachal Pradesh,2007,12,0,47,Shahpur,,1,70977,51274,72.2,5,Sarveen Choudhary,BJP,25174,Onkar Singh,BSP,16143,Kewal Pathania,INC,7225,9031,17.61,Lok Dhaba (ECI),official
+AC-HP-1977-048,hp,Himachal Pradesh,2007,12,0,48,Dharamsala,,1,64219,46106,71.8,5,Kishan Kapoor,BJP,20362,Chandresh Kumari,INC,12746,Major Vijai Singh Mankotia,BSP,11331,7616,16.52,Lok Dhaba (ECI),official
+AC-HP-1977-049,hp,Himachal Pradesh,2007,12,0,49,Kangra,,1,76470,54022,70.6,7,Sanjay Chaudhary,BSP,19017,Chaudhary Surender Kaku,INC,17708,Chaudhary Vidya Sagar,BJP,14673,1309,2.42,Lok Dhaba (ECI),official
+AC-HP-1977-050,hp,Himachal Pradesh,2007,12,0,50,Bhattiyat,,1,59413,44525,74.9,4,Kuldeep Singh Pathania,INC,16746,Bhupinder Singh Chauhan,BJP,16421,Bikram Singh Jaryal,IND,10474,325,0.73,Lok Dhaba (ECI),official
+AC-HP-1977-051,hp,Himachal Pradesh,2007,12,0,51,Banikhet,,1,78136,57894,74.1,3,Renu Chadha,BJP,28310,Asha Kumari,INC,26245,Loki Nand Sharma,BSP,3339,2065,3.57,Lok Dhaba (ECI),official
+AC-HP-1977-052,hp,Himachal Pradesh,2007,12,0,52,Rajnagar,Scheduled Castes,1,64870,49289,76.0,5,Surinder Bhardwaj,INC,23596,Mohan Lal,BJP,21774,Ram Dass,IND,2368,1822,3.7,Lok Dhaba (ECI),official
+AC-HP-1977-053,hp,Himachal Pradesh,2007,12,0,53,Chamba,,1,64373,46511,72.2,4,Bal Krishan Chauhan,BJP,26705,Pawan Nayyar,INC,18048,Vineet Puri,BSP,960,8657,18.61,Lok Dhaba (ECI),official
+AC-HP-1977-054,hp,Himachal Pradesh,2007,12,0,54,Bharmour,Scheduled Tribes,1,55174,38265,69.3,5,Tulsi Ram,BJP,18420,Thakar Singh,INC,18404,Balbir Kumar,BSP,559,16,0.04,Lok Dhaba (ECI),official
+AC-HP-1977-055,hp,Himachal Pradesh,2007,12,0,55,Lahaul And Spiti,Scheduled Tribes,1,22809,16794,73.6,3,Dr. Ram Lal Markanda,BJP,9117,Phunchog Rai,INC,6951,Bir Singh,BSP,726,2166,12.9,Lok Dhaba (ECI),official
+AC-HP-1977-056,hp,Himachal Pradesh,2007,12,0,56,Kulu,,1,96433,70973,73.6,3,Govind Singh Thakur,BJP,28925,Dharamvir Dhami,BSP,23892,Raj Krishan Gour,INC,18156,5033,7.09,Lok Dhaba (ECI),official
+AC-HP-1977-057,hp,Himachal Pradesh,2007,12,0,57,Banjar,,1,93262,72481,77.7,7,Khimi Ram,BJP,25037,Satya Parkash Thakur,INC,24805,Karan Singh,BSP,19635,232,0.32,Lok Dhaba (ECI),official
+AC-HP-1977-058,hp,Himachal Pradesh,2007,12,0,58,Ani,Scheduled Castes,1,80593,58059,72.0,4,Kishori Lal,BJP,27341,Ishwar Dass,INC,25892,Ramesh Chand,CPM,3323,1449,2.5,Lok Dhaba (ECI),official
+AC-HP-1977-059,hp,Himachal Pradesh,2007,12,0,59,Karsog,Scheduled Castes,1,66490,50017,75.2,5,Hira Lal,IND,19609,Mansa Ram,BJP,14082,Mast Ram,INC,13944,5527,11.05,Lok Dhaba (ECI),official
+AC-HP-1977-060,hp,Himachal Pradesh,2007,12,0,60,Chachiot,,1,66110,53998,81.7,4,Jai Ram Thakur,BJP,27102,Shiv Lal,INC,23917,Jagdish Thakur,CPM,1675,3185,5.9,Lok Dhaba (ECI),official
+AC-HP-1977-061,hp,Himachal Pradesh,2007,12,0,61,Nachan,Scheduled Castes,1,67926,53259,78.4,4,Dile Ram,BJP,29228,Tek Chand Dogra,INC,21640,Roshan Lal Thukral,BSP,1908,7588,14.25,Lok Dhaba (ECI),official
+AC-HP-1977-062,hp,Himachal Pradesh,2007,12,0,62,Sundernagar,,1,50497,38621,76.5,4,Roop Singh,BJP,19056,Sohan Lal Thakur,INC,16698,Satya Pal Gautam,BSP,2244,2358,6.11,Lok Dhaba (ECI),official
+AC-HP-1977-063,hp,Himachal Pradesh,2007,12,0,63,Balh,Scheduled Castes,1,79342,61268,77.2,6,Prakash Chaudhary,INC,24941,Damodar Dass,BJP,22653,Mahant Ram Chaudhary,BSP,12599,2288,3.73,Lok Dhaba (ECI),official
+AC-HP-1977-064,hp,Himachal Pradesh,2007,12,0,64,Gopalpur,,1,72951,52334,71.7,6,Inder Singh,BJP,28898,Rangila Ram Rao,INC,21350,Susheela Kumari,BSP,1130,7548,14.42,Lok Dhaba (ECI),official
+AC-HP-1977-065,hp,Himachal Pradesh,2007,12,0,65,Dharampur,,1,69375,45577,65.7,7,Mahender Singh,BJP,23090,Chander Shekhar,INC,13252,Natha Singh,IND,5544,9838,21.59,Lok Dhaba (ECI),official
+AC-HP-1977-066,hp,Himachal Pradesh,2007,12,0,66,Joginder Nagar,,1,71448,49818,69.7,4,Gulab Singh,BJP,26926,Thakur Surender Paul,INC,19923,Rakesh Bhardwaj,BSP,1894,7003,14.06,Lok Dhaba (ECI),official
+AC-HP-1977-067,hp,Himachal Pradesh,2007,12,0,67,Darang,,1,81109,61769,76.2,6,Kaul Singh,INC,30098,Jawahar Lal Thakur,BJP,28192,Uttam Singh Chauhan,BSP,1670,1906,3.09,Lok Dhaba (ECI),official
+AC-HP-1977-068,hp,Himachal Pradesh,2007,12,0,68,Mandi,,1,70884,49735,70.2,7,Anil Kumar,INC,22808,Durga Datt,BJP,20064,Rajinder Mohan,BSP,4590,2744,5.52,Lok Dhaba (ECI),official
+AC-HP-1977-003,hp,Himachal Pradesh,2009,,1,3,Rohru,,1,71215,48691,68.4,4,Khushi Ram Bal.,BJP,27705,Manjit Singh Thakur,INC,19232,Bihari Lal Chauhan,IND,946,8473,17.4,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-HP-1977-036,hp,Himachal Pradesh,2009,,1,36,Jawali,,1,76749,49619,64.7,4,Sujan S. Pathani,INC,25168,Baldev Raj,BJP,19919,Madan Sharma,IND,3580,5249,10.58,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-HP-1977-012,hp,Himachal Pradesh,2011,,1,12,Nalagarh,,1,68414,55999,81.8,2,L. S. Rana,INC,28799,Gurnam Kaur,BJP,27200,,,,1599,2.86,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-HP-1977-016,hp,Himachal Pradesh,2011,,1,16,Rainka,Scheduled Castes,1,52812,39157,74.1,3,Hirdaya Ram,BJP,20804,Vinay Kumar,INC,17278,Sunder Singh,IND,1075,3526,9.0,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-HP-2012-001,hp,Himachal Pradesh,2012,12,0,1,Churah,Scheduled Castes,1,61120,48544,79.4,3,Hans Raj,BJP,24978,Surinder Bhardwaj,INC,22767,Kishan Chand,BSP,799,2211,4.55,Lok Dhaba (ECI),official
+AC-HP-2012-002,hp,Himachal Pradesh,2012,12,0,2,Bharmour,Scheduled Tribes,1,63710,48199,75.7,5,Thakur Singh Bharmouri,INC,24751,Jia Lal,BJP,21284,Mahinder Singh,IND,893,3467,7.19,Lok Dhaba (ECI),official
+AC-HP-2012-003,hp,Himachal Pradesh,2012,12,0,3,Chamba,,1,68283,51022,74.7,8,B. K. Chauhan,BJP,19714,Pawan Nayyar,INC,17780,Raj Singh,IND,10813,1934,3.79,Lok Dhaba (ECI),official
+AC-HP-2012-004,hp,Himachal Pradesh,2012,12,0,4,Dalhousie,,1,60828,46123,75.8,5,Asha Kumari,INC,25541,Renu,BJP,18176,Tilak Raj,CPI,1310,7365,15.97,Lok Dhaba (ECI),official
+AC-HP-2012-005,hp,Himachal Pradesh,2012,12,0,5,Bhattiyat,,1,65199,47946,73.5,6,Bikram Singh Jaryal,BJP,18098,Kuldeep Singh Pathania,INC,17987,Bhupinder Singh Chauhan,IND,9870,111,0.23,Lok Dhaba (ECI),official
+AC-HP-2012-006,hp,Himachal Pradesh,2012,12,0,6,Nurpur,,1,74679,57277,76.7,5,Ajay Mahajan,INC,26546,Rakesh Pathania,IND,23179,Ranbir Singh Nikka,BJP,6868,3367,5.88,Lok Dhaba (ECI),official
+AC-HP-2012-007,hp,Himachal Pradesh,2012,12,0,7,Indora,Scheduled Castes,1,74073,53431,72.1,7,Manohar Dhiman,IND,21424,Kamal Kishor,INC,14055,Reeta Devi,BJP,11624,7369,13.79,Lok Dhaba (ECI),official
+AC-HP-2012-008,hp,Himachal Pradesh,2012,12,0,8,Fatehpur,,1,72676,50898,70.0,8,Sujan Singh Pathania,INC,18662,Baldev Thakur,BJP,11445,Sudha Sushant,IND,9335,7217,14.18,Lok Dhaba (ECI),official
+AC-HP-2012-009,hp,Himachal Pradesh,2012,12,0,9,Jawali,,1,80874,57257,70.8,9,Neeraj Bharti,INC,23798,Arjan Singh,BJP,19364,Sanjay Kumar Guleria,IND,10924,4434,7.74,Lok Dhaba (ECI),official
+AC-HP-2012-010,hp,Himachal Pradesh,2012,12,0,10,Dehra,,1,70424,47022,66.8,16,Ravinder Singh,BJP,24463,Yog Raj,IND,9170,Rajinder Singh Rana,INC,7639,15293,32.52,Lok Dhaba (ECI),official
+AC-HP-2012-011,hp,Himachal Pradesh,2012,12,0,11,Jaswan-Pragpur,,1,68140,46909,68.8,8,Bikram Singh,BJP,22000,Nikhil Rajour,INC,15907,Naveen Dhiman,HLP,6982,6093,12.99,Lok Dhaba (ECI),official
+AC-HP-2012-012,hp,Himachal Pradesh,2012,12,0,12,Jawalamukhi,,1,65474,46830,71.5,5,Sanjay Rattan,INC,24929,Ramesh Chand,BJP,20904,Dr Madhu Gupta,AITC,410,4025,8.59,Lok Dhaba (ECI),official
+AC-HP-2012-013,hp,Himachal Pradesh,2012,12,0,13,Jaisinghpur,Scheduled Castes,1,74165,45274,61.0,9,Yadvinder Goma,INC,22233,Atma Ram,BJP,12498,Ravinder Ravi Dhiman,IND,8006,9735,21.5,Lok Dhaba (ECI),official
+AC-HP-2012-014,hp,Himachal Pradesh,2012,12,0,14,Sullah,,1,89293,62507,70.0,8,Jagjiwan Paul,INC,32105,Vipin Singh Parmar,BJP,27677,Ashok Kumar Katoch,CPM,828,4428,7.08,Lok Dhaba (ECI),official
+AC-HP-2012-015,hp,Himachal Pradesh,2012,12,0,15,Nagrota,,1,74574,55257,74.1,8,G. S. Bali,INC,23626,Arun Kumar,IND,20883,Chaudhary Mangal Singh,BJP,8793,2743,4.96,Lok Dhaba (ECI),official
+AC-HP-2012-016,hp,Himachal Pradesh,2012,12,0,16,Kangra,,1,68243,50457,73.9,8,Pawan Kajal,IND,14632,Choudhary Surender Kumar,INC,14069,Sanjay Chaudhary,BJP,11700,563,1.12,Lok Dhaba (ECI),official
+AC-HP-2012-017,hp,Himachal Pradesh,2012,12,0,17,Shahpur,,1,72593,52617,72.5,7,Sarveen,BJP,25487,Vijai Singh,INC,22364,Nand Lal,IND,1814,3123,5.94,Lok Dhaba (ECI),official
+AC-HP-2012-018,hp,Himachal Pradesh,2012,12,0,18,Dharamshala,,1,64598,47579,73.7,14,Sudhir Sharma,INC,21241,Kishan Kapoor,BJP,16241,Kamla Patiyal,IND,3580,5000,10.51,Lok Dhaba (ECI),official
+AC-HP-2012-019,hp,Himachal Pradesh,2012,12,0,19,Palampur,,1,64197,46597,72.6,9,Brij Behari Lal Butail,INC,23341,Parveen Kumar,BJP,14312,Dulo Ram,HLP,6115,9029,19.38,Lok Dhaba (ECI),official
+AC-HP-2012-020,hp,Himachal Pradesh,2012,12,0,20,Baijnath,Scheduled Castes,1,75322,47619,63.2,8,Kishori Lal,INC,21878,Mulkh Raj,BJP,15226,Udho Ram,HLP,7049,6652,13.97,Lok Dhaba (ECI),official
+AC-HP-2012-021,hp,Himachal Pradesh,2012,12,0,21,Lahaul & Spiti,Scheduled Tribes,1,22344,16885,75.6,6,Ravi Thakur,INC,10187,Dr Ram Lal Markanda,BJP,6491,Baldev Singh,AITC,77,3696,21.89,Lok Dhaba (ECI),official
+AC-HP-2012-022,hp,Himachal Pradesh,2012,12,0,22,Manali,,1,60818,48985,80.5,6,Govind Singh Thakur,BJP,17645,Bhuvneshwar Gaur,INC,14447,Dharam Vir Dhami,IND,14346,3198,6.53,Lok Dhaba (ECI),official
+AC-HP-2012-023,hp,Himachal Pradesh,2012,12,0,23,Kullu,,1,73707,57115,77.5,6,Maheshwar Singh,HLP,18582,Ram Singh,BJP,15597,Sunder Singh Thakur,INC,14830,2985,5.23,Lok Dhaba (ECI),official
+AC-HP-2012-024,hp,Himachal Pradesh,2012,12,0,24,Banjar,,1,61599,51064,82.9,5,Karan Singh,INC,29622,Khimi Ram,BJP,20330,Narayan Singh,CPM,474,9292,18.2,Lok Dhaba (ECI),official
+AC-HP-2012-025,hp,Himachal Pradesh,2012,12,0,25,Anni,Scheduled Castes,1,72274,55923,77.4,5,Khub Ram,INC,21664,Kishori Lal,BJP,20002,Nand Lal,HLP,8340,1662,2.97,Lok Dhaba (ECI),official
+AC-HP-2012-026,hp,Himachal Pradesh,2012,12,0,26,Karsog,Scheduled Castes,1,60706,46585,76.7,5,Mansa Ram,INC,18978,Hira Lal,BJP,14646,Mast Ram,IND,11000,4332,9.3,Lok Dhaba (ECI),official
+AC-HP-2012-027,hp,Himachal Pradesh,2012,12,0,27,Sundernagar,,1,67908,52523,77.3,5,Sohan Lal,INC,24258,Roop Singh,IND,15268,Rakesh Kumar,BJP,12076,8990,17.12,Lok Dhaba (ECI),official
+AC-HP-2012-028,hp,Himachal Pradesh,2012,12,0,28,Nachan,Scheduled Castes,1,70584,55417,78.5,6,Vinod Kumar,BJP,22924,Tek Chand Dogra,INC,19893,Damodar Singh,IND,10861,3031,5.47,Lok Dhaba (ECI),official
+AC-HP-2012-029,hp,Himachal Pradesh,2012,12,0,29,Seraj,,1,67952,57772,85.0,4,Jai Ram Thakur,BJP,30837,Tara Thakur,INC,25085,Jagdish Kumar,CPM,1094,5752,9.96,Lok Dhaba (ECI),official
+AC-HP-2012-030,hp,Himachal Pradesh,2012,12,0,30,Darang,,1,72708,56988,78.4,6,Kaul Singh,INC,28325,Jawahar Lal,BJP,26093,Kapil Dev,HLP,1121,2232,3.92,Lok Dhaba (ECI),official
+AC-HP-2012-031,hp,Himachal Pradesh,2012,12,0,31,Jogindernagar,,1,84738,60780,71.7,8,Gulab Singh Thakur,BJP,30092,Thakur Surender Pal,INC,24176,Ajay Dharwal,IND,2343,5916,9.73,Lok Dhaba (ECI),official
+AC-HP-2012-032,hp,Himachal Pradesh,2012,12,0,32,Dharampur,,1,68626,48397,70.5,7,Mahender Singh,BJP,24029,Chander Shekhar,INC,22988,Abhimanyu,HLP,565,1041,2.15,Lok Dhaba (ECI),official
+AC-HP-2012-033,hp,Himachal Pradesh,2012,12,0,33,Mandi,,1,64881,48410,74.6,10,Anil Kumar,INC,20866,Durga Dutt,BJP,16936,Shyam Lal,IND,3370,3930,8.12,Lok Dhaba (ECI),official
+AC-HP-2012-034,hp,Himachal Pradesh,2012,12,0,34,Balh,Scheduled Castes,1,65451,50768,77.6,9,Prakash Chaudhary,INC,20043,Inder Singh,BJP,16927,Mahant Ram,IND,9023,3116,6.14,Lok Dhaba (ECI),official
+AC-HP-2012-035,hp,Himachal Pradesh,2012,12,0,35,Sarkaghat,,1,76750,53981,70.3,9,Inder Singh,BJP,26722,Rangila Ram Rao,INC,24518,Kishor Kumar,IND,1155,2204,4.08,Lok Dhaba (ECI),official
+AC-HP-2012-036,hp,Himachal Pradesh,2012,12,0,36,Bhoranj,Scheduled Castes,1,71411,45915,64.3,5,Ishwar Dass Dhiman,BJP,27323,Ramesh Chand,INC,16908,Pawan Kumar,HLP,891,10415,22.68,Lok Dhaba (ECI),official
+AC-HP-2012-037,hp,Himachal Pradesh,2012,12,0,37,Sujanpur,,1,65006,44847,69.0,7,Rajinder Singh,IND,24674,Anita Verma,INC,10508,Urmil Thakur,BJP,8853,14166,31.59,Lok Dhaba (ECI),official
+AC-HP-2012-038,hp,Himachal Pradesh,2012,12,0,38,Hamirpur,,1,66025,44197,66.9,7,Prem Kumar Dhumal,BJP,25567,Narinder Thakur,INC,16265,Anil Mankotia,CPM,1368,9302,21.05,Lok Dhaba (ECI),official
+AC-HP-2012-039,hp,Himachal Pradesh,2012,12,0,39,Barsar,,1,75582,51040,67.5,7,Inder Dutt Lakhanpal,INC,26041,Baldev Sharma,BJP,23383,Satish Kumar,HLP,538,2658,5.21,Lok Dhaba (ECI),official
+AC-HP-2012-040,hp,Himachal Pradesh,2012,12,0,40,Nadaun,,1,80482,56950,70.8,3,Vijay Agnihotri,BJP,31305,Sukhvinder Singh Sukhu,INC,24555,Babu Ram Mandial,HLP,1090,6750,11.85,Lok Dhaba (ECI),official
+AC-HP-2012-041,hp,Himachal Pradesh,2012,12,0,41,Chintpurni,Scheduled Castes,1,71244,48949,68.7,6,Kuldip Kumar,INC,23720,Balbir Singh,BJP,23282,Ram Lok,HLP,662,438,0.89,Lok Dhaba (ECI),official
+AC-HP-2012-042,hp,Himachal Pradesh,2012,12,0,42,Gagret,,1,69189,50938,73.6,10,Rakesh Kalia,INC,23581,Sushil Kumar Kalia,BJP,18684,Raman Kumar Jaswal,IND,5245,4897,9.61,Lok Dhaba (ECI),official
+AC-HP-2012-043,hp,Himachal Pradesh,2012,12,0,43,Haroli,,1,72225,54730,75.8,5,Mukesh Agnihotri,INC,28875,Prof. Ram Kumar,BJP,23703,Mukesh Choudhari,BSP,1052,5172,9.45,Lok Dhaba (ECI),official
+AC-HP-2012-044,hp,Himachal Pradesh,2012,12,0,44,Una,,1,72021,54048,75.0,6,Sat Pal Singh Satti,BJP,26835,Satpal Singh Raizada,INC,22089,O. P. Rattan,AITC,2177,4746,8.78,Lok Dhaba (ECI),official
+AC-HP-2012-045,hp,Himachal Pradesh,2012,12,0,45,Kutlehar,,1,72596,52731,72.6,7,Virender Kanwar,BJP,26028,Ram Dass,INC,24336,Sandeep Sharma,HiSP,699,1692,3.21,Lok Dhaba (ECI),official
+AC-HP-2012-046,hp,Himachal Pradesh,2012,12,0,46,Jhanduta,Scheduled Castes,1,67186,46828,69.7,5,Rikhi Ram Kondal,BJP,22941,Dr. Beeru Ram Kishore,INC,21742,Kashmir Singh Jamwal,HLP,791,1199,2.56,Lok Dhaba (ECI),official
+AC-HP-2012-047,hp,Himachal Pradesh,2012,12,0,47,Ghumarwin,,1,75415,52227,69.2,7,Rajesh Dharmani,INC,22672,Rajinder Garg,BJP,19464,Rakesh Kumar Chopra,IND,6664,3208,6.14,Lok Dhaba (ECI),official
+AC-HP-2012-048,hp,Himachal Pradesh,2012,12,0,48,Bilaspur,,1,71367,50778,71.2,7,Bumber Thakur,INC,24347,Suresh Chandel,BJP,19206,Jitender Chandel,IND,3607,5141,10.12,Lok Dhaba (ECI),official
+AC-HP-2012-049,hp,Himachal Pradesh,2012,12,0,49,Sri Naina Deviji,,1,61477,50581,82.3,6,Randhir Sharma,BJP,24598,Ram Lal Thakur,INC,23213,Krishan Kumar,CPI,1117,1385,2.74,Lok Dhaba (ECI),official
+AC-HP-2012-050,hp,Himachal Pradesh,2012,12,0,50,Arki,,1,77927,57190,73.4,11,Govind Ram Sharma,BJP,17211,Sanjay,INC,15136,Amar Chand Pal,IND,10477,2075,3.63,Lok Dhaba (ECI),official
+AC-HP-2012-051,hp,Himachal Pradesh,2012,12,0,51,Nalagarh,,1,74261,63498,85.5,6,Krishan Lal Thakur,BJP,35341,Lakhvinder Singh Rana,INC,26033,Anant Ram,BSP,610,9308,14.66,Lok Dhaba (ECI),official
+AC-HP-2012-052,hp,Himachal Pradesh,2012,12,0,52,Doon,,1,52996,47150,89.0,7,Ram Kumar,INC,15520,Darshan Singh,IND,11690,Paramjeet Singh,IND,10429,3830,8.12,Lok Dhaba (ECI),official
+AC-HP-2012-053,hp,Himachal Pradesh,2012,12,0,53,Solan,Scheduled Castes,1,72100,48532,67.3,8,Dhani Ram Shandil,INC,24250,Kumari Sheela,BJP,19778,Om Parkash Kant,HLP,2044,4472,9.21,Lok Dhaba (ECI),official
+AC-HP-2012-054,hp,Himachal Pradesh,2012,12,0,54,Kasauli,Scheduled Castes,1,57343,42388,73.9,7,Rajiv Saizal,BJP,19960,Vinod Sultanpuri,INC,19936,Karam Dass,CPM,837,24,0.06,Lok Dhaba (ECI),official
+AC-HP-2012-055,hp,Himachal Pradesh,2012,12,0,55,Pachhad,Scheduled Castes,1,62697,50113,79.9,6,Suresh Kumar,BJP,25488,Gangu Ram Musafir,INC,22863,Rangi Ram,AITC,668,2625,5.24,Lok Dhaba (ECI),official
+AC-HP-2012-056,hp,Himachal Pradesh,2012,12,0,56,Nahan,,1,67890,53389,78.6,6,Rajeev Bindal,BJP,25459,Kush Parmar,INC,12635,Sada Nand Chauhan,LJP,8273,12824,24.02,Lok Dhaba (ECI),official
+AC-HP-2012-057,hp,Himachal Pradesh,2012,12,0,57,Sri Renukaji,Scheduled Castes,1,58325,44324,76.0,4,Vinay Kumar,INC,21332,Hirdaya Ram,BJP,20677,Satpal,CPM,1531,655,1.48,Lok Dhaba (ECI),official
+AC-HP-2012-058,hp,Himachal Pradesh,2012,12,0,58,Paonta Sahib,,1,65674,53844,82.0,5,Kirnesh Jung,IND,23713,Sukh Ram,BJP,22923,Onkar Singh,INC,6152,790,1.47,Lok Dhaba (ECI),official
+AC-HP-2012-059,hp,Himachal Pradesh,2012,12,0,59,Shillai,,1,57549,47544,82.6,5,Baldev Singh Tomar,BJP,23455,Harshwardhan Chauhan,INC,21537,Hari Ram,CPM,1346,1918,4.03,Lok Dhaba (ECI),official
+AC-HP-2012-060,hp,Himachal Pradesh,2012,12,0,60,Chopal,,1,65811,49721,75.5,6,Balbir Singh Verma,IND,22056,Dr Subhash Chand Manglate,INC,21409,Seema,BJP,4747,647,1.3,Lok Dhaba (ECI),official
+AC-HP-2012-061,hp,Himachal Pradesh,2012,12,0,61,Theog,,1,74060,55386,74.8,7,Vidya,INC,21478,Rakesh Verma,BJP,17202,Rakesh Singha,CPM,10379,4276,7.72,Lok Dhaba (ECI),official
+AC-HP-2012-062,hp,Himachal Pradesh,2012,12,0,62,Kasumpti,,1,59938,36165,60.3,8,Anirudh Singh,INC,16929,Prem Singh,BJP,7043,Vijay Jayoti,IND,6466,9886,27.34,Lok Dhaba (ECI),official
+AC-HP-2012-063,hp,Himachal Pradesh,2012,12,0,63,Shimla,,1,54905,32486,59.2,7,Suresh Bhardwaj,BJP,11563,Harish,INC,10935,Tikender Singh Panwar,CPM,8025,628,1.93,Lok Dhaba (ECI),official
+AC-HP-2012-064,hp,Himachal Pradesh,2012,12,0,64,Shimla Rural,,1,68326,40423,59.2,6,Virbhadra Singh,INC,28892,Ishwar Rohal,BJP,8892,Prem Chand Thakur,IND,1171,20000,49.48,Lok Dhaba (ECI),official
+AC-HP-2012-065,hp,Himachal Pradesh,2012,12,0,65,Jubbal-Kotkhai,,1,64121,50658,79.0,4,Rohit Thakur,INC,29219,Narinder Bragta,BJP,20124,Ram Lal Kesta,BSP,683,9095,17.95,Lok Dhaba (ECI),official
+AC-HP-2012-066,hp,Himachal Pradesh,2012,12,0,66,Rampur,Scheduled Castes,1,66819,49450,74.0,4,Nand Lal,INC,27925,Prem Singh Draik,BJP,18454,Niju Ram,HLP,2383,9471,19.15,Lok Dhaba (ECI),official
+AC-HP-2012-067,hp,Himachal Pradesh,2012,12,0,67,Rohru,Scheduled Castes,1,65029,44737,68.8,6,Mohan Lal Brakta,INC,34465,Balak Ram Negi.,BJP,6050,Rattan Dass,HLP,1809,28415,63.52,Lok Dhaba (ECI),official
+AC-HP-2012-068,hp,Himachal Pradesh,2012,12,0,68,Kinnaur,Scheduled Tribes,1,51850,38313,73.9,5,Jagat Singh Negi,INC,20722,Tejwant Singh Negi,BJP,14434,Chet Ram Negi,HLP,2240,6288,16.41,Lok Dhaba (ECI),official
+AC-HP-2012-037,hp,Himachal Pradesh,2014,,1,37,Sujanpur,,1,65006,46187,71.0,4,Narinder Thakur,BJP,22993,Anita Kumari Rana,INC,22455,Parveen Thakur,BSP,387,538,1.16,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-HP-2012-036,hp,Himachal Pradesh,2017,,1,36,Bhoranj,Scheduled Castes,1,76209,46585,61.1,5,Dr. Anil Dhiman,BJP,24434,Parmila Devi,INC,16144,Pawan Kumar,INDEPENDENT,4630,8290,17.8,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-HP-2012-001,hp,Himachal Pradesh,2017,12,0,1,Churah,Scheduled Castes,1,68623,53014,77.2,4,Hans Raj,BJP,28293,Surender Bhardwaj,INC,23349,Nand Kumar,SP,442,4944,9.33,Lok Dhaba (ECI),official
+AC-HP-2012-002,hp,Himachal Pradesh,2017,12,0,2,Bharmour,Scheduled Tribes,1,71374,51886,72.7,4,Jia Lal,BJP,25744,Thakur Singh Bharmouri,INC,18395,Lalit Thakur,IND,6255,7349,14.16,Lok Dhaba (ECI),official
+AC-HP-2012-003,hp,Himachal Pradesh,2017,12,0,3,Chamba,,1,75289,54257,72.1,5,Pawan Nayyar,BJP,26763,Neeraj Nayar,INC,24884,Dr. D. K. Soni,IND,725,1879,3.46,Lok Dhaba (ECI),official
+AC-HP-2012-004,hp,Himachal Pradesh,2017,12,0,4,Dalhousie,,1,66669,49668,74.5,4,Asha Kumari,INC,24224,D. S. Thakur,BJP,23668,Dhian Singh,CPI,720,556,1.12,Lok Dhaba (ECI),official
+AC-HP-2012-005,hp,Himachal Pradesh,2017,12,0,5,Bhattiyat,,1,71545,53117,74.2,4,Bikram Singh Jaryal,BJP,29119,Kuldeep Singh Pathania,INC,22234,Rahul Ranpatia,IND,624,6885,12.96,Lok Dhaba (ECI),official
+AC-HP-2012-006,hp,Himachal Pradesh,2017,12,0,6,Nurpur,,1,83099,64038,77.1,3,Rakesh Pathania,BJP,34871,Ajay Mahajan,INC,28229,Harnam Singh,BSP,484,6642,10.37,Lok Dhaba (ECI),official
+AC-HP-2012-007,hp,Himachal Pradesh,2017,12,0,7,Indora,Scheduled Castes,1,82638,59858,72.4,6,Reeta Devi,BJP,29213,Kamal Kishore,INC,28118,Sushil Kumar,BSP,952,1095,1.83,Lok Dhaba (ECI),official
+AC-HP-2012-008,hp,Himachal Pradesh,2017,12,0,8,Fatehpur,,1,80793,58441,72.3,8,Sujan Singh Pathania,INC,18962,Kripal Singh Parmar,BJP,17678,Baldev Thakur,IND,13090,1284,2.2,Lok Dhaba (ECI),official
+AC-HP-2012-009,hp,Himachal Pradesh,2017,12,0,9,Jawali,,1,90307,67434,74.7,6,Arjun Singh,BJP,36999,Chander Kumar,INC,28786,Rakesh Kumar,IND,315,8213,12.18,Lok Dhaba (ECI),official
+AC-HP-2012-010,hp,Himachal Pradesh,2017,12,0,10,Dehra,,1,76522,54614,71.4,6,Hoshyar Singh,IND,24206,Ravinder Singh Ravi,BJP,20292,Viplove Thakur,INC,8289,3914,7.17,Lok Dhaba (ECI),official
+AC-HP-2012-011,hp,Himachal Pradesh,2017,12,0,11,Jaswan-Pragpur,,1,73257,50924,69.5,9,Bikram Singh,BJP,23583,Surinder Singh Mankotia,INC,21721,Hans Raj,IND,4075,1862,3.66,Lok Dhaba (ECI),official
+AC-HP-2012-012,hp,Himachal Pradesh,2017,12,0,12,Jawalamukhi,,1,72292,53699,74.3,4,Ramesh Chand Dhawala,BJP,27914,Sanjay Rattan,INC,21450,Vijender Kumar (Chhunku),IND,3529,6464,12.04,Lok Dhaba (ECI),official
+AC-HP-2012-013,hp,Himachal Pradesh,2017,12,0,13,Jaisinghpur,Scheduled Castes,1,77477,50159,64.7,5,Ravinder Kumar,BJP,29357,Yadvinder Goma,INC,18647,Kehar Singh,BSP,1082,10710,21.35,Lok Dhaba (ECI),official
+AC-HP-2012-014,hp,Himachal Pradesh,2017,12,0,14,Sullah,,1,96145,69324,72.1,7,Vipin Singh Parmar,BJP,38173,Jagjiwan Paul,INC,27882,Vishal Singh,IND,972,10291,14.84,Lok Dhaba (ECI),official
+AC-HP-2012-015,hp,Himachal Pradesh,2017,12,0,15,Nagrota,,1,81742,64353,78.7,4,Arun Kumar,BJP,32039,G S Bali,INC,31039,Navneet,IND,384,1000,1.55,Lok Dhaba (ECI),official
+AC-HP-2012-016,hp,Himachal Pradesh,2017,12,0,16,Kangra,,1,75899,58466,77.0,6,Pawan Kumar Kajal,INC,25549,Sanjay Chaudhary,BJP,19341,Dr. Rajesh Sharma,IND,11805,6208,10.62,Lok Dhaba (ECI),official
+AC-HP-2012-017,hp,Himachal Pradesh,2017,12,0,17,Shahpur,,1,80097,60139,75.1,6,Sarveen Choudhary,BJP,23104,Major (Ret.) Vijai Singh Mankotia,IND,16957,Kewal Singh Pathania,INC,16333,6147,10.22,Lok Dhaba (ECI),official
+AC-HP-2012-018,hp,Himachal Pradesh,2017,12,0,18,Dharamshala,,1,74863,57013,76.2,12,Kishan Kapoor,BJP,26050,Sudhir Sharma,INC,23053,Ravinder Rana,IND,2127,2997,5.26,Lok Dhaba (ECI),official
+AC-HP-2012-019,hp,Himachal Pradesh,2017,12,0,19,Palampur,,1,69809,50608,72.5,8,Ashish Butail,INC,24252,Indu Goswami,BJP,19928,Parveen Kumar,IND,3198,4324,8.54,Lok Dhaba (ECI),official
+AC-HP-2012-020,hp,Himachal Pradesh,2017,12,0,20,Baijnath,Scheduled Castes,1,80160,52953,66.1,4,Mulkh Raj,BJP,32102,Kishori Lal,INC,19433,Ramesh Chand,BSP,510,12669,23.92,Lok Dhaba (ECI),official
+AC-HP-2012-021,hp,Himachal Pradesh,2017,12,0,21,Lahaul & Spiti,Scheduled Tribes,1,23231,16999,73.2,4,Dr. Ram Lal Markanda,BJP,7756,Ravi Thakur,INC,6278,Rajinder Karpa,IND,2240,1478,8.69,Lok Dhaba (ECI),official
+AC-HP-2012-022,hp,Himachal Pradesh,2017,12,0,22,Manali,,1,66452,53119,79.9,4,Govind Singh Thakur,BJP,27173,Hari Chand Sharma,INC,24168,Gajender Thakur,IND,1070,3005,5.66,Lok Dhaba (ECI),official
+AC-HP-2012-023,hp,Himachal Pradesh,2017,12,0,23,Kullu,,1,81653,62427,76.5,4,Sunder Singh Thakur,INC,31423,Maheshwar Singh,BJP,29885,Renuka Dogra,RADM,469,1538,2.46,Lok Dhaba (ECI),official
+AC-HP-2012-024,hp,Himachal Pradesh,2017,12,0,24,Banjar,,1,66126,53993,81.7,3,Surender Shourie,BJP,28007,Aditya Vikram Singh,INC,24767,Jhabe Ram Kaushal,BSP,535,3240,6.0,Lok Dhaba (ECI),official
+AC-HP-2012-025,hp,Himachal Pradesh,2017,12,0,25,Anni,Scheduled Castes,1,77740,60782,78.2,3,Kishori Lal,BJP,30559,Paras Ram,INC,24576,Lokender Kumar,CPM,4704,5983,9.84,Lok Dhaba (ECI),official
+AC-HP-2012-026,hp,Himachal Pradesh,2017,12,0,26,Karsog,Scheduled Castes,1,67329,51449,76.4,9,Hira Lal,BJP,22102,Mansa Ram,INC,17272,Mast Ram,IND,5675,4830,9.39,Lok Dhaba (ECI),official
+AC-HP-2012-027,hp,Himachal Pradesh,2017,12,0,27,Sundernagar,,1,74361,57258,77.0,3,Rakesh Kumar,BJP,32545,Sohan Lal,INC,23282,Dharam Singh,BSP,624,9263,16.18,Lok Dhaba (ECI),official
+AC-HP-2012-028,hp,Himachal Pradesh,2017,12,0,28,Nachan,Scheduled Castes,1,77783,61687,79.3,3,Vinod Kumar,BJP,38154,Lal Singh Kaushal,INC,22258,Satya Prakash,IND,804,15896,25.77,Lok Dhaba (ECI),official
+AC-HP-2012-029,hp,Himachal Pradesh,2017,12,0,29,Seraj,,1,74825,63120,84.4,5,Jai Ram Thakur,BJP,35519,Chet Ram,INC,24265,Dile Ram,IND,2214,11254,17.83,Lok Dhaba (ECI),official
+AC-HP-2012-030,hp,Himachal Pradesh,2017,12,0,30,Darang,,1,80208,65303,81.4,6,Jawahar Thakur,BJP,31392,Kaul Singh,INC,24851,Puran Chand,IND,7672,6541,10.02,Lok Dhaba (ECI),official
+AC-HP-2012-031,hp,Himachal Pradesh,2017,12,0,31,Jogindernagar,,1,90750,66584,73.4,5,Prakash Rana,IND,31214,Gulab Singh Thakur,BJP,24579,Jiwan Lal Thakur,INC,6244,6635,9.96,Lok Dhaba (ECI),official
+AC-HP-2012-032,hp,Himachal Pradesh,2017,12,0,32,Dharampur,,1,74052,48426,65.4,7,Mahender Singh,BJP,27931,Chandershekhar,INC,15967,Bhupender Singh,CPM,3284,11964,24.71,Lok Dhaba (ECI),official
+AC-HP-2012-033,hp,Himachal Pradesh,2017,12,0,33,Mandi,,1,69678,53826,77.2,7,Anil Sharma,BJP,31282,Champa Thakur,INC,21025,Narender Kumar,BSP,438,10257,19.06,Lok Dhaba (ECI),official
+AC-HP-2012-034,hp,Himachal Pradesh,2017,12,0,34,Balh,Scheduled Castes,1,71259,57719,81.0,4,Inder Singh,BJP,34704,Prakash Chaudhary,INC,21893,Prem Kumar Hawal,BSP,466,12811,22.2,Lok Dhaba (ECI),official
+AC-HP-2012-035,hp,Himachal Pradesh,2017,12,0,35,Sarkaghat,,1,82756,57155,69.1,9,Inder Singh,BJP,30705,Pawan Kumar,INC,21403,Munish Sharma,CPM,3653,9302,16.28,Lok Dhaba (ECI),official
+AC-HP-2012-036,hp,Himachal Pradesh,2017,12,0,36,Bhoranj,Scheduled Castes,1,75689,50447,66.7,5,Kamlesh Kumari,BJP,27961,Suresh Kumar,INC,21069,Praveen Kaushal,BSP,491,6892,13.66,Lok Dhaba (ECI),official
+AC-HP-2012-037,hp,Himachal Pradesh,2017,12,0,37,Sujanpur,,1,68504,50699,74.0,5,Rajinder Rana,INC,25288,Prem Kumar Dhumal,BJP,23369,Joginder Kumar Thakur,CPM,1023,1919,3.79,Lok Dhaba (ECI),official
+AC-HP-2012-038,hp,Himachal Pradesh,2017,12,0,38,Hamirpur,,1,69444,48063,69.2,7,Narinder Thakur,BJP,25854,Kuldeep Singh Pathania,INC,18623,Anil Mankotia,CPM,2398,7231,15.04,Lok Dhaba (ECI),official
+AC-HP-2012-039,hp,Himachal Pradesh,2017,12,0,39,Barsar,,1,80717,56983,70.6,5,Inder Dutt Lakhanpal,INC,25679,Baldev Sharma,BJP,25240,Sita Ram Bhardwaj,IND,5181,439,0.77,Lok Dhaba (ECI),official
+AC-HP-2012-040,hp,Himachal Pradesh,2017,12,0,40,Nadaun,,1,86279,62701,72.7,6,Sukhvinder Singh Sukhu,INC,30980,Vijay Agnihotri,BJP,28631,Lekh Raj Lekha,IND,1875,2349,3.75,Lok Dhaba (ECI),official
+AC-HP-2012-041,hp,Himachal Pradesh,2017,12,0,41,Chintpurni,Scheduled Castes,1,77979,57552,73.8,3,Balbir Singh,BJP,32488,Kuldip Kumar,INC,23909,Ranjit Singh,BSP,621,8579,14.91,Lok Dhaba (ECI),official
+AC-HP-2012-042,hp,Himachal Pradesh,2017,12,0,42,Gagret,,1,76540,59665,78.0,4,Rajesh Thakur,BJP,33977,Rakesh Kalia,INC,24657,Subhash Sharma,IND,379,9320,15.62,Lok Dhaba (ECI),official
+AC-HP-2012-043,hp,Himachal Pradesh,2017,12,0,43,Haroli,,1,81198,64470,79.4,4,Mukesh Agnihotri,INC,35095,Ram Kumar,BJP,27718,Ravinder Mann,IND,833,7377,11.44,Lok Dhaba (ECI),official
+AC-HP-2012-044,hp,Himachal Pradesh,2017,12,0,44,Una,,1,79512,62468,78.6,5,Satpal Singh Raizada,INC,31360,Satpal Singh Satti,BJP,28164,Rajiv Gautam,IND,1723,3196,5.12,Lok Dhaba (ECI),official
+AC-HP-2012-045,hp,Himachal Pradesh,2017,12,0,45,Kutlehar,,1,79694,59222,74.3,6,Virender Kanwar,BJP,31101,Vivek Sharma,INC,25495,Shiv Hari Pal,IND,1017,5606,9.47,Lok Dhaba (ECI),official
+AC-HP-2012-046,hp,Himachal Pradesh,2017,12,0,46,Jhanduta,Scheduled Castes,1,72355,53722,74.2,2,Jeet Ram Katwal,BJP,29030,Beeru Ram Kishore,INC,24068,,,,4962,9.24,Lok Dhaba (ECI),official
+AC-HP-2012-047,hp,Himachal Pradesh,2017,12,0,47,Ghumarwin,,1,81460,60122,73.8,3,Rajinder Garg,BJP,34846,Rajesh Dharmani,INC,24411,Suresh Kumar,IND,475,10435,17.36,Lok Dhaba (ECI),official
+AC-HP-2012-048,hp,Himachal Pradesh,2017,12,0,48,Bilaspur,,1,77244,58146,75.3,4,Subhash Thakur,BJP,31547,Bumber Thakur,INC,24685,Basant Ram Sandhu,IND,1300,6862,11.8,Lok Dhaba (ECI),official
+AC-HP-2012-049,hp,Himachal Pradesh,2017,12,0,49,Sri Naina Deviji,,1,67763,56726,83.7,5,Ram Lal Thakur,INC,28119,Randhir Sharma,BJP,27077,Ramesh Chand,IND,382,1042,1.84,Lok Dhaba (ECI),official
+AC-HP-2012-050,hp,Himachal Pradesh,2017,12,0,50,Arki,,1,84987,64211,75.5,4,Virbhadra Singh,INC,34499,Rattan Singh Pal,BJP,28448,Vijay Singh Rajput,JANSP,445,6051,9.42,Lok Dhaba (ECI),official
+AC-HP-2012-051,hp,Himachal Pradesh,2017,12,0,51,Nalagarh,,1,82701,70331,85.0,5,Lakhvinder Singh Rana,INC,25872,K. L. Thakur,BJP,24630,Hardeep Singh Bawa,IND,13095,1242,1.77,Lok Dhaba (ECI),official
+AC-HP-2012-052,hp,Himachal Pradesh,2017,12,0,52,Doon,,1,62577,55864,89.3,3,Paramjeet Singh,BJP,29701,Ram Kumar,INC,25382,Inder Singh Thakur,IND,436,4319,7.73,Lok Dhaba (ECI),official
+AC-HP-2012-053,hp,Himachal Pradesh,2017,12,0,53,Solan,Scheduled Castes,1,81255,54406,67.0,4,Dr. (Col.) Dhani Ram Shandil,INC,26200,Rajesh Kashyap,BJP,25529,Ajay Bhatti,CPM,1632,671,1.23,Lok Dhaba (ECI),official
+AC-HP-2012-054,hp,Himachal Pradesh,2017,12,0,54,Kasauli,Scheduled Castes,1,64245,48675,75.8,5,Rajiv Saizal,BJP,23656,Vinod Sultanpuri,INC,23214,Virender Kumar Kashyap,CPI,652,442,0.91,Lok Dhaba (ECI),official
+AC-HP-2012-055,hp,Himachal Pradesh,2017,12,0,55,Pachhad,Scheduled Castes,1,69110,55736,80.7,3,Suresh Kumar Kashyap,BJP,30243,Gangu Ram Musafir,INC,23816,Rattan Singh Kashyap,IND,1182,6427,11.53,Lok Dhaba (ECI),official
+AC-HP-2012-056,hp,Himachal Pradesh,2017,12,0,56,Nahan,,1,75025,61527,82.0,5,Dr. Rajeev Bindal,BJP,31563,Ajay Solankey,INC,27573,Vishwanath,CPM,836,3990,6.48,Lok Dhaba (ECI),official
+AC-HP-2012-057,hp,Himachal Pradesh,2017,12,0,57,Sri Renukaji,Scheduled Castes,1,65716,51850,78.9,3,Vinay Kumar,INC,22028,Balbir Singh,BJP,16868,Hirdaya Ram,IND,12069,5160,9.95,Lok Dhaba (ECI),official
+AC-HP-2012-058,hp,Himachal Pradesh,2017,12,0,58,Paonta Sahib,,1,75310,60925,80.9,4,Sukh Ram,BJP,36011,Kirnesh Jung,INC,23392,Meena Kumari,LOGAP,484,12619,20.71,Lok Dhaba (ECI),official
+AC-HP-2012-059,hp,Himachal Pradesh,2017,12,0,59,Shillai,,1,65777,56005,85.1,4,Harshwardhan Chauhan,INC,29171,Baldev Singh,BJP,25046,Mani Ram,SWAP,850,4125,7.37,Lok Dhaba (ECI),official
+AC-HP-2012-060,hp,Himachal Pradesh,2017,12,0,60,Chopal,,1,73147,55777,76.2,4,Balbir Singh Verma,BJP,29537,Dr. Subhash Chand Manglate,INC,24950,Hari Chand,BSP,498,4587,8.22,Lok Dhaba (ECI),official
+AC-HP-2012-061,hp,Himachal Pradesh,2017,12,0,61,Theog,,1,78540,58018,73.9,5,Rakesh Singha,CPM,24791,Rakesh Verma,BJP,22808,Deepak Rahour,INC,9101,1983,3.42,Lok Dhaba (ECI),official
+AC-HP-2012-062,hp,Himachal Pradesh,2017,12,0,62,Kasumpti,,1,61183,41218,67.4,7,Anirudh Singh,INC,22061,Vijay Jyoti,BJP,12664,Kuldip Singh Tanwar,CPM,4698,9397,22.8,Lok Dhaba (ECI),official
+AC-HP-2012-063,hp,Himachal Pradesh,2017,12,0,63,Shimla,,1,50424,32403,64.3,6,Suresh Bhardwaj,BJP,14012,Harish Janartha,IND,12109,Sanjay Chauhan,CPM,3047,1903,5.87,Lok Dhaba (ECI),official
+AC-HP-2012-064,hp,Himachal Pradesh,2017,12,0,64,Shimla Rural,,1,71915,53083,73.8,4,Vikramaditya Singh,INC,28275,Dr. Pramod Sharma,BJP,23395,M. D. Sharma,IND,668,4880,9.19,Lok Dhaba (ECI),official
+AC-HP-2012-065,hp,Himachal Pradesh,2017,12,0,65,Jubbal-Kotkhai,,1,67289,54529,81.0,3,Narinder Bragta,BJP,27466,Rohit Thakur,INC,26404,Lokinder Jhouta,IND,370,1062,1.95,Lok Dhaba (ECI),official
+AC-HP-2012-066,hp,Himachal Pradesh,2017,12,0,66,Rampur,Scheduled Castes,1,71014,53350,75.1,5,Nand Lal,INC,25730,Prem Singh Daraik,BJP,21693,Singhi Ram,IND,3801,4037,7.57,Lok Dhaba (ECI),official
+AC-HP-2012-067,hp,Himachal Pradesh,2017,12,0,67,Rohru,Scheduled Castes,1,69155,50127,72.5,4,Mohan Lal Brakta,INC,29134,Shashi Bala,BJP,19726,Shurvir Singh,BSP,415,9408,18.77,Lok Dhaba (ECI),official
+AC-HP-2012-068,hp,Himachal Pradesh,2017,12,0,68,Kinnaur,Scheduled Tribes,1,55390,41825,75.5,5,Jagat Singh Negi,INC,20029,Tejwant Singh Negi,BJP,19909,Jeevan Singh,CPM,913,120,0.29,Lok Dhaba (ECI),official
+AC-HP-2012-018,hp,Himachal Pradesh,2019,,1,18,Dharamshala,,1,81153,52915,65.2,8,Vishal Nehria,BJP,23498,Rakesh Kumar,IND,16740,Vijay Inder Karan,INC,8212,6758,12.77,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-HP-2012-055,hp,Himachal Pradesh,2019,,1,55,Pachhad,Scheduled Castes,1,73909,54262,73.4,6,Reena Kashyap,BJP,22167,Gangu Ram Musafir,INC,19359,Dayal Pyari,IND,11698,2808,5.17,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-HP-2012-008,hp,Himachal Pradesh,2021,,1,8,Fatehpur,,1,87222,57095,65.5,6,Bhawani Singh Pathania,INC,24449,Baldev Thakur,BJP,18660,Dr. Rajan Sushant,IND,12927,5789,10.14,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-HP-2012-050,hp,Himachal Pradesh,2021,,1,50,Arki,,1,92609,60550,65.4,4,Sanjay,INC,30798,Rattan Singh Pal,BJP,27579,Nota,IND,1626,3219,5.32,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-HP-2012-065,hp,Himachal Pradesh,2021,,1,65,Jubbal-Kotkhai,,1,70965,56607,79.8,5,Rohit Thakur,INC,29955,Chetan Singh Bragta,IND,23662,Neelam Seraik,BJP,2644,6293,11.12,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-HP-2012-001,hp,Himachal Pradesh,2022,12,0,1,Churah,Scheduled Castes,1,78823,62327,79.1,4,Hans Raj,BJP,32095,Yashwant Singh,INC,29453,Nota,None of the Above,394,2642,4.24,Lok Dhaba (ECI),official
+AC-HP-2012-002,hp,Himachal Pradesh,2022,12,0,2,Bharmour,Scheduled Tribes,1,79000,56509,71.5,6,Dr. Janak Raj,BJP,30336,Thakur Singh Bharmouri,INC,25164,Nota,None of the Above,343,5172,9.15,Lok Dhaba (ECI),official
+AC-HP-2012-003,hp,Himachal Pradesh,2022,12,0,3,Chamba,,1,84616,61528,72.7,7,Neeraj Nayar,INC,32783,Neelam Nayyar,BJP,25001,Indira,IND,2443,7782,12.65,Lok Dhaba (ECI),official
+AC-HP-2012-004,hp,Himachal Pradesh,2022,12,0,4,Dalhousie,,1,75714,58246,76.9,6,Dhavinder Singh,BJP,33488,Asha Kumari,INC,23570,Nota,None of the Above,382,9918,17.03,Lok Dhaba (ECI),official
+AC-HP-2012-005,hp,Himachal Pradesh,2022,12,0,5,Bhattiyat,,1,81594,59424,72.8,6,Kuldeep Singh Pathania,INC,25989,Bikram Singh,BJP,24422,Nirmal Singh,IND,7741,1567,2.64,Lok Dhaba (ECI),official
+AC-HP-2012-006,hp,Himachal Pradesh,2022,12,0,6,Nurpur,,1,93717,70664,75.4,6,Ranbir Singh,BJP,44132,Ajay Mahajan,INC,25380,Sali Ram,BSP,325,18752,26.54,Lok Dhaba (ECI),official
+AC-HP-2012-007,hp,Himachal Pradesh,2022,12,0,7,Indora,Scheduled Castes,1,93244,67618,72.5,8,Malender Rajan,INC,30797,Reeta Devi,BJP,28547,Manohar Lal,IND,4442,2250,3.33,Lok Dhaba (ECI),official
+AC-HP-2012-008,hp,Himachal Pradesh,2022,12,0,8,Fatehpur,,1,90203,64133,71.1,9,Bhawani Singh Pathania,INC,33238,Rakesh Pathania,BJP,25884,Kripal Singh Parmar,IND,2811,7354,11.47,Lok Dhaba (ECI),official
+AC-HP-2012-009,hp,Himachal Pradesh,2022,12,0,9,Jawali,,1,101845,74669,73.3,6,Chander Kumar,INC,38243,Sanjay Guleria,BJP,35212,Nota,None of the Above,373,3031,4.06,Lok Dhaba (ECI),official
+AC-HP-2012-010,hp,Himachal Pradesh,2022,12,0,10,Dehra,,1,85263,60575,71.0,7,Hoshyar Singh,IND,22997,Dr. Rajesh Sharma,INC,19120,Ramesh Chand,BJP,16730,3877,6.4,Lok Dhaba (ECI),official
+AC-HP-2012-011,hp,Himachal Pradesh,2022,12,0,11,Jaswan-Pragpur,,1,79856,59201,74.1,7,Bikram Singh,BJP,22658,Surinder Singh Mankotia,INC,20869,Sanjay Prashar,IND,13405,1789,3.02,Lok Dhaba (ECI),official
+AC-HP-2012-012,hp,Himachal Pradesh,2022,12,0,12,Jawalamukhi,,1,80141,59872,74.7,7,Sanjay Rattan,INC,27827,Ravinder Singh,BJP,21423,Atul Kaushal,IND,9511,6404,10.7,Lok Dhaba (ECI),official
+AC-HP-2012-013,hp,Himachal Pradesh,2022,12,0,13,Jaisinghpur,Scheduled Castes,1,85180,55637,65.3,7,Yadvinder Goma,INC,28058,Ravinder Kumar Dhiman,BJP,25362,Sushil Kumar,Rashtriya Devbhumi Party,943,2696,4.85,Lok Dhaba (ECI),official
+AC-HP-2012-014,hp,Himachal Pradesh,2022,12,0,14,Sullah,,1,106976,75845,70.9,10,Vipin Singh Parmar,BJP,36670,Jagjiwan Paul,IND,29558,Jagdish Chand Sapehia,INC,6828,7112,9.38,Lok Dhaba (ECI),official
+AC-HP-2012-015,hp,Himachal Pradesh,2022,12,0,15,Nagrota,,1,90962,70275,77.3,5,R. S. Bali,INC,42079,Arun Kumar,BJP,26187,Uma Kant,AAAP,1332,15892,22.61,Lok Dhaba (ECI),official
+AC-HP-2012-016,hp,Himachal Pradesh,2022,12,0,16,Kangra,,1,83547,63339,75.8,7,Pawan Kumar Kajal,BJP,35239,Surinder Kumar,INC,15405,Kulbhash Chand,IND,7994,19834,31.31,Lok Dhaba (ECI),official
+AC-HP-2012-017,hp,Himachal Pradesh,2022,12,0,17,Shahpur,,1,89978,66088,73.5,8,Kewal Singh,INC,36603,Sarveen,BJP,24360,Joginder Singh,IND,2298,12243,18.53,Lok Dhaba (ECI),official
+AC-HP-2012-018,hp,Himachal Pradesh,2022,12,0,18,Dharamshala,,1,83829,60010,71.6,7,Sudhir Sharma,INC,27323,Rakesh Kumar,BJP,24038,Vipan Kumar Nehria,IND,7416,3285,5.47,Lok Dhaba (ECI),official
+AC-HP-2012-019,hp,Himachal Pradesh,2022,12,0,19,Palampur,,1,78449,57476,73.3,5,Ashish Butail,INC,30874,Trilok Kapoor,BJP,25546,Sanjay Bhardwaj,AAAP,430,5328,9.27,Lok Dhaba (ECI),official
+AC-HP-2012-020,hp,Himachal Pradesh,2022,12,0,20,Baijnath,Scheduled Castes,1,91352,58301,63.8,7,Kishori Lal,INC,29338,Mulkh Raj,BJP,25892,Parmodh Chand,AAAP,1109,3446,5.91,Lok Dhaba (ECI),official
+AC-HP-2012-021,hp,Himachal Pradesh,2022,12,0,21,Lahaul & Spiti,Scheduled Tribes,1,25496,18801,73.7,4,Ravi Thakur,INC,9948,Dr. Ram Lal Markanda,BJP,8332,Sudarshan Jaspa,AAAP,454,1616,8.6,Lok Dhaba (ECI),official
+AC-HP-2012-022,hp,Himachal Pradesh,2022,12,0,22,Manali,,1,74903,60437,80.7,7,Bhuvneshwar Gaur,INC,29892,Govind Singh Thakur,BJP,26935,Mahinder Singh,IND,1345,2957,4.89,Lok Dhaba (ECI),official
+AC-HP-2012-023,hp,Himachal Pradesh,2022,12,0,23,Kullu,,1,92050,71165,77.3,7,Sunder Singh Thakur,INC,30286,Narotam Singh,BJP,26183,Ram Singh,IND,11937,4103,5.77,Lok Dhaba (ECI),official
+AC-HP-2012-024,hp,Himachal Pradesh,2022,12,0,24,Banjar,,1,75592,61908,81.9,7,Surender Shourie,BJP,25038,Khimi Ram,INC,20704,Hiteshwar Singh,IND,14932,4334,7.0,Lok Dhaba (ECI),official
+AC-HP-2012-025,hp,Himachal Pradesh,2022,12,0,25,Anni,Scheduled Castes,1,88955,67468,75.8,7,Lokender Kumar,BJP,24133,Paras Ram,IND,17355,Bansi Lal,INC,14224,6778,10.05,Lok Dhaba (ECI),official
+AC-HP-2012-026,hp,Himachal Pradesh,2022,12,0,26,Karsog,Scheduled Castes,1,76609,60169,78.5,7,Deep Raj,BJP,34512,Mahesh Raj,INC,23978,Kishori Lal,CPM,480,10534,17.51,Lok Dhaba (ECI),official
+AC-HP-2012-027,hp,Himachal Pradesh,2022,12,0,27,Sundernagar,,1,83690,66651,79.6,10,Rakesh Kumar,BJP,29432,Sohan Lal,INC,21307,Abhishek Thakur,IND,14704,8125,12.19,Lok Dhaba (ECI),official
+AC-HP-2012-028,hp,Himachal Pradesh,2022,12,0,28,Nachan,Scheduled Castes,1,88483,71559,80.9,8,Vinod Kumar,BJP,33200,Naresh Kumar,INC,24244,Gian Chand,IND,10133,8956,12.52,Lok Dhaba (ECI),official
+AC-HP-2012-029,hp,Himachal Pradesh,2022,12,0,29,Seraj,,1,84315,70752,83.9,7,Jai Ram Thakur,BJP,53562,Chet Ram,INC,15379,Mahender Rana,CPM,818,38183,53.97,Lok Dhaba (ECI),official
+AC-HP-2012-030,hp,Himachal Pradesh,2022,12,0,30,Darang,,1,91525,73490,80.3,4,Puran Chand,BJP,36572,Kaul Singh,INC,35954,Nota,None of the Above,579,618,0.84,Lok Dhaba (ECI),official
+AC-HP-2012-031,hp,Himachal Pradesh,2022,12,0,31,Jogindernagar,,1,101046,70563,69.8,12,Prakash Prem Kumar,BJP,33782,Thakur Surender Pal,INC,29443,Kushal Bhardwaj,CPM,3137,4339,6.15,Lok Dhaba (ECI),official
+AC-HP-2012-032,hp,Himachal Pradesh,2022,12,0,32,Dharampur,,1,82732,59857,72.3,6,Chander Shekhar,INC,31063,Rajat Thakur,BJP,28037,Rakesh Mandhotra,AAAP,230,3026,5.06,Lok Dhaba (ECI),official
+AC-HP-2012-033,hp,Himachal Pradesh,2022,12,0,33,Mandi,,1,78113,58650,75.1,10,Anil Sharma,BJP,31303,Champa Thakur,INC,21297,Praveen Kumar,IND,4106,10006,17.06,Lok Dhaba (ECI),official
+AC-HP-2012-034,hp,Himachal Pradesh,2022,12,0,34,Balh,Scheduled Castes,1,81597,64726,79.3,6,Inder Singh,BJP,31792,Prakash Chaudhary,INC,30485,Tara Chand,AAAP,1406,1307,2.02,Lok Dhaba (ECI),official
+AC-HP-2012-035,hp,Himachal Pradesh,2022,12,0,35,Sarkaghat,,1,92207,63761,69.2,7,Dalip Thakur,BJP,27346,Pawan Kumar,INC,25539,Munish Sharma,IND,9860,1807,2.83,Lok Dhaba (ECI),official
+AC-HP-2012-036,hp,Himachal Pradesh,2022,12,0,36,Bhoranj,Scheduled Castes,1,82738,57417,69.4,6,Suresh Kumar,INC,24779,Dr. Anil Dhiman,BJP,24719,Pawan Kumar,IND,6861,60,0.1,Lok Dhaba (ECI),official
+AC-HP-2012-037,hp,Himachal Pradesh,2022,12,0,37,Sujanpur,,1,75396,55597,73.7,6,Rajinder Singh,INC,27679,Ranjit Singh Rana,BJP,27280,Nota,None of the Above,237,399,0.72,Lok Dhaba (ECI),official
+AC-HP-2012-038,hp,Himachal Pradesh,2022,12,0,38,Hamirpur,,1,76646,55039,71.8,10,Ashish Sharma,IND,25916,Pushpinder Verma,INC,13017,Narinder Thakur,BJP,12794,12899,23.44,Lok Dhaba (ECI),official
+AC-HP-2012-039,hp,Himachal Pradesh,2022,12,0,39,Barsar,,1,87505,62907,71.9,8,Inder Dutt Lakhanpal,INC,30293,Maya Sharma,BJP,16501,Sanjeev Kumar,IND,15252,13792,21.92,Lok Dhaba (ECI),official
+AC-HP-2012-040,hp,Himachal Pradesh,2022,12,0,40,Nadaun,,1,94931,71039,74.8,7,Sukhvinder Singh,INC,36142,Vijay Kumar,BJP,32779,Shankey Thukral,AAAP,1487,3363,4.73,Lok Dhaba (ECI),official
+AC-HP-2012-041,hp,Himachal Pradesh,2022,12,0,41,Chintpurni,Scheduled Castes,1,84013,62072,73.9,6,Sudarshan Singh Babloo,INC,32712,Balbir Singh,BJP,27854,Ram Paul,AAAP,767,4858,7.83,Lok Dhaba (ECI),official
+AC-HP-2012-042,hp,Himachal Pradesh,2022,12,0,42,Gagret,,1,84517,66665,78.9,7,Chaitanya Sharma,INC,40767,Rajesh Thakur,BJP,25082,Nota,None of the Above,404,15685,23.53,Lok Dhaba (ECI),official
+AC-HP-2012-043,hp,Himachal Pradesh,2022,12,0,43,Haroli,,1,88951,69858,78.5,6,Mukesh Agnihotri,INC,38652,Ram Kumar,BJP,29504,Naresh Kumar,BSP,636,9148,13.1,Lok Dhaba (ECI),official
+AC-HP-2012-044,hp,Himachal Pradesh,2022,12,0,44,Una,,1,87136,67877,77.9,7,Satpal Singh Satti,BJP,33974,Satpal Singh Raizada,INC,32238,Rajiv Gautam,AAAP,737,1736,2.56,Lok Dhaba (ECI),official
+AC-HP-2012-045,hp,Himachal Pradesh,2022,12,0,45,Kutlehar,,1,86934,66808,76.8,5,Davinder Kumar,INC,36636,Virender Kanwar,BJP,29057,Anil Kumar Mankotia,AAAP,596,7579,11.34,Lok Dhaba (ECI),official
+AC-HP-2012-046,hp,Himachal Pradesh,2022,12,0,46,Jhanduta,Scheduled Castes,1,80977,60501,74.7,8,Jeet Ram Katwal,BJP,28268,Vivek Kumar,INC,22469,Raj Kumar,IND,8358,5799,9.58,Lok Dhaba (ECI),official
+AC-HP-2012-047,hp,Himachal Pradesh,2022,12,0,47,Ghumarwin,,1,90144,68092,75.5,9,Rajesh Dharmani,INC,35378,Rajinder Garg,BJP,29767,Rakesh Kumar Chopra,AAAP,1633,5611,8.24,Lok Dhaba (ECI),official
+AC-HP-2012-048,hp,Himachal Pradesh,2022,12,0,48,Bilaspur,,1,83903,64877,77.3,10,Trilok Jamwal,BJP,30988,Bumber Thakur,INC,30712,Subhash Sharma,IND,1499,276,0.43,Lok Dhaba (ECI),official
+AC-HP-2012-049,hp,Himachal Pradesh,2022,12,0,49,Sri Naina Deviji,,1,75176,62254,82.8,6,Randhir Sharma,BJP,29403,Ram Lal Thakur,INC,29232,Deepak Kumar,Rashtriya Devbhumi Party,2114,171,0.27,Lok Dhaba (ECI),official
+AC-HP-2012-050,hp,Himachal Pradesh,2022,12,0,50,Arki,,1,95788,73536,76.8,8,Sanjay,INC,30897,Rajender,IND,26075,Govind Ram,BJP,13444,4822,6.56,Lok Dhaba (ECI),official
+AC-HP-2012-051,hp,Himachal Pradesh,2022,12,0,51,Nalagarh,,1,91955,75101,81.7,9,K. L. Thakur,IND,33427,Hardeep Singh Bawa,INC,20163,Lakhwinder Singh Rana,BJP,17273,13264,17.66,Lok Dhaba (ECI),official
+AC-HP-2012-052,hp,Himachal Pradesh,2022,12,0,52,Doon,,1,71948,61744,85.8,7,Ram Kumar,INC,32038,Paramjeet Singh Pammi,BJP,25227,Des Raj Chauhan,IND,1895,6811,11.03,Lok Dhaba (ECI),official
+AC-HP-2012-053,hp,Himachal Pradesh,2022,12,0,53,Solan,Scheduled Castes,1,86333,58385,67.6,5,Dhani Ram Shandil,INC,30089,Rajesh Kashyap,BJP,26231,Anju,AAAP,1108,3858,6.61,Lok Dhaba (ECI),official
+AC-HP-2012-054,hp,Himachal Pradesh,2022,12,0,54,Kasauli,Scheduled Castes,1,68932,54125,78.5,8,Vinod Sultanpuri,INC,28200,Rajiv Saizal,BJP,21432,Harmel Singh,AAAP,1809,6768,12.5,Lok Dhaba (ECI),official
+AC-HP-2012-055,hp,Himachal Pradesh,2022,12,0,55,Pachhad,Scheduled Castes,1,77181,61450,79.6,7,Reena,BJP,21215,Dayal Pyari,INC,17358,Gangu Ram Musafir,IND,13187,3857,6.28,Lok Dhaba (ECI),official
+AC-HP-2012-056,hp,Himachal Pradesh,2022,12,0,56,Nahan,,1,85818,70475,82.1,7,Ajay Solanki,INC,35291,Dr. Rajeev Bindal,BJP,33652,Nota,None of the Above,470,1639,2.33,Lok Dhaba (ECI),official
+AC-HP-2012-057,hp,Himachal Pradesh,2022,12,0,57,Sri Renukaji,Scheduled Castes,1,74365,59687,80.3,5,Vinay Kumar,INC,28642,Narain Singh,BJP,27782,Jagmohan Singh,Rashtriya Devbhumi Party,2092,860,1.44,Lok Dhaba (ECI),official
+AC-HP-2012-058,hp,Himachal Pradesh,2022,12,0,58,Paonta Sahib,,1,85540,66075,77.2,10,Sukh Ram,BJP,31008,Kirnesh Jung,INC,22412,Manish Kumar Thakur,AAAP,5090,8596,13.01,Lok Dhaba (ECI),official
+AC-HP-2012-059,hp,Himachal Pradesh,2022,12,0,59,Shillai,,1,76343,65271,85.5,5,Harshwardhan Chauhan,INC,32093,Baldev Singh,BJP,31711,Nota,None of the Above,525,382,0.59,Lok Dhaba (ECI),official
+AC-HP-2012-060,hp,Himachal Pradesh,2022,12,0,60,Chopal,,1,81782,62227,76.1,7,Sh. Balbir Singh Verma,BJP,25873,Sh. Rajneesh Kimta,INC,20840,Dr. Subhash Chand Manglate,IND,13706,5033,8.09,Lok Dhaba (ECI),official
+AC-HP-2012-061,hp,Himachal Pradesh,2022,12,0,61,Theog,,1,86236,65980,76.5,9,Kuldeep Singh Rathore,INC,19447,Ajay Shyam,BJP,14178,Indu Varma,IND,13848,5269,7.99,Lok Dhaba (ECI),official
+AC-HP-2012-062,hp,Himachal Pradesh,2022,12,0,62,Kasumpti,,1,67017,46470,69.3,7,Anirudh Singh,INC,25759,Suresh Bhardwaj,BJP,17104,Kuldip Singh Tanwar,CPM,2670,8655,18.62,Lok Dhaba (ECI),official
+AC-HP-2012-063,hp,Himachal Pradesh,2022,12,0,63,Shimla,,1,48608,30778,63.3,8,Harish Janartha,INC,15803,Sanjay Sood,BJP,12766,Tikender Singh Panwar,CPM,1400,3037,9.87,Lok Dhaba (ECI),official
+AC-HP-2012-064,hp,Himachal Pradesh,2022,12,0,64,Shimla Rural,,1,78294,58597,74.8,7,Vikramaditya Singh,INC,35269,Ravi Kumar Mehta,BJP,21409,Puran Dutt,Rashtriya Devbhumi Party,915,13860,23.65,Lok Dhaba (ECI),official
+AC-HP-2012-065,hp,Himachal Pradesh,2022,12,0,65,Jubbal-Kotkhai,,1,73362,59627,81.3,7,Rohit Thakur,INC,31393,Chetan Singh Bragta,BJP,26324,Vishal Shankta,CPM,1256,5069,8.5,Lok Dhaba (ECI),official
+AC-HP-2012-066,hp,Himachal Pradesh,2022,12,0,66,Rampur,Scheduled Castes,1,77215,57871,75.0,6,Nand Lal,INC,28397,Kaul Singh,BJP,27830,Uday Singh,AAAP,706,567,0.98,Lok Dhaba (ECI),official
+AC-HP-2012-067,hp,Himachal Pradesh,2022,12,0,67,Rohru,Scheduled Castes,1,75253,55454,73.7,7,Mohan Lal Brakta,INC,34327,Shashi Bala,BJP,14988,Rajender Singh,IND,3597,19339,34.87,Lok Dhaba (ECI),official
+AC-HP-2012-068,hp,Himachal Pradesh,2022,12,0,68,Kinnaur,Scheduled Tribes,1,60289,44085,73.1,6,Jagat Singh Negi,INC,20696,Surat Negi,BJP,13732,Tejwant Singh Negi,IND,8574,6964,15.8,Lok Dhaba (ECI),official
+AC-HP-2012-018,hp,Himachal Pradesh,2024,6,1,18,Dharamshala,,1,86603,62280,71.9,4,Sudhir Sharma,BJP,28066,Devinder Singh (Jaggi),INC,22540,Rakesh Chaudhary,IND,10770,5526,8.87,in-rolls (ECI),official
+AC-HP-2012-021,hp,Himachal Pradesh,2024,6,1,21,Lahaul & Spiti,Scheduled Tribes,1,25967,19993,77.0,3,Anuradha Rana,INC,9414,Dr. Ram Lal Markanda,IND,7454,Ravi Thakur,BJP,3049,1960,9.8,in-rolls (ECI),official
+AC-HP-2012-037,hp,Himachal Pradesh,2024,6,1,37,Sujanpur,,1,77742,57444,73.9,6,Captain Ranjit Singh,INC,29529,Rajinder Rana,BJP,27089,Ravinder Singh Dogra,NCP,334,2440,4.25,in-rolls (ECI),official
+AC-HP-2012-039,hp,Himachal Pradesh,2024,6,1,39,Barsar,,1,89357,64822,72.5,3,Inder Dutt Lakhanpal,BJP,33086,Subhash Chand,INC,30961,Vishal Sharma,IND,452,2125,3.28,in-rolls (ECI),official
+AC-HP-2012-042,hp,Himachal Pradesh,2024,6,1,42,Gagret,,1,85950,64836,75.4,5,Rakesh Kalia,INC,35768,Chaitanya Sharma,BJP,27281,Amit Vashisht,IND,570,8487,13.09,in-rolls (ECI),official
+AC-HP-2012-045,hp,Himachal Pradesh,2024,6,1,45,Kutlehar,,1,89307,69225,77.5,4,Vivek Sharma (Vicku),INC,36853,Davinder Kumar (Bhutto),BJP,31497,Chanchal Singh,IND,300,5356,7.74,in-rolls (ECI),official
+AC-HP-2012-010,hp,Himachal Pradesh,2024,7,1,10,Dehra,,1,86520,56506,65.3,5,Kamlesh Thakur,INC,32737,Hoshyar Singh,BJP,23338,Sulekha Chaudhary,IND,171,9399,16.63,in-rolls (ECI),official
+AC-HP-2012-038,hp,Himachal Pradesh,2024,7,1,38,Hamirpur,,1,78065,52783,67.6,3,Ashish Sharma,BJP,27041,Dr. Pushpinder Verma,INC,25470,Nand Lal Sharma,IND,74,1571,2.98,in-rolls (ECI),official
+AC-HP-2012-051,hp,Himachal Pradesh,2024,7,1,51,Nalagarh,,1,94755,74542,78.7,5,Hardeep Singh Bawa,INC,34608,K. L. Thakur,BJP,25618,Harpreet Saini,IND,13025,8990,12.06,in-rolls (ECI),official

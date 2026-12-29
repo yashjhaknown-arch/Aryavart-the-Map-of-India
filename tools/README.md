@@ -519,3 +519,33 @@ Used by the scripts above, not run by themselves.
 | `nd6x` | Other spellings of district names in the register |
 | `nd10x` | How far a dam lies from the place its name speaks of |
 | `fin` | Final voter rolls (22 December 2026) by assembly seat, Andhra Pradesh and Telangana, read from district pages of the press |
+
+### Research, open data and search: `research/`
+
+Lasting numbers of seats, election trends, the look back to 1991, older districts, the open tables in `api/v1/`, the search over villages and booths, and the figures behind the page of a booth.
+
+| Script | What it does |
+| --- | --- |
+| `api1.py` | election results since 1952 as open tables, with a lasting number for each seat of each period |
+| `api2.py` | open tables of the seats of today, voters of 2024, party results, elections added up, 1991 to 2011, district history |
+| `api2b.py` | fills reservation where a source table had none |
+| `api3.py` | list of the open tables (index.json) and the data guide |
+| `ind.js` | every measure the atlas shows, as the page works it out, as tables |
+| `trend.py` | adds up every election by state and party |
+| `trend2.py` | second part of the script above |
+| `trend3.py` | second part of the script above |
+| `trendfix.py` | women candidates of years whose tables do not name the sex are unknown, not zero |
+| `fixres.py` | corrects 28 impossible or misplaced result rows |
+| `hist.py` | censuses of 1991 to 2011, economic censuses and estimates on the borders of today |
+| `hist2.py` | second part of the script above |
+| `dold.py` | outlines of the districts of 2001 and 2011 |
+| `dtree.py` | which district came from which since 1951 |
+| `find.py` | search files: villages, towns, former seats and the words in booth names |
+| `seatpl.py` | villages and towns of each assembly seat with people and homes |
+| `infra.py` | railway stations and village roads |
+| `seg15.py` | voters of 2024 by assembly seat from report 15 |
+| `seg15b.py` | second part of the script above |
+| `v33.py` | checks the Lok Sabha results of 2024 against report 33 |
+| `inside.py` | tests seat outlines against the polling places of 2017 |
+| `inside2.py` | second part of the script above |
+| `dupb.py` | looks for booths that appear twice |

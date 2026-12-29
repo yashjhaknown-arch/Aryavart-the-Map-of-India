@@ -1,0 +1,486 @@
+seat_id,state_code,state,year,month,by_election,seat_no,seat_name,reserved_for,seats_in_constituency,registered_voters,valid_votes,turnout_pct,candidates,winner,winner_party,winner_votes,second,second_party,second_votes,third,third_party,third_votes,margin_votes,margin_pct,source,confidence
+AC-GA-1967-001,ga,Goa,1967,2,0,1,Pernem,,1,11647,7480,64.2,8,K. B. Laxman,MAG,4499,B. Desprabhu,IND,2181,P. O. S. Govind,UGS,346,2318,30.99,Lok Dhaba (ECI),official
+AC-GA-1967-002,ga,Goa,1967,2,0,2,Mandrem,,1,14942,9640,64.5,10,A. J. Dsouza,MAG,6907,K. M. Vinayak,UGS,1540,G. N. Mukund,IND,445,5367,55.67,Lok Dhaba (ECI),official
+AC-GA-1967-003,ga,Goa,1967,2,0,3,Siolim,,1,14012,10279,73.4,6,A. P. Pandurang,MAG,5175,D. Zeferino,UGS,4556,S. P. Purushottam,IND,354,619,6.02,Lok Dhaba (ECI),official
+AC-GA-1967-004,ga,Goa,1967,2,0,4,Calangute,,1,15716,11657,74.2,8,S. Valente,UGS,6329,M. R. Dharma,MAG,4633,V. S. Souza,UGF,246,1696,14.55,Lok Dhaba (ECI),official
+AC-GA-1967-005,ga,Goa,1967,2,0,5,Aldona,,1,14324,10527,73.5,6,L. S. O. Fernando,UGS,6084,M. N. Pandharinath,MAG,3969,L. D. C. Nicolav,IND,177,2115,20.09,Lok Dhaba (ECI),official
+AC-GA-1967-006,ga,Goa,1967,2,0,6,Mapuca,,1,14427,10416,72.2,8,M . G . Govind,MAG,5476,K . T . Mangesh,UGS,4040,S . V . Pandurang,IND,411,1436,13.79,Lok Dhaba (ECI),official
+AC-GA-1967-007,ga,Goa,1967,2,0,7,Tivim,,1,12164,7772,63.9,7,J. Rane,MAG,4761,N. Narayananant,UGS,1794,B. Mahadev,IND,869,2967,38.18,Lok Dhaba (ECI),official
+AC-GA-1967-008,ga,Goa,1967,2,0,8,Bicholim,,1,11807,8311,70.4,10,C. D. Keshav,MAG,5565,S. S. Sakharam,IND,1149,P. G. M. Gangaram,IND,444,4416,53.13,Lok Dhaba (ECI),official
+AC-GA-1967-009,ga,Goa,1967,2,0,9,Pale,,1,13196,8712,66.0,6,A. K. S. Usgaonkar,MAG,5671,S. U. P. Krishna,IND,1961,M. Ciriaco,UGS,736,3710,42.58,Lok Dhaba (ECI),official
+AC-GA-1967-010,ga,Goa,1967,2,0,10,Satari,,1,12819,7397,57.7,11,K . G . Appa,MAG,2962,D . B . Hirojirao,IND,1068,S . Dattaram,UGS,751,1894,25.6,Lok Dhaba (ECI),official
+AC-GA-1967-011,ga,Goa,1967,2,0,11,Panjim,,1,13494,9037,67.0,10,Y . S . Desai,UGS,3846,T . M . Upendra,MAG,3776,M . P . Jagannath,IND,1051,70,0.77,Lok Dhaba (ECI),official
+AC-GA-1967-012,ga,Goa,1967,2,0,12,Santa Cruz,,1,15290,11823,77.3,7,S. J. De,UGS,7087,J. L. C. Araujo,UGF,4045,V. V. S. Dukle,IND,358,3042,25.73,Lok Dhaba (ECI),official
+AC-GA-1967-013,ga,Goa,1967,2,0,13,Santo Andre,,1,13716,9841,71.8,7,P . T . Francisco,UGS,5656,M . A . Santana,MAG,3466,V . Feranandes,IND,348,2190,22.25,Lok Dhaba (ECI),official
+AC-GA-1967-014,ga,Goa,1967,2,0,14,St Estevam,,1,14401,9687,67.3,10,B . P . Shrinivas,MAG,5296,J . T . Timotio,UGS,3355,C . V . Dharma,IND,462,1941,20.04,Lok Dhaba (ECI),official
+AC-GA-1967-015,ga,Goa,1967,2,0,15,Marcaim,,1,11867,8442,71.1,5,B. D. Balkrishna,MAG,7800,K. T. Pundlik,UGS,423,T. N. Pandurang,IND,98,7377,87.38,Lok Dhaba (ECI),official
+AC-GA-1967-016,ga,Goa,1967,2,0,16,Ponda,,1,13606,9319,68.5,6,K. S. Gurudatt,MAG,7144,K. S. Dattatray,UGS,1567,T. D. Purushotam,IND,266,5577,59.85,Lok Dhaba (ECI),official
+AC-GA-1967-017,ga,Goa,1967,2,0,17,Siroda,,1,14554,8624,59.3,9,K. V. Subrai,MAG,4571,J. F. S. Fernandes,UGS,1294,D. R. Madhavrao,IND,940,3277,38.0,Lok Dhaba (ECI),official
+AC-GA-1967-018,ga,Goa,1967,2,0,18,Sanguem,,1,12616,7894,62.6,6,M. V. Datta,MAG,4646,S. H. A. Lathif,UGS,2785,P. D. D. Raghunath,IND,210,1861,23.57,Lok Dhaba (ECI),official
+AC-GA-1967-019,ga,Goa,1967,2,0,19,Canacona,,1,13146,8696,66.2,7,N. G. M. Balkrishna,MAG,5126,M. R. Desai,UGS,2141,D. J. Visnum,IND,758,2985,34.33,Lok Dhaba (ECI),official
+AC-GA-1967-020,ga,Goa,1967,2,0,20,Quepem,,1,10086,6657,66.0,10,S. K. Desai,MAG,2955,D. S. Yeshvant,UGS,1734,N. H. Desai,IND,587,1221,18.34,Lok Dhaba (ECI),official
+AC-GA-1967-021,ga,Goa,1967,2,0,21,Curchorem,,1,13115,8536,65.1,7,A. Razak,UGS,3657,N. X. G. Desai,MAG,3519,F. S. Tony,IND,658,138,1.62,Lok Dhaba (ECI),official
+AC-GA-1967-022,ga,Goa,1967,2,0,22,Cuncolim,,1,13952,8652,62.0,7,F. R. S. A. Joao,UGS,3774,K. M. Jaiwant,MAG,1720,A. Almeida,UGF,1162,2054,23.74,Lok Dhaba (ECI),official
+AC-GA-1967-023,ga,Goa,1967,2,0,23,Benaulim,,1,14006,8759,62.5,6,M. E. Jose,UGS,6528,C. F. Clodomiro,IND,1008,L. Leitao,UGF,964,5520,63.02,Lok Dhaba (ECI),official
+AC-GA-1967-024,ga,Goa,1967,2,0,24,Navelim,,1,17715,11001,62.1,6,V. L. Mauricio,UGS,6546,D. P. Santano,MAG,2831,A. D. L. Furtado,UGF,1264,3715,33.77,Lok Dhaba (ECI),official
+AC-GA-1967-025,ga,Goa,1967,2,0,25,Margao,,1,13185,8473,64.3,9,N. A. Narcinva,UGS,4905,S. V. Purshotam,MAG,2832,P. Pinto,IND,368,2073,24.47,Lok Dhaba (ECI),official
+AC-GA-1967-026,ga,Goa,1967,2,0,26,Curtorim,,1,16990,10161,59.8,6,B. R. Joaquim,UGS,8778,C. A. M. Jose,IND,556,C. J. Joao,IND,337,8222,80.92,Lok Dhaba (ECI),official
+AC-GA-1967-027,ga,Goa,1967,2,0,27,Cortalim,,1,13915,9058,65.1,4,L. P. Barbosa,UGS,6977,L. C. Carvalho,IND,1662,B. S. Rebello,IND,289,5315,58.68,Lok Dhaba (ECI),official
+AC-GA-1967-028,ga,Goa,1967,2,0,28,Marmagoa,,1,22253,12081,54.3,11,G . Patil,MAG,5570,M . R . Manuel,UGS,3932,F . Machado,IND,960,1638,13.56,Lok Dhaba (ECI),official
+AC-GA-1967-029,ga,Goa,1967,2,0,29,Daman,,1,15530,9414,60.6,6,M . M . Bhathala,IND,2775,B . O . Pandya,UGS,2544,M . R . Desai,IND,2394,231,2.45,Lok Dhaba (ECI),official
+AC-GA-1967-030,ga,Goa,1967,2,0,30,Diu,,1,9913,6575,66.3,7,F . N . Srinivassa,IND,1552,A . R . Hadmat,IND,1501,J . M . Ravji,IND,1479,51,0.78,Lok Dhaba (ECI),official
+AC-GA-1967-017,ga,Goa,1968,,1,17,Siroda,,1,14554,8339,57.3,5,N. K. Baburao,MAG,3447,K. Narveker,UGS,2159,D. Raghunathrao,IND,1329,1288,15.45,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-GA-1967-001,ga,Goa,1971,,1,1,Pernem,,1,11647,9012,77.4,4,K. B. Laxman,MAG,6806,P. A. Jairam,INC,1993,D. N. Atmaram,CPI,123,4813,53.41,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-GA-1967-001,ga,Goa,1972,3,0,1,Pernem,,1,12349,8883,71.9,7,Rane Jaisingrao Abasaheb,MAG,5477,Deshprabhu Raghunathrao,INC,2828,Gad Shrikant Krishna,NMG,190,2649,29.82,Lok Dhaba (ECI),official
+AC-GA-1967-002,ga,Goa,1972,3,0,2,Mandrem,,1,15881,11318,71.3,4,B. B. Balkrishna,MAG,8254,Kamulkar Vijay Maruti,INC,2006,D. Kunha S. Karidade,UGS,863,6248,55.2,Lok Dhaba (ECI),official
+AC-GA-1967-003,ga,Goa,1972,3,0,3,Siolim,,1,14518,10975,75.6,5,C. Chandrakant Uttom,MAG,5638,S. Souzaw A. Tito Fermina,UGS,4789,Gajanand Rayu Naik,IND,387,849,7.74,Lok Dhaba (ECI),official
+AC-GA-1967-004,ga,Goa,1972,3,0,4,Calangute,,1,16117,11823,73.4,3,Jagdish Bhujang Rao,UGS,6032,D. Cruz Anthony Manuel,MAG,5425,Fernandes S. Loiolo,IND,366,607,5.13,Lok Dhaba (ECI),official
+AC-GA-1967-005,ga,Goa,1972,3,0,5,Aldona,,1,15393,8950,58.1,3,Sousa Silverio Jose,UGS,5733,Silver Anacleto Mariand,IND,1953,Mendes Isidoro Jose,IND,1264,3780,42.23,Lok Dhaba (ECI),official
+AC-GA-1967-006,ga,Goa,1972,3,0,6,Mapuca,,1,15817,11676,73.8,5,Pankar Raghuvir Shanu,MAG,5718,N. S. Pandurang,UGS,3532,Amonkar Suresh Gundo,INC,1939,2186,18.72,Lok Dhaba (ECI),official
+AC-GA-1967-007,ga,Goa,1972,3,0,7,Tivim,,1,13063,9350,71.6,4,Achrekar Punaji Pandurang,MAG,5390,Gopal Govind Mayekar,INC,2361,Prabhu R. Purushottam,UGS,1457,3029,32.4,Lok Dhaba (ECI),official
+AC-GA-1967-008,ga,Goa,1972,3,0,8,Bicholim,,1,12583,10072,80.0,6,K. S. Gurudutta,MAG,6589,S. Ramesh Narayan,INC,2393,Chopdekar Dattaram Keshav,NMG,678,4196,41.66,Lok Dhaba (ECI),official
+AC-GA-1967-009,ga,Goa,1972,3,0,9,Pale,,1,12910,9543,73.9,4,S. U. A. Kashinath,MAG,4885,S. U. Prabhakar Krishna,INC,2706,Krishnanath Baburao Naik,NMG,1441,2179,22.83,Lok Dhaba (ECI),official
+AC-GA-1967-010,ga,Goa,1972,3,0,10,Satari,,1,14287,9660,67.6,7,R. S. P. Raoji,MAG,5005,Rane Jaisingrao Venkatrao,SOP,2322,Kamat Gopal Apa,INC,1170,2683,27.77,Lok Dhaba (ECI),official
+AC-GA-1967-011,ga,Goa,1972,3,0,11,Panaji,,1,13775,9321,67.7,3,Naik Babana,MAG,3983,Desai Yeshwant Sitaram,UGS,3758,S. E. H. Aleixo,INC,1580,225,2.41,Lok Dhaba (ECI),official
+AC-GA-1967-012,ga,Goa,1972,3,0,12,Santa Cruz,,1,16530,11452,69.3,3,Sequeira Jack Df Erasmo,UGS,6586,Fernandes M. F. Diogo,IND,4483,Palekar Vinayak Vithal,CPM,383,2103,18.36,Lok Dhaba (ECI),official
+AC-GA-1967-013,ga,Goa,1972,3,0,13,Santo Andre,,1,14633,10577,72.3,4,P. T. Francisco Paulo,UGS,5335,Melo Agosttinho Santana,MAG,3969,Lawandee V. Narayan,INC,1205,1366,12.91,Lok Dhaba (ECI),official
+AC-GA-1967-014,ga,Goa,1972,3,0,14,St Estevam,,1,15121,10930,72.3,5,Chodankar Vinayak Dharma,MAG,5956,P. P. Desai Shrikant Govind,UGS,3530,Priolkar Prafull Vaikunt,INC,934,2426,22.2,Lok Dhaba (ECI),official
+AC-GA-1967-015,ga,Goa,1972,3,0,15,Marcaim,,1,12234,9095,74.3,4,Bandodkar Krishna Raghu,MAG,7020,Kerkar Chandrakant Vijaya,NMG,1858,K. D. Pandarinath Janardhan,IND,131,5162,56.76,Lok Dhaba (ECI),official
+AC-GA-1967-016,ga,Goa,1972,3,0,16,Ponda,,1,14141,10380,73.4,6,R. Dass H Naik,MAG,6052,Vishwanath Yeshwant Naik,NMG,2259,R Yeshvanta Laximan Pai,UGS,1152,3793,36.54,Lok Dhaba (ECI),official
+AC-GA-1967-017,ga,Goa,1972,3,0,17,Siroda,,1,14947,9804,65.6,6,Jayakrishna Putu Naik,MAG,5908,Tendolkar N Narahari,UGS,1425,Sulochana Ramakanta,INC,1234,4483,45.73,Lok Dhaba (ECI),official
+AC-GA-1967-018,ga,Goa,1972,3,0,18,Sanguem,,1,12733,8854,69.5,5,Morajker Vassudeu Datta,MAG,4580,K. Devidas Pandurang,INC,1989,Nadkarni Dattu,UGS,1613,2591,29.26,Lok Dhaba (ECI),official
+AC-GA-1967-019,ga,Goa,1972,3,0,19,Canacona,,1,14948,10609,71.0,3,Ganaba Bhagdu Desai,MAG,5874,P. D. Shrirang Padmanaba,UGS,3441,G. Monju Balkrishna Naik,NMG,1294,2433,22.93,Lok Dhaba (ECI),official
+AC-GA-1967-020,ga,Goa,1972,3,0,20,Quepem,,1,11303,7378,65.3,5,Kuttikar Dhulo Chimlo,MAG,3406,Dessai Molu Ganba,UGS,2815,D. E. F. Shankar Yesso,NMG,796,591,8.01,Lok Dhaba (ECI),official
+AC-GA-1967-021,ga,Goa,1972,3,0,21,Curchorem,,1,14445,9560,66.2,7,Prabhu Dessai Anil Hari,MAG,4055,Karmali B. Gopinath,UGS,2965,Cota Carvalho I,INC,2123,1090,11.4,Lok Dhaba (ECI),official
+AC-GA-1967-022,ga,Goa,1972,3,0,22,Cuncolim,,1,14208,9132,64.3,4,Fernandes R Santano Joao,UGS,5337,Fernandes A. J. Guilman,MAG,3133,Anasiasio Almedia,SOP,600,2204,24.13,Lok Dhaba (ECI),official
+AC-GA-1967-023,ga,Goa,1972,3,0,23,Benaulim,,1,14248,8591,60.3,4,Sarmalkar V Narayan,UGS,6604,Cardoso Felicio S,IND,1796,Miranda Elu Jose,IND,126,4808,55.97,Lok Dhaba (ECI),official
+AC-GA-1967-024,ga,Goa,1972,3,0,24,Navelim,,1,19132,10919,57.1,4,Vedho Leo Mauricio,UGS,7618,Miranda Elu Jose,MAG,2777,Madkaikar S Narayan,CPI,344,4841,44.34,Lok Dhaba (ECI),official
+AC-GA-1967-025,ga,Goa,1972,3,0,25,Margao,,1,13724,8990,65.5,6,Ananta Narcinva Naik,UGS,4859,Virginkar Gopal Naraina,MAG,2469,Modu Timblo,INC,1479,2390,26.59,Lok Dhaba (ECI),official
+AC-GA-1967-026,ga,Goa,1972,3,0,26,Curtorim,,1,17785,10446,58.7,4,F. E. S Silveira Martinho,UGS,7120,Cardozoi Luis Piedade,IND,2039,Banneto Roque Santana,IND,1195,5081,48.64,Lok Dhaba (ECI),official
+AC-GA-1967-027,ga,Goa,1972,3,0,27,Cortalim,,1,16592,9553,57.6,4,Barbosa Luis Paleixo,UGS,7431,Telo Mascarenhas,INC,1018,Sa Rebelo Banecio Canuto,IND,894,6413,67.13,Lok Dhaba (ECI),official
+AC-GA-1967-028,ga,Goa,1972,3,0,28,Marmagoa,,1,27962,14003,50.1,6,Joshi Vassant Subraya,MAG,5292,A L De Graca Antonio,UGS,4252,Anthony De Souza,INC,2816,1040,7.43,Lok Dhaba (ECI),official
+AC-GA-1967-029,ga,Goa,1972,3,0,29,Daman,,1,18504,15317,82.8,5,H. Vallabhabhai Tendel,INC,7729,Lallubhai Jogibhat Patel,IND,7350,Premabhai S Prabhakar,IND,132,379,2.47,Lok Dhaba (ECI),official
+AC-GA-1967-030,ga,Goa,1972,3,0,30,Diu,,1,11601,7916,68.2,2,Fordo Narayan Shrinivas,IND,4598,Modasia Balubhai Dharsi,INC,3318,,,,1280,16.17,Lok Dhaba (ECI),official
+AC-GA-1977-001,ga,Goa,1977,1,0,1,Pernem,Scheduled Castes,1,15303,7908,51.7,6,Mandrekar Deu Gunaji,MAG,3978,Morajkar Ramdas Shankar,INC,1990,Arickar Vishwanath Norsoba,JNP,1487,1988,25.14,Lok Dhaba (ECI),official
+AC-GA-1977-002,ga,Goa,1977,1,0,2,Mandrem,,1,15267,9523,62.4,3,Khalap Ramakant Dattaram,MAG,5394,Parab Gopal Atmaram,INC,3375,Fernandes Santan Janu Vario,JNP,754,2019,21.2,Lok Dhaba (ECI),official
+AC-GA-1977-003,ga,Goa,1977,1,0,3,Siolim,,1,17903,11554,64.5,3,Chodankar Ghandrakant Uttam,MAG,6088,Acharckar Punaji Pandurang,JNP,3211,Goltekar Ramesh Shabi,INC,2255,2877,24.9,Lok Dhaba (ECI),official
+AC-GA-1977-004,ga,Goa,1977,1,0,4,Calangute,,1,18916,11758,62.2,4,Fernandes Rual Ilario,MAG,4621,Fernandes Mark A. Anselmo,JNP,4335,Rao Jagdish Dhujang,INC,2741,286,2.43,Lok Dhaba (ECI),official
+AC-GA-1977-005,ga,Goa,1977,1,0,5,Mapusa,,1,18906,12087,63.9,3,Shirsat Surendra Vasant,MAG,5229,Bhandare Gangadhar Yeshwant,JNP,3563,Narvenkar Shrirang Pandurang,INC,3295,1666,13.78,Lok Dhaba (ECI),official
+AC-GA-1977-006,ga,Goa,1977,1,0,6,Tivim,,1,17759,10877,61.2,3,Narvenkar Dayanand Ganesh,MAG,4557,Rinbeeio Malvina Leoner Pinto Rangel,JNP,4094,Souza Silverio Jose,INC,2226,463,4.26,Lok Dhaba (ECI),official
+AC-GA-1977-007,ga,Goa,1977,1,0,7,Bicholim,,1,16906,12161,71.9,4,Kakodkar Shashikala Gurudutt,MAG,6866,Naik Vinayak Vasudev,INC,3746,Rane Jaysingrao Abasaheb,JNP,1488,3120,25.66,Lok Dhaba (ECI),official
+AC-GA-1977-008,ga,Goa,1977,1,0,8,Pale,,1,16791,11275,67.2,5,Shenvi Surlikar Laxmikant Santaram,INC,5108,Sinai Usgaonker Atchut Kashinath,MAG,4752,Kaskar Chandu,JNP,807,356,3.16,Lok Dhaba (ECI),official
+AC-GA-1977-009,ga,Goa,1977,1,0,9,Satari,,1,14998,9788,65.3,7,Rane Pratapsingh Raoji,INC,4084,Rane Jaysingrao Venkatrao,MAG,2973,Pednekar Devidas Krishna,JNP,1352,1111,11.35,Lok Dhaba (ECI),official
+AC-GA-1977-010,ga,Goa,1977,1,0,10,Panaji,,1,15666,8681,55.4,7,Bir Madhv Ramkrishna,JNP,3555,Sardessai Kashinath Venkatesh,MAG,2549,Ataide Lobo Jorge De Graca Antonio,INC,1981,1006,11.59,Lok Dhaba (ECI),official
+AC-GA-1977-011,ga,Goa,1977,1,0,11,Santa Cruz,,1,14414,9677,67.1,7,Sequeira Jack Erasmo,JNP,4462,Fernandes Manuel Francisco Xavier Diogo,MAG,2656,Monterio Atanasio Antonio Agnelo Marcos,INC,1923,1806,18.66,Lok Dhaba (ECI),official
+AC-GA-1977-012,ga,Goa,1977,1,0,12,Cumbarjua,,1,16850,10578,62.8,5,Ghodankar Vinayak Dharma,MAG,5145,Desai Shrikant Govind,JNP,4177,Parab Gaonker Manohar Gajanan,INC,1059,968,9.15,Lok Dhaba (ECI),official
+AC-GA-1977-013,ga,Goa,1977,1,0,13,Santo Andre,,1,13565,8263,60.9,6,Guncoliencar Shripad Laxman,INC,2817,Pankar Raghuvir Shanu,MAG,2655,Pereira Teotonio F. Paulo,JNP,2412,162,1.96,Lok Dhaba (ECI),official
+AC-GA-1977-014,ga,Goa,1977,1,0,14,Marcaim,,1,15349,10286,67.0,3,Bandodcar Krishan Ragu,MAG,6246,Panjiker Shashi Govind,IND,2400,Velingkar Madhu Vassant,JNP,1640,3846,37.39,Lok Dhaba (ECI),official
+AC-GA-1977-015,ga,Goa,1977,1,0,15,Ponda,,1,14642,10271,70.2,4,Naik Rhoidas Harischandra,MAG,4749,Aguiar Joildo Souza,INC,4436,Raikar Gajanan Gopinath,JNP,952,313,3.05,Lok Dhaba (ECI),official
+AC-GA-1977-016,ga,Goa,1977,1,0,16,Siroda,,1,16104,10173,63.2,5,Naik Jayakrishna Putu,MAG,5964,Shirodhar Vassanta Shankar,INC,2988,Ramnathkar Savita Ratanji,JNP,983,2976,29.25,Lok Dhaba (ECI),official
+AC-GA-1977-017,ga,Goa,1977,1,0,17,Sanguem,,1,16850,10440,62.0,3,Marather Sadashiv Vaman,MAG,5239,Naik Tari Gurudas Vassudev,INC,4391,Prabhu Dessai Sanjay Hari,JNP,810,848,8.12,Lok Dhaba (ECI),official
+AC-GA-1977-018,ga,Goa,1977,1,0,18,Rivona,,1,13078,8552,65.4,5,Dessai Dilkush Fotu,MAG,3442,Desai Molu Ganaba,INC,2371,Velip Candrakant Deu,IND,1932,1071,12.52,Lok Dhaba (ECI),official
+AC-GA-1977-019,ga,Goa,1977,1,0,19,Canacona,,1,15833,11123,70.2,6,Gaonkar Vasu Paik,MAG,5544,Prabhu Gopal Venkatesh,JNP,3013,Fernandes Martinho Menino Nicolan,INC,1745,2531,22.75,Lok Dhaba (ECI),official
+AC-GA-1977-020,ga,Goa,1977,1,0,20,Quepem,,1,17045,10252,60.1,7,Dessai Vaikunt Govind,INC,4168,Gaunso Dessai Satish Nilu,MAG,3597,Rauto Dessai Ganesh Shanker,JNP,1194,571,5.57,Lok Dhaba (ECI),official
+AC-GA-1977-021,ga,Goa,1977,1,0,21,Cuncolim,,1,18605,10441,56.1,7,Rebello Ferdino Assiz,JNP,3321,Roque Santana Fernandes,INC,3281,Dessai Shabu Babani,MAG,2643,40,0.38,Lok Dhaba (ECI),official
+AC-GA-1977-022,ga,Goa,1977,1,0,22,Benaulim,,1,17669,9779,55.4,3,Cota Lourence Pedro Santano,INC,4196,Barreto Jaco Jesmina,JNP,3117,Gardoso Raul Joaquim,MAG,2466,1079,11.03,Lok Dhaba (ECI),official
+AC-GA-1977-023,ga,Goa,1977,1,0,23,Navelim,,1,15290,8985,58.8,5,Velho Leo Mauricic,INC,4434,Kadam Shantaram Bicaji,MAG,2425,Sarmalkar Jeetandra Vasudev,JNP,1865,2009,22.36,Lok Dhaba (ECI),official
+AC-GA-1977-024,ga,Goa,1977,1,0,24,Margao,,1,14737,9256,62.8,4,Naik Ananta Narcinava,INC,4551,Vaidya Gopal Pandurang,MAG,2764,Bruto De Costa Mario Antonio,JNP,1878,1787,19.31,Lok Dhaba (ECI),official
+AC-GA-1977-025,ga,Goa,1977,1,0,25,Curtorim,,1,17401,9326,53.6,5,Sardinha Ferncisco Cetana,INC,3945,Aguiar Manuel Sebastiao,JNP,2817,Souza Pedro A. Francisco,MAG,2129,1128,12.1,Lok Dhaba (ECI),official
+AC-GA-1977-026,ga,Goa,1977,1,0,26,Cortalim,,1,14966,9133,61.0,3,Froilano Machado,INC,4654,Colaco Pedro Anastacio,MAG,2431,Xavier El Sias George Tarasio,JNP,2048,2223,24.34,Lok Dhaba (ECI),official
+AC-GA-1977-027,ga,Goa,1977,1,0,27,Dabolim,,1,14149,7837,55.4,6,Laad Shankar Vishveswar,MAG,3057,Dourado Harculane T.,INC,2445,Fernandes Nelson Laourenco Pledade,JNP,1373,612,7.81,Lok Dhaba (ECI),official
+AC-GA-1977-028,ga,Goa,1977,1,0,28,Mormugao,,1,16375,8431,51.5,5,Shaikh Hassan Haroon,INC,3256,Joshi Vasant Subray,MAG,2615,Sarmalker Anil Anant,JNP,1395,641,7.6,Lok Dhaba (ECI),official
+AC-GA-1977-029,ga,Goa,1977,1,0,29,Daman,,1,20640,14033,68.0,8,Bhathela Makanbhai Morarji,IND,6423,Bhathela Dajibhai Kanjibhai,JNP,6401,Moraise Souza Jose,IND,545,22,0.16,Lok Dhaba (ECI),official
+AC-GA-1977-030,ga,Goa,1977,1,0,30,Diu,,1,13834,9789,70.8,3,Fugro Narayan Shrinivas,IND,5522,Modasia Balubhai Dharsi,MAG,3565,Bamania Ratila Bhiknabhai,JNP,702,1957,19.99,Lok Dhaba (ECI),official
+AC-GA-1977-001,ga,Goa,1980,3,0,1,Pernem,Scheduled Castes,1,15427,9049,58.7,5,Mandrekar Deu Gunaji,MAG,4701,Morajkar Ramdas Shankar,INC(I),2290,Rau Narayan Bhicaji,JNP,1118,2411,26.64,Lok Dhaba (ECI),official
+AC-GA-1977-002,ga,Goa,1980,3,0,2,Mandrem,,1,15712,11242,71.5,3,Khalap Ramakant Dattaram,MAG,5703,Parab Gopal Atmaram,INC(I),5301,Telang Vishnu Shankar,JNP,238,402,3.58,Lok Dhaba (ECI),official
+AC-GA-1977-003,ga,Goa,1980,3,0,3,Siolim,,1,18603,12603,67.8,7,Chodankar Chandrakant Uttam,IND,5841,Salgaukar Ladu Buthi,MAG,4084,Mandrekar Ramkrishna Narsinv,INC(I),1044,1757,13.94,Lok Dhaba (ECI),official
+AC-GA-1977-004,ga,Goa,1980,3,0,4,Calangute,,1,20083,13566,67.5,7,De Souza Wilfred Tito Fermino,INC(U),6920,D' Souza Francisco Agusta,MAG,5506,Achrenkar Punaji Pandurang,JNP(S),471,1414,10.42,Lok Dhaba (ECI),official
+AC-GA-1977-005,ga,Goa,1980,3,0,5,Mapusa,,1,19210,13495,70.2,5,Nevagi Shamsunder Jairam,INC(U),6640,Sirsat Surendra Vasant,MAG,5559,Tople Raghunath Anant,JNP,857,1081,8.01,Lok Dhaba (ECI),official
+AC-GA-1977-006,ga,Goa,1980,3,0,6,Tivim,,1,19788,13380,67.6,7,Narvekar Dayanand Ganesh,INC(U),8219,Chodankar Madan Varnan,MAG,4414,Govenkar Lakshiman Dattaram,JNP,346,3805,28.44,Lok Dhaba (ECI),official
+AC-GA-1977-007,ga,Goa,1980,3,0,7,Bicholim,,1,17813,14335,80.5,2,Prabhu Zantye Harish Narayan,IND,8354,Kakodkar Shashikala Gurudutta,MAG,5981,,,,2373,16.55,Lok Dhaba (ECI),official
+AC-GA-1977-008,ga,Goa,1980,3,0,8,Pale,,1,17967,13530,75.3,7,Naik Vishnu Rama,MAG,5827,Suryarao Sardessai Ramesh Narayan,INC(U),4932,Shenvi Surlikar Laxmikant Shantaram,IND,1945,895,6.61,Lok Dhaba (ECI),official
+AC-GA-1977-009,ga,Goa,1980,3,0,9,Satari,,1,16305,11815,72.5,6,Rane Pratapsing Ravaji,INC(U),5283,Prabhu Tendulkar Sadanand Sonu,MAG,3211,Rane Jaysingrao Benkatrao,JNP,2038,2072,17.54,Lok Dhaba (ECI),official
+AC-GA-1977-010,ga,Goa,1980,3,0,10,Panaji,,1,16531,10850,65.6,5,Naik Vishnu Anant,IND,3967,Naik Baban Anant,MAG,3138,Bir Madhav Ramkrishna,JNP,2449,829,7.64,Lok Dhaba (ECI),official
+AC-GA-1977-011,ga,Goa,1980,3,0,11,Santa Cruz,,1,15757,10863,68.9,9,Fernandes Michael Antonic Carminho,INC(U),4574,Branco Francisco Afonso,MAG,3110,Sequeira Jack Erasmo,JNP(S),2025,1464,13.48,Lok Dhaba (ECI),official
+AC-GA-1977-012,ga,Goa,1980,3,0,12,Cumbarjua,,1,17191,11790,68.6,9,Chodankar Vinayak Dharma,MAG,4876,Mayenkar Mukund Narayan,IND,3143,Shenvi Kunkalekar Vassant Vithal,INC(I),1747,1733,14.7,Lok Dhaba (ECI),official
+AC-GA-1977-013,ga,Goa,1980,3,0,13,St. Andre,,1,14136,9463,66.9,6,Pereira Teotonio Francisco Paulo,INC(U),4200,Cuncolenkar Sripad Laxman,MAG,3429,Fernandes Victoria Romeo,JNP,804,771,8.15,Lok Dhaba (ECI),official
+AC-GA-1977-014,ga,Goa,1980,3,0,14,Narcain,,1,16272,11645,71.6,4,Gaunkar Babuso Saulo,MAG,6377,Panjikar Sashi Govind,IND,3155,Kankonkar Tukaram Ragoba,INC(U),1450,3222,27.67,Lok Dhaba (ECI),official
+AC-GA-1977-015,ga,Goa,1980,3,0,15,Ponda,,1,19695,14025,71.2,5,Aguiar Joildo Souza,INC(U),6700,Naik Ravi Sitaram,MAG,6009,Sinai Usgaonkar Attchut Kashiram,IND,618,691,4.93,Lok Dhaba (ECI),official
+AC-GA-1977-016,ga,Goa,1980,3,0,16,Siroda,,1,17589,13194,75.0,6,Prabhu Ramchandra Tukaram,INC(U),6315,Naik Jaykrishna Putu,MAG,5891,Shirodkar Basssant Shankar,IND,620,424,3.21,Lok Dhaba (ECI),official
+AC-GA-1977-017,ga,Goa,1980,3,0,17,Sanguem,,1,17874,12346,69.1,7,Naik Tari Gurudas Vasudev,INC(U),6365,Karmalkar Vinayak Dharmu,MAG,4562,Naik Tari Naguesh Krishna,JNP,565,1803,14.6,Lok Dhaba (ECI),official
+AC-GA-1977-018,ga,Goa,1980,3,0,18,Rivona,,1,14124,9789,69.3,4,Dessai Dilkush Fettu,INC(U),4132,Velip Jiva Kusta,MAG,3656,Velip Chandrakant Devu,IND,1493,476,4.86,Lok Dhaba (ECI),official
+AC-GA-1977-019,ga,Goa,1980,3,0,19,Canacona,,1,17463,12768,73.1,3,Gaonkar Vassu Paik,INC(U),8855,Namshikar Eknath Tukaram,MAG,3752,Phal Desai Sharad Datta,JNP(S),161,5103,39.97,Lok Dhaba (ECI),official
+AC-GA-1977-020,ga,Goa,1980,3,0,20,Quepem,,1,19242,12565,65.3,8,Gauns Dessai Vaikunt Govind,INC(U),7073,Naik Vithal Sonu,MAG,4474,Prabhu Dessai Sanjay Hari,JNP,538,2599,20.68,Lok Dhaba (ECI),official
+AC-GA-1977-021,ga,Goa,1980,3,0,21,Cuncoli,,1,19199,10850,56.5,7,Vaz J. Mario Emerciane,INC(U),7328,Vaz Afronio Joaquim Piedade,MAG,2555,Rebelo Ferdino Assiz,JNP,482,4773,43.99,Lok Dhaba (ECI),official
+AC-GA-1977-022,ga,Goa,1980,3,0,22,Benaulim,,1,18049,10696,59.3,7,Cruz Francisco Monte P. D.,INC(U),7936,Cardozo Raul Joaquim,MAG,1852,Silva Eugenio Silvano,IND,277,6084,56.88,Lok Dhaba (ECI),official
+AC-GA-1977-023,ga,Goa,1980,3,0,23,Navelim,,1,16881,10465,62.0,4,Paleiro Luisinho Joaquim,INC(U),7715,Temudo Benelito Francisco,MAG,2287,Baig Fakir Adam,JNP,307,5428,51.87,Lok Dhaba (ECI),official
+AC-GA-1977-024,ga,Goa,1980,3,0,24,Margao,,1,15337,9538,62.2,6,Naik Anant Narcinva,INC(U),6502,Shirodkar Gokuldas Shanu,MAG,2628,Kudalkar Atmaram Longu,IND,152,3874,40.62,Lok Dhaba (ECI),official
+AC-GA-1977-025,ga,Goa,1980,3,0,25,Curtorim,,1,18171,10956,60.3,6,Sardinha Francisco Caetano,INC(U),7418,Costa Sebastao Vicente,MAG,2561,Barbose Norman Rondolencio,IND,412,4857,44.33,Lok Dhaba (ECI),official
+AC-GA-1977-026,ga,Goa,1980,3,0,26,Cortalim,,1,16369,10718,65.5,7,Froilano Nanchado,INC(U),6296,Caetano Barreto,MAG,3077,Kamath Ramesh Venkatesh,IND,540,3219,30.03,Lok Dhaba (ECI),official
+AC-GA-1977-027,ga,Goa,1980,3,0,27,Dabolim,,1,18663,11863,63.6,8,Douradao Narculano Luis,INC(U),5780,Bandekar Shankar Vishnu,MAG,2510,Salgaonkar Shankar Kashiram,IND,2474,3270,27.56,Lok Dhaba (ECI),official
+AC-GA-1977-028,ga,Goa,1980,3,0,28,Mormugao,,1,16108,8833,54.8,8,Shaikh Hassan Haroon,INC(U),4018,Arolkar Jagannath Keshav,MAG,3339,Pandhare Pandurang Sagun,IND,542,679,7.69,Lok Dhaba (ECI),official
+AC-GA-1977-029,ga,Goa,1980,3,0,29,Daman,,1,22251,14144,63.6,7,Tandel Narsinhbai Lallubhai,MAG,6613,Mhawla Gulamhusein Ramzan,IND,3968,Bhathela Makanbhai Morarji,IND,2127,2645,18.7,Lok Dhaba (ECI),official
+AC-GA-1977-030,ga,Goa,1980,3,0,30,Diu,,1,14842,10665,71.9,2,Solanki Somji Bhikha,MAG,6032,Fugro Narayan Shrinivas,IND,4633,,,,1399,13.12,Lok Dhaba (ECI),official
+AC-GA-1977-001,ga,Goa,1984,12,0,1,Pernem,Scheduled Castes,1,16878,11563,68.5,7,Bandekar Shambhu Bhavti,INC,4648,Pednekar Mahohar,MAG,4632,Mandrekar Deu Gunaji,IND,1216,16,0.14,Lok Dhaba (ECI),official
+AC-GA-1977-002,ga,Goa,1984,12,0,2,Mandrem,,1,16805,12989,77.3,6,Khalap Ramakant Dattaram,MAG,6652,Parab Gopal Atmaram,INC,4667,Deshprabhu Rajendra Vasudev,IND,1030,1985,15.28,Lok Dhaba (ECI),official
+AC-GA-1977-003,ga,Goa,1984,12,0,3,Siolim,,1,20354,14742,72.4,10,Naik Ashok Tukaram,MAG,5967,Chodankar Chandrakant Uttam,INC,5201,Naik Gopi Dattaram,IND,2188,766,5.2,Lok Dhaba (ECI),official
+AC-GA-1977-004,ga,Goa,1984,12,0,4,Calangute,,1,21605,15424,71.4,5,Malik Shrikant Keshav,MAG,5995,D' Souza Wilfred A.,IND,5765,Shirodkar Venkatesh Ramachandra,INC,3322,230,1.49,Lok Dhaba (ECI),official
+AC-GA-1977-005,ga,Goa,1984,12,0,5,Mapusa,,1,19791,14019,70.8,8,Diucar Chandreshkar Sihivram,MAG,4649,Dhuri Ulhas Bhiku,INC,4257,Neogi Syamsundar Jairam,IND,3274,392,2.8,Lok Dhaba (ECI),official
+AC-GA-1977-006,ga,Goa,1984,12,0,6,Tivim,,1,22313,15640,70.1,7,Narvekar Dayanand Ganesh,INC,7858,Alvares Gabriel Felix,IND,4402,Pole Pandarinath Vaman,MAG,2913,3456,22.1,Lok Dhaba (ECI),official
+AC-GA-1977-007,ga,Goa,1984,12,0,7,Bicholim,,1,20592,15033,73.0,8,Prabhu Zantye Harish Narayan,INC,8607,Naik Vinayak Vasudeo,MAG,4782,Teli Anant Ramchandra,IND,441,3825,25.44,Lok Dhaba (ECI),official
+AC-GA-1977-008,ga,Goa,1984,12,0,8,Pale,,1,20451,14532,71.1,10,Verenkar Chandrakant Vishwanath,INC,5897,Parab Dasharath Kashinath,MAG,4184,Shenvi Surlekar Laxmikant Shantaram,IND,2736,1713,11.79,Lok Dhaba (ECI),official
+AC-GA-1977-009,ga,Goa,1984,12,0,9,Satari,,1,19361,14725,76.0,8,Rane Sardesar Pratapsing Raoji,INC,7769,Sadekar Vasudeo Janardhan,MAG,4639,Desai Baburao Hirojiroa,IND,939,3130,21.26,Lok Dhaba (ECI),official
+AC-GA-1977-010,ga,Goa,1984,12,0,10,Panaji,,1,16457,10565,64.2,12,Gonsalves Joao Baptista Florino,INC,4844,Naik Baban Anant,MAG,1867,Mandrekar Ramkrishna Narsinv,IND,1462,2977,28.18,Lok Dhaba (ECI),official
+AC-GA-1977-011,ga,Goa,1984,12,0,11,Santa Cruz,,1,18617,12310,66.1,12,Branco Freancisco Afonso,IND,5537,Monteiro Antonicio Antonio Agnelo Marcos,INC,2939,Fernandes Michael Antonio Carmino,IND,2688,2598,21.1,Lok Dhaba (ECI),official
+AC-GA-1977-012,ga,Goa,1984,12,0,12,Chum Barjua,,1,18651,12470,66.9,10,Jhalmi Kashinath Govind,MAG,3721,Mahambre Premanand Parshuram,INC,3267,Abreu Domingo Napodeao,IND,2237,454,3.64,Lok Dhaba (ECI),official
+AC-GA-1977-013,ga,Goa,1984,12,0,13,Santo Andre,,1,17068,11322,66.3,13,Concolinkar Sripad Laxmian,INC,4478,Pereira Teotonio Fracisco Paulo,IND,3199,Sawant Dashrath Yeshwant,MAG,1410,1279,11.3,Lok Dhaba (ECI),official
+AC-GA-1977-014,ga,Goa,1984,12,0,14,Marcaim,,1,17943,13554,75.5,7,Gaunkar Babusso Sanvlo,MAG,6448,Naik Shama Mahanandu,INC,4449,Kakodkar Shashikala Gurudutt,IND,1901,1999,14.75,Lok Dhaba (ECI),official
+AC-GA-1977-015,ga,Goa,1984,12,0,15,Ponda,,1,21338,16000,75.0,9,Naik Ravi Sitaram,MAG,7384,Naik Gaunekar Anil Norsu,INC,4762,Prabu Ramchandra Tukaram,IND,2655,2622,16.39,Lok Dhaba (ECI),official
+AC-GA-1977-016,ga,Goa,1984,12,0,16,Siroda,,1,19385,13861,71.5,8,Shirodker Subhash Ankush,INC,6722,Shirodkar Jaikrishna Putu,IND,3102,Naik Gajanan Tilu,MAG,2487,3620,26.12,Lok Dhaba (ECI),official
+AC-GA-1977-017,ga,Goa,1984,12,0,17,Sanguem,,1,19968,14207,71.2,9,Naik Pandu Vassu,INC,5553,Dessai Madavarao Shivajirao,IND,3510,Karmalakar Vinayak Dharmu,MAG,2508,2043,14.38,Lok Dhaba (ECI),official
+AC-GA-1977-018,ga,Goa,1984,12,0,18,Rivona,,1,16049,11521,71.8,5,Velip Prakash Shankar,MAG,4644,Phal Dessai Sahnkar,INC,3685,Fal Dessai Dinanath Purshotam,IND,1910,959,8.32,Lok Dhaba (ECI),official
+AC-GA-1977-019,ga,Goa,1984,12,0,19,Canacona,,1,19492,14713,75.5,7,Gaonkar Vassu Paik,INC,7031,Kakodkar Shashikala Gurudutt,IND,3973,Kankonkar Suresh Bhiku,IND,2498,3058,20.78,Lok Dhaba (ECI),official
+AC-GA-1977-020,ga,Goa,1984,12,0,20,Quepem,,1,21711,15155,69.8,11,Voikunt Dessai,INC,5375,Fernandes Domnic Joaquim,IND,4790,Diniz Patrick,MAG,3405,585,3.86,Lok Dhaba (ECI),official
+AC-GA-1977-021,ga,Goa,1984,12,0,21,Cuncolim,,1,20165,12598,62.5,6,Fernandes Manu,INC,5535,Naique Dessai Motilal Rogunata,IND,2893,Rebelo Ferndino Assis,JNP,2057,2642,20.97,Lok Dhaba (ECI),official
+AC-GA-1977-022,ga,Goa,1984,12,0,22,Benaulim,,1,19030,12993,68.3,4,Cruz Francisco Monte Piedade,INC,7280,Churchil Alemao,IND,5555,Rodrigues Francisco Caetan Gilberto,IND,127,1725,13.28,Lok Dhaba (ECI),official
+AC-GA-1977-023,ga,Goa,1984,12,0,23,Navelim,,1,20799,13405,64.5,5,Faleiro Luizinho,IND,9126,Temudo Benedito Francis,INC,3472,Naik Vilas Anant,BJP,335,5654,42.18,Lok Dhaba (ECI),official
+AC-GA-1977-024,ga,Goa,1984,12,0,24,Margao,,1,17551,11548,65.8,4,Bhembre Uday Laxmikant,IND,6132,Naik Ananta Narcinva,INC,4775,Fernandes Gilman Radolfo,MAG,359,1357,11.75,Lok Dhaba (ECI),official
+AC-GA-1977-025,ga,Goa,1984,12,0,25,Curtorim,,1,20375,13530,66.4,5,Sardinha Francisco Caetano,INC,9452,Dias Inacio Caetano Marcelino,IND,3787,Gomes J. Paulo,IND,127,5665,41.87,Lok Dhaba (ECI),official
+AC-GA-1977-026,ga,Goa,1984,12,0,26,Cortalim,,1,18283,11501,62.9,7,Barbosa Luis Proto,INC,4818,Fernandes Antonio Francisco Paulo,IND,3195,Da Silva Aleixo Manuel Francisco Rodolfo,IND,2487,1623,14.11,Lok Dhaba (ECI),official
+AC-GA-1977-027,ga,Goa,1984,12,0,27,Dabolim,,1,23537,15207,64.6,8,D'souza Simon Peter,INC,5865,Dourado Herculano Teodoro,IND,3171,Naik Mahadev Narayan,MAG,2799,2694,17.72,Lok Dhaba (ECI),official
+AC-GA-1977-028,ga,Goa,1984,12,0,28,Mormugao,,1,19929,12497,62.7,10,Shaikh Hassan Haroon,INC,6425,Amonkar Padmanabh Hari,MAG,2873,Dourado Caetano Eustaquio,IND,1691,3552,28.42,Lok Dhaba (ECI),official
+AC-GA-1977-029,ga,Goa,1984,12,0,29,Daman,,1,25296,17935,70.9,18,Prabhakar Jivanbhai Somabhai,IND,5316,Patel Dahyabhai Vallabhabhai,IND,3451,Mhawla Gulamhusein Ramzan,IND,2966,1865,10.4,Lok Dhaba (ECI),official
+AC-GA-1977-030,ga,Goa,1984,12,0,30,Diu,,1,16863,12147,72.0,3,Solanki Shamjibhai Bhikha,INC,6109,Fugro Narayan Shrinivass,IND,5727,Katariya Mohanlal Kanji,IND,311,382,3.14,Lok Dhaba (ECI),official
+AC-GA-1989-001,ga,Goa,1989,11,0,1,Mandrem,,1,16645,13115,78.8,7,Khalap Ramakant Dattaram,MAG,6900,Porobo Sangita Gopal,INC,5619,Parshekar Laxmikant Yeshwant,IND,360,1281,9.77,Lok Dhaba (ECI),official
+AC-GA-1989-002,ga,Goa,1989,11,0,2,Pernem,,1,15294,11410,74.6,7,Salgoankar Shankar Kashinath,MAG,7074,Talevnekar Raju Bapu,INC,3545,Raul Vassudev Sakharam,IND,255,3529,30.93,Lok Dhaba (ECI),official
+AC-GA-1989-003,ga,Goa,1989,11,0,3,Dargalim,Scheduled Castes,1,12530,8781,70.1,7,Mandrekar Deu Gunaji,MAG,6544,Bandekar Shambhu Bhau,INC,1119,Arlekar Anil Ramchandra,IND,808,5425,61.78,Lok Dhaba (ECI),official
+AC-GA-1989-004,ga,Goa,1989,11,0,4,Tivim,,1,19917,14108,70.8,11,Naik Vinayak Vitthal,MAG,6797,Maulingkar Premnath Arjun,INC,4764,Halarnakar Nikant Pundalik,IND,1877,2033,14.41,Lok Dhaba (ECI),official
+AC-GA-1989-005,ga,Goa,1989,11,0,5,Mapusa,,1,19580,13134,67.1,7,Sirsat Surendra V.,MAG,5769,D Souza Francies C. J. A.,IND,3612,Nevgi Shamsunder Jairam,INC,3421,2157,16.42,Lok Dhaba (ECI),official
+AC-GA-1989-006,ga,Goa,1989,11,0,6,Siolim,,1,19407,14253,73.4,6,Naik Salagonkar Ashok Tukaram,MAG,6438,Chodankar Chandrakant Urram,INC,6425,Narquis Milten Olompia,IND,1173,13,0.09,Lok Dhaba (ECI),official
+AC-GA-1989-007,ga,Goa,1989,11,0,7,Calangute,,1,19526,14245,73.0,3,Parulekar Suresh Vishwanath,INC,7182,Malik Surikant Keshav,MAG,6946,D. Ricardo Minguel Mascarenhas,GLP,117,236,1.66,Lok Dhaba (ECI),official
+AC-GA-1989-008,ga,Goa,1989,11,0,8,Saligao,,1,16107,12218,75.9,4,De Souza Wilfred Tito Fermino,INC,6229,Ahrenkar Punaji Pandurang,MAG,5802,Yves Zuzarte,GLP,169,427,3.49,Lok Dhaba (ECI),official
+AC-GA-1989-009,ga,Goa,1989,11,0,9,Aldona,,1,22860,16151,70.7,3,Chopdekar Ratnakar Maddu,MAG,8208,Narvekar Dayanand Ganesh,INC,7875,Mirajkar Naresh Miraji,IND,68,333,2.06,Lok Dhaba (ECI),official
+AC-GA-1989-010,ga,Goa,1989,11,0,10,Panaji,,1,15633,10051,64.3,7,Joan Bapitsta Florini Gonsalves,INC,3983,Pushpashil Krishna Kerkar,MAG,2915,Erasmo De Sequeira,GLP,2672,1068,10.63,Lok Dhaba (ECI),official
+AC-GA-1989-011,ga,Goa,1989,11,0,11,Taleigao,,1,17077,11309,66.2,9,Somnath Dattta Zuwarkar,INC,5034,Ramesh Raghuvir Silimkhan,MAG,3655,Matanhy Jose Saldanha,GLP,1595,1379,12.19,Lok Dhaba (ECI),official
+AC-GA-1989-012,ga,Goa,1989,11,0,12,Santa Cruz,,1,20671,13962,67.5,5,Victor Benamin Gonsalves,INC,5729,Victoria Romeo Fernandes,GLP,4432,Mahendra Narayan Raikar,MAG,3674,1297,9.29,Lok Dhaba (ECI),official
+AC-GA-1989-013,ga,Goa,1989,11,0,13,Santo. Andre,,1,17816,12652,71.0,8,Carmo Rafael Andre Jose Pegado,IND,5097,Amilkar Adelino Alvares,INC,3727,Kashinath Mahadev Govenkar,MAG,3282,1370,10.83,Lok Dhaba (ECI),official
+AC-GA-1989-014,ga,Goa,1989,11,0,14,Cumbarjua,,1,20496,14659,71.5,10,Dharma Vassudeo Chodankar,MAG,5645,Nirmala Prabhakar Sawant,INC,5189,Emidio Fenelon Monteiro,IND,2466,456,3.11,Lok Dhaba (ECI),official
+AC-GA-1989-015,ga,Goa,1989,11,0,15,Bicholim,,1,17026,12741,74.8,5,Raut Pandurang Dattaram,MAG,6465,Prabhu Zantye Harish Narayan,INC,4897,Lawanis Rajanikant Gajanan,IND,879,1568,12.31,Lok Dhaba (ECI),official
+AC-GA-1989-016,ga,Goa,1989,11,0,16,Maem,,1,14875,11221,75.4,7,Kakodkar Shashikalal Gurudutt,MAG,7218,Parab Gaonkar Manohar Gangaram,INC,2606,Rane Sardessai Jeetendrarao Jaiba,IND,719,4612,41.1,Lok Dhaba (ECI),official
+AC-GA-1989-017,ga,Goa,1989,11,0,17,Pale,,1,19048,12850,67.5,14,Usgonkar Vinay Kumar Pundlik,MAG,8009,Verenkar Chandrakant Vishwanath,INC,2821,Vaz George Sabastiao,CPI,816,5188,40.37,Lok Dhaba (ECI),official
+AC-GA-1989-018,ga,Goa,1989,11,0,18,Poriem,,1,16166,12470,77.1,3,Rane Pratapsing Raoji,INC,7231,Rane Krishnarao Appasaheb,MAG,5126,Gawas Sundare Ramchandra,GBS,113,2105,16.88,Lok Dhaba (ECI),official
+AC-GA-1989-019,ga,Goa,1989,11,0,19,Valpoi,,1,12993,9900,76.2,5,Prabhu Balkrishna (Ashok Jairam),INC,5436,Desai Baburao Harijirao,MAG,4306,Khan Abdul Razak Miramkhan,GBS,118,1130,11.41,Lok Dhaba (ECI),official
+AC-GA-1989-020,ga,Goa,1989,11,0,20,Ponda,,1,21530,14336,66.6,9,Shivdas Atamaram Shet Verekar,MAG,6212,Naik Mohan Govind,INC,4267,Sahakari Madhav Atmaram,IND,2022,1945,13.57,Lok Dhaba (ECI),official
+AC-GA-1989-021,ga,Goa,1989,11,0,21,Priol,,1,21273,16217,76.2,6,Jalmi Kashinath Govind,MAG,11766,Satkar Babal Babuso,INC,4013,Chari Ramesh Govind,IND,171,7753,47.81,Lok Dhaba (ECI),official
+AC-GA-1989-022,ga,Goa,1989,11,0,22,Marcaim,,1,20185,15154,75.1,12,Naik Ravi Sitaram,MAG,6561,Sham Mahanandu Naik,INC,4910,Gaunkar Babuso Salvo,IND,2939,1651,10.89,Lok Dhaba (ECI),official
+AC-GA-1989-023,ga,Goa,1989,11,0,23,Siroda,,1,19154,14333,74.8,10,Sirodkar Subhas Ankush,INC,6046,Naik Ramdas Topyo,MAG,5761,Rohidas Baburao Shirodkar,IND,1039,285,1.99,Lok Dhaba (ECI),official
+AC-GA-1989-024,ga,Goa,1989,11,0,24,Mormugao,,1,25038,14396,57.5,9,Shaikh Hassan Haroon,INC,5394,Vez John Manuel Henriques,MAG,5182,Parulekar Ravindra (Baabn) Vasant,IND,3310,212,1.47,Lok Dhaba (ECI),official
+AC-GA-1989-025,ga,Goa,1989,11,0,25,Vasco Da Gama,,1,22498,13667,60.8,9,D'Sonza Simon Peter,INC,5045,Menezas Mesquita Wilfred,MAG,4720,D'Souza Jose Philip,IND,2705,325,2.38,Lok Dhaba (ECI),official
+AC-GA-1989-026,ga,Goa,1989,11,0,26,Cortalim,,1,20566,14851,72.2,3,Godinho Mauvin,INC,5953,Valadares Francisco,IND,5117,Fernandes Antonio Francisco,GLP,3781,836,5.63,Lok Dhaba (ECI),official
+AC-GA-1989-027,ga,Goa,1989,11,0,27,Loutolim,,1,16085,10890,67.7,5,Barbosa Luis Proto Aleixo,INC,4073,Fernandes Sedy Antonio,IND,3958,Disa Celso,GLP,2661,115,1.06,Lok Dhaba (ECI),official
+AC-GA-1989-028,ga,Goa,1989,11,0,28,Benaulim,,1,17524,13055,74.5,4,Alimno Churchil Braz,INC,9196,Pinto Nazario Jose,IND,3642,Correia Alphonso Antonio Francisco,GLP,163,5554,42.54,Lok Dhaba (ECI),official
+AC-GA-1989-029,ga,Goa,1989,11,0,29,Fatorda,,1,17985,12395,68.9,4,Cardoz Luis Alex,INC,5552,Lotlikar Suryakant Datta,MAG,3687,Dias Nolasco Joao,IND,3016,1865,15.05,Lok Dhaba (ECI),official
+AC-GA-1989-030,ga,Goa,1989,11,0,30,Margao,,1,19058,12614,66.2,4,Naik Ananta Narcinva,IND,6447,Kamat Digambar Vasant,INC,5995,Raikar Anil Vasudev,IND,125,452,3.58,Lok Dhaba (ECI),official
+AC-GA-1989-031,ga,Goa,1989,11,0,31,Curtorim,,1,18646,12958,69.5,4,Sardinha Cosme Francisco Caetano,INC,8876,Barbosa Agostinho Sevastiao,JD,3936,Rodrigues Joaquim Filomena,IND,105,4940,38.12,Lok Dhaba (ECI),official
+AC-GA-1989-032,ga,Goa,1989,11,0,32,Navelim,,1,21425,,,1,Faleiro Luizinho Joa-quim (Uncontested Elected),INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-GA-1989-033,ga,Goa,1989,11,0,33,Velim,,1,17646,11411,64.7,6,Furtado Farrel Benito,INC,8962,Rodrigues Gabriel Minguel,JD,2256,Fernandes Roqge S. Avelino,IND,103,6706,58.77,Lok Dhaba (ECI),official
+AC-GA-1989-034,ga,Goa,1989,11,0,34,Cuncolim,,1,19089,12818,67.2,8,Fernandes Manuel Gregorio,INC,4243,Dessai Shebu Babali,MAG,3192,Mascarenhas Joseph Mingui,IND,2398,1051,8.2,Lok Dhaba (ECI),official
+AC-GA-1989-035,ga,Goa,1989,11,0,35,Sanvordem,,1,20765,14754,71.0,3,Amashekar Mohan Anant,MAG,8737,Desaimadhavrao Shivajirao,INC,5388,Khedakar Yashwant Uttarm,CPI,629,3349,22.7,Lok Dhaba (ECI),official
+AC-GA-1989-036,ga,Goa,1989,11,0,36,Sanguem,,1,16227,12213,75.3,6,Prabhu Desai Ranu Anant,MAG,7092,Pandu Vasu Naik,INC,4509,Desai Dilkush Fotu,IND,451,2583,21.15,Lok Dhaba (ECI),official
+AC-GA-1989-037,ga,Goa,1989,11,0,37,Curchorem,,1,19755,14870,75.3,3,Domnick Fernandes,INC,8059,Prabhu Desai Anil Hari,MAG,6683,S. Desai Prakash Mahadeo,JNP(JP),128,1376,9.25,Lok Dhaba (ECI),official
+AC-GA-1989-038,ga,Goa,1989,11,0,38,Quepem,,1,19743,14635,74.1,4,Valip Prakash Shankar,MAG,9229,Gauns Desai Voikunt Govind,INC,4919,Desai Amrut Dikush,IND,413,4310,29.45,Lok Dhaba (ECI),official
+AC-GA-1989-039,ga,Goa,1989,11,0,39,Canacona,,1,14334,10501,73.3,5,Bandekar Sanjay Vimal,MAG,5938,Fernandes Joao Jose Joaquim S.,IND,2608,Kankonkar Suresh Bhiku,INC,1897,3330,31.71,Lok Dhaba (ECI),official
+AC-GA-1989-040,ga,Goa,1989,11,0,40,Poinguinim,,1,11794,8907,75.5,9,Vasu Paik Gaonkar,INC,4192,Acharya Govind Raghu Chandra,SHS,4107,Painguinkar Prabhakar Narayan,IND,196,85,0.95,Lok Dhaba (ECI),official
+AC-GA-1989-001,ga,Goa,1994,11,0,1,Mandrem,,1,18072,13945,77.2,7,Parab Sangeeta Gopal,INC,6989,Khalap Ramakant Dattaram,MAG,6356,Jadhav Chandrakant Sakharam,BSP,290,633,4.54,Lok Dhaba (ECI),official
+AC-GA-1989-002,ga,Goa,1994,11,0,2,Pernem,,1,16773,12993,77.5,8,Kotkar Parshuram Nagesh,MAG,8198,Salgaonkar Shankar Kashinath,INC,3919,Gawandi Baban Ganesh,IND,243,4279,32.93,Lok Dhaba (ECI),official
+AC-GA-1989-003,ga,Goa,1994,11,0,3,Dargalim,Scheduled Castes,1,13882,9522,68.6,6,Mandrekar Deu Gunaji,MAG,5915,Bandekar Shambhu Bhau,INC,2569,Harijan Manohar Mahadeo,IND,406,3346,35.14,Lok Dhaba (ECI),official
+AC-GA-1989-004,ga,Goa,1994,11,0,4,Tivim,,1,22810,16128,70.7,6,Narvekar Dayanand Ganesh,INC,11299,Naik Vinayak Vithal,MAG,3672,Raikar Kalidas Kashinath,IND,954,7627,47.29,Lok Dhaba (ECI),official
+AC-GA-1989-005,ga,Goa,1994,11,0,5,Mapusa,,1,21628,13841,64.0,7,Shirsat Surendra Vasant,MAG,6972,Natekar Gurudas Bhalchandra,INC,6488,Dias Anthony Leo,BSP,206,484,3.5,Lok Dhaba (ECI),official
+AC-GA-1989-006,ga,Goa,1994,11,0,6,Siolim,,1,22603,16539,73.2,8,Chodankar Chandrakant Uttam,MAG,7373,Naik Salgaonkar Ashok Tukaram,INC,5327,Fernandes Francis Gregorio,IND,2984,2046,12.37,Lok Dhaba (ECI),official
+AC-GA-1989-007,ga,Goa,1994,11,0,7,Calangute,,1,21769,15258,70.1,8,Cardoz Lebart Tomazin,INC,7716,Parulekar Suresh Vishwanath,IND,3746,Naik Ravindra Bhikaro,MAG,2592,3970,26.02,Lok Dhaba (ECI),official
+AC-GA-1989-008,ga,Goa,1994,11,0,8,Saligao,,1,18894,14238,75.4,6,D'Souza Wilfred Anthony,INC,6479,Kalangutkar Dilip Sonu,SHS,5184,Malik Shrikant Keshav,IND,2369,1295,9.1,Lok Dhaba (ECI),official
+AC-GA-1989-009,ga,Goa,1994,11,0,9,Aldona,,1,25880,17799,68.8,10,D'Sa Fatima Joseph Philip,INC,8303,Asnodker Ulhas Gopal,BJP,7792,Chopdekar Ratnaker Maddu,IND,1368,511,2.87,Lok Dhaba (ECI),official
+AC-GA-1989-010,ga,Goa,1994,11,0,10,Panaji,,1,16881,10355,61.3,12,Prabhu Parrikar Manohar Gopalkrishna,BJP,4600,Prabhu Keshav Laximidhar,INC,3534,Surendra Furtado Cristovam,IND,1139,1066,10.29,Lok Dhaba (ECI),official
+AC-GA-1989-011,ga,Goa,1994,11,0,11,Taleigao,,1,20900,13525,64.7,5,Zuwarkar Somnath Datta,INC,6514,Fernandes Nicholas Pedro,MAG,6442,Saldanha Matanhy Jose,GLP,363,72,0.53,Lok Dhaba (ECI),official
+AC-GA-1989-012,ga,Goa,1994,11,0,12,Santa Cruz,,1,24315,16695,68.7,8,Victoria Fernandes Romeo,IND,5971,Gonsalves Victor Benjamin,INC,4665,Hoble Anil Raghuvir,IND,3568,1306,7.82,Lok Dhaba (ECI),official
+AC-GA-1989-013,ga,Goa,1994,11,0,13,St. Andre,,1,20319,14313,70.4,12,Pegado Carmo Rafael,INC,6433,Parvatkar Govind Bhikaji,BJP,4056,Caiado Simao Lowrence,UGDP,2725,2377,16.61,Lok Dhaba (ECI),official
+AC-GA-1989-014,ga,Goa,1994,11,0,14,Cumbarjua,,1,23495,15694,66.8,14,Kuttikar Krishna Saju,INC,6738,Chodankar Dharma Vassudev,MAG,6428,Emidio F. Monteiro,IND,1312,310,1.98,Lok Dhaba (ECI),official
+AC-GA-1989-015,ga,Goa,1994,11,0,15,Bicholim,,1,19217,14522,75.6,5,Bhatale Pandurang Krishna,INC,5135,Raut Pandurang Dattaram,IND,4817,Adv. Parab Kalidas Vithoba,MAG,4127,318,2.19,Lok Dhaba (ECI),official
+AC-GA-1989-016,ga,Goa,1994,11,0,16,Maem,,1,16582,12494,75.3,8,Kakodkar Shashikala Gurudatt,MAG,5634,Ghopdekar Murari Shamba,IND,2370,Ghatwal Kanta Gopi,INC,1789,3264,26.12,Lok Dhaba (ECI),official
+AC-GA-1989-017,ga,Goa,1994,11,0,17,Pale,,1,20567,14272,69.4,8,Malik Sadanand Uttam,MAG,8346,Usgaonkar Vinaykuman Pundalik,INC,3572,Dessai Laximanrao Dattaram,IND,1281,4774,33.45,Lok Dhaba (ECI),official
+AC-GA-1989-018,ga,Goa,1994,11,0,18,Poriem,,1,18085,14271,78.9,5,Rane Pratapsingh Raojirao,INC,7268,Rane Krishnarao Appasaheb,MAG,5840,Vincy Gonsalves,CPI,517,1428,10.01,Lok Dhaba (ECI),official
+AC-GA-1989-019,ga,Goa,1994,11,0,19,Valpoi,,1,14324,11065,77.2,7,Haldankar Narahari Tukaram,BJP,4853,Prabhu Balkrishna Alias (Ashok) Jairam,INC,3895,Rane Ranjit Jaisingrao,JD,961,958,8.66,Lok Dhaba (ECI),official
+AC-GA-1989-020,ga,Goa,1994,11,0,20,Ponda,,1,25279,16355,64.7,7,Verekar Shivdas Atmaram,MAG,6931,Aguiar Joild Joao,IND,4953,Katkar Sulochana Ramakant,INC,3751,1978,12.09,Lok Dhaba (ECI),official
+AC-GA-1989-021,ga,Goa,1994,11,0,21,Priol,,1,23021,17700,76.9,5,Jalmi Dr. Kashinath Govind,MAG,7982,Verenkar Mohan Mahadev,IND,6640,Gaonkar Babusso Savlo,INC,2816,1342,7.58,Lok Dhaba (ECI),official
+AC-GA-1989-022,ga,Goa,1994,11,0,22,Marcaim,,1,21966,17179,78.2,5,Naik Shripad Yesso,BJP,9775,Naik Ravi Sitaram,INC,7075,Phadte Pratap Pandurang,CPI,196,2700,15.72,Lok Dhaba (ECI),official
+AC-GA-1989-023,ga,Goa,1994,11,0,23,Siroda,,1,21151,16621,78.6,8,Shirodkar Subhash Ankush,INC,6257,Naik Manohar Gopal,BJP,6154,Gudino Alexinho Menino,IND,3254,103,0.62,Lok Dhaba (ECI),official
+AC-GA-1989-024,ga,Goa,1994,11,0,24,Mormugao,,1,30235,17650,58.4,9,Vaz John Manuel H.,IND,7865,Shaikh Hassan Haroon,INC,5544,Lotlikar Shivram Raghuvir,BJP,3236,2321,13.15,Lok Dhaba (ECI),official
+AC-GA-1989-025,ga,Goa,1994,11,0,25,Vasco Da Gama,,1,27921,16893,60.5,10,Mesouita Menezes Wilfred M.,MAG,6460,D'Souza Simon Peter,INC,4867,D'Souza Jose Filip D.,IND,4558,1593,9.43,Lok Dhaba (ECI),official
+AC-GA-1989-026,ga,Goa,1994,11,0,26,Cortalim,,1,24476,16504,67.4,8,Mauvin Heliodoro G. M.,INC,6191,Barbosa Luis Proto Alex,UGDP,3132,Cristopher Fonseca,CPI,2219,3059,18.53,Lok Dhaba (ECI),official
+AC-GA-1989-027,ga,Goa,1994,11,0,27,Loutolim,,1,17484,12596,72.0,8,Aleixo Sequeira,INC,6846,Gracias Radharao Socrates,UGDP,5177,Carvalho Manuel Bernardo,IND,262,1669,13.25,Lok Dhaba (ECI),official
+AC-GA-1989-028,ga,Goa,1994,11,0,28,Benaulim,,1,18945,13569,71.6,6,Churchil Braz Alemao,UGDP,8587,Monte Cruz,INC,4565,Jack Rosario Rodrigues,IND,187,4022,29.64,Lok Dhaba (ECI),official
+AC-GA-1989-029,ga,Goa,1994,11,0,29,Fatorda,,1,21846,14056,64.3,12,Cardoz Luis Aleix,INC,5504,Angle Ramakant Soiru,IND,5154,Naik Pradeep Gajanan,MAG,1199,350,2.49,Lok Dhaba (ECI),official
+AC-GA-1989-030,ga,Goa,1994,11,0,30,Margao,,1,19333,12319,63.7,13,Kamat Digambar Vasant,BJP,5009,Naik Raju Damodar,INC,2697,Shaik Muhamd Akabar Daudshab,UGDP,1511,2312,18.77,Lok Dhaba (ECI),official
+AC-GA-1989-031,ga,Goa,1994,11,0,31,Curtorim,,1,19409,13630,70.2,7,Gaonkar Antonio Damiao,UGDP,6564,Sardinha Cosmofrancisco Gaetano,INC,6470,Vaz Joseph Francisco,BSP,338,94,0.69,Lok Dhaba (ECI),official
+AC-GA-1989-032,ga,Goa,1994,11,0,32,Navelim,,1,23314,15733,67.5,10,Luizinho Faleiro,INC,8178,Pinto Nazario Jose,UGDP,5296,Balu Jolapure,BJP,1107,2882,18.32,Lok Dhaba (ECI),official
+AC-GA-1989-033,ga,Goa,1994,11,0,33,Velim,,1,18152,11593,63.9,8,Fernandes Manu,IND,5409,Gracias Farrel Elvis,INC,2932,Rodrigues Filip Cruz,UGDP,2164,2477,21.37,Lok Dhaba (ECI),official
+AC-GA-1989-034,ga,Goa,1994,11,0,34,Cuncolim,,1,20032,13332,66.5,9,D'Souza Arecio Agapito,UGDP,5294,Shantaram Laxman Naik,INC,2909,Mascarenhas Joseph Miguel,IND,2362,2385,17.89,Lok Dhaba (ECI),official
+AC-GA-1989-035,ga,Goa,1994,11,0,35,Sanvordem,,1,22522,15835,70.3,8,Prabhu Vishnu Gopal,MAG,7256,Marathe Sadashiv Vaman,INC,5580,Ulhas Bhikaji Naik,CPM,1052,1676,10.58,Lok Dhaba (ECI),official
+AC-GA-1989-036,ga,Goa,1994,11,0,36,Sanguem,,1,17214,12689,73.7,6,Naik Pandu Vasu,INC,5707,Prabhu Desai Vivek Krishnanath,IND,3051,Naik Tari Eknath Bable,MAG,2969,2656,20.93,Lok Dhaba (ECI),official
+AC-GA-1989-037,ga,Goa,1994,11,0,37,Curchorem,,1,23078,15880,68.8,7,Domnic Fernandes,INC,7989,Adv. Dessai Narayan Mahadev,SHS,3163,Diniz Luis Constancio,UGDP,2664,4826,30.39,Lok Dhaba (ECI),official
+AC-GA-1989-038,ga,Goa,1994,11,0,38,Quepem,,1,21799,16077,73.8,6,Prakash Shankar Velip,MAG,7579,Pereira Raul Roque,IND,4335,Velip Kushali Kusth,INC,2077,3244,20.18,Lok Dhaba (ECI),official
+AC-GA-1989-039,ga,Goa,1994,11,0,39,Canacona,,1,15503,11749,75.8,5,Bandekar Sanjay Vimal,INC,6178,Naik Dessai Chandrakant Ram Alias Dr. Shaba Naik,MAG,4881,Velip Ghurko Bhisso,UGDP,460,1297,11.04,Lok Dhaba (ECI),official
+AC-GA-1989-040,ga,Goa,1994,11,0,40,Poinguinim,,1,12955,10360,80.0,4,Acharya Govind Raghuchandra,MAG,4516,Gaonkar Vasu Paik,INC,3400,Isidor Diogo Fernandes,IND,2316,1116,10.77,Lok Dhaba (ECI),official
+AC-GA-1989-028,ga,Goa,1996,,1,28,Benaulim,,1,20638,13294,64.4,3,Alemao Joaquim Braz,UGDP,7107,Agnelo Fernandes,INC,5970,Silveira Tiaf Caitano,BJP,217,1137,8.55,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-GA-1989-001,ga,Goa,1999,6,0,1,Mandrem,,1,18601,13638,73.3,8,Khalap Ramakant Dattaram,MAG,5401,Parab Sangeeta Gopal,INC,4219,Parsekar Laximikant Yeshwant,BJP,3017,1182,8.67,Lok Dhaba (ECI),official
+AC-GA-1989-002,ga,Goa,1999,6,0,2,Pernem,,1,17069,12413,72.7,4,Deshprabhu Jitendra Raghuraj,INC,5129,Kotkar Parshuram Nagesh,MAG,3963,Prabhu Dessai Uday Dattram,BJP,2762,1166,9.39,Lok Dhaba (ECI),official
+AC-GA-1989-003,ga,Goa,1999,6,0,3,Dargalim,Scheduled Castes,1,14777,10084,68.2,6,Azgaonkar Monohar Trimbak,INC,4328,Dhargalkar Balkrishna Atmaram,BJP,3232,Harmalkar Ramesh Mukund,MAG,1934,1096,10.87,Lok Dhaba (ECI),official
+AC-GA-1989-004,ga,Goa,1999,6,0,4,Tivim,,1,25172,16974,67.4,5,Narvekar Dyanand Ganesh,INC,6989,Halarnkar Nilkant Ramnath,GRCP,4333,Shet Sadanand Mhalu,BJP,2769,2656,15.65,Lok Dhaba (ECI),official
+AC-GA-1989-005,ga,Goa,1999,6,0,5,Mapusa,,1,25347,15476,61.1,7,D Souza Francis Pedro,GRCP,5602,Natekar Gurudas Bhalchandra,INC,4027,Shirodkar Tulashidas Atmaram,BJP,3013,1575,10.18,Lok Dhaba (ECI),official
+AC-GA-1989-006,ga,Goa,1999,6,0,6,Siolim,,1,24489,16423,67.1,7,Mandrekar Dayanand Rayu,BJP,4455,Marques Milton Olympio,INC,3663,Chodankar Chandrakant Uttam,GRCP,3346,792,4.82,Lok Dhaba (ECI),official
+AC-GA-1989-007,ga,Goa,1999,6,0,7,Calangute,,1,24941,16544,66.3,4,Parulekar Suresh Vishwanath,UGDP,7670,Cardozo Tomazinho,INC,6921,Korgaonkar Rajendra Vasant,BJP,1318,749,4.53,Lok Dhaba (ECI),official
+AC-GA-1989-008,ga,Goa,1999,6,0,8,Saligao,,1,20580,13927,67.7,7,D Souza Wilfred Tito Fermino,GRCP,5006,Kalangutkar Deelip Sonu,MAG,4542,Malik Shrikant Keshav,INC,2169,464,3.33,Lok Dhaba (ECI),official
+AC-GA-1989-009,ga,Goa,1999,6,0,9,Aldona,,1,29278,17955,61.3,8,Asnodkar Ulhas Gopal,BJP,6587,Halankar Vishwanath Rohidas,INC,2738,D Sa Fatima Joseph Philip,GRCP,2542,3849,21.44,Lok Dhaba (ECI),official
+AC-GA-1989-010,ga,Goa,1999,6,0,10,Panaji,,1,18609,10471,56.3,7,Parrikar Prabhu Manohar,BJP,5396,Prabhu Keshav Laximidhar,INC,2647,Furtado Surendra Cristovan,GRCP,1315,2749,26.25,Lok Dhaba (ECI),official
+AC-GA-1989-011,ga,Goa,1999,6,0,11,Taleigao,,1,26051,15724,60.4,4,Juwarkar Somanth Datta,INC,8288,Salkar Subhash Tukaram,BJP,6461,Veluskar Ranganath Vassudev,MAG,515,1827,11.62,Lok Dhaba (ECI),official
+AC-GA-1989-012,ga,Goa,1999,6,0,12,Santa Cruz,,1,25965,17388,67.0,5,Fernandes Victoria Romio,INC,8829,Hoble Anil Raghuvir,MAG,3442,Gonsalves William Antonio,GRCP,2973,5387,30.98,Lok Dhaba (ECI),official
+AC-GA-1989-013,ga,Goa,1999,6,0,13,St. Andre,,1,21593,15562,72.1,3,Silveria Francis Manuel,INC,7080,Kamat Dhakankar Avinash Govind,BJP,4376,Pegado Carmo Rafael,GRCP,4106,2704,17.38,Lok Dhaba (ECI),official
+AC-GA-1989-014,ga,Goa,1999,6,0,14,Cumbarjua,,1,24935,16148,64.8,7,Nirmala Prabhakar Sawant,INC,6004,Parvatkar Govind Bhikaji,BJP,5154,Chodankar Dharma Vassudev,MAG,2185,850,5.26,Lok Dhaba (ECI),official
+AC-GA-1989-015,ga,Goa,1999,6,0,15,Bicholim,,1,21060,15402,73.1,4,Raut Pandurang Dattaram,MAG,5089,Patnekar Rajesh Tulshidas,BJP,4999,Harish Narayan Prabhu Zantye,INC,4284,90,0.58,Lok Dhaba (ECI),official
+AC-GA-1989-016,ga,Goa,1999,6,0,16,Maem,,1,17310,12590,72.7,6,Fadte Prakash Jagnnath,BJP,3420,Chopdekar Murari Sambha,INC,2582,Kakodkar Shashikala Gurudutt,MAG,2323,838,6.66,Lok Dhaba (ECI),official
+AC-GA-1989-017,ga,Goa,1999,6,0,17,Pale,,1,22541,16112,71.5,4,Amonkar Suresh Kuso,BJP,7156,Gawas Gurudas Prabhakar,INC,4805,Ghadi Amonkar Pradip Pundalik,MAG,2868,2351,14.59,Lok Dhaba (ECI),official
+AC-GA-1989-018,ga,Goa,1999,6,0,18,Poriem,,1,19912,14858,74.6,4,Rane Pratapsingh Raoji,INC,7865,Desai Santoba Krishnarao,MAG,3407,Rane Sardesai Dipaji Hirabarao,BJP,2927,4458,30.0,Lok Dhaba (ECI),official
+AC-GA-1989-019,ga,Goa,1999,6,0,19,Valpoi,,1,15449,10988,71.1,6,Dessai Venkatesh Atmaram,INC,4177,Haldankar Narhari Tukaram,BJP,3323,Prabhu Balkrishna Alias Ashok Jairam,IND,1958,854,7.77,Lok Dhaba (ECI),official
+AC-GA-1989-020,ga,Goa,1999,6,0,20,Ponda,,1,28730,19190,66.8,9,Naik Ravi Sitaram,INC,9349,Khedekar Yeshwant Uttam,BJP,5313,Shet Verekar Shivadas Atmaram,MAG,2905,4036,21.03,Lok Dhaba (ECI),official
+AC-GA-1989-021,ga,Goa,1999,6,0,21,Priol,,1,24107,17600,73.0,5,Satarkar Vishwas Ramnath,BJP,6563,Jalmi Dr. Kashinath Govind,MAG,4593,Amonkar Shrikant Sagun,INC,4589,1970,11.19,Lok Dhaba (ECI),official
+AC-GA-1989-022,ga,Goa,1999,6,0,22,Marcaim,,1,22736,16789,73.8,3,Dhavalikar Ramkrishna Alias Sudin Madhav,MAG,6537,Naik Shripad Yasso,BJP,5843,Naik Mule Ramachandra Govind,INC,4409,694,4.13,Lok Dhaba (ECI),official
+AC-GA-1989-023,ga,Goa,1999,6,0,23,Siroda,,1,22275,16882,75.8,3,Shirodkar Subhash Ankush,INC,9548,Naik Manohar Gopal,BJP,6339,Gaonkar Babuso Savlo,MAG,995,3209,19.01,Lok Dhaba (ECI),official
+AC-GA-1989-024,ga,Goa,1999,6,0,24,Mormugao,,1,30368,15921,52.4,9,Shaikh Hassan Haroon,INC,4721,Kocharekar Archana Kishor,BJP,3698,Vaz John Manuel Henrique,GRCP,2187,1023,6.43,Lok Dhaba (ECI),official
+AC-GA-1989-025,ga,Goa,1999,6,0,25,Vasco Da Gama,,1,33127,17188,51.9,6,D Souza Jose Philips Domingo,UGDP,5691,Arlekar Rajendra Vishwanath,BJP,4183,Dr. Mesquita Wilfred M.,INC,3391,1508,8.77,Lok Dhaba (ECI),official
+AC-GA-1989-026,ga,Goa,1999,6,0,26,Cortalim,,1,28219,17609,62.4,5,Godinho Mauvin Heliodoro,INC,7230,Dourado Herculano T.,UGDP,6129,Saldanha Matanhy,GMLP,1728,1101,6.25,Lok Dhaba (ECI),official
+AC-GA-1989-027,ga,Goa,1999,6,0,27,Loutolim,,1,19690,,,1,Aleixo Sequeira,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-GA-1989-028,ga,Goa,1999,6,0,28,Benaulim,,1,21170,12912,61.0,5,Alemao Churchil Braz,INC,8625,Radharao Socrates Gracias,UGDP,3788,Mahatme Roopesh Rajanikant,BJP,298,4837,37.46,Lok Dhaba (ECI),official
+AC-GA-1989-029,ga,Goa,1999,6,0,29,Fatorda,,1,27084,14999,55.4,4,Cardoz Luis Alex Florence,INC,7164,Eng. Ashok Tukaram Korgaonkar,BJP,4421,Kadam Shantaram Bhikaji,UGDP,2186,2743,18.29,Lok Dhaba (ECI),official
+AC-GA-1989-030,ga,Goa,1999,6,0,30,Margao,,1,24500,12916,52.7,5,Kamat Digamber Vasant,BJP,7549,M. K. Shaikh,INC,4272,Dubhashi Shravan Shivaji,UGDP,588,3277,25.37,Lok Dhaba (ECI),official
+AC-GA-1989-031,ga,Goa,1999,6,0,31,Curtorim,,1,21967,12961,59.0,3,Sardinha Francisco Caitano,INC,10843,Gaunkar Antonio Damiao,IND,1293,Sawant Sanjeev Laxman,BJP,825,9550,73.68,Lok Dhaba (ECI),official
+AC-GA-1989-032,ga,Goa,1999,6,0,32,Navelim,,1,28368,15970,56.3,5,Faleiro Luizinho,INC,12054,Sheikh Jina Nabi,BJP,2293,Xavier Filipe Coutinho,UGDP,1365,9761,61.12,Lok Dhaba (ECI),official
+AC-GA-1989-033,ga,Goa,1999,6,0,33,Velim,,1,20052,11892,59.3,4,Filpe Neri Rodrigues,INC,7829,Fernandes Manu Jose G.,GRCP,2557,Anacleto Luis Viegas,UGDP,1070,5272,44.33,Lok Dhaba (ECI),official
+AC-GA-1989-034,ga,Goa,1999,6,0,34,Cuncolim,,1,22022,12476,56.6,6,Arecio Agapito D Souza,INC,5481,D Silva Julio Teodomiro,BJP,3267,Coutinho Ronulfo Lawrence Soude Alias Coutinho,GRCP,1398,2214,17.75,Lok Dhaba (ECI),official
+AC-GA-1989-035,ga,Goa,1999,6,0,35,Sanvordem,,1,23495,15713,66.9,8,Tendulkar Vinay Denu,BJP,4600,Gaonkar Ganesh Chandru,INC,3924,Sadashiv Vaman Marathe,IND,2921,676,4.3,Lok Dhaba (ECI),official
+AC-GA-1989-036,ga,Goa,1999,6,0,36,Sanguem,,1,17712,12150,68.6,5,Gaonkar Prabhakar Pandurang,BJP,3498,Dessai Satyavan Bhadru,INC,2711,D Costa Minguelino Pascoal,UGDP,2204,787,6.48,Lok Dhaba (ECI),official
+AC-GA-1989-037,ga,Goa,1999,6,0,37,Curchorem,,1,24499,16274,66.4,5,Adv. Dessai Ramrao Ghanasham,BJP,7640,Domnick Fernandes,INC,7271,Diniz Patrick Domingo,UGDP,580,369,2.27,Lok Dhaba (ECI),official
+AC-GA-1989-038,ga,Goa,1999,6,0,38,Quepem,,1,23143,15422,66.6,4,Prakash S. Velip,MAG,5648,Raul Rocky Pereira,INC,5509,Gaonkar Shanu Malu,BJP,3530,139,0.9,Lok Dhaba (ECI),official
+AC-GA-1989-039,ga,Goa,1999,6,0,39,Canacona,,1,17496,12976,74.2,5,Bandekar Sanjay Vimal,INC,4849,Pai Khot Vijay Anandrao,BJP,4678,"Naik Gaonkar Chandrakant, Alias Shabaram",MAG,3031,171,1.32,Lok Dhaba (ECI),official
+AC-GA-1989-040,ga,Goa,1999,6,0,40,Poinguinim,,1,14134,10791,76.3,4,Fernandes Isidore Digo,IND,4860,Acharya Govind Raghuchandra,MAG,3201,Gaonkar Vassu Paik,INC,2234,1659,15.37,Lok Dhaba (ECI),official
+AC-GA-1989-001,ga,Goa,2002,6,0,1,Mandrem,,1,19466,15250,78.3,7,Parsekar Laximikant Yeshwant,BJP,5955,Khalap Ramakant D,INC,5047,Parab Sangeeta Gopal,IND,2958,908,5.95,Lok Dhaba (ECI),official
+AC-GA-1989-002,ga,Goa,2002,6,0,2,Pernem,,1,18223,14042,77.1,5,Deshprabhu Jitendra Raghuraj,INC,6778,Dayanand Raghunath Sopate,BJP,4449,Deshprabhu Vasudeo Rajendra,MAG,2440,2329,16.59,Lok Dhaba (ECI),official
+AC-GA-1989-003,ga,Goa,2002,6,0,3,Dargalim,Scheduled Castes,1,15672,11430,72.9,3,Azgaonkar Manohar Trimbak,BJP,8467,Dhargalkar Balkrishna Atmaram,INC,2705,Amonkar Janardhan Arjun,MAG,258,5762,50.41,Lok Dhaba (ECI),official
+AC-GA-1989-004,ga,Goa,2002,6,0,4,Tivim,,1,25570,18137,70.9,4,Shet Sadanand Mhalu,BJP,6961,Nilkanth Ramnath Halarnkar,NCP,6440,Maulingkar Premnath Arjun,INC,4408,521,2.87,Lok Dhaba (ECI),official
+AC-GA-1989-005,ga,Goa,2002,6,0,5,Mapusa,,1,25925,16056,61.9,5,Francis Pedro D'Souza,BJP,8378,Braganza Armindo Jose,INC,6271,Raikar Paresh Atmaram,MAG,929,2107,13.12,Lok Dhaba (ECI),official
+AC-GA-1989-006,ga,Goa,2002,6,0,6,Siolim,,1,24961,17663,70.8,10,Mandrekar Dayanand Rayu,BJP,7152,Fernandes Francis Gregorio,INC,5245,Chodankar Chandrakant,NCP,3235,1907,10.8,Lok Dhaba (ECI),official
+AC-GA-1989-007,ga,Goa,2002,6,0,7,Calangute,,1,26580,18212,68.5,6,Fernandes Agnelo,INC,9711,Suresh Vishwanath Parulekar,BJP,7641,Naik Gajanan Rama,CPI,263,2070,11.37,Lok Dhaba (ECI),official
+AC-GA-1989-008,ga,Goa,2002,6,0,8,Saligao,,1,21051,14859,70.6,7,D' Souza Wilfred,NCP,4263,D' Mello Trejano Agricio,INC,3537,Harmalkar Sadguru Pandurang,BJP,3476,726,4.89,Lok Dhaba (ECI),official
+AC-GA-1989-009,ga,Goa,2002,6,0,9,Aldona,,1,29912,19626,65.6,5,Narvekar Dayanand Ganesh,INC,9957,Asnodkar Ulhas Gopal,BJP,7944,Fernandes Joao Rosario Joaquim,NCP,1116,2013,10.26,Lok Dhaba (ECI),official
+AC-GA-1989-010,ga,Goa,2002,6,0,10,Panaji,,1,15581,10255,65.8,4,Prabhu Parrikar Manohar Gopalkrishna,BJP,5700,Silimkhan Ramesh,INC,4408,Naik Pramod Gopinath,SHS,95,1292,12.6,Lok Dhaba (ECI),official
+AC-GA-1989-011,ga,Goa,2002,6,0,11,Taleigao,,1,25499,17103,67.1,6,Atanasio Monserrate (Babush),UGDP,7237,Zuwarkar Somnath Datta,INC,4976,Tony Rodrigues,BJP,4272,2261,13.22,Lok Dhaba (ECI),official
+AC-GA-1989-012,ga,Goa,2002,6,0,12,Santa Cruz,,1,25858,16591,64.2,11,Fernandes Victoria Romeo,INC,6658,Anil Roghuvir Hoble,BJP,6618,Gonsalves Victor Benjamin,UGDP,1759,40,0.24,Lok Dhaba (ECI),official
+AC-GA-1989-013,ga,Goa,2002,6,0,13,St. Andre,,1,22207,15654,70.5,5,Silveira Francis Manuel,INC,6982,Pegado Carmo Rafael Andre Jose,NCP,4196,Kamat Dhakankar Avinash Govind,BJP,4057,2786,17.8,Lok Dhaba (ECI),official
+AC-GA-1989-014,ga,Goa,2002,6,0,14,Cumbarjua,,1,25679,17420,67.8,5,Madakaikar Pandurang,MAG,6546,Sawant Nirmala Prabhakar,INC,5938,Parvatakar Govind,BJP,4347,608,3.49,Lok Dhaba (ECI),official
+AC-GA-1989-015,ga,Goa,2002,6,0,15,Bicholim,,1,21090,16508,78.3,4,Patnekar Rajesh Tulshidas,BJP,8960,Raut Pandurang Dattaram,MAG,6400,Parab Arjun Shrirang,INC,794,2560,15.51,Lok Dhaba (ECI),official
+AC-GA-1989-016,ga,Goa,2002,6,0,16,Maem,,1,18552,13335,71.9,5,Prabhu Zantye Harish Narayan,INC,6430,Prakash J. Fadte,BJP,4474,Rane Saradesai Aparnadevi Jitendra,SHS,1083,1956,14.67,Lok Dhaba (ECI),official
+AC-GA-1989-017,ga,Goa,2002,6,0,17,Pale,,1,22321,17093,76.6,4,Amonkar Suresh Kuso,BJP,8519,Gawas Gurudas Prabhakar,INC,6965,Amonkar Ghadi Pradeep Pundalik,MAG,1311,1554,9.09,Lok Dhaba (ECI),official
+AC-GA-1989-018,ga,Goa,2002,6,0,18,Poriem,,1,21217,16360,77.1,3,Rane Pratapsing Raoji,INC,9126,Santoba Krishnarao Dessai,BJP,6557,Gaonkar Kanta Shamba,MAG,677,2569,15.7,Lok Dhaba (ECI),official
+AC-GA-1989-019,ga,Goa,2002,6,0,19,Valpoi,,1,16079,12388,77.0,3,Haldankar Narahari Tukaram,BJP,6137,Dessai Venkatesh Atmaram,INC,5785,Katker Suresh Harischandra,MAG,466,352,2.84,Lok Dhaba (ECI),official
+AC-GA-1989-020,ga,Goa,2002,6,0,20,Ponda,,1,31651,21368,67.5,8,Naik Ravi Sitaram,INC,10745,Naik Shripad Yasso,BJP,9425,Naik Rohidas Harischandra,SHS,611,1320,6.18,Lok Dhaba (ECI),official
+AC-GA-1989-021,ga,Goa,2002,6,0,21,Priol,,1,25802,19392,75.2,4,Satarkar Vishwas Ramnath,BJP,8071,Amonkar Shrikant Sagun,INC,6409,Jalmi Dr. Kashinath Govind,MAG,4524,1662,8.57,Lok Dhaba (ECI),official
+AC-GA-1989-022,ga,Goa,2002,6,0,22,Marcaim,,1,23891,18131,75.9,4,Dhavalikar Ramkrishna Alias Sudin Madhav,MAG,11587,Naik Santosh Mahanandu,BJP,3737,Naik Mule Ramchandra Govind,INC,2547,7850,43.3,Lok Dhaba (ECI),official
+AC-GA-1989-023,ga,Goa,2002,6,0,23,Siroda,,1,23958,18755,78.3,3,Subhash Ankush Shirodkar,INC,9738,Prabhu Vishwanath Tukaram,BJP,8603,Shirodkar Rohidas Baburao,MAG,414,1135,6.05,Lok Dhaba (ECI),official
+AC-GA-1989-024,ga,Goa,2002,6,0,24,Mormugao,,1,27505,14996,54.5,7,Vaz Giovanni Karl,INC,4635,Shaikh Hassan Haroon,BJP,4192,Shaikh Iqbal Abdul Rahim,NCP,2503,443,2.95,Lok Dhaba (ECI),official
+AC-GA-1989-025,ga,Goa,2002,6,0,25,Vasco Da Gama,,1,28007,15746,56.2,6,Arlekar Rajendra,BJP,5605,D'Souza Jose Philips Domingo,NCP,4509,Carol Taher Daud,INC,3845,1096,6.96,Lok Dhaba (ECI),official
+AC-GA-1989-026,ga,Goa,2002,6,0,26,Cortalim,,1,27506,17772,64.6,6,Saldanha Matanhy,UGDP,6741,Godinho Mauvin Heliodoro,INC,5891,Vaz Anthony Mathew,BJP,4726,850,4.78,Lok Dhaba (ECI),official
+AC-GA-1989-027,ga,Goa,2002,6,0,27,Loutolim,,1,21140,14110,66.8,6,Aleixo Sequeira,INC,8873,Gracias Radharao Socrates,UGDP,4119,Colaco Caetano Inacio,NCP,561,4754,33.69,Lok Dhaba (ECI),official
+AC-GA-1989-028,ga,Goa,2002,6,0,28,Benaulim,,1,22274,15048,67.6,5,Pacheco Francisco Xavier Alias Micky Pacheco,UGDP,7752,Alemao Churchil Braz,INC,6703,Laxmi Gonsalves,BJP,394,1049,6.97,Lok Dhaba (ECI),official
+AC-GA-1989-029,ga,Goa,2002,6,0,29,Fatorda,,1,26681,16287,61.0,6,Damodar (Damu) G. Naik,BJP,5695,Cardoz Luis Alex Florenci,INC,5107,Monte Cruz Francisco Piedade,UGDP,3992,588,3.61,Lok Dhaba (ECI),official
+AC-GA-1989-030,ga,Goa,2002,6,0,30,Margao,,1,23690,13042,55.0,4,Kamat Digambar Vasant,BJP,8525,Chodankar Girish Raya,INC,3781,Viegas Auda Alwyn,MAG,592,4744,36.37,Lok Dhaba (ECI),official
+AC-GA-1989-031,ga,Goa,2002,6,0,31,Curtorim,,1,23896,15800,66.1,4,Sardinha Cosme Francisco Caitano,INC,8907,Lourenco Bruno Santos,IND,6056,Amonkar Mahesh Shankar,BJP,535,2851,18.04,Lok Dhaba (ECI),official
+AC-GA-1989-032,ga,Goa,2002,6,0,32,Navelim,,1,29334,17219,58.7,6,Faleiro Luizinho,INC,10245,Raikar John Lourence,IND,5668,Shaikh Jina Nabi,BJP,525,4577,26.58,Lok Dhaba (ECI),official
+AC-GA-1989-033,ga,Goa,2002,6,0,33,Velim,,1,20094,12865,64.0,3,Rodrigues Filipe Nery,IND,8664,D'Silva Marcus Sebastiano,INC,3148,Viegas Anacleto Luis,UGDP,1053,5516,42.88,Lok Dhaba (ECI),official
+AC-GA-1989-034,ga,Goa,2002,6,0,34,Cuncolim,,1,23136,14446,62.4,6,Alemao Joaquim Braz,INC,6426,D'Souza Arecio Agapito,NCP,4038,Julio D'Silva,BJP,2881,2388,16.53,Lok Dhaba (ECI),official
+AC-GA-1989-035,ga,Goa,2002,6,0,35,Sanvordem,,1,23755,16967,71.4,7,Tendulkar Vinay Denu,BJP,8195,Salgaocar Anil Vassudeva,IND,5084,Sadashiv Vaman Marathe,INC,2618,3111,18.34,Lok Dhaba (ECI),official
+AC-GA-1989-036,ga,Goa,2002,6,0,36,Sanguem,,1,18542,13224,71.3,7,Vasudev Menga Gaonkar,BJP,5747,Satyawan Bhadru Dessai,INC,4910,Anil Anant Prabhu Gaonkar,MAG,1107,837,6.33,Lok Dhaba (ECI),official
+AC-GA-1989-037,ga,Goa,2002,6,0,37,Curchorem,,1,25101,18401,73.3,5,Adv. Dessai Ramrao Ghanashyam,BJP,9806,Domnick Fernandes,INC,8027,Prof. Naik Sudhakar Tepalu,IND,296,1779,9.67,Lok Dhaba (ECI),official
+AC-GA-1989-038,ga,Goa,2002,6,0,38,Quepem,,1,25927,18949,73.1,7,Chandrakant Raghu Kalekar,INC,8913,Prakash Shankar Velip,BJP,7058,Pereira Rahul Rocky,NCP,1602,1855,9.79,Lok Dhaba (ECI),official
+AC-GA-1989-039,ga,Goa,2002,6,0,39,Canacona,,1,18407,14472,78.6,3,Vijay Anandrao Pai Khot,BJP,8531,Sanjay Bandekar,INC,5648,Mohan Chanda Gayak,MAG,293,2883,19.92,Lok Dhaba (ECI),official
+AC-GA-1989-040,ga,Goa,2002,6,0,40,Poinguinim,,1,14698,11415,77.7,3,Isidore Diogo Fernandes,INC,5641,Tawadkar Ramesh Bombo,BJP,3773,Ulhas Pundalik Naik,NCP,2001,1868,16.36,Lok Dhaba (ECI),official
+AC-GA-1989-040,ga,Goa,2004,,1,40,Poinguinim,,1,14690,11431,77.8,2,Isidore D Fernandes,BJP,6963,Acharya Govind Raghuchandra,INC,4468,,,,2495,21.83,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-GA-1989-011,ga,Goa,2005,,1,11,Taleigao,,1,27270,17530,64.3,6,Atanasio Monserrate,INC,11657,Pradeep Nagvenkar,BJP,5429,Floriano Lobo,GSP,207,6228,35.53,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-GA-1989-014,ga,Goa,2005,,1,14,Cumbarjua,,1,26390,18595,70.5,5,Pandurang A. Madakaikar,INC,8468,Nirmala P. Sawant,IND,4713,Krishna Saju Kuttikar,BJP,4637,3755,20.19,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-GA-1989-028,ga,Goa,2005,,1,28,Benaulim,,1,23104,14867,64.3,4,Pacheco Francisco Xavier,NCP,8386,Monte Cruz Francisco Piedade,UGDP,5510,Dr. Fernandes Piedade,IND,525,2876,19.34,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-GA-1989-030,ga,Goa,2005,,1,30,Margao,,1,25613,16186,63.2,4,Kamat Digamber Vasant,INC,8682,Sharmad Trivikram Raiturkar,BJP,7305,Ali Jaffar Fatokhi,IND,108,1377,8.51,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-GA-1989-040,ga,Goa,2005,,1,40,Poinguinim,,1,14900,11028,74.0,3,Tawadkar Ramesh Bombo,BJP,5356,Fernandes Isidore Diogo,INC,4467,Monterio Leao Fhilipe,IND,1205,889,8.06,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-GA-1989-001,ga,Goa,2007,6,0,1,Mandrem,,1,20602,16483,80.0,7,Parsekar Laxmikant,BJP,5858,Khalap Ramakant,INC,4148,Manjrekar Shridhar,MAG,2542,1710,10.37,Lok Dhaba (ECI),official
+AC-GA-1989-002,ga,Goa,2007,6,0,2,Pernem,,1,19349,15612,80.7,7,Sopte Dayanand Raghunath,BJP,7272,Deshprabhu Jitendra Raghuraj,INC,4827,Teli Apa,MAG,2873,2445,15.66,Lok Dhaba (ECI),official
+AC-GA-1989-003,ga,Goa,2007,6,0,3,Dargalim,Scheduled Castes,1,16345,13022,79.7,4,Ajgaonkar Manohar Trimbak,INC,5049,Morajkar Vithu,BJP,4275,Parwar Kishor,MAG,3465,774,5.94,Lok Dhaba (ECI),official
+AC-GA-1989-004,ga,Goa,2007,6,0,4,Tivim,,1,27262,19760,72.5,8,Nilkanth Halarnkar,NCP,8768,Shet Tanawde Sadanand Mhalu,BJP,8444,Kandolkar Kiran,IND,1343,324,1.64,Lok Dhaba (ECI),official
+AC-GA-1989-005,ga,Goa,2007,6,0,5,Mapusa,,1,28344,18387,64.9,7,Francis D'Souza,BJP,10104,Subhash G. Narvekar,JD(S),3258,Braganza Ryan,NCP,2868,6846,37.23,Lok Dhaba (ECI),official
+AC-GA-1989-006,ga,Goa,2007,6,0,6,Siolim,,1,25674,18025,70.2,7,Dayanand Mandrekar,BJP,7402,Paliemkar Uday,IND,5400,Marques Milton,NCP,3845,2002,11.11,Lok Dhaba (ECI),official
+AC-GA-1989-007,ga,Goa,2007,6,0,7,Calangute,,1,27826,19501,70.1,4,Agnelo Fernandes,INC,8319,Joseph Sequeira,UGDP,5558,Malik Anjali Shrikant,BJP,5381,2761,14.16,Lok Dhaba (ECI),official
+AC-GA-1989-008,ga,Goa,2007,6,0,8,Saligao,,1,22026,15408,70.0,6,Dilip Dnyaneshwar Parulekar,BJP,6639,D'Souza Wilfred,NCP,4682,Dmello Trajano,IND,2290,1957,12.7,Lok Dhaba (ECI),official
+AC-GA-1989-009,ga,Goa,2007,6,0,9,Aldona,,1,31592,21754,68.9,9,Dayanand Ganesh Narvekar,INC,9251,Kunda Chodankar,BJP,6217,Fermeena Khaunte,IND,5298,3034,13.95,Lok Dhaba (ECI),official
+AC-GA-1989-010,ga,Goa,2007,6,0,10,Panaji,,1,14937,10564,70.7,2,Manohar Gopalkrishna Prabhu Parrikar,BJP,6004,Dinar Purshottam Kamat Tarcar,INC,4560,,,,1444,13.67,Lok Dhaba (ECI),official
+AC-GA-1989-011,ga,Goa,2007,6,0,11,Taleigao,,1,28993,19373,66.8,6,Monserrate Atanasio J.,UGDP,9641,Silveira Agnelo Mariano,BJP,5619,Zuwarkar Somnath Datta,IND,3833,4022,20.76,Lok Dhaba (ECI),official
+AC-GA-1989-012,ga,Goa,2007,6,0,12,Santa Cruz,,1,29368,20321,69.2,9,Fernandes Victoria,INC,7385,Hoble Anil Raghuvir,BJP,6040,Monserrate Jennifer A.,UGDP,5868,1345,6.62,Lok Dhaba (ECI),official
+AC-GA-1989-013,ga,Goa,2007,6,0,13,St. Andre,,1,22197,15236,68.6,4,Silveira Francisco,INC,8593,Caiado Antonio Joao,BJP,6074,Dessai Dongrikar Dilip,MAG,286,2519,16.53,Lok Dhaba (ECI),official
+AC-GA-1989-014,ga,Goa,2007,6,0,14,Cumbarjua,,1,27785,20320,73.1,4,Madkaikar Pandurang Arjun,INC,10016,Sawant Nirmala,IND,9445,Bhomkar Nilkant,MAG,592,571,2.81,Lok Dhaba (ECI),official
+AC-GA-1989-015,ga,Goa,2007,6,0,15,Bicholim,,1,23176,18368,79.2,4,Patnekar Rajesh Tulsidas,BJP,9352,Naresh Sawal,INC,6657,Raut Pandurang Dattaram,MAG,2092,2695,14.67,Lok Dhaba (ECI),official
+AC-GA-1989-016,ga,Goa,2007,6,0,16,Maem,,1,19137,15708,82.1,4,Anant V. Shet,BJP,5370,Zantye Pravin,INC,4890,Pilgaonkar Milind Tulshidas,MAG,4590,480,3.06,Lok Dhaba (ECI),official
+AC-GA-1989-017,ga,Goa,2007,6,0,17,Pale,,1,23559,18598,78.9,6,Gurudas Prabhakar Gauns,INC,7768,Amonkar Suresh Kuso,BJP,6177,Gawas Shamba,MAG,4032,1591,8.55,Lok Dhaba (ECI),official
+AC-GA-1989-018,ga,Goa,2007,6,0,18,Poriem,,1,23251,18122,77.9,3,Rane Pratapsingh Raoji,INC,10605,Vassudeo Ramnath Parab,BJP,6869,Rane Rajendra Narayanrao,MAG,648,3736,20.62,Lok Dhaba (ECI),official
+AC-GA-1989-019,ga,Goa,2007,6,0,19,Valpoi,,1,17669,14002,79.2,3,Rane Vishwajit Pratapsingh,IND,8590,Gaonkar Puti,BJP,5041,Adv. Rohidas Sada Gaonkar,MAG,371,3549,25.35,Lok Dhaba (ECI),official
+AC-GA-1989-020,ga,Goa,2007,6,0,20,Ponda,,1,37068,24557,66.2,4,Naik Ravi,INC,9972,Mamledar Lavoo,MAG,8316,Khandeparkar Sandeep,BJP,5940,1656,6.74,Lok Dhaba (ECI),official
+AC-GA-1989-021,ga,Goa,2007,6,0,21,Priol,,1,26635,20753,77.9,7,Dhavalikar Pandurang Alias Deepak,MAG,10591,Satarkar Vishwas,BJP,6266,Jalmi Kashinath,INC,3099,4325,20.84,Lok Dhaba (ECI),official
+AC-GA-1989-022,ga,Goa,2007,6,0,22,Marcaim,,1,24750,19179,77.5,5,Dhavalikar Ramkrishna Alias Sudin Madhav,MAG,12141,Govind Gaude,INC,4532,Sadanand Naik,BJP,1647,7609,39.67,Lok Dhaba (ECI),official
+AC-GA-1989-023,ga,Goa,2007,6,0,23,Siroda,,1,25791,19902,77.2,3,Mahadev Naik,BJP,9725,Shirodkar Subhash Ankush,INC,9476,Khedekar Yeshwant Uttam,MAG,701,249,1.25,Lok Dhaba (ECI),official
+AC-GA-1989-024,ga,Goa,2007,6,0,24,Mormugao,,1,28930,17678,61.1,8,Naik Milind Sagun,BJP,7769,Vaz Giovanni Karl,INC,5363,Shaikh Mohamad Eqbal,SGF,2593,2406,13.61,Lok Dhaba (ECI),official
+AC-GA-1989-025,ga,Goa,2007,6,0,25,Vasco Da Gama,,1,32541,19080,58.6,9,D Souza Jose Philip,NCP,7476,Arlekar Rajendra Vishwanath,BJP,6864,Carlos J. L. Almeida,JD(S),3054,612,3.21,Lok Dhaba (ECI),official
+AC-GA-1989-026,ga,Goa,2007,6,0,26,Cortalim,,1,34947,22176,63.5,4,Mauvin Heliodoro Godinho,INC,9532,Mathany Saldanha,UGDP,7850,Raymond Desa,SGF,4452,1682,7.58,Lok Dhaba (ECI),official
+AC-GA-1989-027,ga,Goa,2007,6,0,27,Loutulim,,1,22626,14863,65.7,3,Aleixo Seqeira,INC,6435,Fernandes Piedade Remegio (Remy),SGF,4894,Dourado Pausilipo Eviaco Estivao,IND,3534,1541,10.37,Lok Dhaba (ECI),official
+AC-GA-1989-028,ga,Goa,2007,6,0,28,Benaulim,,1,23453,15674,66.8,3,Pacheco Xavier Francisco,NCP,8092,John Fernandes,SGF,7336,Theodore Fernandes,IND,246,756,4.82,Lok Dhaba (ECI),official
+AC-GA-1989-029,ga,Goa,2007,6,0,29,Fatorda,,1,32630,19815,60.7,6,Damodar (Damu) G. Naik,BJP,7943,Vijay Sardessai,INC,6172,Noronha Piedade,IND,3640,1771,8.94,Lok Dhaba (ECI),official
+AC-GA-1989-030,ga,Goa,2007,6,0,30,Margao,,1,28141,17455,62.0,5,Kamat Digambar,INC,9198,Sharmad Raiturkar,BJP,7170,Jhonson Fernandes,SGF,802,2028,11.62,Lok Dhaba (ECI),official
+AC-GA-1989-031,ga,Goa,2007,6,0,31,Curtorim,,1,26552,1720,6.5,3,Aleixo Reginaldo Lourenco,SGF,932,Sardinha Cosme Francisco Caitano,INC,749,Xavier Dias,IND,39,183,10.64,Lok Dhaba (ECI),official
+AC-GA-1989-032,ga,Goa,2007,6,0,32,Navelim,,1,34947,22993,65.8,3,Alemao Churchill,SGF,13500,Luizinho Faleiro,INC,8996,J. P. Coutinho,UGDP,497,4504,19.59,Lok Dhaba (ECI),official
+AC-GA-1989-033,ga,Goa,2007,6,0,33,Velim,,1,20405,13176,64.6,2,Rodrigues Filipe Nery,INC,7965,Silva Benjamin,SGF,5211,,,,2754,20.9,Lok Dhaba (ECI),official
+AC-GA-1989-034,ga,Goa,2007,6,0,34,Cuncolim,,1,24150,15199,62.9,5,Alemao Joaquim,INC,8909,Fernandes Jorson Piedade,UGDP,3408,Gonsalves Milagres Methew,BJP,1832,5501,36.19,Lok Dhaba (ECI),official
+AC-GA-1989-035,ga,Goa,2007,6,0,35,Sanvordem,,1,25551,19634,76.8,6,Anil Vasudev Salgaonkar,IND,10705,Vinay D. Tendulkar,BJP,3782,Jog Jagadish Raghunath,MAG,2957,6923,35.26,Lok Dhaba (ECI),official
+AC-GA-1989-036,ga,Goa,2007,6,0,36,Sanguem,Scheduled Tribes,1,19677,14588,74.1,4,Gaonkar Vasudev Meng,BJP,7754,Minguelino D'Costa,INC,5449,Velip Anand,MAG,963,2305,15.8,Lok Dhaba (ECI),official
+AC-GA-1989-037,ga,Goa,2007,6,0,37,Curchorem,,1,28519,20055,70.3,7,Shyam Gopinath Satardekar,INC,10628,Dessai Ramrao Ghanashyam,BJP,8729,Rumaldo D'Costa,IND,201,1899,9.47,Lok Dhaba (ECI),official
+AC-GA-1989-038,ga,Goa,2007,6,0,38,Quepem,,1,28167,21258,75.5,5,Chandrakant (Babu) Kavalekar,INC,9474,Prakash Shankar Velip,BJP,8311,Pereira Raul,SGF,2303,1163,5.47,Lok Dhaba (ECI),official
+AC-GA-1989-039,ga,Goa,2007,6,0,39,Canacona,,1,20070,15154,75.5,4,Pai Khot Vijay,BJP,7577,Bandekar Sanjay Vimal,INC,6868,Gracias Hemant Bernardo,SGF,464,709,4.68,Lok Dhaba (ECI),official
+AC-GA-1989-040,ga,Goa,2007,6,0,40,Poinguinim,,1,15604,12116,77.7,2,Tawadkar Ramesh,BJP,6158,Fernandes Isidore Aleixinho,INC,5958,,,,200,1.65,Lok Dhaba (ECI),official
+AC-GA-1989-019,ga,Goa,2010,,1,19,Valpoi,,1,17669,14879,84.2,2,R. V. Pratapsingh,INC,11642,H. S. Tukaram,BJP,3237,,,,8405,56.49,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-GA-2012-001,ga,Goa,2012,3,0,1,Mandrem,,1,29364,25928,88.3,6,Laxmikant Parsekar,BJP,11955,Dayanand Raghunath Sopte,INC,8520,Sameer Salgaocar,AITC,4591,3435,13.25,Lok Dhaba (ECI),official
+AC-GA-2012-002,ga,Goa,2012,3,0,2,Pernem,Scheduled Castes,1,29515,25890,87.7,9,Rajendra Arlekar,BJP,16406,Manohar Trimbak Ajgaoankar,INC,8053,Subhash Barkelo Kerkar,IND,824,8353,32.26,Lok Dhaba (ECI),official
+AC-GA-2012-003,ga,Goa,2012,3,0,3,Bicholim,,1,23894,20994,87.9,4,Naresh Rajaram Sawal,IND,8331,Rajesh T. Patnekar,INC,6532,Manohar Pandurang Shirodkar,BJP,5411,1799,8.57,Lok Dhaba (ECI),official
+AC-GA-2012-004,ga,Goa,2012,3,0,4,Tivim,,1,23607,20314,86.0,5,Kiran Mohan Kandolkar,BJP,10473,Nilkanth Ramnath Halarnkar,NCP,9361,Deelip Datta Chodankar,GVP,204,1112,5.47,Lok Dhaba (ECI),official
+AC-GA-2012-005,ga,Goa,2012,3,0,5,Mapusa,,1,25659,20209,78.8,4,Francis D'Souza,BJP,14955,Ashish Tulshidas Shirodkar,NCP,4786,Francisca De Souza,IND,280,10169,50.32,Lok Dhaba (ECI),official
+AC-GA-2012-006,ga,Goa,2012,3,0,6,Siolim,,1,26344,21635,82.1,6,Dayanand Mandrekar,BJP,11430,Uday Dattaram Paliemkar,INC,9259,Rajan Savlo Ghate,SJP(R),352,2171,10.03,Lok Dhaba (ECI),official
+AC-GA-2012-007,ga,Goa,2012,3,0,7,Saligao,,1,23782,19409,81.6,10,Dilip Parulekar,BJP,10084,D'Souza Tulio,IND,4276,Suresh V. Parulekar,NCP,1729,5808,29.92,Lok Dhaba (ECI),official
+AC-GA-2012-008,ga,Goa,2012,3,0,8,Calangute,,1,22178,18348,82.7,4,Michael Vincent Lobo,BJP,9891,Agnelo Nicholas Fernandes,INC,8022,Jose Paul Menino Silveira,IND,240,1869,10.19,Lok Dhaba (ECI),official
+AC-GA-2012-009,ga,Goa,2012,3,0,9,Porvorim,,1,21209,16631,78.4,5,Rohan Khaunte,IND,7972,Govind Parvatkar,BJP,7071,Fermeena P. Khaunte,NCP,1217,901,5.42,Lok Dhaba (ECI),official
+AC-GA-2012-010,ga,Goa,2012,3,0,10,Aldona,,1,25112,20289,80.8,5,Ticlo Glenn J V A E Souza,BJP,11315,Dayanand G. Narvekar,INC,7839,Wilfred D'Souza,AITC,643,3476,17.13,Lok Dhaba (ECI),official
+AC-GA-2012-011,ga,Goa,2012,3,0,11,Panaji,,1,21355,16763,78.5,5,Manohar Parrikar,BJP,11086,Yatin Parekh,INC,5018,Christopher Fonseca,CPI,383,6068,36.2,Lok Dhaba (ECI),official
+AC-GA-2012-012,ga,Goa,2012,3,0,12,Taleigao,,1,25916,20996,81.0,6,Jennifer A. Monserrate,INC,10682,Dattaprasad Madhukar Naik,BJP,9531,Annabelle Maria Pereira,GSRP,333,1151,5.48,Lok Dhaba (ECI),official
+AC-GA-2012-013,ga,Goa,2012,3,0,13,St. Cruz,,1,25524,21381,83.8,8,Atanasio J. Monserrate,INC,8644,Rodolfo Louis Fernandes,IND,6308,Dinar Purshottam Kamat Tarcar,MAG,5824,2336,10.93,Lok Dhaba (ECI),official
+AC-GA-2012-014,ga,Goa,2012,3,0,14,St. Andre,,1,21338,17209,80.7,4,Vishnu Surya Naik Wagh,BJP,8818,Francisco Silveira,INC,7599,Pradip Kumar Sangodkar,IND,440,1219,7.08,Lok Dhaba (ECI),official
+AC-GA-2012-015,ga,Goa,2012,3,0,15,Cumbarjua,,1,23757,19817,83.4,5,Pandurang A. Madkaikar,INC,9556,Nirmala P. Sawant,IND,7981,Jose Bismarque Desidorio Dias,IND,1996,1575,7.95,Lok Dhaba (ECI),official
+AC-GA-2012-016,ga,Goa,2012,3,0,16,Maem,,1,25080,22411,89.4,5,Anant Shet,BJP,12054,Pravin Zantye,IND,6335,Rudresh Chodankar,NCP,3585,5719,25.52,Lok Dhaba (ECI),official
+AC-GA-2012-017,ga,Goa,2012,3,0,17,Sanquelim,,1,24068,21592,89.7,2,Pramod Sawant,BJP,14255,Pratap Gauns,INC,7337,,,,6918,32.04,Lok Dhaba (ECI),official
+AC-GA-2012-018,ga,Goa,2012,3,0,18,Poriem,,1,27820,24997,89.8,2,Pratapsingh Raoji Rane,INC,13772,Vishwajit Krishnarao Rane,BJP,11225,,,,2547,10.19,Lok Dhaba (ECI),official
+AC-GA-2012-019,ga,Goa,2012,3,0,19,Valpoi,,1,26094,23129,88.6,5,Vishwajit Pratapsingh Rane,INC,12412,Satyavijay Subrai Naik,BJP,9473,Venkatesh Atmaram Dessai,IND,805,2939,12.71,Lok Dhaba (ECI),official
+AC-GA-2012-020,ga,Goa,2012,3,0,20,Priol,,1,27595,24668,89.4,5,Pandurang Alias Deepak Dhavalikar,MAG,12264,Govind Gaude,IND,10164,Dhaku A. Madkaikar,INC,1625,2100,8.51,Lok Dhaba (ECI),official
+AC-GA-2012-021,ga,Goa,2012,3,0,21,Ponda,,1,28594,23230,81.2,7,Lavoo Mamledar,MAG,12662,Ravi Naik,INC,9472,Sayad Imtiyaz,AITC,502,3190,13.73,Lok Dhaba (ECI),official
+AC-GA-2012-022,ga,Goa,2012,3,0,22,Siroda,,1,26030,22984,88.3,5,Mahadev Narayan Naik,BJP,12216,Subhash Ankush Shirodkar,INC,9954,Vishwas Prabhudesai,IND,422,2262,9.84,Lok Dhaba (ECI),official
+AC-GA-2012-023,ga,Goa,2012,3,0,23,Marcaim,,1,25149,22674,90.2,2,Ramkrishna Alias Sudin Dhavalikar,MAG,14952,Ritesh Naik,INC,7722,,,,7230,31.89,Lok Dhaba (ECI),official
+AC-GA-2012-024,ga,Goa,2012,3,0,24,Mormugao,,1,20348,16236,79.8,7,Milind Sagun Naik,BJP,7419,Sankalp Padmanabh Amonkar,INC,6506,Nazir Khan,IND,1710,913,5.62,Lok Dhaba (ECI),official
+AC-GA-2012-025,ga,Goa,2012,3,0,25,Vasco-Da-Gama,,1,28411,21751,76.6,11,Jose Luis Carlos Almeida,BJP,11468,Jose Filepe D'Souza,NCP,6978,G. Karl Vaz,IND,1394,4490,20.64,Lok Dhaba (ECI),official
+AC-GA-2012-026,ga,Goa,2012,3,0,26,Dabolim,,1,19801,15274,77.1,4,Mauvin Heliodoro Godinho,INC,7468,Premanand Nanoskar,MAG,6524,Pratap Mardolkar,AITC,849,944,6.18,Lok Dhaba (ECI),official
+AC-GA-2012-027,ga,Goa,2012,3,0,27,Cortalim,,1,26652,20422,76.6,5,Matanhy Saldanha,BJP,7427,Nelly Rodrigues,GVP,5158,Ramakant Borkar,UGDP,3716,2269,11.11,Lok Dhaba (ECI),official
+AC-GA-2012-028,ga,Goa,2012,3,0,28,Nuvem,,1,27557,21597,78.4,6,Francisco Xavier Pacheco (Mickky),GVP,12288,Aleixo Sequeira,INC,8092,Abdul Aziz Hassansha Sayed,IND,482,4196,19.43,Lok Dhaba (ECI),official
+AC-GA-2012-029,ga,Goa,2012,3,0,29,Curtorim,,1,26271,19647,74.8,5,Aleixo Reginaldo Lourenco,INC,11221,Domnic Gaonkar,IND,7152,Raju Krishnamurthy Iyer,IND,603,4069,20.71,Lok Dhaba (ECI),official
+AC-GA-2012-030,ga,Goa,2012,3,0,30,Fatorda,,1,26925,21441,79.6,8,Vijai Sardesai,IND,10375,Damodar (Damu) G. Naik,BJP,8436,Arthur D'Silva,IND,1126,1939,9.04,Lok Dhaba (ECI),official
+AC-GA-2012-031,ga,Goa,2012,3,0,31,Margao,,1,28103,22149,78.8,5,Digambar Kamat,INC,12041,Mahatme Rupesh,BJP,7589,Coutinho Savio Hugo,AITC,1873,4452,20.1,Lok Dhaba (ECI),official
+AC-GA-2012-032,ga,Goa,2012,3,0,32,Benaulim,,1,28176,21097,74.9,7,Caetano R. Silva,GVP,9695,Valanka Alemao,INC,7694,Humberto Gomes,IND,1775,2001,9.48,Lok Dhaba (ECI),official
+AC-GA-2012-033,ga,Goa,2012,3,0,33,Navelim,,1,23903,18780,78.6,4,Avertano Furtado,IND,10231,Churchill Alemao,INC,8086,Iliyas Shaikh,IND,261,2145,11.42,Lok Dhaba (ECI),official
+AC-GA-2012-034,ga,Goa,2012,3,0,34,Cuncolim,,1,26764,20740,77.5,8,Subhash Alias Rajan Kashinath Naik,BJP,7738,Alemao Joaquim,INC,6425,John Inacio Monteiro,IND,4830,1313,6.33,Lok Dhaba (ECI),official
+AC-GA-2012-035,ga,Goa,2012,3,0,35,Velim,,1,29336,22128,75.4,4,Benjamin Silva,IND,13164,Filipe Nery Rodrigues,INC,8238,Cliffton Desouza,IND,386,4926,22.26,Lok Dhaba (ECI),official
+AC-GA-2012-036,ga,Goa,2012,3,0,36,Quepem,,1,28898,24861,86.0,5,Chandrakant Kavalekar,INC,10994,Prakash Shankar Velip,IND,4621,Prakash Arjun Velip,MAG,4536,6373,25.63,Lok Dhaba (ECI),official
+AC-GA-2012-037,ga,Goa,2012,3,0,37,Curchorem,,1,23581,19806,84.0,2,Nilesh Cabral,BJP,14299,Shyam Gopinath Satardekar,INC,5507,,,,8792,44.39,Lok Dhaba (ECI),official
+AC-GA-2012-038,ga,Goa,2012,3,0,38,Sanvordem,,1,26305,23344,88.7,5,Ganesh Chandru Gaonkar,BJP,10585,Arjun Anil Salgaocar,IND,8294,Ramnath Alias Deepak Prabhu,IND,2828,2291,9.81,Lok Dhaba (ECI),official
+AC-GA-2012-039,ga,Goa,2012,3,0,39,Sanguem,,1,24467,21501,87.9,7,Subhash U. Phal Dessai,BJP,7454,Alemao Yuri,NCP,6971,Prasad Shashikant Gaonkar,IND,5737,483,2.25,Lok Dhaba (ECI),official
+AC-GA-2012-040,ga,Goa,2012,3,0,40,Canacona,,1,31822,26589,83.6,3,Ramesh Bombo Tawadkar,BJP,14328,Isidore Aleixinho Fernandes,INC,11624,Sapnesh Desai,AITC,637,2704,10.17,Lok Dhaba (ECI),official
+AC-GA-2012-011,ga,Goa,2015,,1,11,Panaji,,1,21355,15374,72.0,4,S. Sripadkuncalienkar,BJP,9989,F. Surendra,INC,4621,S. G. Kelekar,IND,624,5368,34.92,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-GA-2012-001,ga,Goa,2017,3,0,1,Mandrem,,1,31375,27966,89.1,7,Dayanand Raghunath Sopte,INC,16490,Laxmikant Parsekar,BJP,9371,Shridhar Ladu Manjrekar,MAG,678,7119,25.46,Lok Dhaba (ECI),official
+AC-GA-2012-002,ga,Goa,2017,3,0,2,Pernem,Scheduled Castes,1,31354,27730,88.4,8,Ajgaonkar Manohar Trimbak,MAG,15745,Rajendra Arlekar,BJP,9715,Vikesh Ramesh Assotikar,INC,1013,6030,21.75,Lok Dhaba (ECI),official
+AC-GA-2012-003,ga,Goa,2017,3,0,3,Bicholim,,1,25958,23306,89.8,5,Rajesh Patnekar,BJP,10654,Naresh Sawal,MAG,9988,Manohar Pandurang Shirodkar,INC,1761,666,2.86,Lok Dhaba (ECI),official
+AC-GA-2012-004,ga,Goa,2017,3,0,4,Tivim,,1,26575,22560,84.9,4,Nilkanth Ramnath Halarnkar,INC,11099,Kiran Mohan Kandolkar,BJP,10304,Pradeep Amonkar Ghadi,AAAP,703,795,3.52,Lok Dhaba (ECI),official
+AC-GA-2012-005,ga,Goa,2017,3,0,5,Mapusa,,1,28808,22764,79.0,7,Francisco C. J. A. De Pinto E Souza,BJP,10957,Vinod Fadke,MAG,4129,Vijay Laxman Bhike,INC,3013,6828,29.99,Lok Dhaba (ECI),official
+AC-GA-2012-006,ga,Goa,2017,3,0,6,Siolim,,1,28171,23496,83.4,8,Vinoda Datarama Paliencar,GFP,10189,Dayanand Rayu Mandrekar,BJP,8748,Vishnu Mhaddu Naik,AAAP,1854,1441,6.13,Lok Dhaba (ECI),official
+AC-GA-2012-007,ga,Goa,2017,3,0,7,Saligao,,1,26036,21028,80.8,6,Jayesh Vidyadhar Salgaonkar,GFP,9735,Dilip Parulekar,BJP,7598,Agnelo Nicholas Fernandes,INC,1616,2137,10.16,Lok Dhaba (ECI),official
+AC-GA-2012-008,ga,Goa,2017,3,0,8,Calangute,,1,24541,20084,81.8,3,Michael Vincent Lobo,BJP,11136,Joseph Robert Sequeira,INC,7311,Godwin Fernandes,AAAP,1465,3825,19.05,Lok Dhaba (ECI),official
+AC-GA-2012-009,ga,Goa,2017,3,0,9,Porvorim,,1,24346,19656,80.7,6,Rohan Khaunte,IND,11174,Guruprasad R. Pawaskar,BJP,6961,Rajesh Valvaikar,AAAP,846,4213,21.43,Lok Dhaba (ECI),official
+AC-GA-2012-010,ga,Goa,2017,3,0,10,Aldona,,1,27439,21606,78.7,6,Glenn Souza Ticlo,BJP,9405,Amarnath Panjikar,INC,4949,Rosy Ursula D'Souza,AAAP,3272,4456,20.62,Lok Dhaba (ECI),official
+AC-GA-2012-011,ga,Goa,2017,3,0,11,Panaji,,1,22203,17339,78.1,7,Sidharth Sripad Kuncalienker,BJP,7924,Atanasio J. Monserrate,UGP,6855,Valmiki Naik,AAAP,1944,1069,6.17,Lok Dhaba (ECI),official
+AC-GA-2012-012,ga,Goa,2017,3,0,12,Taleigao,,1,27863,22556,81.0,4,Jennifer Monserrate,INC,11534,Dattaprasad Naik,BJP,8679,Cecille Rodrigues,AAAP,1976,2855,12.66,Lok Dhaba (ECI),official
+AC-GA-2012-013,ga,Goa,2017,3,0,13,St. Cruz,,1,27711,22215,80.2,9,Antonio Caetano Fernandes,INC,6202,Hemant Dinanath Golatkar,BJP,5560,Rodolfo Louis Fernandes,IND,5262,642,2.89,Lok Dhaba (ECI),official
+AC-GA-2012-014,ga,Goa,2017,3,0,14,St. Andre,,1,20948,16554,79.0,10,Francisco Silveira,INC,8087,Ramrao Surya Naik Wagh,BJP,3017,Jagdish Umakant Bhobe,MAG,2393,5070,30.63,Lok Dhaba (ECI),official
+AC-GA-2012-015,ga,Goa,2017,3,0,15,Cumbarjua,,1,25055,20556,82.0,5,Pandurang Madkaikar,BJP,12395,Xavier Fialho,INC,3961,Prakash Dattaram Naik,AAAP,2394,8434,41.03,Lok Dhaba (ECI),official
+AC-GA-2012-016,ga,Goa,2017,3,0,16,Maem,,1,27097,24108,89.0,8,Pravin Zantye,BJP,12430,Santosh Kumar Sawant,INC,7456,Atmaram Vaman Gaonker,GSM,2317,4974,20.63,Lok Dhaba (ECI),official
+AC-GA-2012-017,ga,Goa,2017,3,0,17,Sanquelim,,1,26207,23700,90.4,7,Dr. Pramod Pandurang Sawant,BJP,10058,Dharmesh Saglani,INC,7927,Suresh Amonkar,GSM,3831,2131,8.99,Lok Dhaba (ECI),official
+AC-GA-2012-018,ga,Goa,2017,3,0,18,Poriem,,1,30694,27596,89.9,5,Pratapsingh R Rane,INC,14977,Vishwajit Krishnarao Rane,BJP,10911,Suhas Gajanan Naik,MAG,469,4066,14.73,Lok Dhaba (ECI),official
+AC-GA-2012-019,ga,Goa,2017,3,0,19,Valpoi,,1,28835,25326,87.8,4,Vishwajit Pratapsingh Rane,INC,13493,Satyavijay Subrai Naik,BJP,7815,Vijay Atmaram Gaonkar,MAG,3246,5678,22.42,Lok Dhaba (ECI),official
+AC-GA-2012-020,ga,Goa,2017,3,0,20,Priol,,1,29568,26945,91.1,4,Govind Gaude,IND,15149,Pandurang Alias Deepak Madhav Dhavalikar,MAG,10463,Dr. Dattaram B. Dessai,AAAP,456,4686,17.39,Lok Dhaba (ECI),official
+AC-GA-2012-021,ga,Goa,2017,3,0,21,Ponda,,1,30568,25095,82.1,5,Ravi Sitaram Naik,INC,9502,Sunil Desai,BJP,6492,Rajesh Verekar,IND,4529,3010,11.99,Lok Dhaba (ECI),official
+AC-GA-2012-022,ga,Goa,2017,3,0,22,Siroda,,1,28265,24624,87.1,6,Subhash Ankush Shirodkar,INC,11156,Mahadev Narayan Naik,BJP,6286,Abhay Ramchandra Prabhu,MAG,5815,4870,19.78,Lok Dhaba (ECI),official
+AC-GA-2012-023,ga,Goa,2017,3,0,23,Marcaim,,1,26984,23356,86.5,5,Ramkrishna Alias Sudin Dhavalikar,MAG,17093,Pradeep Pundalik Shet,BJP,3413,Urmila Alias Vindiksha Vinod Naik,INC,1259,13680,58.57,Lok Dhaba (ECI),official
+AC-GA-2012-024,ga,Goa,2017,3,0,24,Mormugao,,1,21446,17340,80.8,6,Milind Sagun Naik,BJP,8466,Sankalp Amonkar,INC,8326,Giovanni Karl Vaz,AAAP,267,140,0.81,Lok Dhaba (ECI),official
+AC-GA-2012-025,ga,Goa,2017,3,0,25,Vasco-Da-Gama,,1,35938,26099,72.6,8,Jose Luis Carlos Almeida,BJP,8765,Krishna (Daji) V Salkar,IND,7414,Jose Filipe De Sousa,NCP,4202,1351,5.18,Lok Dhaba (ECI),official
+AC-GA-2012-026,ga,Goa,2017,3,0,26,Dabolim,,1,22650,17473,77.1,9,Mauvin Heliodoro Godinho,BJP,7234,Premanand Nanoskar,MAG,4740,Francisco Jose Nunes,INC,2752,2494,14.27,Lok Dhaba (ECI),official
+AC-GA-2012-027,ga,Goa,2017,3,0,27,Cortalim,,1,30463,23486,77.1,10,Alina Saldanha,BJP,5666,Antonio Vas,IND,5148,Gilbert Mariano Rodrigues,INC,4326,518,2.21,Lok Dhaba (ECI),official
+AC-GA-2012-028,ga,Goa,2017,3,0,28,Nuvem,,1,28200,21447,76.0,5,Wilfred D'Sa,INC,9967,Francisco Xavier Pacheco,GSRP,4307,Mariano Godinho,AAAP,3389,5660,26.39,Lok Dhaba (ECI),official
+AC-GA-2012-029,ga,Goa,2017,3,0,29,Curtorim,,1,28187,21303,75.6,5,Aleixo Reginaldo Lourenco,INC,12841,Arthur D'Silva,BJP,5144,Edwin Domnic Vaz,AAAP,2711,7697,36.13,Lok Dhaba (ECI),official
+AC-GA-2012-030,ga,Goa,2017,3,0,30,Fatorda,,1,28985,23038,79.5,6,Vijai Sardesai,GFP,10516,Damu G. Naik,BJP,9182,Ranjit Cotta Carvalho,AAAP,1479,1334,5.79,Lok Dhaba (ECI),official
+AC-GA-2012-031,ga,Goa,2017,3,0,31,Margao,,1,28457,22353,78.5,4,Digambar Vasant Kamat,INC,12105,Sharmad Raiturkar,BJP,7929,Santosh Raiturkar,AAAP,1832,4176,18.68,Lok Dhaba (ECI),official
+AC-GA-2012-032,ga,Goa,2017,3,0,32,Benaulim,,1,28603,21314,74.5,7,Churchill Alemao,NCP,9373,Royla Clarina Fernandes,AAAP,4182,Caetano Rosario Silva,IND,3995,5191,24.35,Lok Dhaba (ECI),official
+AC-GA-2012-033,ga,Goa,2017,3,0,33,Navelim,,1,27349,21351,78.1,7,Luizinho Faleiro,INC,8183,Avertano Furtado,IND,5705,Edwin Cardozo (Cipru),IND,3027,2478,11.61,Lok Dhaba (ECI),official
+AC-GA-2012-034,ga,Goa,2017,3,0,34,Cuncolim,,1,29067,22440,77.2,7,Clafasio Dias,INC,6415,Joaquim Alemao,IND,6382,Subhash Alias Rajan K. Naik,BJP,5047,33,0.15,Lok Dhaba (ECI),official
+AC-GA-2012-035,ga,Goa,2017,3,0,35,Velim,,1,31178,23527,75.5,12,Filipe Nery Rodrigues,INC,10417,Benjamin Silva,IND,5164,Cruz Silva,AAAP,3423,5253,22.33,Lok Dhaba (ECI),official
+AC-GA-2012-036,ga,Goa,2017,3,0,36,Quepem,,1,31293,26662,85.2,5,Chandrakant (Babu) Kavlekar,INC,13525,Prakash Shankar Velip,BJP,10933,Joao Fernandes,AAAP,1385,2592,9.72,Lok Dhaba (ECI),official
+AC-GA-2012-037,ga,Goa,2017,3,0,37,Curchorem,,1,26030,21668,83.2,4,Nilesh Cabral,BJP,12830,Shyam Gopinath Satardekar,GSM,3742,Rosario Mariano Fernandes,INC,2778,9088,41.94,Lok Dhaba (ECI),official
+AC-GA-2012-038,ga,Goa,2017,3,0,38,Sanvordem,,1,28242,25377,89.9,4,Deepak Prabhu Pauskar,MAG,14575,Ganesh Chandru Gaonkar,BJP,9354,Shankar Kirlapalkar,INC,991,5221,20.57,Lok Dhaba (ECI),official
+AC-GA-2012-039,ga,Goa,2017,3,0,39,Sanguem,,1,25769,22683,88.0,8,Prasad S. Gaonkar,IND,7636,Subhash Phal Dessai,BJP,6699,Savitri Kavlekar,INC,5736,937,4.13,Lok Dhaba (ECI),official
+AC-GA-2012-040,ga,Goa,2017,3,0,40,Canacona,,1,33233,28489,85.7,5,Isidore Aleixinho Fernandes,INC,10853,Vijay Pai Khot,BJP,8745,Ramesh Tawadkar,IND,7739,2108,7.4,Lok Dhaba (ECI),official
+AC-GA-2012-001,ga,Goa,2019,,1,1,Mandrem,,1,32162,28128,87.5,5,Dayanand Raghunath Sopte,BJP,13468,Jit Vinayak Arolkar,IND,9343,Babi Shiva Bagkar,INC,4239,4125,14.67,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-GA-2012-005,ga,Goa,2019,,1,5,Mapusa,,1,29217,22733,77.8,8,Joshua Peter De Souza,BJP,11167,Sudhir Rama Kandolkar,INC,10016,Ashish Shirodkar,IND,504,1151,5.06,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-GA-2012-011,ga,Goa,2019,,1,11,Panaji,,1,22482,16918,75.2,7,Atanasio Monserrate,INC,8748,Sidharth Sripad Kuncalienker,BJP,6990,Subhash Bhaskar Velingkar,Goa Suraksha Manch,516,1758,10.39,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-GA-2012-022,ga,Goa,2019,,1,22,Siroda,,1,28962,24467,84.5,6,Subhash Ankush Shirodkar,BJP,10661,Pandurang Alias Deepak Madhav Dhavalikar,MAG,10585,Mahadev Narayan Naik,INC,2402,76,0.31,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-GA-2012-001,ga,Goa,2022,3,0,1,Mandrem,,1,33873,29643,87.5,9,Jit Vinayak Arolkar,MAG,10387,Dayanand Raghunath Sopte,BJP,9672,Laxmikant Parsekar,IND,5811,715,2.41,Lok Dhaba (ECI),official
+AC-GA-2012-002,ga,Goa,2022,3,0,2,Pernem,Scheduled Castes,1,34163,29203,85.5,9,Pravin Prabhakar Arlekar,BJP,13063,Rajan Babuso Korgaonkar,MAG,9645,Sujay D. Mhapsekar,RGP,2755,3418,11.7,Lok Dhaba (ECI),official
+AC-GA-2012-003,ga,Goa,2022,3,0,3,Bicholim,,1,29082,25886,89.0,5,Dr. Chandrakant Shetye,IND,9608,Naresh Rajaram Sawal,MAG,9290,Rajesh Tulshidas Patnekar,BJP,5141,318,1.23,Lok Dhaba (ECI),official
+AC-GA-2012-004,ga,Goa,2022,3,0,4,Tivim,,1,29818,23929,80.2,7,Nilkanth Ramnath Halarnkar,BJP,9414,Kavita Kandolkar,AITC,7363,Tukaram Bharat Parab,RGP,5051,2051,8.57,Lok Dhaba (ECI),official
+AC-GA-2012-005,ga,Goa,2022,3,0,5,Mapusa,,1,29882,23138,77.4,8,Joshua Peter De Souza,BJP,10195,Sudhir Rama Kandolkar,INC,8548,Rahul Mhambre,AAAP,1511,1647,7.12,Lok Dhaba (ECI),official
+AC-GA-2012-006,ga,Goa,2022,3,0,6,Siolim,,1,30422,24940,82.0,13,Delilah Michael Lobo,INC,9699,Dayanand Rayu Mandrekar,BJP,7972,Gauresh Mandrekar,RGP,3188,1727,6.92,Lok Dhaba (ECI),official
+AC-GA-2012-007,ga,Goa,2022,3,0,7,Saligao,,1,28247,22335,79.1,6,Kedar Jayprakash Naik,INC,10045,Jayesh Salgaonkar,BJP,8146,Rohan Kalangutkar,RGP,1928,1899,8.5,Lok Dhaba (ECI),official
+AC-GA-2012-008,ga,Goa,2022,3,0,8,Calangute,,1,26093,20590,78.9,7,Michael Vincent Lobo,INC,9285,Joseph Robert Sequeira,BJP,4306,Marcelino Francisco Gonsalves,RGP,2538,4979,24.18,Lok Dhaba (ECI),official
+AC-GA-2012-009,ga,Goa,2022,3,0,9,Porvorim,,1,27764,21237,76.5,5,Rohan Khaunte,BJP,11714,Sandeep Vazarkar,AITC,3764,Vikas Ramchandra Prabhudesai,INC,3595,7950,37.43,Lok Dhaba (ECI),official
+AC-GA-2012-010,ga,Goa,2022,3,0,10,Aldona,,1,29740,22496,75.6,6,Carlos Alvares Ferreira,INC,9320,Glenn John Vijay Ambrose E Souza Ticlo,BJP,7497,Kiran Kandolkar,AITC,3647,1823,8.1,Lok Dhaba (ECI),official
+AC-GA-2012-011,ga,Goa,2022,3,0,11,Panaji,,1,23234,17419,75.0,7,Atanasio Monserrate,BJP,6787,Utpal Manohar Parrikar,IND,6071,Elvis Gomes,INC,3175,716,4.11,Lok Dhaba (ECI),official
+AC-GA-2012-012,ga,Goa,2022,3,0,12,Taleigao,,1,30682,23435,76.4,8,Jennifer Monserrate,BJP,10167,Tony Alfredo Rodrigues,INC,8126,Cecille Rodrigues,AAAP,2607,2041,8.71,Lok Dhaba (ECI),official
+AC-GA-2012-013,ga,Goa,2022,3,0,13,St. Cruz,,1,30018,22685,75.6,5,Rodolfo Louis Fernandes,INC,8841,Antonio Caetano Fernandes,BJP,6377,Amit Palekar,AAAP,4098,2464,10.86,Lok Dhaba (ECI),official
+AC-GA-2012-014,ga,Goa,2022,3,0,14,St. Andre,,1,22043,16279,73.8,7,Viresh Mukesh Borkar,RGP,5395,Francisco Silveira,BJP,5319,Anthony Lino Fernandes,INC,2695,76,0.47,Lok Dhaba (ECI),official
+AC-GA-2012-015,ga,Goa,2022,3,0,15,Cumbarjua,,1,27254,21550,79.1,7,Rajesh Faldessai,INC,6776,Janita Pandurang Madkaikar,BJP,3949,Rohan Ranganath Harmalkar,IND,3870,2827,13.12,Lok Dhaba (ECI),official
+AC-GA-2012-016,ga,Goa,2022,3,0,16,Maem,,1,29682,25488,85.9,9,Premendra Vishnu Shet,BJP,7874,Santosh Kumar Sawant,GFP,4738,Shrikrishna Ravindra Parab,RGP,3974,3136,12.3,Lok Dhaba (ECI),official
+AC-GA-2012-017,ga,Goa,2022,3,0,17,Sanquelim,,1,28635,25666,89.6,12,Dr. Pramod Sawant,BJP,12250,Dharmesh Saglani,INC,11584,Sujay Gauns,RGP,742,666,2.59,Lok Dhaba (ECI),official
+AC-GA-2012-018,ga,Goa,2022,3,0,18,Poriem,,1,33934,29245,86.2,7,Deviya Vishwajit Rane,BJP,17816,Vishwajit Rane,AAAP,3873,Sameer Satarkar,RGP,3513,13943,47.68,Lok Dhaba (ECI),official
+AC-GA-2012-019,ga,Goa,2022,3,0,19,Valpoi,,1,32548,26970,82.9,8,Vishwajit Pratapsingh Rane,BJP,14462,Tukaram Bharat Parab,RGP,6377,Satyavijay Naik,AAAP,2599,8085,29.98,Lok Dhaba (ECI),official
+AC-GA-2012-020,ga,Goa,2022,3,0,20,Priol,,1,31852,28065,88.1,8,Govind Shepu Gaude,BJP,11019,Pandurang Alias Deepak Dhavalikar,MAG,10806,Sandeep Nigalye,IND,2697,213,0.76,Lok Dhaba (ECI),official
+AC-GA-2012-021,ga,Goa,2022,3,0,21,Ponda,,1,32917,25801,78.4,7,Ravi Naik,BJP,7514,Ketan Prabhu Bhatikar,MAG,7437,Rajesh Verenkar,INC,6839,77,0.3,Lok Dhaba (ECI),official
+AC-GA-2012-022,ga,Goa,2022,3,0,22,Siroda,,1,30263,25034,82.7,8,Subhash Shirodkar,BJP,8307,Mahadev Naik,AAAP,6133,Shailesh Naik,RGP,5063,2174,8.68,Lok Dhaba (ECI),official
+AC-GA-2012-023,ga,Goa,2022,3,0,23,Marcaim,,1,29189,23722,81.3,8,Ramkrishna Alias Sudin Dhavalikar,MAG,13963,Sudesh Bhingi,BJP,4000,Premanand Gaude,RGP,3488,9963,42.0,Lok Dhaba (ECI),official
+AC-GA-2012-024,ga,Goa,2022,3,0,24,Mormugao,,1,20782,16892,81.3,8,Sankalp Amonkar,INC,9067,Milind Sagun Naik,BJP,7126,Parashuram Umaji Sonurlekar,AAAP,159,1941,11.49,Lok Dhaba (ECI),official
+AC-GA-2012-025,ga,Goa,2022,3,0,25,Vasco-Da-Gama,,1,36158,25506,70.5,9,Krishna V. Salkar,BJP,13118,Jose Luis Carlos Almeida,INC,9461,Saifula Khan,AITC,860,3657,14.34,Lok Dhaba (ECI),official
+AC-GA-2012-026,ga,Goa,2022,3,0,26,Dabolim,,1,25030,18745,74.9,7,Mauvin Heliodoro Godinho,BJP,7594,Captain Viriato Hipolito Mendonca Fernandes,INC,6024,Premanand Nanoskar,AAAP,2533,1570,8.38,Lok Dhaba (ECI),official
+AC-GA-2012-027,ga,Goa,2022,3,0,27,Cortalim,,1,31232,23924,76.6,9,Antonio Vas,IND,5522,Olencio Simoes,INC,4344,Girish Pillai,IND,4251,1178,4.92,Lok Dhaba (ECI),official
+AC-GA-2012-028,ga,Goa,2022,3,0,28,Nuvem,,1,29061,21811,75.0,7,Aleixo Sequeira,INC,8745,Arvind D'Costa,RGP,4348,Wilfred D'Sa,IND,2961,4397,20.16,Lok Dhaba (ECI),official
+AC-GA-2012-029,ga,Goa,2022,3,0,29,Curtorim,,1,30622,22333,72.9,8,Aleixo Reginaldo Lourenco,IND,8960,Moreno Rebelo,INC,3905,Rubert Pereira,RGP,3479,5055,22.63,Lok Dhaba (ECI),official
+AC-GA-2012-030,ga,Goa,2022,3,0,30,Fatorda,,1,31473,24150,76.7,6,Vijai Sardesai,GFP,11063,Damu G. Naik,BJP,9536,Adv. Valerie Fernandes,RGP,1556,1527,6.32,Lok Dhaba (ECI),official
+AC-GA-2012-031,ga,Goa,2022,3,0,31,Margao,,1,30141,22633,75.1,5,Digambar Kamat,INC,13674,Ajgaonkar Manohar (Babu),BJP,5880,Lincoln Anthony Vaz,AAAP,1173,7794,34.44,Lok Dhaba (ECI),official
+AC-GA-2012-032,ga,Goa,2022,3,0,32,Benaulim,,1,29629,21114,71.3,5,Venzy Viegas,AAAP,6411,Churchill Alemao,AITC,5140,Antonio Feliciano Dias (Tony),INC,4697,1271,6.02,Lok Dhaba (ECI),official
+AC-GA-2012-033,ga,Goa,2022,3,0,33,Navelim,,1,29302,21332,72.8,9,Ulhas Tuenkar,BJP,5168,Valanka Natasha Alemao,AITC,4738,Avertano Furtado,INC,3806,430,2.02,Lok Dhaba (ECI),official
+AC-GA-2012-034,ga,Goa,2022,3,0,34,Cuncolim,,1,30338,23103,76.2,10,Alemao Yuri,INC,9866,Clafasio Dias,BJP,6632,Wilson Peter Cardozo,RGP,2430,3234,14.0,Lok Dhaba (ECI),official
+AC-GA-2012-035,ga,Goa,2022,3,0,35,Velim,,1,32297,23390,72.4,6,Cruz Silva,AAAP,5390,D'Silva Savio,INC,5221,Benjamin Silva,AITC,4134,169,0.72,Lok Dhaba (ECI),official
+AC-GA-2012-036,ga,Goa,2022,3,0,36,Quepem,,1,34153,28556,83.6,7,Altone D'Costa,INC,14994,Chandrakant Kavlekar,BJP,11393,Vishal Gauns Dessai,RGP,1144,3601,12.61,Lok Dhaba (ECI),official
+AC-GA-2012-037,ga,Goa,2022,3,0,37,Curchorem,,1,28380,22787,80.3,6,Nilesh Cabral,BJP,9973,Amit Patkar,INC,9301,Aditya Raut Dessai,RGP,2103,672,2.95,Lok Dhaba (ECI),official
+AC-GA-2012-038,ga,Goa,2022,3,0,38,Sanvordem,,1,30656,26530,86.5,7,Ganesh Gaonkar,BJP,11877,Deepak Prabhu Pauskar,IND,6687,Vinayak Gawas,MAG,3768,5190,19.56,Lok Dhaba (ECI),official
+AC-GA-2012-039,ga,Goa,2022,3,0,39,Sanguem,,1,27556,23751,86.2,8,Subhash Uttam Phal Dessai,BJP,8724,Savitri Chandrakant Kavlekar,IND,7295,Prasad Shashikant Gaonkar,INC,4644,1429,6.02,Lok Dhaba (ECI),official
+AC-GA-2012-040,ga,Goa,2022,3,0,40,Canacona,,1,35479,29132,82.1,8,Ramesh Tawadkar,BJP,9063,Isidore Aleixinho Fernandes,IND,6012,Janardhan Bhandari,INC,5351,3051,10.47,Lok Dhaba (ECI),official

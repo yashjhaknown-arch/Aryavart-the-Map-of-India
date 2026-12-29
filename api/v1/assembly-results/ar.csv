@@ -1,0 +1,579 @@
+seat_id,state_code,state,year,month,by_election,seat_no,seat_name,reserved_for,seats_in_constituency,registered_voters,valid_votes,turnout_pct,candidates,winner,winner_party,winner_votes,second,second_party,second_votes,third,third_party,third_votes,margin_votes,margin_pct,source,confidence
+AC-AR-1978-001,ar,Arunachal Pradesh,1978,2,0,1,Tawang-I,,1,4960,3549,71.5,2,Karma Wangchu,IND,2313,Tashi Lama,JNP,1236,,,,1077,30.35,Lok Dhaba (ECI),official
+AC-AR-1978-002,ar,Arunachal Pradesh,1978,2,0,2,Tawang - Ii,,1,4650,3510,75.5,2,Tashi Khandu,IND,1874,Tsering Tashi,JNP,1636,,,,238,6.78,Lok Dhaba (ECI),official
+AC-AR-1978-003,ar,Arunachal Pradesh,1978,2,0,3,Dirang Kalaktang,,1,7232,,,1,Prem Khandu Thungon (uncontested),JNP,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-AR-1978-004,ar,Arunachal Pradesh,1978,2,0,4,Bomdila,,1,5105,3720,72.9,2,Rinchin Kharu,JNP,2734,Dorjee Tsering,IND,986,,,,1748,46.99,Lok Dhaba (ECI),official
+AC-AR-1978-005,ar,Arunachal Pradesh,1978,2,0,5,Seppa,,1,10831,6483,59.9,4,Donglo Sonam,JNP,4232,Nyari Welli,PPA,1649,Nima Notung,IND,311,2583,39.84,Lok Dhaba (ECI),official
+AC-AR-1978-006,ar,Arunachal Pradesh,1978,2,0,6,Chayangtajo,,1,9645,5905,61.2,2,Kameng Dolo,JNP,3396,Tame Yangfo,PPA,2509,,,,887,15.02,Lok Dhaba (ECI),official
+AC-AR-1978-007,ar,Arunachal Pradesh,1978,2,0,7,Koloriang,,1,6399,4116,64.3,2,Chera Talo,JNP,2221,Lokam Tado,PPA,1895,,,,326,7.92,Lok Dhaba (ECI),official
+AC-AR-1978-008,ar,Arunachal Pradesh,1978,2,0,8,Nyapin Palin,,1,8743,4960,56.7,2,Tadar Tang,JNP,3961,Tadar Taniang,PPA,999,,,,2962,59.72,Lok Dhaba (ECI),official
+AC-AR-1978-009,ar,Arunachal Pradesh,1978,2,0,9,Doimukh Sagalee,,1,8352,6589,78.9,5,Tara Sinda,JNP,2149,Khoda Tana,IND,1520,Tarin Malo,IND,1243,629,9.55,Lok Dhaba (ECI),official
+AC-AR-1978-010,ar,Arunachal Pradesh,1978,2,0,10,Ziro,,1,13814,10109,73.2,6,Padi Yubbe,JNP,4529,Grati Takka,IND,2014,Tanya Sala,IND,1659,2515,24.88,Lok Dhaba (ECI),official
+AC-AR-1978-011,ar,Arunachal Pradesh,1978,2,0,11,Raga-Tali,,1,8662,6435,74.3,2,Nido Techi,JNP,3539,Baotamo,PPA,2896,,,,643,9.99,Lok Dhaba (ECI),official
+AC-AR-1978-012,ar,Arunachal Pradesh,1978,2,0,12,Daporijo,,1,9918,8461,85.3,2,Tadak Dulom,JNP,4981,Tabom Nguba,PPA,3480,,,,1501,17.74,Lok Dhaba (ECI),official
+AC-AR-1978-013,ar,Arunachal Pradesh,1978,2,0,13,Toksing Taliha,,1,8480,5857,69.1,4,Tara Payeng,PPA,1908,Pakda Mayeng,IND,1776,Taw Choker,IND,1495,132,2.25,Lok Dhaba (ECI),official
+AC-AR-1978-014,ar,Arunachal Pradesh,1978,2,0,14,Mechuka,,1,4843,3982,82.2,3,Tadik Chije,IND,1903,Tapik Rinya,PPA,1119,Pasnag Wangchuk Sona,JNP,960,784,19.69,Lok Dhaba (ECI),official
+AC-AR-1978-015,ar,Arunachal Pradesh,1978,2,0,15,Along North,,1,8306,6638,79.9,3,Lium Ronya,PPA,3394,Talong Taggu,IND,1868,Nyodek Yonggam,JNP,1376,1526,22.99,Lok Dhaba (ECI),official
+AC-AR-1978-016,ar,Arunachal Pradesh,1978,2,0,16,Along South,,1,8738,7073,81.0,5,Boken Ette,IND,1972,Tumpak Ete,JNP,1504,Taken Riba,IND,1308,468,6.62,Lok Dhaba (ECI),official
+AC-AR-1978-017,ar,Arunachal Pradesh,1978,2,0,17,Basar,,1,7857,6856,87.3,2,Tomo Riba,PPA,4109,Tadak Basar,JNP,2747,,,,1362,19.87,Lok Dhaba (ECI),official
+AC-AR-1978-018,ar,Arunachal Pradesh,1978,2,0,18,Palin,Scheduled Tribes,1,10271,8104,78.9,3,Sutem Tasung,PPA,4857,Tarung Pabia,JNP,1906,Opang Moyong,IND,1341,2951,36.41,Lok Dhaba (ECI),official
+AC-AR-1978-019,ar,Arunachal Pradesh,1978,2,0,19,Yingkiong Pangin,,1,10855,7260,66.9,2,Gegong Apang,JNP,4435,Tagang Taki,IND,2825,,,,1610,22.18,Lok Dhaba (ECI),official
+AC-AR-1978-020,ar,Arunachal Pradesh,1978,2,0,20,Mariyang Mebo,,1,8602,6201,72.1,3,Onyok Rome,PPA,3717,Kabang Borang,IND,1587,Mamil Tayeng,IND,897,2130,34.35,Lok Dhaba (ECI),official
+AC-AR-1978-021,ar,Arunachal Pradesh,1978,2,0,21,Koloriang,Scheduled Tribes,1,3596,1529,42.5,3,Tade Tachc,IND,1048,Mukut Mithi,JNP,330,Sole Linggi,IND,151,718,46.96,Lok Dhaba (ECI),official
+AC-AR-1978-022,ar,Arunachal Pradesh,1978,2,0,22,Roing,,1,4887,3498,71.6,3,Aken Lego,PPA,2102,Gora Partin,JNP,930,Namo Lingi,IND,466,1172,33.5,Lok Dhaba (ECI),official
+AC-AR-1978-023,ar,Arunachal Pradesh,1978,2,0,23,Nomsai Chowkham,,1,13880,10816,77.9,4,Chow Tewa Mien,JNP,4542,Chau Khouk Manpoong,PPA,3036,Omam Deori,IND,2781,1506,13.92,Lok Dhaba (ECI),official
+AC-AR-1978-024,ar,Arunachal Pradesh,1978,2,0,24,Tezu Hayuliang,,1,10309,6614,64.2,2,Sobeng Tayeng,JNP,4761,Yiasing Minin,PPA,1853,,,,2908,43.97,Lok Dhaba (ECI),official
+AC-AR-1978-025,ar,Arunachal Pradesh,1978,2,0,25,Noadehing Nampong,,1,4735,3496,73.8,4,Jungpum Jugli,PPA,1209,Samchom Ngemu,IND,962,Puyog Tikhar,JNP,893,247,7.07,Lok Dhaba (ECI),official
+AC-AR-1978-026,ar,Arunachal Pradesh,1978,2,0,26,Changlang,,1,5831,4317,74.0,3,Tengam,JNP,2194,Nongcho,PPA,1643,Samhong,IND,480,551,12.76,Lok Dhaba (ECI),official
+AC-AR-1978-027,ar,Arunachal Pradesh,1978,2,0,27,Khonsa South,,1,7736,5565,71.9,3,Sijen Kongkang,PPA,2035,Wangpha Lowang,JNP,1826,T. L. Rajkumar,IND,1704,209,3.76,Lok Dhaba (ECI),official
+AC-AR-1978-028,ar,Arunachal Pradesh,1978,2,0,28,Khonsa North,,1,7073,5091,72.0,4,Nokmey Namati,JNP,1866,Wanglat Lowangcha,PPA,1401,Ngongbey Kanglom,IND,1029,465,9.13,Lok Dhaba (ECI),official
+AC-AR-1978-029,ar,Arunachal Pradesh,1978,2,0,29,Niausa Kanubari,,1,7975,,,1,Noksong Boham (uncontested),JNP,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-AR-1978-030,ar,Arunachal Pradesh,1978,2,0,30,Pongchau Wakka,,1,7761,2254,29.0,2,Wnagnam Wangshu,JNP,1344,Aching,IND,910,,,,434,19.25,Lok Dhaba (ECI),official
+AC-AR-1978-001,ar,Arunachal Pradesh,1980,3,0,1,Tawang I,,1,5473,3669,67.0,2,Karma Wangohu,PPA,2555,Pem Gombu,INC(I),1114,,,,1441,39.28,Lok Dhaba (ECI),official
+AC-AR-1978-002,ar,Arunachal Pradesh,1980,3,0,2,Tawang Ii,,1,5156,3944,76.5,3,Tsering Tashi,PPA,1900,Tashi Khandu,INC(I),1886,Pema Droga,IND,158,14,0.35,Lok Dhaba (ECI),official
+AC-AR-1978-003,ar,Arunachal Pradesh,1980,3,0,3,Dirang Kalaktang,,1,7812,5825,74.6,5,Nima Tsering Rupa,INC(I),3169,Dorjee Tsering Samphung,INC(U),1501,Lei Kunju Dirang,IND,895,1668,28.64,Lok Dhaba (ECI),official
+AC-AR-1978-004,ar,Arunachal Pradesh,1980,3,0,4,Bomdila,,1,6016,4048,67.3,2,Sinam Dususow Bomdila,PPA,2133,Rinchin Kharu Nafra,INC(I),1915,,,,218,5.39,Lok Dhaba (ECI),official
+AC-AR-1978-005,ar,Arunachal Pradesh,1980,3,0,5,Seppa,,1,12009,6509,54.2,3,Nyari Welli,PPA,2817,Modi Sengi,INC(I),2339,Goumseng Rimo,INC(U),1353,478,7.34,Lok Dhaba (ECI),official
+AC-AR-1978-006,ar,Arunachal Pradesh,1980,3,0,6,Chayang Tajo,,1,10096,5429,53.8,4,Kameng Dolo,IND,1894,Tame Yangfo,PPA,1859,Lukup Sono Yangfo,INC(U),872,35,0.64,Lok Dhaba (ECI),official
+AC-AR-1978-007,ar,Arunachal Pradesh,1980,3,0,7,Kaloriang,,1,7067,4126,58.4,2,Lokam Tado,INC(I),2377,Chera Talo,IND,1749,,,,628,15.22,Lok Dhaba (ECI),official
+AC-AR-1978-008,ar,Arunachal Pradesh,1980,3,0,8,Nyapin Palin,,1,9184,4762,51.9,3,Tadar Tang,INC(I),2362,Tadar Taniang,PPA,2086,Techi Tuku,INC(U),314,276,5.8,Lok Dhaba (ECI),official
+AC-AR-1978-009,ar,Arunachal Pradesh,1980,3,0,9,Doimukh Sagalee,,1,11991,8129,67.8,2,Techi Takar,INC(I),4225,Khoda Tana,PPA,3904,,,,321,3.95,Lok Dhaba (ECI),official
+AC-AR-1978-010,ar,Arunachal Pradesh,1980,3,0,10,Ziro,,1,15528,8287,53.4,7,Padi Yubbe,IND,2231,Gyati Takka,PPA,2179,Taso Grayu,INC(I),1563,52,0.63,Lok Dhaba (ECI),official
+AC-AR-1978-011,ar,Arunachal Pradesh,1980,3,0,11,Raga Tali,,1,9304,4845,52.1,4,Boa Tame,PPA,2983,Kabak Mem,INC(I),1015,Rigic Tada,IND,799,1968,40.62,Lok Dhaba (ECI),official
+AC-AR-1978-012,ar,Arunachal Pradesh,1980,3,0,12,Daporijo,,1,10786,8748,81.1,3,Tadak Dulom,INC(I),5077,Kebom Nguba,PPA,3646,Tapang Gyama,IND,25,1431,16.36,Lok Dhaba (ECI),official
+AC-AR-1978-013,ar,Arunachal Pradesh,1980,3,0,13,Taksing Taliha,,1,8971,5893,65.7,2,Punji Mara,INC(I),3292,Tara Payeng,PPA,2601,,,,691,11.73,Lok Dhaba (ECI),official
+AC-AR-1978-014,ar,Arunachal Pradesh,1980,3,0,14,Mechuka,,1,4849,3745,77.2,4,Pasang Wangchuk Sona,IND,1541,Tadik Chije,INC(I),1159,Tapik Rinya,PPA,847,382,10.2,Lok Dhaba (ECI),official
+AC-AR-1978-015,ar,Arunachal Pradesh,1980,3,0,15,Along North,,1,8905,6468,72.6,2,Talong Taggu,INC(I),3311,Lijum Ronya,PPA,3157,,,,154,2.38,Lok Dhaba (ECI),official
+AC-AR-1978-016,ar,Arunachal Pradesh,1980,3,0,16,Along South,,1,9488,6984,73.6,3,Tumpakete,PPA,3602,Boken Ette,INC(I),2077,Togum Lollen,INC(U),1305,1525,21.84,Lok Dhaba (ECI),official
+AC-AR-1978-017,ar,Arunachal Pradesh,1980,3,0,17,Basar,,1,9001,7600,84.4,3,Tomo Riba,PPA,3913,Todak Basar,INC(I),3511,Tahum Taipodia,INC(U),176,402,5.29,Lok Dhaba (ECI),official
+AC-AR-1978-018,ar,Arunachal Pradesh,1980,3,0,18,Pasighat,,1,11784,8836,75.0,2,Talo Kadu,PPA,5603,Talom Rukbo,INC(I),3233,,,,2370,26.82,Lok Dhaba (ECI),official
+AC-AR-1978-019,ar,Arunachal Pradesh,1980,3,0,19,Yingkiong Pangin,,1,11685,8484,72.6,3,Gegong Apang,INC(I),4799,Bani Danggen,PPA,2184,Tagang Taki,IND,1501,2615,30.82,Lok Dhaba (ECI),official
+AC-AR-1978-020,ar,Arunachal Pradesh,1980,3,0,20,Mariyang Mebo,,1,9536,6702,70.3,2,Onyok Rome,PPA,4191,Kabang Borang,INC(I),2511,,,,1680,25.07,Lok Dhaba (ECI),official
+AC-AR-1978-021,ar,Arunachal Pradesh,1980,3,0,21,Anini,,1,4189,1886,45.0,2,Tade Tacho,IND,1177,Ita Pulu,IND,709,,,,468,24.81,Lok Dhaba (ECI),official
+AC-AR-1978-022,ar,Arunachal Pradesh,1980,3,0,22,Roing,,1,5622,4489,79.8,4,Aken Lego,PPA,2260,Mukut Mithi,IND,1285,Basu Perme,INC(I),778,975,21.72,Lok Dhaba (ECI),official
+AC-AR-1978-023,ar,Arunachal Pradesh,1980,3,0,23,Namsai Chowkham,,1,15689,11491,73.2,2,Chau Khouk Manpoong,PPA,6089,Chow Tewa Mien,INC(I),5402,,,,687,5.98,Lok Dhaba (ECI),official
+AC-AR-1978-024,ar,Arunachal Pradesh,1980,3,0,24,Tezu Hayuliang,,1,12181,8220,67.5,6,Khaprise Krong,INC(I),5497,Yiasang Mihim,PPA,1533,S. Kriskro,IND,631,3964,48.22,Lok Dhaba (ECI),official
+AC-AR-1978-025,ar,Arunachal Pradesh,1980,3,0,25,Noadihing Nampong,,1,6198,4672,75.4,4,Samchom Ngemu,INC(I),2538,Nongtu Lungphi,PPA,1419,Samhong Rekhung,IND,572,1119,23.95,Lok Dhaba (ECI),official
+AC-AR-1978-026,ar,Arunachal Pradesh,1980,3,0,26,Changlang,,1,5929,4513,76.1,4,Tengam Ngemu,INC(I),2018,Khongman,PPA,1708,Lunpong,IND,558,310,6.87,Lok Dhaba (ECI),official
+AC-AR-1978-027,ar,Arunachal Pradesh,1980,3,0,27,Khonsa South,,1,7812,4930,63.1,3,T. L. Rajkumar,INC(I),2806,Sijen Kong Kang,PPA,1737,Wanglin,IND,387,1069,21.68,Lok Dhaba (ECI),official
+AC-AR-1978-028,ar,Arunachal Pradesh,1980,3,0,28,Khonsa North,,1,8055,5623,69.8,4,Wanglat,PPA,2685,Nokmey Namati,INC(U),1996,Tonhang Tongluk,INC(I),820,689,12.25,Lok Dhaba (ECI),official
+AC-AR-1978-029,ar,Arunachal Pradesh,1980,3,0,29,Niausa Kanubari,,1,8529,,,1,Wanghlu Wangshu,PPA,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-AR-1978-030,ar,Arunachal Pradesh,1980,3,0,30,Pongchou Wakka,,1,7796,1960,25.1,4,Haijen Ponglaham,INC(I),1136,Atem Biham,PPA,297,Achingh Wangham,IND,290,839,42.81,Lok Dhaba (ECI),official
+AC-AR-1978-001,ar,Arunachal Pradesh,1984,12,0,1,Tawang I,,1,6059,4592,75.8,2,Karma Wangchu,INC,2992,Tashi Norbu,PPA,1600,,,,1392,30.31,Lok Dhaba (ECI),official
+AC-AR-1978-002,ar,Arunachal Pradesh,1984,12,0,2,Tawang Ii,,1,6421,4878,76.0,2,Tsering Tashi,INC,3139,Tsering Chuki,PPA,1739,,,,1400,28.7,Lok Dhaba (ECI),official
+AC-AR-1978-003,ar,Arunachal Pradesh,1984,12,0,3,Dirang- Kalaktong,,1,10284,8002,77.8,3,R. K. Khrimey,IND,3925,Nima Tsering Khrime,INC,3444,Dorjee Tsering,IND,633,481,6.01,Lok Dhaba (ECI),official
+AC-AR-1978-004,ar,Arunachal Pradesh,1984,12,0,4,Bomdila,,1,7315,5257,71.9,6,Japu Deru,PPA,1894,Sinam Dususow,INC,1737,Naresh Glow,IND,983,157,2.99,Lok Dhaba (ECI),official
+AC-AR-1978-005,ar,Arunachal Pradesh,1984,12,0,5,Seppa,,1,13793,9673,70.1,5,Nyari Welli,INC,3419,Mape Dada,IND,3376,Sishu Natung,PPA,1412,43,0.44,Lok Dhaba (ECI),official
+AC-AR-1978-006,ar,Arunachal Pradesh,1984,12,0,6,Chayangtajo,,1,11211,8777,78.3,2,Kameng Dolo,INC,4744,Mai Sonam,IND,4033,,,,711,8.1,Lok Dhaba (ECI),official
+AC-AR-1978-007,ar,Arunachal Pradesh,1984,12,0,7,Koloriang,,1,7826,,,1,Chera Talo,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-AR-1978-008,ar,Arunachal Pradesh,1984,12,0,8,Nyapin Palim,,1,10795,7953,73.7,5,Tadar Tang,INC,3265,Kamen Ringu,PPA,2836,Dozang Taging,IND,1371,429,5.39,Lok Dhaba (ECI),official
+AC-AR-1978-009,ar,Arunachal Pradesh,1984,12,0,9,Doimukh-Sagalee,,1,19525,13016,66.7,7,Techi Takar,INC,5203,Nabam Atum,IND,3075,Techi Toka,BJP,2843,2128,16.35,Lok Dhaba (ECI),official
+AC-AR-1978-010,ar,Arunachal Pradesh,1984,12,0,10,Ziro,,1,16695,11563,69.3,5,Gyati Taka,INC,2938,Padi Yube,IND,2809,Neelam Taram,BJP,2470,129,1.12,Lok Dhaba (ECI),official
+AC-AR-1978-011,ar,Arunachal Pradesh,1984,12,0,11,Riga-Tali,,1,10259,6898,67.2,6,Boa Tamo,INC,1762,Mem Kabak,BJP,1686,Nido Techi,IND,1510,76,1.1,Lok Dhaba (ECI),official
+AC-AR-1978-012,ar,Arunachal Pradesh,1984,12,0,12,Daporijo,Scheduled Tribes,1,13174,10344,78.5,3,Tadak Dulom,INC,4651,Larbin Nachi,BJP,4629,Tater Uli,IND,1064,22,0.21,Lok Dhaba (ECI),official
+AC-AR-1978-013,ar,Arunachal Pradesh,1984,12,0,13,Daksing-Taliha,Scheduled Tribes,1,11119,8138,73.2,3,Punji Mara,INC,3504,Tara Payeng,BJP,2844,Tache Nalo,IND,1790,660,8.11,Lok Dhaba (ECI),official
+AC-AR-1978-014,ar,Arunachal Pradesh,1984,12,0,14,Machuka,,1,5443,4187,76.9,5,Tadik Chije,IND,1492,P. W. Sona,INC,1310,Tasi Gaduk,IND,720,182,4.35,Lok Dhaba (ECI),official
+AC-AR-1978-015,ar,Arunachal Pradesh,1984,12,0,15,Along North,,1,10903,8728,80.0,4,Lijum Ronya,BJP,2811,Talong Taggu,INC,2763,Tamyo Taga,IND,2460,48,0.55,Lok Dhaba (ECI),official
+AC-AR-1978-016,ar,Arunachal Pradesh,1984,12,0,16,Along South,,1,11390,8614,75.6,3,Doi Ado,PPA,4523,Boken Ete,IND,3270,Kardu Taipodia,INC,821,1253,14.55,Lok Dhaba (ECI),official
+AC-AR-1978-017,ar,Arunachal Pradesh,1984,12,0,17,Basar,,1,10956,8912,81.3,2,Todak Basar,INC,5701,Tamar Karlo,PPA,3211,,,,2490,27.94,Lok Dhaba (ECI),official
+AC-AR-1978-018,ar,Arunachal Pradesh,1984,12,0,18,Pasighat,,1,13659,10179,74.5,2,Tapum Jamoh,PPA,5231,Tarung Pabin,INC,4948,,,,283,2.78,Lok Dhaba (ECI),official
+AC-AR-1978-019,ar,Arunachal Pradesh,1984,12,0,19,Yingkiong-Pangin,,1,13389,10390,77.6,2,Geogong Apang,INC,6880,Tanung Mize,PPA,3510,,,,3370,32.44,Lok Dhaba (ECI),official
+AC-AR-1978-020,ar,Arunachal Pradesh,1984,12,0,20,Meriang-Mebo,,1,10498,8104,77.2,2,Bakin Pertin,PPA,4167,Kabang Borang,INC,3937,,,,230,2.84,Lok Dhaba (ECI),official
+AC-AR-1978-021,ar,Arunachal Pradesh,1984,12,0,21,Anini,,1,4420,2484,56.2,4,Tade Tacho,INC,1303,Maru Mili,IND,773,Buli Tacho,IND,329,530,21.34,Lok Dhaba (ECI),official
+AC-AR-1978-022,ar,Arunachal Pradesh,1984,12,0,22,Roing,,1,8964,6447,71.9,4,Mukut Mithi,INC,3023,Abom Bornag,PPA,2228,Namo Lingi,IND,696,795,12.33,Lok Dhaba (ECI),official
+AC-AR-1978-023,ar,Arunachal Pradesh,1984,12,0,23,Namsai Chowkham,,1,18772,13306,70.9,4,C. P. Namshoom,IND,5816,Chau Khouk Manpoong,INC,5634,Sinai,IND,1347,182,1.37,Lok Dhaba (ECI),official
+AC-AR-1978-024,ar,Arunachal Pradesh,1984,12,0,24,Tezu Hayuliang,,1,13931,9955,71.5,3,Khapriso Krong,INC,5297,Sobeng Tayang,IND,4343,Khengyaso Kri,IND,315,954,9.58,Lok Dhaba (ECI),official
+AC-AR-1978-025,ar,Arunachal Pradesh,1984,12,0,25,Noadihing Nampong,,1,8426,5995,71.2,4,Kamoli Mossang,IND,2937,Samchom Ngemu,INC,2682,Yan Tikhak,IND,216,255,4.25,Lok Dhaba (ECI),official
+AC-AR-1978-026,ar,Arunachal Pradesh,1984,12,0,26,Changlang,,1,7432,5759,77.5,3,Tengam Ngemu,INC,3055,Wangnia Pongte,IND,2573,J. P. Jugli,IND,131,482,8.37,Lok Dhaba (ECI),official
+AC-AR-1978-027,ar,Arunachal Pradesh,1984,12,0,27,Khonsa South,,1,8392,6224,74.2,4,T. L. Rajkumar,INC,2656,Sijen Kongkang,PPA,1478,Hangliam Sumnyam,IND,1098,1178,18.93,Lok Dhaba (ECI),official
+AC-AR-1978-028,ar,Arunachal Pradesh,1984,12,0,28,Khonsa North,,1,9581,6800,71.0,5,Kapchen Rajkumar,INC,2284,L. Wanglat,IND,1786,W. Ajoy Rajkumar,IND,1480,498,7.32,Lok Dhaba (ECI),official
+AC-AR-1978-029,ar,Arunachal Pradesh,1984,12,0,29,Niausa Kanubari,,1,9584,5749,60.0,10,Noksong Boham,INC,2257,Rawang Wangham,IND,646,Tingpong Wangham,IND,552,1611,28.02,Lok Dhaba (ECI),official
+AC-AR-1978-030,ar,Arunachal Pradesh,1984,12,0,30,Pongchou Wakka,,1,8830,3793,43.0,4,Hejam Ponglaham,INC,1442,Anok,PPA,1081,Chanwang Wangsa,IND,784,361,9.52,Lok Dhaba (ECI),official
+AC-AR-1990-001,ar,Arunachal Pradesh,1990,3,0,1,Lumla,Scheduled Tribes,1,5624,4433,78.8,2,Karma Wangchu,INC,2798,Rinchin Norbu Gengla,JD,1635,,,,1163,26.24,Lok Dhaba (ECI),official
+AC-AR-1990-002,ar,Arunachal Pradesh,1990,3,0,2,Tawang,Scheduled Tribes,1,6504,,,1,Thupten Tempa,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-AR-1990-003,ar,Arunachal Pradesh,1990,3,0,3,Mukto,Scheduled Tribes,1,4965,,,1,Dorjee Khandu,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-AR-1990-004,ar,Arunachal Pradesh,1990,3,0,4,Dirang,Scheduled Tribes,1,9245,6838,74.0,3,Lobsang Tsering,IND,3252,Tsering Gyurme,INC,2225,Namgyal Tsering,JD,1361,1027,15.02,Lok Dhaba (ECI),official
+AC-AR-1990-005,ar,Arunachal Pradesh,1990,3,0,5,Kalaktang,Scheduled Tribes,1,6528,5159,79.0,2,Rinchin Khandu Khrimey,INC,3388,Dorjee Tsering,JD,1771,,,,1617,31.34,Lok Dhaba (ECI),official
+AC-AR-1990-006,ar,Arunachal Pradesh,1990,3,0,6,Thrizino-Buragaon,Scheduled Tribes,1,5615,4224,75.2,2,Sinam Dususow,INC,2578,Nima Tsering Khrime,IND,1646,,,,932,22.06,Lok Dhaba (ECI),official
+AC-AR-1990-007,ar,Arunachal Pradesh,1990,3,0,7,Bomdila,Scheduled Tribes,1,6804,4847,71.2,2,Japu Deru,INC,2839,Rinchin Kharu,JD,2008,,,,831,17.14,Lok Dhaba (ECI),official
+AC-AR-1990-008,ar,Arunachal Pradesh,1990,3,0,8,Bameng,Scheduled Tribes,1,9581,6977,72.8,3,Dongle Sonam,IND,2895,Mai Sonam,INC,2501,Dokoi Jomo,JD,1581,394,5.65,Lok Dhaba (ECI),official
+AC-AR-1990-009,ar,Arunachal Pradesh,1990,3,0,9,Chayangtajo,Scheduled Tribes,1,9215,6709,72.8,2,Kameng Dolo,INC,3364,Ropo Yangfo,JD,3345,,,,19,0.28,Lok Dhaba (ECI),official
+AC-AR-1990-010,ar,Arunachal Pradesh,1990,3,0,10,Seppa East,Scheduled Tribes,1,6912,4805,69.5,3,Mepe Dada,JD,2461,Atum Welly,INC,2266,Takar Taku,IND,78,195,4.06,Lok Dhaba (ECI),official
+AC-AR-1990-011,ar,Arunachal Pradesh,1990,3,0,11,Seppa West,Scheduled Tribes,1,4785,3981,83.2,3,Hari Natung,IND,1800,Matum Rime,JD,1263,Dera Degio,INC,918,537,13.49,Lok Dhaba (ECI),official
+AC-AR-1990-012,ar,Arunachal Pradesh,1990,3,0,12,Pakke-Kasang,Scheduled Tribes,1,4462,3525,79.0,3,Dera Natung,INC,1680,Natung Tacheng,JD,1240,Lagu Tayem,IND,605,440,12.48,Lok Dhaba (ECI),official
+AC-AR-1990-013,ar,Arunachal Pradesh,1990,3,0,13,Itanagar,Scheduled Tribes,1,28559,14414,50.5,5,Lichi Legi,JD,6494,Techi Takur,INC,4978,Rajen Nani,IND,1441,1516,10.52,Lok Dhaba (ECI),official
+AC-AR-1990-014,ar,Arunachal Pradesh,1990,3,0,14,Doimukh,Scheduled Tribes,1,10007,6916,69.1,4,Ngurang Tazap,INC,2595,T. C. Teli,JNP(JP),2452,Taba Tagar,JD,1729,143,2.07,Lok Dhaba (ECI),official
+AC-AR-1990-015,ar,Arunachal Pradesh,1990,3,0,15,Sagalee,Scheduled Tribes,1,7722,6177,80.0,2,Taba Haniya,JD,3210,Nabam Tuki,INC,2967,,,,243,3.93,Lok Dhaba (ECI),official
+AC-AR-1990-016,ar,Arunachal Pradesh,1990,3,0,16,Yachuli,Scheduled Tribes,1,9940,7374,74.2,2,Neelam Taram,INC,5683,Joram Tajing,JD,1691,,,,3992,54.14,Lok Dhaba (ECI),official
+AC-AR-1990-017,ar,Arunachal Pradesh,1990,3,0,17,Ziro-Hapoli,Scheduled Tribes,1,17964,9476,52.8,3,Padi Yubbe,IND,4237,Nani Ribya,IND,2900,Gyati Takka,INC,2339,1337,14.11,Lok Dhaba (ECI),official
+AC-AR-1990-018,ar,Arunachal Pradesh,1990,3,0,18,Palin,Scheduled Tribes,1,9955,5880,59.1,4,Dugi Tajik,JD,2513,Dolang Taging,INC,1964,Taring Ranjeev,JNP(JP),769,549,9.34,Lok Dhaba (ECI),official
+AC-AR-1990-019,ar,Arunachal Pradesh,1990,3,0,19,Nyapin,Scheduled Tribes,1,9800,7129,72.7,4,Tadar Taniang,INC,2241,Kamen Ringu,JD,2141,Tai Nikam,JNP(JP),1569,100,1.4,Lok Dhaba (ECI),official
+AC-AR-1990-020,ar,Arunachal Pradesh,1990,3,0,20,Tali,Scheduled Tribes,1,6722,4068,60.5,3,Zara Tata,JNP(JP),2095,Sorom Tatup,INC,1246,Hari Taro,JD,727,849,20.87,Lok Dhaba (ECI),official
+AC-AR-1990-021,ar,Arunachal Pradesh,1990,3,0,21,Koloriang,Scheduled Tribes,1,10536,,,1,Chera Talo,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-AR-1990-022,ar,Arunachal Pradesh,1990,3,0,22,Nacho,Scheduled Tribes,1,9032,5700,63.1,3,Tanga Byaling,IND,2337,Taring Dui,INC,2034,Tarik Rava,JD,1329,303,5.32,Lok Dhaba (ECI),official
+AC-AR-1990-023,ar,Arunachal Pradesh,1990,3,0,23,Taliha,Scheduled Tribes,1,9228,5473,59.3,2,Tara Payeng,JD,2784,Punji Mara,INC,2689,,,,95,1.74,Lok Dhaba (ECI),official
+AC-AR-1990-024,ar,Arunachal Pradesh,1990,3,0,24,Daporijo,Scheduled Tribes,1,12396,7723,62.3,3,Tadak Dulom,INC,4128,Daklo Nidak,IND,2197,Tapen Siga,JD,1398,1931,25.0,Lok Dhaba (ECI),official
+AC-AR-1990-025,ar,Arunachal Pradesh,1990,3,0,25,Raga,Scheduled Tribes,1,9776,7841,80.2,4,Talo Mugli,INC,4155,Boa Tamo,JD,2418,Ratan Tama,IND,862,1737,22.15,Lok Dhaba (ECI),official
+AC-AR-1990-026,ar,Arunachal Pradesh,1990,3,0,26,Damporijo,Scheduled Tribes,1,8874,7022,79.1,3,Larbin Nasi,IND,3247,Tomo Riba,JD,2116,Tapu Rilo,INC,1659,1131,16.11,Lok Dhaba (ECI),official
+AC-AR-1990-027,ar,Arunachal Pradesh,1990,3,0,27,Liromoba,Scheduled Tribes,1,7865,6089,77.4,2,Lijum Ronya,INC,3194,Jarbom Gamlin,JD,2895,,,,299,4.91,Lok Dhaba (ECI),official
+AC-AR-1990-028,ar,Arunachal Pradesh,1990,3,0,28,Likabali,Scheduled Tribes,1,7488,5153,68.8,2,Rima Taipodia,JD,2735,Kardu Taipodia,INC,2418,,,,317,6.15,Lok Dhaba (ECI),official
+AC-AR-1990-029,ar,Arunachal Pradesh,1990,3,0,29,Basar,Scheduled Tribes,1,12650,9801,77.5,2,Todak Basar,INC,5969,Tomo Riba,JD,3832,,,,2137,21.8,Lok Dhaba (ECI),official
+AC-AR-1990-030,ar,Arunachal Pradesh,1990,3,0,30,Along West,Scheduled Tribes,1,7921,6142,77.5,2,Kirge Eshi,JD,3313,Kento Ette,INC,2829,,,,484,7.88,Lok Dhaba (ECI),official
+AC-AR-1990-031,ar,Arunachal Pradesh,1990,3,0,31,Along East,Scheduled Tribes,1,10018,6107,61.0,2,Doi Ado,INC,3296,Togum Lollen,JD,2811,,,,485,7.94,Lok Dhaba (ECI),official
+AC-AR-1990-032,ar,Arunachal Pradesh,1990,3,0,32,Rumgong,Scheduled Tribes,1,9006,7260,80.6,5,Tamiyo Taga,INC,2778,Karma Jerang,IND,1954,Tayi Gaduk,JD,1138,824,11.35,Lok Dhaba (ECI),official
+AC-AR-1990-033,ar,Arunachal Pradesh,1990,3,0,33,Mechuka,Scheduled Tribes,1,5643,4688,83.1,3,Pasang Wangchuk Sona,IND,2395,Tadik Chije,IND,2125,Tako Koje,IND,168,270,5.76,Lok Dhaba (ECI),official
+AC-AR-1990-034,ar,Arunachal Pradesh,1990,3,0,34,Tuting-Yingkiong,Scheduled Tribes,1,9630,7833,81.3,2,Gegong Apang,INC,6346,Bani Danggen,JD,1487,,,,4859,62.03,Lok Dhaba (ECI),official
+AC-AR-1990-035,ar,Arunachal Pradesh,1990,3,0,35,Pangin,Scheduled Tribes,1,9078,7600,83.7,5,Tahung Tatak,INC,2520,Tanyong Tatak,IND,2501,Tabin Taki,JD,2350,19,0.25,Lok Dhaba (ECI),official
+AC-AR-1990-036,ar,Arunachal Pradesh,1990,3,0,36,Nari-Koyu,Scheduled Tribes,1,3531,2914,82.5,2,Tako Eabi,JD,1460,Tanya Dabi,INC,1454,,,,6,0.21,Lok Dhaba (ECI),official
+AC-AR-1990-037,ar,Arunachal Pradesh,1990,3,0,37,Pasighat West,Scheduled Tribes,1,7170,5904,82.3,2,Tarung Pabin,INC,3147,Tatong Padung,JD,2757,,,,390,6.61,Lok Dhaba (ECI),official
+AC-AR-1990-038,ar,Arunachal Pradesh,1990,3,0,38,Pasighat East,Scheduled Tribes,1,11486,7964,69.3,3,Ninong Ering,IND,2830,Bakin Pertin,JD,2746,Opang Moyong,INC,2388,84,1.05,Lok Dhaba (ECI),official
+AC-AR-1990-039,ar,Arunachal Pradesh,1990,3,0,39,Mebo,Scheduled Tribes,1,6260,4802,76.7,3,Lombo Tayeng,INC,2232,Maliyang Perme,JD,1816,Onyok Rome,IND,754,416,8.66,Lok Dhaba (ECI),official
+AC-AR-1990-040,ar,Arunachal Pradesh,1990,3,0,40,Mariyang-Geku,Scheduled Tribes,1,8058,6784,84.2,2,Kabang Borang,INC,3737,Bakin Pertin,JD,3047,,,,690,10.17,Lok Dhaba (ECI),official
+AC-AR-1990-041,ar,Arunachal Pradesh,1990,3,0,41,Anini,Scheduled Tribes,1,3711,2649,71.4,4,Rajesh Tacho,INC,970,Tade Tacho,IND,836,Maru Mili,IND,470,134,5.06,Lok Dhaba (ECI),official
+AC-AR-1990-042,ar,Arunachal Pradesh,1990,3,0,42,Dambuk,Scheduled Tribes,1,8566,6226,72.7,2,Bassu Perme,JD,3314,Makpel Pertin,INC,2912,,,,402,6.46,Lok Dhaba (ECI),official
+AC-AR-1990-043,ar,Arunachal Pradesh,1990,3,0,43,Roing,Scheduled Tribes,1,8763,6112,69.8,3,Mukut Mithi,INC,3781,Namo Lingi,JD,2036,Tangari Lingi,IND,295,1745,28.55,Lok Dhaba (ECI),official
+AC-AR-1990-044,ar,Arunachal Pradesh,1990,3,0,44,Tezu,Scheduled Tribes,1,10948,7285,66.5,3,Nakul Chai,JD,3850,Sobeng Tayang,INC,3299,Geso Chopei,IND,136,551,7.56,Lok Dhaba (ECI),official
+AC-AR-1990-045,ar,Arunachal Pradesh,1990,3,0,45,Hayuliang,Scheduled Tribes,1,8890,6607,74.3,3,Khapriso Krong,IND,2869,Piola Kri,IND,2008,Soli Kri,INC,1730,861,13.03,Lok Dhaba (ECI),official
+AC-AR-1990-046,ar,Arunachal Pradesh,1990,3,0,46,Chowkham,Scheduled Tribes,1,7404,5638,76.2,4,Sokio Dellang,IND,1762,Chow Tewa Mein,JD,1422,Chow Chandret Gohain,IND,1243,340,6.03,Lok Dhaba (ECI),official
+AC-AR-1990-047,ar,Arunachal Pradesh,1990,3,0,47,Namsai,Scheduled Tribes,1,12576,9153,72.8,3,C. P. Namchoom,INC,5479,Chau Khouk Manpoong,JD,3254,Upa Mansai,IND,420,2225,24.31,Lok Dhaba (ECI),official
+AC-AR-1990-048,ar,Arunachal Pradesh,1990,3,0,48,Lekang,Scheduled Tribes,1,9519,8172,85.8,2,Omem Moyong Deori,INC,4176,Chowna Mein,JD,3996,,,,180,2.2,Lok Dhaba (ECI),official
+AC-AR-1990-049,ar,Arunachal Pradesh,1990,3,0,49,Bordumsa- Diyum,,1,7668,5723,74.6,3,C. C. Singpho,INC,2500,Innem Gam Singpho,JD,1639,Sinai Wangno,IND,1584,861,15.04,Lok Dhaba (ECI),official
+AC-AR-1990-050,ar,Arunachal Pradesh,1990,3,0,50,Miao,Scheduled Tribes,1,9137,6361,69.6,2,Samchom Ngemu,INC,3582,Kittang Kitnal Muklom,JD,2779,,,,803,12.62,Lok Dhaba (ECI),official
+AC-AR-1990-051,ar,Arunachal Pradesh,1990,3,0,51,Nampong,Scheduled Tribes,1,6825,4933,72.3,3,Komoli Mosang,INC,1828,Izmir Tikhak,IND,1608,B. K. Chena,JD,1497,220,4.46,Lok Dhaba (ECI),official
+AC-AR-1990-052,ar,Arunachal Pradesh,1990,3,0,52,Changlang South,Scheduled Tribes,1,3482,2730,78.4,2,Tengam Ngemu,INC,1860,Khongmat Tangha,JD,870,,,,990,36.26,Lok Dhaba (ECI),official
+AC-AR-1990-053,ar,Arunachal Pradesh,1990,3,0,53,Changlang North,Scheduled Tribes,1,7002,4888,69.8,4,Wangnia Pongte,INC,2028,Thinghap Taiju,JD,1474,Phosum Khimhun,IND,1359,554,11.33,Lok Dhaba (ECI),official
+AC-AR-1990-054,ar,Arunachal Pradesh,1990,3,0,54,Namsang,Scheduled Tribes,1,5842,4408,75.5,3,Wangpha Lowang,INC,1772,Ngongbey Kanglom,JD,1628,Hatwang Lowang,IND,1008,144,3.27,Lok Dhaba (ECI),official
+AC-AR-1990-055,ar,Arunachal Pradesh,1990,3,0,55,Khonsa East,Scheduled Tribes,1,7330,5060,69.0,2,Tl. Rajkuma,INC,3245,Tonhangtongluk,JD,1815,,,,1430,28.26,Lok Dhaba (ECI),official
+AC-AR-1990-056,ar,Arunachal Pradesh,1990,3,0,56,Khonsa West,Scheduled Tribes,1,6827,5745,84.2,3,S. Kongkang,INC,2361,Hangliam Sumnyan,IND,1743,Somlang Tangdong,JD,1641,618,10.76,Lok Dhaba (ECI),official
+AC-AR-1990-057,ar,Arunachal Pradesh,1990,3,0,57,Borduria- Bagapani,Scheduled Tribes,1,6106,4699,77.0,2,L. Wanglat,JD,2932,W. Ajay Rajkumar,INC,1767,,,,1165,24.79,Lok Dhaba (ECI),official
+AC-AR-1990-058,ar,Arunachal Pradesh,1990,3,0,58,Kanubari,Scheduled Tribes,1,5433,4529,83.4,7,Noksong Boham,INC,1368,Nokram Wangham,JD,1267,Newlai Tingkhatra,IND,1004,101,2.23,Lok Dhaba (ECI),official
+AC-AR-1990-059,ar,Arunachal Pradesh,1990,3,0,59,Longding-Pumao,Scheduled Tribes,1,7614,5411,71.1,4,Langfu Lukham,IND,1692,Tingpong Wanghan,JD,1672,Hejam Ponglaham,INC,1035,20,0.37,Lok Dhaba (ECI),official
+AC-AR-1990-060,ar,Arunachal Pradesh,1990,3,0,60,Pongchao-Wakka,Scheduled Tribes,1,10956,7037,64.2,4,Anok Wangsa,INC,2016,Wangma Wangsa,IND,1874,Pongbo Wangsa,JD,1695,142,2.02,Lok Dhaba (ECI),official
+AC-AR-1990-001,ar,Arunachal Pradesh,1995,3,0,1,Lumla,Scheduled Tribes,1,5751,5333,92.7,3,R. G. Rinpoche,IND,3031,Jambey Wangdi,INC,1834,Rinchin Norbu Gengla,IND,468,1197,22.45,Lok Dhaba (ECI),official
+AC-AR-1990-002,ar,Arunachal Pradesh,1995,3,0,2,Tawang,Scheduled Tribes,1,6794,5839,85.9,2,Thupten Tempa,INC,3024,Theg Tse Rinpoche,IND,2815,,,,209,3.58,Lok Dhaba (ECI),official
+AC-AR-1990-003,ar,Arunachal Pradesh,1995,3,0,3,Mukto,Scheduled Tribes,1,5326,4747,89.1,2,Dorjee Khandu,INC,3532,Rinchen Dorjee,JD,1215,,,,2317,48.81,Lok Dhaba (ECI),official
+AC-AR-1990-004,ar,Arunachal Pradesh,1995,3,0,4,Dirang,Scheduled Tribes,1,9663,8026,83.1,3,Tsering Gyurme,INC,4054,Lobsang Tsering,IND,2791,Sangja Gombu,IND,1181,1263,15.74,Lok Dhaba (ECI),official
+AC-AR-1990-005,ar,Arunachal Pradesh,1995,3,0,5,Kalaktang,Scheduled Tribes,1,8604,6656,77.4,2,Rinchin Khandu Khrimey,INC,4071,Nima Tsering Khrime,BJP,2585,,,,1486,22.33,Lok Dhaba (ECI),official
+AC-AR-1990-006,ar,Arunachal Pradesh,1995,3,0,6,Thrizino-Buragaon,Scheduled Tribes,1,7463,5930,79.5,5,Naresh Glow,IND,2493,Sinam Dususow,INC,1563,Govardhon Nimasow,IND,1508,930,15.68,Lok Dhaba (ECI),official
+AC-AR-1990-007,ar,Arunachal Pradesh,1995,3,0,7,Bomdila,Scheduled Tribes,1,7863,5895,75.0,2,Japu Deru,INC,3358,R. T. Khunjuju,IND,2537,,,,821,13.93,Lok Dhaba (ECI),official
+AC-AR-1990-008,ar,Arunachal Pradesh,1995,3,0,8,Bameng,Scheduled Tribes,1,9816,6183,63.0,2,Medhi Dodum,INC,4525,Donglo Sonam,JD,1658,,,,2867,46.37,Lok Dhaba (ECI),official
+AC-AR-1990-009,ar,Arunachal Pradesh,1995,3,0,9,Chayangtajo,Scheduled Tribes,1,9354,7019,75.0,2,Kameng Dolo,INC,3849,Tame Phassang,JD,3170,,,,679,9.67,Lok Dhaba (ECI),official
+AC-AR-1990-010,ar,Arunachal Pradesh,1995,3,0,10,Seppa East,Scheduled Tribes,1,9609,6983,72.7,3,Bida Taku,JP,3193,Atum Welly,JD,2062,Mepe Dada,INC,1728,1131,16.2,Lok Dhaba (ECI),official
+AC-AR-1990-011,ar,Arunachal Pradesh,1995,3,0,11,Seppa West,Scheduled Tribes,1,5434,4481,82.5,4,Hari Notung,INC,1620,Rachob Taba,JD,1326,Sorsomi Degio,JP,804,294,6.56,Lok Dhaba (ECI),official
+AC-AR-1990-012,ar,Arunachal Pradesh,1995,3,0,12,Pakke-Kasang,Scheduled Tribes,1,6124,5037,82.2,3,Dera Natung,INC,2838,Techi Hemu,IND,1715,Aka Tok,JD,484,1123,22.3,Lok Dhaba (ECI),official
+AC-AR-1990-013,ar,Arunachal Pradesh,1995,3,0,13,Itanagar,Scheduled Tribes,1,36066,22462,62.3,4,Lechi Legi,INC,11740,Nabum Rebia,JD,6717,Kamen Ringu,IND,2844,5023,22.36,Lok Dhaba (ECI),official
+AC-AR-1990-014,ar,Arunachal Pradesh,1995,3,0,14,Doimukh,Scheduled Tribes,1,11146,8750,78.5,2,T. C. Teli,JD,4814,Ngurang Tazap,INC,3936,,,,878,10.03,Lok Dhaba (ECI),official
+AC-AR-1990-015,ar,Arunachal Pradesh,1995,3,0,15,Sagalee,Scheduled Tribes,1,9001,7300,81.1,3,Nabam Tuki,INC,4579,Taba Haniya,IND,2472,Nabam Tana Hina,IND,249,2107,28.86,Lok Dhaba (ECI),official
+AC-AR-1990-016,ar,Arunachal Pradesh,1995,3,0,16,Yachuli,Scheduled Tribes,1,9689,7507,77.5,2,Neelam Taram,INC,5933,Bida Taba Goyee,JD,1574,,,,4359,58.07,Lok Dhaba (ECI),official
+AC-AR-1990-017,ar,Arunachal Pradesh,1995,3,0,17,Ziro-Hapoli,Scheduled Tribes,1,16294,10813,66.4,3,Tapi Batt,JP,3894,Kuru Hasang,INC,3681,Padi Yubbe,JD,3238,213,1.97,Lok Dhaba (ECI),official
+AC-AR-1990-018,ar,Arunachal Pradesh,1995,3,0,18,Palin,Scheduled Tribes,1,9913,7030,70.9,4,Takam Sanjoy,JD,4072,Dugi Tajik,INC,2805,Taring Ranjeev,BJP,135,1267,18.02,Lok Dhaba (ECI),official
+AC-AR-1990-019,ar,Arunachal Pradesh,1995,3,0,19,Nyapin,Scheduled Tribes,1,10608,7459,70.3,3,Tadar Taniang,INC,3062,Tattar Kipa,JD,2538,Tadar Tang,JP,1859,524,7.03,Lok Dhaba (ECI),official
+AC-AR-1990-020,ar,Arunachal Pradesh,1995,3,0,20,Tali,Scheduled Tribes,1,6639,4091,61.6,4,Zara Tata,INC,2182,Rigio Tache,IND,1752,Tagru Tana,JD,142,430,10.51,Lok Dhaba (ECI),official
+AC-AR-1990-021,ar,Arunachal Pradesh,1995,3,0,21,Koloriang,Scheduled Tribes,1,8858,6543,73.9,3,Kahfa Bengia,IND,3286,Chera Talo,INC,3197,Augung Bengia,JD,60,89,1.36,Lok Dhaba (ECI),official
+AC-AR-1990-022,ar,Arunachal Pradesh,1995,3,0,22,Nacho,Scheduled Tribes,1,5332,4526,84.9,3,Tarik Rava,INC,1940,Tanga Byaling,JD,1624,Taring Dui,IND,962,316,6.98,Lok Dhaba (ECI),official
+AC-AR-1990-023,ar,Arunachal Pradesh,1995,3,0,23,Taliha,Scheduled Tribes,1,5297,4158,78.5,4,Punji Mara,IND,1677,Tara Payeng,INC,1031,Nyato Rigia,JD,907,646,15.54,Lok Dhaba (ECI),official
+AC-AR-1990-024,ar,Arunachal Pradesh,1995,3,0,24,Daporijo,Scheduled Tribes,1,10509,7613,72.4,2,Daklo Nidak,IND,3911,Tadak Dulom,INC,3702,,,,209,2.75,Lok Dhaba (ECI),official
+AC-AR-1990-025,ar,Arunachal Pradesh,1995,3,0,25,Raga,Scheduled Tribes,1,9061,7218,79.7,2,Talo Mugli,INC,5147,Lonku Tania,JD,2071,,,,3076,42.62,Lok Dhaba (ECI),official
+AC-AR-1990-026,ar,Arunachal Pradesh,1995,3,0,26,Damporijo,Scheduled Tribes,1,6884,6047,87.8,2,Takar Doni,INC,3405,Tadam Lida,JD,2642,,,,763,12.62,Lok Dhaba (ECI),official
+AC-AR-1990-027,ar,Arunachal Pradesh,1995,3,0,27,Liromoba,Scheduled Tribes,1,6733,5626,83.6,3,Lijum Ronya,INC,3566,Libi Yomgam,IND,1995,Tumto Kamgo,BJP,65,1571,27.92,Lok Dhaba (ECI),official
+AC-AR-1990-028,ar,Arunachal Pradesh,1995,3,0,28,Likabali,Scheduled Tribes,1,7120,5704,80.1,3,Kardu Taipodia,INC,3774,Rima Taipodia,IND,1820,Mempak Taso,BJP,110,1954,34.26,Lok Dhaba (ECI),official
+AC-AR-1990-029,ar,Arunachal Pradesh,1995,3,0,29,Basar,Scheduled Tribes,1,11935,9745,81.7,3,Tomo Riba,IND,5138,Gojen Gadi,INC,4360,Dotum Sora,BJP,247,778,7.98,Lok Dhaba (ECI),official
+AC-AR-1990-030,ar,Arunachal Pradesh,1995,3,0,30,Along West,Scheduled Tribes,1,7406,6512,87.9,3,Kento Ete,INC,3086,Kirge Eshi,JD,2110,Moji Bagra,IND,1316,976,14.99,Lok Dhaba (ECI),official
+AC-AR-1990-031,ar,Arunachal Pradesh,1995,3,0,31,Along East,Scheduled Tribes,1,9834,7541,76.7,4,Doi Ado,INC,2815,Gumli Lollen,IND,2462,Dagmo Jini,JD,1463,353,4.68,Lok Dhaba (ECI),official
+AC-AR-1990-032,ar,Arunachal Pradesh,1995,3,0,32,Rumgong,Scheduled Tribes,1,7111,6260,88.0,3,Dibang Tatak,INC,2901,Tamiyo Taga,JD,2709,Talong Taggu,IND,650,192,3.07,Lok Dhaba (ECI),official
+AC-AR-1990-033,ar,Arunachal Pradesh,1995,3,0,33,Mechuka,Scheduled Tribes,1,5146,4629,90.0,3,Pasang Wangchuk Sona,INC,1843,Tadik Chije,JD,1632,Tanya Mosing,IND,1154,211,4.56,Lok Dhaba (ECI),official
+AC-AR-1990-034,ar,Arunachal Pradesh,1995,3,0,34,Tuting-Yinkgkiong,Scheduled Tribes,1,9228,7707,83.5,2,Gegong Apang,INC,6189,Oteng Jongkey,JD,1518,,,,4671,60.61,Lok Dhaba (ECI),official
+AC-AR-1990-035,ar,Arunachal Pradesh,1995,3,0,35,Pangin,Scheduled Tribes,1,8777,7715,87.9,5,Tahung Tatak,INC,3358,Tanyong Tatak,BJP,2337,Tabin Taki,JD,1217,1021,13.23,Lok Dhaba (ECI),official
+AC-AR-1990-036,ar,Arunachal Pradesh,1995,3,0,36,Nari-Koyu,Scheduled Tribes,1,4527,3905,86.3,4,Tako Dabi,INC,1947,Tanya Dabi,IND,1726,Yomri Riba,IND,215,221,5.66,Lok Dhaba (ECI),official
+AC-AR-1990-037,ar,Arunachal Pradesh,1995,3,0,37,Pasighat West,Scheduled Tribes,1,9237,8105,87.7,3,Yadap Apang,INC,4165,Tatong Padung,IND,3861,Tapang Darang,IND,79,304,3.75,Lok Dhaba (ECI),official
+AC-AR-1990-038,ar,Arunachal Pradesh,1995,3,0,38,Pasighat East,Scheduled Tribes,1,13208,9981,75.6,4,Tobar Jamoh,INC,5410,Ninong Ering,IND,3907,Matin Dai,JD,541,1503,15.06,Lok Dhaba (ECI),official
+AC-AR-1990-039,ar,Arunachal Pradesh,1995,3,0,39,Mebo,Scheduled Tribes,1,6839,5765,84.3,3,Lombo Tayeng,INC,2772,Bakin Pertin,JD,1872,Naklom Modi,IND,1121,900,15.61,Lok Dhaba (ECI),official
+AC-AR-1990-040,ar,Arunachal Pradesh,1995,3,0,40,Mariyang-Geku,Scheduled Tribes,1,8780,7452,84.9,5,Kabang Borang,INC,3684,J. K. Panggeng,IND,2501,Apel Perme,IND,706,1183,15.87,Lok Dhaba (ECI),official
+AC-AR-1990-041,ar,Arunachal Pradesh,1995,3,0,41,Anini,Scheduled Tribes,1,3720,3024,81.3,3,Tade Tacho,INC,1274,Rajesh Tacho,JD,1215,Paha Mimi,IND,535,59,1.95,Lok Dhaba (ECI),official
+AC-AR-1990-042,ar,Arunachal Pradesh,1995,3,0,42,Dambuk,Scheduled Tribes,1,8080,6780,83.9,2,Roding Pertin,IND,3513,Bidi Lego,INC,3267,,,,246,3.63,Lok Dhaba (ECI),official
+AC-AR-1990-043,ar,Arunachal Pradesh,1995,3,0,43,Roing,Scheduled Tribes,1,9329,7273,78.0,4,Mukut Mithi,INC,4258,Akane Linggi,IND,2421,Yirem Linggi,IND,566,1837,25.26,Lok Dhaba (ECI),official
+AC-AR-1990-044,ar,Arunachal Pradesh,1995,3,0,44,Tezu,Scheduled Tribes,1,10706,8514,79.5,3,Sobeng Tayang,INC,4694,Sotai Kri,BJP,2769,Nakul Chai,JD,1051,1925,22.61,Lok Dhaba (ECI),official
+AC-AR-1990-045,ar,Arunachal Pradesh,1995,3,0,45,Hayuliang,Scheduled Tribes,1,9160,7824,85.4,2,Kalikho Pul,INC,5261,Khapriso Krong,JD,2563,,,,2698,34.48,Lok Dhaba (ECI),official
+AC-AR-1990-046,ar,Arunachal Pradesh,1995,3,0,46,Chowkham,Scheduled Tribes,1,9952,7976,80.1,4,Chow Tewa Mein,INC,3793,Indrajit Namchoom,JD,2949,Sokio Dellang,JP,993,844,10.58,Lok Dhaba (ECI),official
+AC-AR-1990-047,ar,Arunachal Pradesh,1995,3,0,47,Namsai,Scheduled Tribes,1,15247,12852,84.3,2,Chow Rajingda Namshum,INC,6791,C. P. Namchoom,JD,6061,,,,730,5.68,Lok Dhaba (ECI),official
+AC-AR-1990-048,ar,Arunachal Pradesh,1995,3,0,48,Lekang,Scheduled Tribes,1,10943,9836,89.9,2,Chowna Mein,JD,5913,Omem Moyong Deori,INC,3923,,,,1990,20.23,Lok Dhaba (ECI),official
+AC-AR-1990-049,ar,Arunachal Pradesh,1995,3,0,49,Bordumsa-Diyum,,1,8748,7468,85.4,4,C. C. Singpho,INC,3811,Singdunong Singpho,IND,2544,Innaola Ong Singpho,IND,823,1267,16.97,Lok Dhaba (ECI),official
+AC-AR-1990-050,ar,Arunachal Pradesh,1995,3,0,50,Miao,Scheduled Tribes,1,11983,10350,86.4,2,Samchom Ngemu,INC,6140,Kamlung Mosang,IND,4210,,,,1930,18.65,Lok Dhaba (ECI),official
+AC-AR-1990-051,ar,Arunachal Pradesh,1995,3,0,51,Nampong,Scheduled Tribes,1,8252,6646,80.5,2,Setong Sena,IND,4054,Komoli Mosang,INC,2592,,,,1462,22.0,Lok Dhaba (ECI),official
+AC-AR-1990-052,ar,Arunachal Pradesh,1995,3,0,52,Changlang South,Scheduled Tribes,1,3626,3171,87.5,2,Tengam Ngemu,INC,1774,Ngungtim Changmi,IND,1397,,,,377,11.89,Lok Dhaba (ECI),official
+AC-AR-1990-053,ar,Arunachal Pradesh,1995,3,0,53,Changlang North,Scheduled Tribes,1,7881,6664,84.6,2,Thinghap Taiju,IND,3373,Wangnia Pongte,INC,3291,,,,82,1.23,Lok Dhaba (ECI),official
+AC-AR-1990-054,ar,Arunachal Pradesh,1995,3,0,54,Namsang,Scheduled Tribes,1,7621,6344,83.2,2,Wangcha Rajkumar,IND,3842,Wangpha Lowang,INC,2502,,,,1340,21.12,Lok Dhaba (ECI),official
+AC-AR-1990-055,ar,Arunachal Pradesh,1995,3,0,55,Khonsa East,Scheduled Tribes,1,7584,6133,80.9,3,T. L. Rajkumar,INC,3062,Kamthok Lowang,IND,3033,Wentan Phuksa,IND,38,29,0.47,Lok Dhaba (ECI),official
+AC-AR-1990-056,ar,Arunachal Pradesh,1995,3,0,56,Khonsa West,Scheduled Tribes,1,6829,5942,87.0,2,Sijen Kongkang,INC,3506,Wangdi Hakhun,IND,2436,,,,1070,18.01,Lok Dhaba (ECI),official
+AC-AR-1990-057,ar,Arunachal Pradesh,1995,3,0,57,Borduria- Bagapani,Scheduled Tribes,1,5946,5107,85.9,2,Lowangcha Wanglat,INC,3653,Dinwang Lowang,IND,1454,,,,2199,43.06,Lok Dhaba (ECI),official
+AC-AR-1990-058,ar,Arunachal Pradesh,1995,3,0,58,Kanubari,Scheduled Tribes,1,6409,5785,90.3,3,Noksong Boham,INC,2351,Hejam Ponglaham,IND,1858,Tony Rajkumar,IND,1576,493,8.52,Lok Dhaba (ECI),official
+AC-AR-1990-059,ar,Arunachal Pradesh,1995,3,0,59,Longding-Pumao,Scheduled Tribes,1,7658,6742,88.0,2,Tingpong Wangham,IND,4256,Langfu Lukham,INC,2486,,,,1770,26.25,Lok Dhaba (ECI),official
+AC-AR-1990-060,ar,Arunachal Pradesh,1995,3,0,60,Pongchou-Wakka,Scheduled Tribes,1,11348,10103,89.0,3,Honchun Ngandam,IND,4136,Anok Wangsa,INC,3908,Wangma Wangsa,BJP,2059,228,2.26,Lok Dhaba (ECI),official
+AC-AR-1990-029,ar,Arunachal Pradesh,1996,,1,29,Basar,Scheduled Tribes,1,,,,1,Jobom Basar,IND,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-AR-1990-054,ar,Arunachal Pradesh,1996,,1,54,Namsang,Scheduled Tribes,1,7742,5662,73.1,2,Changkom Hondik,INC,2885,Hatwang Lowang,IND,2777,,,,108,1.91,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-AR-1990-001,ar,Arunachal Pradesh,1999,10,0,1,Lumla,Scheduled Tribes,1,6511,5858,90.0,2,T. G. Rinpoche,INC,3282,Sange Nawang,AC,2576,,,,706,12.05,Lok Dhaba (ECI),official
+AC-AR-1990-002,ar,Arunachal Pradesh,1999,10,0,2,Tawang,Scheduled Tribes,1,7476,,,1,Thupten Tempa,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-AR-1990-003,ar,Arunachal Pradesh,1999,10,0,3,Mukto,Scheduled Tribes,1,5559,4882,87.8,2,Dorjee Khandu,INC,2777,Theg Tse Rinpoche,NCP,2105,,,,672,13.76,Lok Dhaba (ECI),official
+AC-AR-1990-004,ar,Arunachal Pradesh,1999,10,0,4,Dirang,Scheduled Tribes,1,10247,7710,75.2,3,Tsering Gyurme,INC,4472,Tongchen Jomba Khrimey,BJP,2949,Sange Tsering,NCP,289,1523,19.75,Lok Dhaba (ECI),official
+AC-AR-1990-005,ar,Arunachal Pradesh,1999,10,0,5,Kalaktang,Scheduled Tribes,1,8998,6021,66.9,3,D. K. Thongdok,INC,2630,Rinchin Khandu Khrimey,BJP,2359,Leiki Wangchuk,IND,1032,271,4.5,Lok Dhaba (ECI),official
+AC-AR-1990-006,ar,Arunachal Pradesh,1999,10,0,6,Thrizino-Buragaon,Scheduled Tribes,1,9188,6593,71.8,2,Naresh Glow,INC,3334,Govardhon Nimasow,AC,3259,,,,75,1.14,Lok Dhaba (ECI),official
+AC-AR-1990-007,ar,Arunachal Pradesh,1999,10,0,7,Bomdila,Scheduled Tribes,1,8910,5629,63.2,3,Japu Deru,INC,2515,R. T. Khunjuju,IND,2155,Khiren Rijiju,BJP,959,360,6.4,Lok Dhaba (ECI),official
+AC-AR-1990-008,ar,Arunachal Pradesh,1999,10,0,8,Bameng,Scheduled Tribes,1,10819,6648,61.5,3,Mekup Dolo,IND,2916,Medi Ram Dodum,INC,2032,Tage Lapung,AC,1700,884,13.3,Lok Dhaba (ECI),official
+AC-AR-1990-009,ar,Arunachal Pradesh,1999,10,0,9,Chayangtajo,Scheduled Tribes,1,9807,5954,60.7,3,Kameng Dolo,INC,3569,Sama Yangfo,AC,2322,Rajo Cheda,IND,63,1247,20.94,Lok Dhaba (ECI),official
+AC-AR-1990-010,ar,Arunachal Pradesh,1999,10,0,10,Seppa East,Scheduled Tribes,1,11324,6557,57.9,2,Atum Velly,NCP,3491,Bida Tako,INC,3066,,,,425,6.48,Lok Dhaba (ECI),official
+AC-AR-1990-011,ar,Arunachal Pradesh,1999,10,0,11,Seppa West,Scheduled Tribes,1,5950,4512,75.8,2,Hari Notung,INC,2594,Tani Loffa,AC,1918,,,,676,14.98,Lok Dhaba (ECI),official
+AC-AR-1990-012,ar,Arunachal Pradesh,1999,10,0,12,Pakke-Kasang,Scheduled Tribes,1,6449,4519,70.1,2,Dera Natung,INC,2421,Techi Hemu,AC,2098,,,,323,7.15,Lok Dhaba (ECI),official
+AC-AR-1990-013,ar,Arunachal Pradesh,1999,10,0,13,Itanagar,Scheduled Tribes,1,38807,18883,48.7,7,Lichi Legi,INC,6766,Mallo Tarin,BJP,4612,Techi Nera,NCP,3018,2154,11.41,Lok Dhaba (ECI),official
+AC-AR-1990-014,ar,Arunachal Pradesh,1999,10,0,14,Doimukh,Scheduled Tribes,1,13720,9431,68.7,5,T. C. Teli,INC,3864,Ngurang Pinch,AC,2630,Tana Hali Tara,IND,1868,1234,13.08,Lok Dhaba (ECI),official
+AC-AR-1990-015,ar,Arunachal Pradesh,1999,10,0,15,Sagalee,Scheduled Tribes,1,9184,7166,78.0,2,Nabam Tuki,INC,5699,Nabam Nikia,AC,1467,,,,4232,59.06,Lok Dhaba (ECI),official
+AC-AR-1990-016,ar,Arunachal Pradesh,1999,10,0,16,Yachuli,Scheduled Tribes,1,11281,8757,77.6,3,Jotom Toko Takam,NCP,3816,Neelam Taram,INC,3358,Nikh Kamin,AC,1583,458,5.23,Lok Dhaba (ECI),official
+AC-AR-1990-017,ar,Arunachal Pradesh,1999,10,0,17,Ziro-Hapoli,Scheduled Tribes,1,16309,11118,68.2,4,Padi Richo,INC,5536,Nani Ribia,BJP,2595,Tapi Batt,AC,1753,2941,26.45,Lok Dhaba (ECI),official
+AC-AR-1990-018,ar,Arunachal Pradesh,1999,10,0,18,Palin,Scheduled Tribes,1,11268,7803,69.2,4,Takam Sanjoy,INC,6471,Charu Tuglo,NCP,1266,Biki Tamang,IND,37,5205,66.71,Lok Dhaba (ECI),official
+AC-AR-1990-019,ar,Arunachal Pradesh,1999,10,0,19,Nyapin,Scheduled Tribes,1,11246,7596,67.5,2,Tatar Kipa,INC,5231,Tako Changriang,AC,2365,,,,2866,37.73,Lok Dhaba (ECI),official
+AC-AR-1990-020,ar,Arunachal Pradesh,1999,10,0,20,Tali,Scheduled Tribes,1,6966,4514,64.8,3,Takam Sorang,INC,2919,Tarang Tagru,AC,1547,Langpu Tallar,NCP,48,1372,30.39,Lok Dhaba (ECI),official
+AC-AR-1990-021,ar,Arunachal Pradesh,1999,10,0,21,Koloriang,Scheduled Tribes,1,10156,6817,67.1,2,Kahfa Bengia,INC,6658,Lokam Tasar,AC,159,,,,6499,95.34,Lok Dhaba (ECI),official
+AC-AR-1990-022,ar,Arunachal Pradesh,1999,10,0,22,Nacho,Scheduled Tribes,1,7495,5529,73.8,4,Tanga Byaling,INC,2646,Taring Dui,BJP,1835,Tai Rai,NCP,773,811,14.67,Lok Dhaba (ECI),official
+AC-AR-1990-023,ar,Arunachal Pradesh,1999,10,0,23,Taliha,Scheduled Tribes,1,6709,4768,71.1,4,Nyato Rigia,INC,1829,Punji Mara,AC,1386,Mage Kamda,BJP,1209,443,9.29,Lok Dhaba (ECI),official
+AC-AR-1990-024,ar,Arunachal Pradesh,1999,10,0,24,Daporijo,Scheduled Tribes,1,14683,8931,60.8,3,Tadak Dulom,INC,4116,Daklo Nidak,AC,2439,Tapen Siga,IND,2376,1677,18.78,Lok Dhaba (ECI),official
+AC-AR-1990-025,ar,Arunachal Pradesh,1999,10,0,25,Raga,Scheduled Tribes,1,11381,8035,70.6,4,Talo Mugli,INC,4939,Kabak Tacho,IND,2744,Talum Babla,IND,265,2195,27.32,Lok Dhaba (ECI),official
+AC-AR-1990-026,ar,Arunachal Pradesh,1999,10,0,26,Damporijo,Scheduled Tribes,1,9939,8120,81.7,2,Takar Marde,INC,5006,Takar Doni,AC,3114,,,,1892,23.3,Lok Dhaba (ECI),official
+AC-AR-1990-027,ar,Arunachal Pradesh,1999,10,0,27,Liromoba,Scheduled Tribes,1,8835,7146,80.9,2,Lijum Ronya,INC,4316,Gegong Apang,AC,2830,,,,1486,20.79,Lok Dhaba (ECI),official
+AC-AR-1990-028,ar,Arunachal Pradesh,1999,10,0,28,Likabali,Scheduled Tribes,1,7507,5682,75.7,5,Rima Taipodia,INC,1920,Jomde Kena,IND,1775,Kardu Taipodia,NCP,828,145,2.55,Lok Dhaba (ECI),official
+AC-AR-1990-029,ar,Arunachal Pradesh,1999,10,0,29,Basar,Scheduled Tribes,1,14292,10252,71.7,4,Eken Riba,INC,3760,Gojen Gadi,IND,3372,Jobom Basar,AC,1959,388,3.78,Lok Dhaba (ECI),official
+AC-AR-1990-030,ar,Arunachal Pradesh,1999,10,0,30,Along West,Scheduled Tribes,1,8762,7109,81.1,2,Kento Ete,INC,4647,Kirge Eshi,AC,2462,,,,2185,30.74,Lok Dhaba (ECI),official
+AC-AR-1990-031,ar,Arunachal Pradesh,1999,10,0,31,Along East,Scheduled Tribes,1,10319,7326,71.0,3,Kito Sora,INC,3009,Gumli Lollen,NCP,2457,Doi Ado,AC,1860,552,7.53,Lok Dhaba (ECI),official
+AC-AR-1990-032,ar,Arunachal Pradesh,1999,10,0,32,Rumgong,Scheduled Tribes,1,9029,7250,80.3,3,Tamiyo Taga,INC,4031,Dibang Tatak,AC,2673,Karma Jerang,NCP,546,1358,18.73,Lok Dhaba (ECI),official
+AC-AR-1990-033,ar,Arunachal Pradesh,1999,10,0,33,Mechuka,Scheduled Tribes,1,7000,5963,85.2,2,Tadik Chije,INC,3791,Pasang Wangchuk Sona,AC,2172,,,,1619,27.15,Lok Dhaba (ECI),official
+AC-AR-1990-034,ar,Arunachal Pradesh,1999,10,0,34,Tuting-Yinkgkiong,Scheduled Tribes,1,10677,7569,70.9,2,Gegong Apang,AC,4591,Anong Jongkey,INC,2978,,,,1613,21.31,Lok Dhaba (ECI),official
+AC-AR-1990-035,ar,Arunachal Pradesh,1999,10,0,35,Pangin,Scheduled Tribes,1,10467,8535,81.5,3,Tanyong Tatak,INC,4173,Tapang Taloh,BJP,3204,Tahung Tatak,AC,1158,969,11.35,Lok Dhaba (ECI),official
+AC-AR-1990-036,ar,Arunachal Pradesh,1999,10,0,36,Nari-Koyu,Scheduled Tribes,1,5496,4403,80.1,3,Tako Dabi,INC,2994,Tajum Ringu,AC,1403,Talar Doye,IND,6,1591,36.13,Lok Dhaba (ECI),official
+AC-AR-1990-037,ar,Arunachal Pradesh,1999,10,0,37,Pasighat West,Scheduled Tribes,1,10646,7696,72.3,3,Tangor Tapak,INC,3759,Yadap Apang,AC,2296,Tamat Jonnom,BJP,1641,1463,19.01,Lok Dhaba (ECI),official
+AC-AR-1990-038,ar,Arunachal Pradesh,1999,10,0,38,Pasighat East,Scheduled Tribes,1,16157,10834,67.0,3,Ninong Ering,INC,6302,Bosiram Siram,BJP,4350,Onom Taknyo,NCP,182,1952,18.02,Lok Dhaba (ECI),official
+AC-AR-1990-039,ar,Arunachal Pradesh,1999,10,0,39,Mebo,Scheduled Tribes,1,8621,6413,74.4,3,Lombo Tayeng,INC,3612,Katon Borang,AC,2392,Tomkin Borang,NCP,409,1220,19.02,Lok Dhaba (ECI),official
+AC-AR-1990-040,ar,Arunachal Pradesh,1999,10,0,40,Mariyang-Geku,Scheduled Tribes,1,9124,7366,80.7,3,Kabang Borang,INC,3178,J. K. Panggeng,AC,2813,Raising Perme,BJP,1375,365,4.96,Lok Dhaba (ECI),official
+AC-AR-1990-042,ar,Arunachal Pradesh,1999,10,0,42,Dambuk,Scheduled Tribes,1,9352,6739,72.1,2,Roding Pertin,INC,4064,Tony Pertin,AC,2675,,,,1389,20.61,Lok Dhaba (ECI),official
+AC-AR-1990-043,ar,Arunachal Pradesh,1999,10,0,43,Roing,Scheduled Tribes,1,10343,,,1,Mukut Mithi,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-AR-1990-044,ar,Arunachal Pradesh,1999,10,0,44,Tezu,Scheduled Tribes,1,13526,8816,65.2,5,Nakul Chai,INC,3313,Karikho Kri,IND,3089,Khapriso Krong,NCP,1242,224,2.54,Lok Dhaba (ECI),official
+AC-AR-1990-045,ar,Arunachal Pradesh,1999,10,0,45,Hauyuliang,Scheduled Tribes,1,10022,7865,78.5,3,Kalikho Pul,INC,6778,Khuje Drai,BJP,566,Chandolum Chira,AC,521,6212,78.98,Lok Dhaba (ECI),official
+AC-AR-1990-046,ar,Arunachal Pradesh,1999,10,0,46,Chowkham,Scheduled Tribes,1,12431,8100,65.2,3,Indrajit Namchoom,IND,4429,Chow Tewa Mein,INC,3200,Tasaso Yun,BJP,471,1229,15.17,Lok Dhaba (ECI),official
+AC-AR-1990-047,ar,Arunachal Pradesh,1999,10,0,47,Namsai,Scheduled Tribes,1,16076,11300,70.3,4,C. P. Namchoom,INC,6609,Chow Empu Chowpoo,BJP,2219,Chowlik Manpoong,NCP,2195,4390,38.85,Lok Dhaba (ECI),official
+AC-AR-1990-048,ar,Arunachal Pradesh,1999,10,0,48,Lekang,Scheduled Tribes,1,12742,10212,80.1,2,Chow Na Mein,INC,5482,Sotai Kri,BJP,4730,,,,752,7.36,Lok Dhaba (ECI),official
+AC-AR-1990-049,ar,Arunachal Pradesh,1999,10,0,49,Bordumsa-Diyum,,1,10099,7740,76.6,5,C. C. Singpho,INC,2604,Khumral Lungphi,IND,2152,Siongam Singpho,BJP,1549,452,5.84,Lok Dhaba (ECI),official
+AC-AR-1990-050,ar,Arunachal Pradesh,1999,10,0,50,Miao,Scheduled Tribes,1,14637,10307,70.4,2,Samchom Ngemu,INC,5334,Kamlung Mosang,IND,4973,,,,361,3.5,Lok Dhaba (ECI),official
+AC-AR-1990-051,ar,Arunachal Pradesh,1999,10,0,51,Nampong,Scheduled Tribes,1,8721,6032,69.2,2,Setong Sena,INC,3024,Komoli Mosang,BJP,3008,,,,16,0.27,Lok Dhaba (ECI),official
+AC-AR-1990-052,ar,Arunachal Pradesh,1999,10,0,52,Changlang South,Scheduled Tribes,1,4236,3534,83.4,2,Phosum Khimhun,INC,2122,Ngungtim Changmi,BJP,1412,,,,710,20.09,Lok Dhaba (ECI),official
+AC-AR-1990-053,ar,Arunachal Pradesh,1999,10,0,53,Changlang North,Scheduled Tribes,1,10512,7300,69.4,3,Thinghap Taiju,INC,3516,Wangnia Pongte,IND,2522,Tengam Ngemu,BJP,1262,994,13.62,Lok Dhaba (ECI),official
+AC-AR-1990-054,ar,Arunachal Pradesh,1999,10,0,54,Namsang,Scheduled Tribes,1,8396,5025,59.9,2,Wangki Lowang,NCP,2623,Changkom Hondik,INC,2402,,,,221,4.4,Lok Dhaba (ECI),official
+AC-AR-1990-055,ar,Arunachal Pradesh,1999,10,0,55,Khonsa East,Scheduled Tribes,1,8289,,,1,T. L. Rajkumar,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-AR-1990-056,ar,Arunachal Pradesh,1999,10,0,56,Khonsa West,Scheduled Tribes,1,7078,6093,86.1,3,Thajam Aboh,INC,2754,Hangliam Sumnyan,NCP,2208,Sijen Kongkang,BJP,1131,546,8.96,Lok Dhaba (ECI),official
+AC-AR-1990-057,ar,Arunachal Pradesh,1999,10,0,57,Borduria- Bagapani,Scheduled Tribes,1,6571,4565,69.5,2,Lowangcha Wanglat,INC,2289,Wanglin Lowangdong,IND,2276,,,,13,0.28,Lok Dhaba (ECI),official
+AC-AR-1990-058,ar,Arunachal Pradesh,1999,10,0,58,Kanubari,Scheduled Tribes,1,7276,6039,83.0,5,Newlai Tingkhatra,INC,2386,Laichoi Wangpan,IND,1123,Hejam Ponglaham,IND,930,1263,20.91,Lok Dhaba (ECI),official
+AC-AR-1990-059,ar,Arunachal Pradesh,1999,10,0,59,Longding-Pumao,Scheduled Tribes,1,8287,6615,79.8,4,Tingpong Wangham,INC,2567,Thangwang Wangham,NCP,1892,Tanpho Wangnaw,IND,1699,675,10.2,Lok Dhaba (ECI),official
+AC-AR-1990-060,ar,Arunachal Pradesh,1999,10,0,60,Pongchou-Wakka,Scheduled Tribes,1,11863,9355,78.9,2,Anok Wangsa,NCP,4902,Honchun Ngandam,INC,4453,,,,449,4.8,Lok Dhaba (ECI),official
+AC-AR-1990-012,ar,Arunachal Pradesh,2001,,1,12,Pakkekessang,Scheduled Tribes,1,6728,4859,72.2,2,Nyani Natung,INC,3041,Techi Hemu,BJP,1818,,,,1223,25.17,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-AR-1990-024,ar,Arunachal Pradesh,2002,,1,24,Daporijio,Scheduled Tribes,1,14951,9330,62.4,2,Yari Dulom,INC,6141,Daklo Nidak,AC,3189,,,,2952,31.64,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-AR-1990-001,ar,Arunachal Pradesh,2004,10,0,1,Lumla,Scheduled Tribes,1,7007,6169,88.0,2,T. G. Rinpoche,INC,3318,Jambey Wangdi,IND,2851,,,,467,7.57,Lok Dhaba (ECI),official
+AC-AR-1990-002,ar,Arunachal Pradesh,2004,10,0,2,Tawang,Scheduled Tribes,1,8571,6227,72.7,2,Tsewang Dhondup,INC,3786,Thupten Tempa,IND,2441,,,,1345,21.6,Lok Dhaba (ECI),official
+AC-AR-1990-005,ar,Arunachal Pradesh,2004,10,0,5,Kalaktang,Scheduled Tribes,1,8562,5669,66.2,2,Shri Rinchin Khandu Khrimey,IND,3149,Shri D. K. Thongdok,INC,2520,,,,629,11.1,Lok Dhaba (ECI),official
+AC-AR-1990-006,ar,Arunachal Pradesh,2004,10,0,6,Thrizino-Buragaon,Scheduled Tribes,1,10075,6685,66.3,2,Shri Naresh Glow,INC,3366,Shri Govardhan Nimasow,BJP,3319,,,,47,0.7,Lok Dhaba (ECI),official
+AC-AR-1990-007,ar,Arunachal Pradesh,2004,10,0,7,Bomdila,Scheduled Tribes,1,9879,6334,64.1,4,R. T. Khunjuju,BJP,2955,Japu Deru,INC,2417,Prem Khandu Thungon,IND,819,538,8.49,Lok Dhaba (ECI),official
+AC-AR-1990-008,ar,Arunachal Pradesh,2004,10,0,8,Bameng,Scheduled Tribes,1,11179,7288,65.2,2,Kumar Waii,INC,3860,Mekup Dolo,BJP,3428,,,,432,5.93,Lok Dhaba (ECI),official
+AC-AR-1990-009,ar,Arunachal Pradesh,2004,10,0,9,Chayangtajo,Scheduled Tribes,1,11315,7439,65.7,2,Kameng Dolo,BJP,4068,Tara Bagang,INC,3371,,,,697,9.37,Lok Dhaba (ECI),official
+AC-AR-1990-010,ar,Arunachal Pradesh,2004,10,0,10,Seppa East,Scheduled Tribes,1,13896,7415,53.4,2,Atum Welly,INC,3939,Tame Phassang,IND,3476,,,,463,6.24,Lok Dhaba (ECI),official
+AC-AR-1990-011,ar,Arunachal Pradesh,2004,10,0,11,Seppa West,Scheduled Tribes,1,7006,5555,79.3,2,Tani Loffa,BJP,3123,Hari Notung,INC,2432,,,,691,12.44,Lok Dhaba (ECI),official
+AC-AR-1990-012,ar,Arunachal Pradesh,2004,10,0,12,Pakke-Kasang,Scheduled Tribes,1,6360,4942,77.7,2,Techi Hemu,BJP,2898,Niani Natung,INC,2044,,,,854,17.28,Lok Dhaba (ECI),official
+AC-AR-1990-013,ar,Arunachal Pradesh,2004,10,0,13,Itanagar,Scheduled Tribes,1,42595,19475,45.7,3,Shri Kipa Babu,BJP,9575,Shri Lichi Legi,INC,7950,Dr. Biman Natung,NCP,1950,1625,8.34,Lok Dhaba (ECI),official
+AC-AR-1990-014,ar,Arunachal Pradesh,2004,10,0,14,Doimukh,Scheduled Tribes,1,15803,14613,92.5,4,Shri Ngurang Pinch,IND,5243,Shri Taba Hare,BJP,4970,Shri T. C. Teli,INC,3988,273,1.87,Lok Dhaba (ECI),official
+AC-AR-1990-016,ar,Arunachal Pradesh,2004,10,0,16,Yachuli,Scheduled Tribes,1,13987,11383,81.4,3,Nikh Kamin,NCP,6191,Likha Maj,INC,5099,Talla Joram,BJP,93,1092,9.59,Lok Dhaba (ECI),official
+AC-AR-1990-017,ar,Arunachal Pradesh,2004,10,0,17,Ziro-Hapoli,Scheduled Tribes,1,19121,12885,67.4,2,Nani Ribia,IND,7125,Padi Richo,INC,5760,,,,1365,10.59,Lok Dhaba (ECI),official
+AC-AR-1990-018,ar,Arunachal Pradesh,2004,10,0,18,Palin,Scheduled Tribes,1,14056,10198,72.5,2,Balo Raja,BJP,5545,Takam Sanjoy,INC,4653,,,,892,8.75,Lok Dhaba (ECI),official
+AC-AR-1990-019,ar,Arunachal Pradesh,2004,10,0,19,Nyapin,Scheduled Tribes,1,12986,8290,63.8,3,Tatar Kipa,INC,3794,Bamang Felix,AC,3615,Tai Tagak,BJP,881,179,2.16,Lok Dhaba (ECI),official
+AC-AR-1990-020,ar,Arunachal Pradesh,2004,10,0,20,Tali,Scheduled Tribes,1,8577,5800,67.6,2,Takam Sorang,INC,3155,Gichak Thaji Kiogi,BJP,2645,,,,510,8.79,Lok Dhaba (ECI),official
+AC-AR-1990-021,ar,Arunachal Pradesh,2004,10,0,21,Koloriang,Scheduled Tribes,1,11474,7417,64.6,2,Lokam Tasar,IND,3823,Kahfa Bengia,INC,3594,,,,229,3.09,Lok Dhaba (ECI),official
+AC-AR-1990-022,ar,Arunachal Pradesh,2004,10,0,22,Nacho,Scheduled Tribes,1,8456,6301,74.5,4,Tanga Byaling,INC,3235,Tarik Rava,IND,1519,Tai Rai,IND,1063,1716,27.23,Lok Dhaba (ECI),official
+AC-AR-1990-023,ar,Arunachal Pradesh,2004,10,0,23,Taliha,Scheduled Tribes,1,6842,5012,73.2,3,Nyato Rigia,INC,2881,Taning Tasiring,IND,2034,Tara Payeng,BJP,97,847,16.9,Lok Dhaba (ECI),official
+AC-AR-1990-024,ar,Arunachal Pradesh,2004,10,0,24,Daporijo,Scheduled Tribes,1,16848,10064,59.7,3,Daklo Nidak,AC,3652,Yari Dulom,INC,3260,Tapen Siga,BJP,3152,392,3.9,Lok Dhaba (ECI),official
+AC-AR-1990-025,ar,Arunachal Pradesh,2004,10,0,25,Raga,Scheduled Tribes,1,13322,10757,80.8,4,Nido Pavitra,IND,4258,Talo Mugli,BJP,3029,Kabak Tacho,NCP,2092,1229,11.43,Lok Dhaba (ECI),official
+AC-AR-1990-026,ar,Arunachal Pradesh,2004,10,0,26,Dumporijo,Scheduled Tribes,1,11850,8583,72.4,4,Takar Marde,INC,3379,Takar Doni,IND,3224,Yabik Gongo,AC,1103,155,1.81,Lok Dhaba (ECI),official
+AC-AR-1990-027,ar,Arunachal Pradesh,2004,10,0,27,Liromoba,Scheduled Tribes,1,10292,8518,82.8,3,Jarbom Gamlin,INC,4404,Lijum Ronya,IND,3965,Dr. James Mitum Boje,BJP,149,439,5.15,Lok Dhaba (ECI),official
+AC-AR-1990-028,ar,Arunachal Pradesh,2004,10,0,28,Likabali,Scheduled Tribes,1,9298,7098,76.3,2,Jomde Kena,IND,4081,Rima Taipodia,INC,3017,,,,1064,14.99,Lok Dhaba (ECI),official
+AC-AR-1990-029,ar,Arunachal Pradesh,2004,10,0,29,Basar,Scheduled Tribes,1,16537,12046,72.8,2,Sri Gojen Gadi,IND,7755,Sri Eken Riba,INC,4291,,,,3464,28.76,Lok Dhaba (ECI),official
+AC-AR-1990-030,ar,Arunachal Pradesh,2004,10,0,30,Along West,Scheduled Tribes,1,9983,8122,81.4,4,Gadam Ete,INC,3926,Jumbi Bagra,IND,3636,Ige Ete,BJP,529,290,3.57,Lok Dhaba (ECI),official
+AC-AR-1990-031,ar,Arunachal Pradesh,2004,10,0,31,Along East,Scheduled Tribes,1,12012,8625,71.8,3,Kito Sora,INC,4604,Yomto Jini,BJP,3938,Tujo Bagra,IND,83,666,7.72,Lok Dhaba (ECI),official
+AC-AR-1990-032,ar,Arunachal Pradesh,2004,10,0,32,Rumgong,Scheduled Tribes,1,10732,8363,77.9,3,Dibang Tatak,INC,3742,Tamiyo Taga,IND,3254,Karma Jerang,BJP,1367,488,5.84,Lok Dhaba (ECI),official
+AC-AR-1990-033,ar,Arunachal Pradesh,2004,10,0,33,Mechuka,Scheduled Tribes,1,8382,6681,79.7,2,Tadik Chije,INC,3680,Pasang Wangchuk Sona,IND,3001,,,,679,10.16,Lok Dhaba (ECI),official
+AC-AR-1990-034,ar,Arunachal Pradesh,2004,10,0,34,Tuting-Yingkiong,Scheduled Tribes,1,11062,7940,71.8,2,Gegong Apang,INC,6286,Ojing Komboh,BJP,1654,,,,4632,58.34,Lok Dhaba (ECI),official
+AC-AR-1990-035,ar,Arunachal Pradesh,2004,10,0,35,Pangin,Scheduled Tribes,1,12516,9438,75.4,2,Tapang Taloh,BJP,5163,Tanyong Tatak,INC,4275,,,,888,9.41,Lok Dhaba (ECI),official
+AC-AR-1990-036,ar,Arunachal Pradesh,2004,10,0,36,Nari-Koyu,Scheduled Tribes,1,5926,4900,82.7,4,Tako Dabi,INC,1969,Karto Kaye,IND,1754,Tanya Dabi,AC,923,215,4.39,Lok Dhaba (ECI),official
+AC-AR-1990-037,ar,Arunachal Pradesh,2004,10,0,37,Pasighat West,Scheduled Tribes,1,10258,8545,83.3,2,Omak Apang,INC,4894,Tangor Tapak,BJP,3651,,,,1243,14.55,Lok Dhaba (ECI),official
+AC-AR-1990-038,ar,Arunachal Pradesh,2004,10,0,38,Pasighat East,Scheduled Tribes,1,18829,11116,59.0,4,Bosiram Siram,BJP,5267,Ninong Ering,INC,4145,Nanom Jamoh,IND,1596,1122,10.09,Lok Dhaba (ECI),official
+AC-AR-1990-039,ar,Arunachal Pradesh,2004,10,0,39,Mebo,Scheduled Tribes,1,8193,7097,86.6,2,Lombo Tayeng,INC,3607,Ralom Borang,IND,3490,,,,117,1.65,Lok Dhaba (ECI),official
+AC-AR-1990-040,ar,Arunachal Pradesh,2004,10,0,40,Mariyang-Geku,Scheduled Tribes,1,10834,8601,79.4,4,J. K. Panggeng,AC,4376,Kabang Borang,INC,2491,Kangir Jamoh,BJP,879,1885,21.92,Lok Dhaba (ECI),official
+AC-AR-1990-041,ar,Arunachal Pradesh,2004,10,0,41,Anini,Scheduled Tribes,1,4741,3038,64.1,3,Rajesh Tacho,INC,1263,Paro Molo,AC,1003,Tasku Tayu,BJP,772,260,8.56,Lok Dhaba (ECI),official
+AC-AR-1990-042,ar,Arunachal Pradesh,2004,10,0,42,Dambuk,Scheduled Tribes,1,9761,7493,76.8,4,Roding Pertin,IND,3513,Jomin Tayeng,INC,3462,Bassu Perme,BJP,385,51,0.68,Lok Dhaba (ECI),official
+AC-AR-1990-043,ar,Arunachal Pradesh,2004,10,0,43,Roing,Scheduled Tribes,1,9938,6337,63.8,2,Mukut Mithi,INC,3837,Laeta Umbrey,BJP,2500,,,,1337,21.1,Lok Dhaba (ECI),official
+AC-AR-1990-044,ar,Arunachal Pradesh,2004,10,0,44,Tezu,Scheduled Tribes,1,15540,9317,60.0,3,Karikho Kri,IND,5684,Nakul Chai,INC,3272,Gofailum Kri,BJP,361,2412,25.89,Lok Dhaba (ECI),official
+AC-AR-1990-045,ar,Arunachal Pradesh,2004,10,0,45,Hayuliang,Scheduled Tribes,1,9553,7716,80.8,2,Kalikho Pul,INC,4658,Khapriso Krong,BJP,3058,,,,1600,20.74,Lok Dhaba (ECI),official
+AC-AR-1990-046,ar,Arunachal Pradesh,2004,10,0,46,Chowkham,Scheduled Tribes,1,13286,8363,63.0,5,Chow Tewa Mein,BJP,2431,Chow Indrajit Namchoom,IND,1796,Nang Frica Namshum,INC,1721,635,7.59,Lok Dhaba (ECI),official
+AC-AR-1990-047,ar,Arunachal Pradesh,2004,10,0,47,Namsai,Scheduled Tribes,1,19163,13057,68.1,3,Chow Pingthika Namchoom,IND,6069,C. P. Namchoom,INC,5559,Chowlik Manpoong,BJP,1429,510,3.91,Lok Dhaba (ECI),official
+AC-AR-1990-048,ar,Arunachal Pradesh,2004,10,0,48,Lekang,Scheduled Tribes,1,13500,9772,72.4,5,Chowna Mein,INC,5091,Chow Naching Loongchot,IND,2073,Sotai Kri,BJP,1457,3018,30.88,Lok Dhaba (ECI),official
+AC-AR-1990-049,ar,Arunachal Pradesh,2004,10,0,49,Bordumsa-Diyum,,1,12626,9392,74.4,4,C. C. Singpho,INC,3816,Mayong Maio,IND,3272,Lajala Singpho,IND,2027,544,5.79,Lok Dhaba (ECI),official
+AC-AR-1990-050,ar,Arunachal Pradesh,2004,10,0,50,Miao,Scheduled Tribes,1,16018,10523,65.7,2,Kamlung Mossang,INC,5587,K. K. Moklom,IND,4936,,,,651,6.19,Lok Dhaba (ECI),official
+AC-AR-1990-051,ar,Arunachal Pradesh,2004,10,0,51,Nampong,Scheduled Tribes,1,9331,6585,70.6,2,Setong Sena,INC,3910,Komoli Mosang,IND,2675,,,,1235,18.75,Lok Dhaba (ECI),official
+AC-AR-1990-052,ar,Arunachal Pradesh,2004,10,0,52,Changlang South,Scheduled Tribes,1,4711,3985,84.6,2,Phosum Khimhun,IND,1994,Ngungtim Changmi,INC,1991,,,,3,0.08,Lok Dhaba (ECI),official
+AC-AR-1990-053,ar,Arunachal Pradesh,2004,10,0,53,Changlang North,Scheduled Tribes,1,11252,7570,67.3,3,Wangnia Pongte,INC,3356,Thinghap Taiju,IND,2553,Tengam Ngemu,BJP,1661,803,10.61,Lok Dhaba (ECI),official
+AC-AR-1990-054,ar,Arunachal Pradesh,2004,10,0,54,Namsang,Scheduled Tribes,1,8890,5551,62.4,3,Wangki Lowang,INC,3449,Wangpha Lowang,IND,1284,Windong Sawin,IND,818,2165,39.0,Lok Dhaba (ECI),official
+AC-AR-1990-055,ar,Arunachal Pradesh,2004,10,0,55,Khonsa East,Scheduled Tribes,1,9014,5718,63.4,3,Kamthok Lowang,IND,4459,Chopnei Chimyang,AC,1060,T. L. Rajkumar,INC,199,3399,59.44,Lok Dhaba (ECI),official
+AC-AR-1990-056,ar,Arunachal Pradesh,2004,10,0,56,Khonsa West,Scheduled Tribes,1,7739,7061,91.2,3,Thajam Aboh,INC,3239,Yumsem Matey,IND,3134,Hangliam Sumnyan,IND,688,105,1.49,Lok Dhaba (ECI),official
+AC-AR-1990-057,ar,Arunachal Pradesh,2004,10,0,57,Borduria- Bogapani,Scheduled Tribes,1,6082,4888,80.4,2,Wanglin Lowangdong,IND,2909,Lowangcha Wanglat,INC,1979,,,,930,19.03,Lok Dhaba (ECI),official
+AC-AR-1990-058,ar,Arunachal Pradesh,2004,10,0,58,Kanubari,Scheduled Tribes,1,8613,7001,81.3,5,Newlai Tingkhatra,INC,2194,Laichoi Wangpan,NCP,2055,Hejam Ponglaham,IND,1134,139,1.99,Lok Dhaba (ECI),official
+AC-AR-1990-059,ar,Arunachal Pradesh,2004,10,0,59,Longding-Pumao,Scheduled Tribes,1,8727,7343,84.1,5,Thanwang Wangham,NCP,2567,Tingpong Wangham,INC,2188,Tanpho Wangnaw,IND,1603,379,5.16,Lok Dhaba (ECI),official
+AC-AR-1990-060,ar,Arunachal Pradesh,2004,10,0,60,Pongchao-Wakka,Scheduled Tribes,1,12790,11257,88.0,4,Honchun Ngandam,INC,4821,Anok Wangsa,NCP,3324,Nasib Gagang Gapaham,AC,1715,1497,13.3,Lok Dhaba (ECI),official
+AC-AR-1990-043,ar,Arunachal Pradesh,2006,,1,43,Roing,Scheduled Tribes,1,12299,9005,73.2,3,Laeta Umbrey,IND,4572,Datyre Muli,INC,4107,Raje Menjo,BJP,326,465,5.16,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-AR-2009-001,ar,Arunachal Pradesh,2009,9,0,1,Lumla,Scheduled Tribes,1,8022,,,1,Jambey Tashi,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-AR-2009-002,ar,Arunachal Pradesh,2009,9,0,2,Tawang,Scheduled Tribes,1,9812,,,1,Tsewang Dhondup,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-AR-2009-003,ar,Arunachal Pradesh,2009,9,0,3,Mukto,Scheduled Tribes,1,6916,,,1,Dorjee Khandu,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-AR-2009-004,ar,Arunachal Pradesh,2009,9,0,4,Dirang,Scheduled Tribes,1,13760,11703,85.0,2,Phurpa Tsering,PPA,6618,Tsering Gyurme,INC,5085,,,,1533,13.1,Lok Dhaba (ECI),official
+AC-AR-2009-005,ar,Arunachal Pradesh,2009,9,0,5,Kalaktang,Scheduled Tribes,1,9122,7147,78.3,2,Tenzing Norbu Thongdok,INC,4189,Rinchin Khandu Khrimey,NCP,2958,,,,1231,17.22,Lok Dhaba (ECI),official
+AC-AR-2009-006,ar,Arunachal Pradesh,2009,9,0,6,Thrizino-Buragaon,Scheduled Tribes,1,14734,11560,78.5,2,Kumsi Sidisow,PPA,8279,Naresh Glow,INC,3281,,,,4998,43.24,Lok Dhaba (ECI),official
+AC-AR-2009-007,ar,Arunachal Pradesh,2009,9,0,7,Bomdila,Scheduled Tribes,1,11038,7971,72.2,3,R. T. Khunjuju,INC,4062,Japu Deru,NCP,3670,Sambu Siongju,BJP,239,392,4.92,Lok Dhaba (ECI),official
+AC-AR-2009-008,ar,Arunachal Pradesh,2009,9,0,8,Bameng,Scheduled Tribes,1,9330,7930,85.0,2,Kumar Waii,INC,5647,Tagung Neri,AITC,2283,,,,3364,42.42,Lok Dhaba (ECI),official
+AC-AR-2009-009,ar,Arunachal Pradesh,2009,9,0,9,Chayang Tajo,Scheduled Tribes,1,8396,7006,83.4,2,Karya Bagang,AITC,3674,Kameng Dolo,INC,3332,,,,342,4.88,Lok Dhaba (ECI),official
+AC-AR-2009-010,ar,Arunachal Pradesh,2009,9,0,10,Seppa East,Scheduled Tribes,1,11959,9040,75.6,2,Tapuk Taku,AITC,4666,Tame Phassang,INC,4374,,,,292,3.23,Lok Dhaba (ECI),official
+AC-AR-2009-011,ar,Arunachal Pradesh,2009,9,0,11,Seppa West,Scheduled Tribes,1,5534,5255,95.0,2,Tani Loffa,AITC,2783,Hari Notung,INC,2472,,,,311,5.92,Lok Dhaba (ECI),official
+AC-AR-2009-012,ar,Arunachal Pradesh,2009,9,0,12,Pakke Kessang,Scheduled Tribes,1,6426,5703,88.8,2,Atum Welly,INC,2885,Techi Hemu,NCP,2818,,,,67,1.17,Lok Dhaba (ECI),official
+AC-AR-2009-013,ar,Arunachal Pradesh,2009,9,0,13,Itanagar,Scheduled Tribes,1,57979,29556,51.0,5,Shri Techi Kaso,NCP,13443,Shri Kipa Babu,INC,10057,Shri Lichi Legi,BJP,4894,3386,11.46,Lok Dhaba (ECI),official
+AC-AR-2009-014,ar,Arunachal Pradesh,2009,9,0,14,Doimukh,Scheduled Tribes,1,25910,16592,64.0,3,Shri Nabam Rebia,INC,6752,Shri Ngurang Pinch,NCP,6154,Shri T. C. Teli,AITC,3686,598,3.6,Lok Dhaba (ECI),official
+AC-AR-2009-015,ar,Arunachal Pradesh,2009,9,0,15,Sagalee,Scheduled Tribes,1,12005,9600,80.0,2,Shri Nabam Tuki,INC,6646,Sri Tad Tana,NCP,2954,,,,3692,38.46,Lok Dhaba (ECI),official
+AC-AR-2009-016,ar,Arunachal Pradesh,2009,9,0,16,Yachuli,Scheduled Tribes,1,16463,13558,82.3,3,Shri Likha Saaya,INC,5638,Shri Nikh Kamin,AITC,5596,Shri Jotam Toko Takam,PPA,2324,42,0.31,Lok Dhaba (ECI),official
+AC-AR-2009-017,ar,Arunachal Pradesh,2009,9,0,17,Ziro Hapoli,Scheduled Tribes,1,23791,17120,72.0,4,Shri Padi Richo,INC,9569,Nani Ribia,AITC,6697,Shri Kuru Tai,BJP,442,2872,16.78,Lok Dhaba (ECI),official
+AC-AR-2009-018,ar,Arunachal Pradesh,2009,9,0,18,Palin,Scheduled Tribes,1,12919,11418,88.4,3,Takam Tagar,PPA,6015,Balo Raja,INC,5326,Charu Tanam,NCP,77,689,6.03,Lok Dhaba (ECI),official
+AC-AR-2009-019,ar,Arunachal Pradesh,2009,9,0,19,Nyapin,Scheduled Tribes,1,10292,8991,87.4,2,Bamang Felix,NCP,4865,Tatar Kipa,INC,4126,,,,739,8.22,Lok Dhaba (ECI),official
+AC-AR-2009-020,ar,Arunachal Pradesh,2009,9,0,20,Tali,Scheduled Tribes,1,9054,7809,86.2,2,Markio Tado,PPA,5261,Takam Sorang,INC,2548,,,,2713,34.74,Lok Dhaba (ECI),official
+AC-AR-2009-021,ar,Arunachal Pradesh,2009,9,0,21,Koloriang,Scheduled Tribes,1,10788,9091,84.3,2,Lokam Tassar,INC,5095,Kahfa Bengia,NCP,3996,,,,1099,12.09,Lok Dhaba (ECI),official
+AC-AR-2009-022,ar,Arunachal Pradesh,2009,9,0,22,Nacho,Scheduled Tribes,1,8187,6969,85.1,3,Shri Tanga Byaling,INC,4878,Shri Ajit Nacho,BJP,1052,Shri Tapa Garam Baki,NCP,1039,3826,54.9,Lok Dhaba (ECI),official
+AC-AR-2009-023,ar,Arunachal Pradesh,2009,9,0,23,Taliha,Scheduled Tribes,1,8023,6734,83.9,2,Shri Punji Mara,INC,3570,Shri Nyato Rigia,AITC,3164,,,,406,6.03,Lok Dhaba (ECI),official
+AC-AR-2009-024,ar,Arunachal Pradesh,2009,9,0,24,Daporijo,Scheduled Tribes,1,17152,12764,74.4,5,Shri Tapen Siga,BJP,5009,Smti Yari Dulom,INC,3806,Shri Daklo Nidak,AITC,2874,1203,9.42,Lok Dhaba (ECI),official
+AC-AR-2009-025,ar,Arunachal Pradesh,2009,9,0,25,Raga,Scheduled Tribes,1,18037,13434,74.5,3,Sri Nido Pavitra,INC,5460,Shri Aath Tacho Kabak,NCP,4274,Shri Talo Mugli,AITC,3700,1186,8.83,Lok Dhaba (ECI),official
+AC-AR-2009-026,ar,Arunachal Pradesh,2009,9,0,26,Dumporijo,Scheduled Tribes,1,12039,9228,76.7,2,Shri Takar Marde,INC,7493,Shri Lompak Paksok,BJP,1735,,,,5758,62.4,Lok Dhaba (ECI),official
+AC-AR-2009-027,ar,Arunachal Pradesh,2009,9,0,27,Liromoba,Scheduled Tribes,1,11847,9388,79.2,2,Jarbom Gamlin,INC,6640,Bai Gadi,BJP,2748,,,,3892,41.46,Lok Dhaba (ECI),official
+AC-AR-2009-028,ar,Arunachal Pradesh,2009,9,0,28,Likabali,Scheduled Tribes,1,10188,8468,83.1,4,Jomde Kena,INC,3420,Yai Mara,AITC,2527,Gumke Riba,NCP,2477,893,10.55,Lok Dhaba (ECI),official
+AC-AR-2009-029,ar,Arunachal Pradesh,2009,9,0,29,Basar,Scheduled Tribes,1,16904,13864,82.0,3,Gojen Gadi,INC,8438,Dakter Basar,AITC,5317,Yomkar Riba,NCP,109,3121,22.51,Lok Dhaba (ECI),official
+AC-AR-2009-030,ar,Arunachal Pradesh,2009,9,0,30,Along West,Scheduled Tribes,1,11799,10195,86.4,2,Gadam Ete,INC,5113,Duter Padu,AITC,5082,,,,31,0.3,Lok Dhaba (ECI),official
+AC-AR-2009-031,ar,Arunachal Pradesh,2009,9,0,31,Along East,Scheduled Tribes,1,13249,9751,73.6,2,Jarkar Gamlin,INC,5175,Yomto Jini,AITC,4576,,,,599,6.14,Lok Dhaba (ECI),official
+AC-AR-2009-032,ar,Arunachal Pradesh,2009,9,0,32,Rumgong,Scheduled Tribes,1,11620,9436,81.2,4,Tamiyo Taga,BJP,3658,Karma Jerang,JD(U),2915,Dibang Tatak,INC,2749,743,7.87,Lok Dhaba (ECI),official
+AC-AR-2009-033,ar,Arunachal Pradesh,2009,9,0,33,Mechuka,Scheduled Tribes,1,9053,7689,84.9,4,Pasang Dorjee Sona,INC,3973,Tsering Naksang,NCP,2423,Bote Yuto,PPA,1175,1550,20.16,Lok Dhaba (ECI),official
+AC-AR-2009-034,ar,Arunachal Pradesh,2009,9,0,34,Tuting Yingkiong,Scheduled Tribes,1,10712,9019,84.2,3,Alo Libang,NCP,4827,Gegong Apang,INC,3457,Katan Komboh,BJP,735,1370,15.19,Lok Dhaba (ECI),official
+AC-AR-2009-035,ar,Arunachal Pradesh,2009,9,0,35,Pangin,Scheduled Tribes,1,12937,10871,84.0,2,Tapang Taloh,INC,6826,Kaling Jerang,NCP,4045,,,,2781,25.58,Lok Dhaba (ECI),official
+AC-AR-2009-036,ar,Arunachal Pradesh,2009,9,0,36,Nari-Koyu,Scheduled Tribes,1,6854,6054,88.3,2,Tako Dabi,INC,3398,Kenyir Ringu,NCP,2656,,,,742,12.26,Lok Dhaba (ECI),official
+AC-AR-2009-037,ar,Arunachal Pradesh,2009,9,0,37,Pasighat West,Scheduled Tribes,1,12399,10397,83.8,2,Dr. Tangor Tapak,BJP,5529,Omak Apang,INC,4868,,,,661,6.36,Lok Dhaba (ECI),official
+AC-AR-2009-038,ar,Arunachal Pradesh,2009,9,0,38,Pasighat East,Scheduled Tribes,1,20256,14920,73.7,3,Bosiram Siram,INC,8908,Kaling Moyong,NCP,5683,Oyem Dai,BJP,329,3225,21.62,Lok Dhaba (ECI),official
+AC-AR-2009-039,ar,Arunachal Pradesh,2009,9,0,39,Mebo,Scheduled Tribes,1,10732,9697,90.4,2,Ralom Borang,NCP,5142,Lombo Tayeng,INC,4555,,,,587,6.05,Lok Dhaba (ECI),official
+AC-AR-2009-040,ar,Arunachal Pradesh,2009,9,0,40,Mariyang-Geku,Scheduled Tribes,1,10676,9456,88.6,4,J K Panggeng,INC,4165,Raising Perme,NCP,2885,Olom Panyang,AITC,2212,1280,13.54,Lok Dhaba (ECI),official
+AC-AR-2009-041,ar,Arunachal Pradesh,2009,9,0,41,Anini,Scheduled Tribes,1,3738,3379,90.4,2,Rajesh Tacho,INC,1730,Eri Tayu,NCP,1649,,,,81,2.4,Lok Dhaba (ECI),official
+AC-AR-2009-042,ar,Arunachal Pradesh,2009,9,0,42,Dambuk,Scheduled Tribes,1,10672,9804,91.9,2,Jomin Tayeng,NCP,4967,Roding Pertin,INC,4837,,,,130,1.33,Lok Dhaba (ECI),official
+AC-AR-2009-043,ar,Arunachal Pradesh,2009,9,0,43,Roing,Scheduled Tribes,1,11137,9507,85.4,2,Shri Laeta Umbrey,AITC,5170,Smti Pomaya Mithi,INC,4337,,,,833,8.76,Lok Dhaba (ECI),official
+AC-AR-2009-044,ar,Arunachal Pradesh,2009,9,0,44,Tezu,Scheduled Tribes,1,15649,12949,82.8,2,Karikho Kri,INC,8397,Nakul Chai,AITC,4552,,,,3845,29.69,Lok Dhaba (ECI),official
+AC-AR-2009-045,ar,Arunachal Pradesh,2009,9,0,45,Hayuliang,Scheduled Tribes,1,9943,9134,91.9,4,Shri Kalikho Pul,INC,7788,Shri Baritlum Ama,AITC,998,Sh. Banim Kri,BJP,250,6790,74.34,Lok Dhaba (ECI),official
+AC-AR-2009-046,ar,Arunachal Pradesh,2009,9,0,46,Chowkham,Scheduled Tribes,1,13265,10302,77.7,2,Chow Tewa Mein,INC,6279,Chow Chinakong Namchoom,NCP,4023,,,,2256,21.9,Lok Dhaba (ECI),official
+AC-AR-2009-047,ar,Arunachal Pradesh,2009,9,0,47,Namsai,Scheduled Tribes,1,19159,16146,84.3,4,Nang Sati Mein,IND,10477,Chow Pingthika Namchoom,AITC,4778,Chau Ambika Enling,BJP,603,5699,35.3,Lok Dhaba (ECI),official
+AC-AR-2009-048,ar,Arunachal Pradesh,2009,9,0,48,Lekang,Scheduled Tribes,1,14391,12104,84.1,5,Chowna Mein,INC,6896,James Techi Tara,NCP,3950,Sotai Kri,BJP,705,2946,24.34,Lok Dhaba (ECI),official
+AC-AR-2009-049,ar,Arunachal Pradesh,2009,9,0,49,Bordumsa - Diyun,,1,15603,12681,81.3,3,C. C Singpho,INC,6193,Khumral Lungphi,NCP,5238,Siraiong Singpho,BJP,1250,955,7.53,Lok Dhaba (ECI),official
+AC-AR-2009-050,ar,Arunachal Pradesh,2009,9,0,50,Miao,Scheduled Tribes,1,18728,15331,81.9,2,Kamlung Mosang,INC,9151,Samchom Ngemu,NCP,6180,,,,2971,19.38,Lok Dhaba (ECI),official
+AC-AR-2009-051,ar,Arunachal Pradesh,2009,9,0,51,Nampong,Scheduled Tribes,1,7716,7014,90.9,2,Setong Sena,INC,5432,Tosham Mossang,IND,1582,,,,3850,54.89,Lok Dhaba (ECI),official
+AC-AR-2009-052,ar,Arunachal Pradesh,2009,9,0,52,Changlang South,Scheduled Tribes,1,4636,4299,92.7,3,Phosum Khimhun,INC,2904,Tengam Ngemu,AITC,950,Hamjong Tangha,NCP,445,1954,45.45,Lok Dhaba (ECI),official
+AC-AR-2009-053,ar,Arunachal Pradesh,2009,9,0,53,Changlang North,Scheduled Tribes,1,9117,7726,84.7,3,Thinghaap Taiju,INC,4088,Wangnia Pongte,AITC,2834,Happa Taidong,NCP,804,1254,16.23,Lok Dhaba (ECI),official
+AC-AR-2009-054,ar,Arunachal Pradesh,2009,9,0,54,Namsang,Scheduled Tribes,1,9599,7243,75.5,2,Wangki Lowang,INC,4968,Wanglong Rajkumar,NCP,2275,,,,2693,37.18,Lok Dhaba (ECI),official
+AC-AR-2009-055,ar,Arunachal Pradesh,2009,9,0,55,Khonsa East,Scheduled Tribes,1,10360,7658,73.9,4,Kamthok Lowang,AITC,3475,T L Rajkumar,INC,3020,Ngampay Lamaty,PPA,721,455,5.94,Lok Dhaba (ECI),official
+AC-AR-2009-056,ar,Arunachal Pradesh,2009,9,0,56,Khonsa West,Scheduled Tribes,1,8711,7850,90.1,4,Yumsem Matey,INC,4030,Thajam Aboh,AITC,3562,Jitbo Aboh,NCP,143,468,5.96,Lok Dhaba (ECI),official
+AC-AR-2009-057,ar,Arunachal Pradesh,2009,9,0,57,Borduria Bogapani,Scheduled Tribes,1,6864,5942,86.6,2,Wanglin Lowangdong,INC,4034,Tonhang Tongluk,NCP,1908,,,,2126,35.78,Lok Dhaba (ECI),official
+AC-AR-2009-058,ar,Arunachal Pradesh,2009,9,0,58,Kanubari,Scheduled Tribes,1,9926,9048,91.2,2,Newlai Tingkhatra,INC,4859,Gabriel Denwang Wangsu,PPA,4189,,,,670,7.4,Lok Dhaba (ECI),official
+AC-AR-2009-059,ar,Arunachal Pradesh,2009,9,0,59,Longding Pumao,Scheduled Tribes,1,9754,8941,91.7,2,Thangwang Wangham,INC,4763,Tanpho Wangnaw,PPA,4178,,,,585,6.54,Lok Dhaba (ECI),official
+AC-AR-2009-060,ar,Arunachal Pradesh,2009,9,0,60,Pongchau Wakka,Scheduled Tribes,1,14066,12220,86.9,3,Honchun Ngandam,INC,7531,Anok Wangsa,PPA,2976,Kapnai Wangsa,NCP,1713,4555,37.27,Lok Dhaba (ECI),official
+AC-AR-2009-003,ar,Arunachal Pradesh,2011,,1,3,Mukto,Scheduled Tribes,1,6916,,,1,Pema Khandu,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-AR-2009-042,ar,Arunachal Pradesh,2013,,1,42,Dambuk,Scheduled Tribes,1,10672,,,1,Smt. Gum Tayeng,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-AR-2009-058,ar,Arunachal Pradesh,2014,,1,58,Kanubari,Scheduled Tribes,1,10412,9577,92.0,2,Gabriel Denwang Wangsu,INC,5231,Rongnai Maham,BJP,4346,,,,885,9.24,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-AR-2009-001,ar,Arunachal Pradesh,2014,5,0,1,Lumla,Scheduled Tribes,1,8177,7147,87.4,2,Jambey Tashi,INC,4254,Theg Tse Rinpoche,IND,2755,,,,1499,20.97,Lok Dhaba (ECI),official
+AC-AR-2009-002,ar,Arunachal Pradesh,2014,5,0,2,Tawang,Scheduled Tribes,1,10082,7960,79.0,2,Tsering Tashi,IND,6421,Tsewang Dhondup,INC,1367,,,,5054,63.49,Lok Dhaba (ECI),official
+AC-AR-2009-003,ar,Arunachal Pradesh,2014,5,0,3,Mukto,Scheduled Tribes,1,7181,1,,1,Pemakhandu,INC,1,,,,,,,,,Lok Dhaba (ECI),official
+AC-AR-2009-004,ar,Arunachal Pradesh,2014,5,0,4,Dirang,Scheduled Tribes,1,13515,1,,1,Phurpa Tsering,INC,1,,,,,,,,,Lok Dhaba (ECI),official
+AC-AR-2009-005,ar,Arunachal Pradesh,2014,5,0,5,Kalaktang,Scheduled Tribes,1,9156,7967,87.0,3,Tenzing Norbuthongdok,INC,4110,Tsering Sonam,PPA,3401,Dorjeekhanduthongon,BJP,400,709,8.9,Lok Dhaba (ECI),official
+AC-AR-2009-006,ar,Arunachal Pradesh,2014,5,0,6,Thrizino-Buragaon,Scheduled Tribes,1,14071,10918,77.6,2,Kumsi Sidisow,INC,7873,Gandhi Sakrinsow,BJP,2790,,,,5083,46.56,Lok Dhaba (ECI),official
+AC-AR-2009-007,ar,Arunachal Pradesh,2014,5,0,7,Bomdila,Scheduled Tribes,1,10433,8165,78.3,2,Japu Deru,BJP,4345,R. T. Khunjuju,INC,3660,,,,685,8.39,Lok Dhaba (ECI),official
+AC-AR-2009-008,ar,Arunachal Pradesh,2014,5,0,8,Bameng,Scheduled Tribes,1,10016,8450,84.4,3,Kumar Wan,INC,5080,Vijay Sonam,BJP,3221,Madang Sonam,IND,81,1859,22.0,Lok Dhaba (ECI),official
+AC-AR-2009-009,ar,Arunachal Pradesh,2014,5,0,9,Chayang Tajo,Scheduled Tribes,1,9912,8884,89.6,3,Karyabagang,INC,4343,L. K. Yangfo,BJP,3928,Jabring Venia,PPA,535,415,4.67,Lok Dhaba (ECI),official
+AC-AR-2009-010,ar,Arunachal Pradesh,2014,5,0,10,Seppa East,Scheduled Tribes,1,10862,7607,70.0,2,Tapuktaku,INC,5134,Lelunglingfa,BJP,2366,,,,2768,36.39,Lok Dhaba (ECI),official
+AC-AR-2009-011,ar,Arunachal Pradesh,2014,5,0,11,Seppa West,Scheduled Tribes,1,6284,1,,1,Mama Natung,INC,1,,,,,,,,,Lok Dhaba (ECI),official
+AC-AR-2009-012,ar,Arunachal Pradesh,2014,5,0,12,Pakke Kessang,Scheduled Tribes,1,6936,1,,1,Kamengdolo,INC,1,,,,,,,,,Lok Dhaba (ECI),official
+AC-AR-2009-013,ar,Arunachal Pradesh,2014,5,0,13,Itanagar,Scheduled Tribes,1,61245,33955,55.4,5,Techi Kaso,INC,18790,Tamephassang,BJP,13949,Tokosheetal,PPA,418,4841,14.26,Lok Dhaba (ECI),official
+AC-AR-2009-014,ar,Arunachal Pradesh,2014,5,0,14,Doimukh,Scheduled Tribes,1,23580,1,,1,Nabam Rebia,INC,1,,,,,,,,,Lok Dhaba (ECI),official
+AC-AR-2009-015,ar,Arunachal Pradesh,2014,5,0,15,Sagalee,Scheduled Tribes,1,12613,1,,1,Nabam Tuki,INC,1,,,,,,,,,Lok Dhaba (ECI),official
+AC-AR-2009-016,ar,Arunachal Pradesh,2014,5,0,16,Yachuli,Scheduled Tribes,1,15171,13938,91.9,3,Likhasaaya,INC,6685,Taba Nirmali,NCP,6615,Debiatara,BJP,569,70,0.5,Lok Dhaba (ECI),official
+AC-AR-2009-017,ar,Arunachal Pradesh,2014,5,0,17,Ziro Hapoli,Scheduled Tribes,1,21113,16847,79.8,3,Tage Taki,BJP,8885,Padiricho,INC,7666,Michi Tani,NCP,126,1219,7.24,Lok Dhaba (ECI),official
+AC-AR-2009-018,ar,Arunachal Pradesh,2014,5,0,18,Palin,Scheduled Tribes,1,13868,1,,1,Takam Pario,INC,1,,,,,,,,,Lok Dhaba (ECI),official
+AC-AR-2009-019,ar,Arunachal Pradesh,2014,5,0,19,Nyapin,Scheduled Tribes,1,11795,1,,1,Bamang Felix,INC,1,,,,,,,,,Lok Dhaba (ECI),official
+AC-AR-2009-020,ar,Arunachal Pradesh,2014,5,0,20,Tali,Scheduled Tribes,1,11679,8722,74.7,2,Markio Tado,INC,4762,Thaji Gichak Kiogi,NCP,3949,,,,813,9.32,Lok Dhaba (ECI),official
+AC-AR-2009-021,ar,Arunachal Pradesh,2014,5,0,21,Koloriang,Scheduled Tribes,1,12090,9711,80.3,2,Pani Taram,PPA,4974,Lokam Tassar,INC,4697,,,,277,2.85,Lok Dhaba (ECI),official
+AC-AR-2009-022,ar,Arunachal Pradesh,2014,5,0,22,Nacho,Scheduled Tribes,1,10499,1,,1,Tanga Byaling,INC,1,,,,,,,,,Lok Dhaba (ECI),official
+AC-AR-2009-023,ar,Arunachal Pradesh,2014,5,0,23,Taliha,Scheduled Tribes,1,9603,1,,1,Punji Mara,INC,1,,,,,,,,,Lok Dhaba (ECI),official
+AC-AR-2009-024,ar,Arunachal Pradesh,2014,5,0,24,Daporijo,Scheduled Tribes,1,17038,12618,74.1,2,Dikto Yekar,INC,6278,Tapensiga,BJP,6241,,,,37,0.29,Lok Dhaba (ECI),official
+AC-AR-2009-025,ar,Arunachal Pradesh,2014,5,0,25,Raga,Scheduled Tribes,1,15637,12920,82.6,2,Tamar Murtem,BJP,6401,Nido Pavitra,INC,6380,,,,21,0.16,Lok Dhaba (ECI),official
+AC-AR-2009-026,ar,Arunachal Pradesh,2014,5,0,26,Dumporijo,Scheduled Tribes,1,11618,9711,83.6,2,Paknga Bage,IND,5500,Takar Marde,INC,4143,,,,1357,13.97,Lok Dhaba (ECI),official
+AC-AR-2009-027,ar,Arunachal Pradesh,2014,5,0,27,Liromoba,Scheduled Tribes,1,11637,9835,84.5,3,Jarbom Gamlin,INC,5483,Baigadi,BJP,4179,Johnytali,NPF,135,1304,13.26,Lok Dhaba (ECI),official
+AC-AR-2009-028,ar,Arunachal Pradesh,2014,5,0,28,Likabali,Scheduled Tribes,1,10253,8596,83.8,4,Jomde Kena,INC,3524,Yaimara,IND,2972,Gumke Riba,BJP,1930,552,6.42,Lok Dhaba (ECI),official
+AC-AR-2009-029,ar,Arunachal Pradesh,2014,5,0,29,Basar,Scheduled Tribes,1,16354,12766,78.1,2,Gojen Gadi,INC,7206,Togo Basar,PPA,5407,,,,1799,14.09,Lok Dhaba (ECI),official
+AC-AR-2009-030,ar,Arunachal Pradesh,2014,5,0,30,Along West,Scheduled Tribes,1,11915,10194,85.6,3,Tumkebagra,BJP,6312,Gadam Ete,INC,3726,Geliete,NPF,124,2586,25.37,Lok Dhaba (ECI),official
+AC-AR-2009-031,ar,Arunachal Pradesh,2014,5,0,31,Along East,Scheduled Tribes,1,12384,9900,79.9,4,Jarkargamlin,INC,4409,Tummarbagra,NCP,3477,Yomtojini,BJP,1947,932,9.41,Lok Dhaba (ECI),official
+AC-AR-2009-032,ar,Arunachal Pradesh,2014,5,0,32,Rumgong,Scheduled Tribes,1,10593,9058,85.5,2,Tamiyo Tag A,BJP,4609,Talemtaboh,INC,4419,,,,190,2.1,Lok Dhaba (ECI),official
+AC-AR-2009-033,ar,Arunachal Pradesh,2014,5,0,33,Mechuka,Scheduled Tribes,1,9330,7922,84.9,4,Pasang Dorjee Sona,PPA,3825,Tori Ragyor,INC,3779,Maling Koje,BJP,238,46,0.58,Lok Dhaba (ECI),official
+AC-AR-2009-034,ar,Arunachal Pradesh,2014,5,0,34,Tuting Yingkiong,Scheduled Tribes,1,11339,9381,82.7,2,Alolibang,INC,4834,Gegongapang,BJP,4470,,,,364,3.88,Lok Dhaba (ECI),official
+AC-AR-2009-035,ar,Arunachal Pradesh,2014,5,0,35,Pangin,Scheduled Tribes,1,12691,10843,85.4,3,Tapangtaloh,INC,5652,Ojing Tasing,BJP,5046,Tayamsiram,IND,125,606,5.59,Lok Dhaba (ECI),official
+AC-AR-2009-036,ar,Arunachal Pradesh,2014,5,0,36,Nari-Koyu,Scheduled Tribes,1,6958,6171,88.7,2,Kentorina,BJP,3264,Takodabi,INC,2875,,,,389,6.3,Lok Dhaba (ECI),official
+AC-AR-2009-037,ar,Arunachal Pradesh,2014,5,0,37,Pasighat West,Scheduled Tribes,1,12418,10476,84.4,2,Tatung Jamoh,INC,5589,Tangortapak,BJP,4755,,,,834,7.96,Lok Dhaba (ECI),official
+AC-AR-2009-038,ar,Arunachal Pradesh,2014,5,0,38,Pasighat East,Scheduled Tribes,1,19201,15415,80.3,2,Kalingmoyong,BJP,7664,Bosiramsiram,INC,7614,,,,50,0.32,Lok Dhaba (ECI),official
+AC-AR-2009-039,ar,Arunachal Pradesh,2014,5,0,39,Mebo,Scheduled Tribes,1,10265,1,,1,Lombotayeng,INC,1,,,,,,,,,Lok Dhaba (ECI),official
+AC-AR-2009-040,ar,Arunachal Pradesh,2014,5,0,40,Mariyang-Geku,Scheduled Tribes,1,10114,9126,90.2,5,Olom Panyang,BJP,4198,J. K. Panggeng,INC,4189,Thomas Borang,PPA,321,9,0.1,Lok Dhaba (ECI),official
+AC-AR-2009-041,ar,Arunachal Pradesh,2014,5,0,41,Anini,Scheduled Tribes,1,4059,3500,86.2,2,Rajeshtacho,INC,1829,Eritayu,BJP,1637,,,,192,5.49,Lok Dhaba (ECI),official
+AC-AR-2009-042,ar,Arunachal Pradesh,2014,5,0,42,Dambuk,Scheduled Tribes,1,11244,9950,88.5,3,Gumtayeng,INC,5473,Rodingpertin,BJP,4284,Gotemtayeng,NPF,131,1189,11.95,Lok Dhaba (ECI),official
+AC-AR-2009-043,ar,Arunachal Pradesh,2014,5,0,43,Roing,Scheduled Tribes,1,12174,9679,79.5,3,Mutchumithi,INC,5434,Laetaumbrey,PPA,3249,Malolinggi,BJP,905,2185,22.57,Lok Dhaba (ECI),official
+AC-AR-2009-044,ar,Arunachal Pradesh,2014,5,0,44,Tezu,Scheduled Tribes,1,16625,14019,84.3,2,Dr. Mohesh Chai,BJP,7147,Karikho Kri,INC,6666,,,,481,3.43,Lok Dhaba (ECI),official
+AC-AR-2009-045,ar,Arunachal Pradesh,2014,5,0,45,Hayuliang,Scheduled Tribes,1,10747,9361,87.1,3,Kalikhopul,INC,7272,Banimkri,BJP,1502,Ejensoyun,PPA,441,5770,61.64,Lok Dhaba (ECI),official
+AC-AR-2009-046,ar,Arunachal Pradesh,2014,5,0,46,Chowkham,Scheduled Tribes,1,13097,10017,76.5,4,Chow Tewa Mein,INC,5578,Sotaikri,BJP,2684,Chowrajanam Namchoom,IND,802,2894,28.89,Lok Dhaba (ECI),official
+AC-AR-2009-047,ar,Arunachal Pradesh,2014,5,0,47,Namsai,Scheduled Tribes,1,20552,16899,82.2,2,Zingnu Namchoom,INC,10402,Chow Pingthika Namchoom,BJP,6091,,,,4311,25.51,Lok Dhaba (ECI),official
+AC-AR-2009-048,ar,Arunachal Pradesh,2014,5,0,48,Lekang,Scheduled Tribes,1,15109,13351,88.4,5,Chownamein,INC,6337,Bidataku,PPA,5158,Tapebagra,BJP,1292,1179,8.83,Lok Dhaba (ECI),official
+AC-AR-2009-049,ar,Arunachal Pradesh,2014,5,0,49,Bordumsa - Diyun,,1,15172,12768,84.2,4,Nikhkamin,PPA,5309,C. C. Singpho,INC,3981,Mayong Maio,NCP,2363,1328,10.4,Lok Dhaba (ECI),official
+AC-AR-2009-050,ar,Arunachal Pradesh,2014,5,0,50,Miao,Scheduled Tribes,1,17890,14004,78.3,2,Kamlung Mosang,INC,8806,Chomjong Haidley,BJP,4982,,,,3824,27.31,Lok Dhaba (ECI),official
+AC-AR-2009-051,ar,Arunachal Pradesh,2014,5,0,51,Nampong,Scheduled Tribes,1,8306,7126,85.8,3,Laisam Simai,BJP,3529,Setongsena,INC,3326,Tosham Mossang,NPF,176,203,2.85,Lok Dhaba (ECI),official
+AC-AR-2009-052,ar,Arunachal Pradesh,2014,5,0,52,Changlang South,Scheduled Tribes,1,4932,4568,92.6,2,Phosum Khimhum,INC,3235,John Jugli,NCP,1241,,,,1994,43.65,Lok Dhaba (ECI),official
+AC-AR-2009-053,ar,Arunachal Pradesh,2014,5,0,53,Changlang North,Scheduled Tribes,1,9191,7444,81.0,4,Tesam Pongte,BJP,3486,Thinghaap Taiju,INC,2449,Nongming Kambalongchang,NCP,1211,1037,13.93,Lok Dhaba (ECI),official
+AC-AR-2009-054,ar,Arunachal Pradesh,2014,5,0,54,Namsang,Scheduled Tribes,1,9399,6882,73.2,3,Wangkilowang,INC,2956,Wanglong Rajkumar,BJP,2040,Arun Namati,PPA,1760,916,13.31,Lok Dhaba (ECI),official
+AC-AR-2009-055,ar,Arunachal Pradesh,2014,5,0,55,Khonsa East,Scheduled Tribes,1,10283,7478,72.7,3,Wanglam Sawin,PPA,3169,T. L. Raj Kumar,BJP,2292,Kamthok Lowang,INC,1911,877,11.73,Lok Dhaba (ECI),official
+AC-AR-2009-056,ar,Arunachal Pradesh,2014,5,0,56,Khonsa West,Scheduled Tribes,1,9396,8644,92.0,4,Tirongaboh,PPA,3898,Yumsem Matey,INC,1990,Thajamaboh,BJP,1361,1908,22.07,Lok Dhaba (ECI),official
+AC-AR-2009-057,ar,Arunachal Pradesh,2014,5,0,57,Borduria Bogapani,Scheduled Tribes,1,7103,6336,89.2,5,Wanglin Lowangdong,INC,2253,Lowangchawanglat,BJP,1939,Jowang Hosai,IND,1102,314,4.96,Lok Dhaba (ECI),official
+AC-AR-2009-058,ar,Arunachal Pradesh,2014,5,0,58,Kanubari,Scheduled Tribes,1,10412,9582,92.0,3,Newlai Tingkhatra,INC,3383,Rongnai Maham,BJP,3334,Gabriel Denwangwangsu,IND,2756,49,0.51,Lok Dhaba (ECI),official
+AC-AR-2009-059,ar,Arunachal Pradesh,2014,5,0,59,Longding Pumao,Scheduled Tribes,1,10042,9028,89.9,4,Thangwangwangham,INC,4341,Tanpho Wangnaw,BJP,3966,Pongsasaham,NCP,292,375,4.15,Lok Dhaba (ECI),official
+AC-AR-2009-060,ar,Arunachal Pradesh,2014,5,0,60,Pongchau Wakka,Scheduled Tribes,1,13985,12422,88.8,5,Honchun Ngandam,INC,5432,Longwang Wangham,PPA,3394,Holai Wangsa,BJP,2267,2038,16.41,Lok Dhaba (ECI),official
+AC-AR-2009-027,ar,Arunachal Pradesh,2015,,1,27,Liromoba,Scheduled Tribes,1,11637,10481,90.1,5,Nyamar Karbak,INC,3808,Bai Gadi,BJP,3689,Lijum Ronya,IND,2589,119,1.14,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-AR-2009-045,ar,Arunachal Pradesh,2016,,1,45,Hayuliang,Scheduled Tribes,1,10747,9710,90.3,2,Dasanglu Pul,BJP,5326,Yompi Kri,IND,4384,,,,942,9.7,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-AR-2009-056,ar,Arunachal Pradesh,2019,,1,56,Khonsa West,Scheduled Tribes,1,10186,9647,94.7,3,Smt. Chakat Aboh,IND,5705,Shri Azet Homtok,IND,3818,Nota,IND,124,1887,19.56,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-AR-2009-001,ar,Arunachal Pradesh,2019,4,0,1,Lumla,Scheduled Tribes,1,8918,7991,89.6,2,Jambey Tashi,BJP,4567,Jampa Thirnly Kunkhap,NPEP,3279,,,,1288,16.12,Lok Dhaba (ECI),official
+AC-AR-2009-002,ar,Arunachal Pradesh,2019,4,0,2,Tawang,Scheduled Tribes,1,9970,7623,76.5,2,Tsering Tashi,BJP,5547,Thupten Tempa,INC,1955,,,,3592,47.12,Lok Dhaba (ECI),official
+AC-AR-2009-003,ar,Arunachal Pradesh,2019,4,0,3,Mukto,Scheduled Tribes,1,7342,6084,82.9,2,Pema Khandu,BJP,4304,Thupten Kunphen,INC,1685,,,,2619,43.05,Lok Dhaba (ECI),official
+AC-AR-2009-004,ar,Arunachal Pradesh,2019,4,0,4,Dirang,Scheduled Tribes,1,14020,,,1,Shri Phurpa Tsering,BJP,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-AR-2009-005,ar,Arunachal Pradesh,2019,4,0,5,Kalaktang,Scheduled Tribes,1,9637,8393,87.1,2,Shri Dorjee Wangdi Kharma,JD(U),5026,Shri Tenzing Norbu Thongdok,BJP,3254,,,,1772,21.11,Lok Dhaba (ECI),official
+AC-AR-2009-006,ar,Arunachal Pradesh,2019,4,0,6,Thrizino-Buragaon,Scheduled Tribes,1,13166,10533,80.0,2,Kumsi Sidisow,BJP,8772,Kalo Dususow,INC,1637,,,,7135,67.74,Lok Dhaba (ECI),official
+AC-AR-2009-007,ar,Arunachal Pradesh,2019,4,0,7,Bomdila,Scheduled Tribes,1,10062,8059,80.1,4,Shri Dongru Siongju,JD(U),2994,Shri Japu Deru,BJP,2761,Shri Aju Khonjuju,NPEP,1652,233,2.89,Lok Dhaba (ECI),official
+AC-AR-2009-008,ar,Arunachal Pradesh,2019,4,0,8,Bameng,Scheduled Tribes,1,11094,9774,88.1,2,Goruk Pordung,BJP,5043,Kumar Waii,NPEP,4650,,,,393,4.02,Lok Dhaba (ECI),official
+AC-AR-2009-009,ar,Arunachal Pradesh,2019,4,0,9,Chayang Tajo,Scheduled Tribes,1,11878,10361,87.2,3,Hayeng Mangfi,JD(U),5435,Laching Kacha Yangfo,BJP,4801,Joro Doka,INC,82,634,6.12,Lok Dhaba (ECI),official
+AC-AR-2009-010,ar,Arunachal Pradesh,2019,4,0,10,Seppa East,Scheduled Tribes,1,10328,8397,81.3,2,Tapuk Taku,NPEP,4184,Ealing Tallang,BJP,4155,,,,29,0.35,Lok Dhaba (ECI),official
+AC-AR-2009-011,ar,Arunachal Pradesh,2019,4,0,11,Seppa West,Scheduled Tribes,1,7291,6669,91.5,3,Mama Natung,BJP,4059,Tani Loffa,JD(U),2505,Sorsomi Degio,INC,54,1554,23.3,Lok Dhaba (ECI),official
+AC-AR-2009-012,ar,Arunachal Pradesh,2019,4,0,12,Pakke Kessang,Scheduled Tribes,1,7936,6880,86.7,2,Biyuram Wahge,BJP,4506,Atum Welly,INC,2284,,,,2222,32.3,Lok Dhaba (ECI),official
+AC-AR-2009-013,ar,Arunachal Pradesh,2019,4,0,13,Itanagar,Scheduled Tribes,1,61252,27451,44.8,5,Techi Kaso,JD(U),12162,Kipa Babu,BJP,11860,Yumlam Achung,INC,2173,302,1.1,Lok Dhaba (ECI),official
+AC-AR-2009-014,ar,Arunachal Pradesh,2019,4,0,14,Doimukh,Scheduled Tribes,1,21938,16191,73.8,3,Tana Hali Tara,BJP,8403,Nabam Vivek,NPEP,6018,Nabam Rana,INC,1623,2385,14.73,Lok Dhaba (ECI),official
+AC-AR-2009-015,ar,Arunachal Pradesh,2019,4,0,15,Sagalee,Scheduled Tribes,1,12750,10892,85.4,3,Nabam Tuki,INC,4886,Tarh Hari,NPEP,3565,Dominic Tadar,BJP,2385,1321,12.13,Lok Dhaba (ECI),official
+AC-AR-2009-016,ar,Arunachal Pradesh,2019,4,0,16,Yachuli,Scheduled Tribes,1,15976,,,1,Taba Tedir,BJP,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-AR-2009-017,ar,Arunachal Pradesh,2019,4,0,17,Ziro Hapoli,Scheduled Tribes,1,23349,18199,77.9,2,Tage Taki,BJP,9853,Nani Ribia,INC,8079,,,,1774,9.75,Lok Dhaba (ECI),official
+AC-AR-2009-018,ar,Arunachal Pradesh,2019,4,0,18,Palin,Scheduled Tribes,1,14670,12736,86.8,3,Balo Raja,BJP,5727,Takam Pario,INC,4997,Byabang Taj,JD(U),1904,730,5.73,Lok Dhaba (ECI),official
+AC-AR-2009-019,ar,Arunachal Pradesh,2019,4,0,19,Nyapin,Scheduled Tribes,1,12825,10892,84.9,2,Bamang Felix,BJP,5517,Tai Nikio,INC,5363,,,,154,1.41,Lok Dhaba (ECI),official
+AC-AR-2009-020,ar,Arunachal Pradesh,2019,4,0,20,Tali,Scheduled Tribes,1,13123,10964,83.5,3,Jikke Tako,JD(U),5518,Thaji Gichak Kiogi,BJP,5413,Dayum Para,INC,24,105,0.96,Lok Dhaba (ECI),official
+AC-AR-2009-021,ar,Arunachal Pradesh,2019,4,0,21,Koloriang,Scheduled Tribes,1,12690,11078,87.3,2,Lokam Tassar,BJP,5748,Pani Taram,NPEP,5292,,,,456,4.12,Lok Dhaba (ECI),official
+AC-AR-2009-022,ar,Arunachal Pradesh,2019,4,0,22,Nacho,Scheduled Tribes,1,10970,9466,86.3,2,Nakap Nalo,BJP,5053,Tanga Byaling,INC,4355,,,,698,7.37,Lok Dhaba (ECI),official
+AC-AR-2009-023,ar,Arunachal Pradesh,2019,4,0,23,Taliha,Scheduled Tribes,1,10377,8983,86.6,3,Nyato Rigia,BJP,5024,Rudham Sindhu,NPEP,3821,Gamto Nayam,INC,110,1203,13.39,Lok Dhaba (ECI),official
+AC-AR-2009-024,ar,Arunachal Pradesh,2019,4,0,24,Daporijo,Scheduled Tribes,1,16507,12373,75.0,4,Taniya Soki,BJP,6019,Dikto Yekar,JD(U),5897,Togam Tamin,INC,233,122,0.99,Lok Dhaba (ECI),official
+AC-AR-2009-025,ar,Arunachal Pradesh,2019,4,0,25,Raga,Scheduled Tribes,1,15441,13012,84.3,6,Tarin Dakpe,NPEP,3385,Nido Pavitra,PPA,3219,Takum Kabak,JD(S),3189,166,1.28,Lok Dhaba (ECI),official
+AC-AR-2009-026,ar,Arunachal Pradesh,2019,4,0,26,Dumporijo,Scheduled Tribes,1,11709,9840,84.0,3,Rode Bui,BJP,4635,Paknga Bage,NPEP,3657,Gumjum Haider,JD(U),1509,978,9.94,Lok Dhaba (ECI),official
+AC-AR-2009-027,ar,Arunachal Pradesh,2019,4,0,27,Liromoba,Scheduled Tribes,1,12355,10759,87.1,4,Nyamar Karbak,BJP,5616,Jarpum Gamlin,NPEP,4870,Marjum Karbak,INC,130,746,6.93,Lok Dhaba (ECI),official
+AC-AR-2009-028,ar,Arunachal Pradesh,2019,4,0,28,Likabali,Scheduled Tribes,1,11314,9690,85.7,5,Kardo Nyigyor,PPA,3714,Tapak Lendo,BJP,3536,Mimar Nyodu,INC,1809,178,1.84,Lok Dhaba (ECI),official
+AC-AR-2009-029,ar,Arunachal Pradesh,2019,4,0,29,Basar,Scheduled Tribes,1,17467,13350,76.4,4,Gokar Basar,NPEP,6626,Gojen Gadi,BJP,6386,Marpin Basar,INC,205,240,1.8,Lok Dhaba (ECI),official
+AC-AR-2009-030,ar,Arunachal Pradesh,2019,4,0,30,Along West,Scheduled Tribes,1,13266,11654,87.8,4,Tumke Bagra,BJP,6000,Topin Ete,JD(U),5034,Nyadar Loya,JD(S),385,966,8.29,Lok Dhaba (ECI),official
+AC-AR-2009-031,ar,Arunachal Pradesh,2019,4,0,31,Along East,Scheduled Tribes,1,13322,,,1,Kento Jini,BJP,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-AR-2009-032,ar,Arunachal Pradesh,2019,4,0,32,Rumgong,Scheduled Tribes,1,11286,10141,89.8,3,Talem Taboh,JD(U),4949,Tamiyo Taga,BJP,4864,Tahang Taggu,NPEP,274,85,0.84,Lok Dhaba (ECI),official
+AC-AR-2009-033,ar,Arunachal Pradesh,2019,4,0,33,Mechuka,Scheduled Tribes,1,9501,8489,89.3,2,Pasang Dorjee Sona,BJP,4261,Tori Ragyor,NPEP,4193,,,,68,0.8,Lok Dhaba (ECI),official
+AC-AR-2009-034,ar,Arunachal Pradesh,2019,4,0,34,Tuting Yingkiong,Scheduled Tribes,1,12265,10368,84.5,3,Alo Libang,BJP,5800,Gegong Apang,JD(S),4191,Tsepa Wangchuk Khamba,PPA,328,1609,15.52,Lok Dhaba (ECI),official
+AC-AR-2009-035,ar,Arunachal Pradesh,2019,4,0,35,Pangin,Scheduled Tribes,1,13045,11299,86.6,2,Ojing Tasing,BJP,7647,Tapang Taloh,INC,3595,,,,4052,35.86,Lok Dhaba (ECI),official
+AC-AR-2009-036,ar,Arunachal Pradesh,2019,4,0,36,Nari-Koyu,Scheduled Tribes,1,7536,6678,88.6,3,Kento Rina,BJP,2489,Tojir Kadu,INC,2273,Karto Kaye,NPEP,1881,216,3.23,Lok Dhaba (ECI),official
+AC-AR-2009-037,ar,Arunachal Pradesh,2019,4,0,37,Pasighat West,Scheduled Tribes,1,13322,12112,90.9,3,Ninong Ering,INC,5210,Er. Tatung Jamoh,BJP,4639,Tapang Taloh,JD(S),2210,571,4.71,Lok Dhaba (ECI),official
+AC-AR-2009-038,ar,Arunachal Pradesh,2019,4,0,38,Pasighat East,Scheduled Tribes,1,20842,16894,81.1,3,Kaling Moyong,BJP,8851,Bosiram Siram,INC,7609,Ennong Ering,PPA,314,1242,7.35,Lok Dhaba (ECI),official
+AC-AR-2009-039,ar,Arunachal Pradesh,2019,4,0,39,Mebo,Scheduled Tribes,1,10872,10223,94.0,3,Lombo Tayeng,INC,5238,Dr. Dangi Perme,BJP,4866,Shoney Pertin,NPEP,81,372,3.64,Lok Dhaba (ECI),official
+AC-AR-2009-040,ar,Arunachal Pradesh,2019,4,0,40,Mariyang-Geku,Scheduled Tribes,1,10727,10111,94.3,4,Kanggong Taku,JD(U),5366,Anong Perme,BJP,4106,J. K Panggeng,INC,392,1260,12.46,Lok Dhaba (ECI),official
+AC-AR-2009-041,ar,Arunachal Pradesh,2019,4,0,41,Anini,Scheduled Tribes,1,4287,3744,87.3,2,Mopi Mihu,BJP,2416,Singe Milli,INC,1282,,,,1134,30.29,Lok Dhaba (ECI),official
+AC-AR-2009-042,ar,Arunachal Pradesh,2019,4,0,42,Dambuk,Scheduled Tribes,1,11913,10710,89.9,3,Gum Tayeng,BJP,5584,Tony Pertin,NPEP,4711,Vijay Pertin,INC,292,873,8.15,Lok Dhaba (ECI),official
+AC-AR-2009-043,ar,Arunachal Pradesh,2019,4,0,43,Roing,Scheduled Tribes,1,12238,9795,80.0,3,Mutchu Mithi,NPEP,4950,Laeta Umbrey,BJP,4550,Etra Linggi,INC,174,400,4.08,Lok Dhaba (ECI),official
+AC-AR-2009-044,ar,Arunachal Pradesh,2019,4,0,44,Tezu,Scheduled Tribes,1,18886,16300,86.3,3,Karikho Kri,IND,7538,Dr. Mohesh Chai,BJP,7383,Nuney Tayang,INC,1088,155,0.95,Lok Dhaba (ECI),official
+AC-AR-2009-045,ar,Arunachal Pradesh,2019,4,0,45,Hayuliang,Scheduled Tribes,1,12275,11129,90.7,2,Dasanglu Pul,BJP,6149,Lupalum Kri,INC,4817,,,,1332,11.97,Lok Dhaba (ECI),official
+AC-AR-2009-046,ar,Arunachal Pradesh,2019,4,0,46,Chowkham,Scheduled Tribes,1,14084,10859,77.1,2,Chowna Mein,BJP,8908,Khunang Kri,INC,1617,,,,7291,67.14,Lok Dhaba (ECI),official
+AC-AR-2009-047,ar,Arunachal Pradesh,2019,4,0,47,Namsai,Scheduled Tribes,1,22858,19189,84.0,4,Chau Zingnu Namchoom,BJP,13392,Shri Mualin Agan,NPEP,2637,Dr. Chow Kedar Gohain,INC,1901,10755,56.05,Lok Dhaba (ECI),official
+AC-AR-2009-048,ar,Arunachal Pradesh,2019,4,0,48,Lekang,Scheduled Tribes,1,18522,15976,86.2,7,Jummum Ete Deori,BJP,8980,Takam Sanjoy,INC,3487,Bida Taku,IND,988,5493,34.38,Lok Dhaba (ECI),official
+AC-AR-2009-049,ar,Arunachal Pradesh,2019,4,0,49,Bordumsa - Diyun,,1,18509,16228,87.7,10,Somlung Mossang,IND,6330,Jawra Maio,BJP,3951,Nikh Kamin,NPEP,3783,2379,14.66,Lok Dhaba (ECI),official
+AC-AR-2009-050,ar,Arunachal Pradesh,2019,4,0,50,Miao,Scheduled Tribes,1,19974,15901,79.6,2,Kamlung Mosang,BJP,9760,Chatu Longri,INC,5904,,,,3856,24.25,Lok Dhaba (ECI),official
+AC-AR-2009-051,ar,Arunachal Pradesh,2019,4,0,51,Nampong,Scheduled Tribes,1,8966,7908,88.2,3,Laisam Simai,BJP,3761,Tainan James Jugli,NPEP,2251,Komoli Mosang,INC,1787,1510,19.09,Lok Dhaba (ECI),official
+AC-AR-2009-052,ar,Arunachal Pradesh,2019,4,0,52,Changlang South,Scheduled Tribes,1,5720,5172,90.4,2,Phosum Khimhun,BJP,2848,Latlang Tangha,INC,2265,,,,583,11.27,Lok Dhaba (ECI),official
+AC-AR-2009-053,ar,Arunachal Pradesh,2019,4,0,53,Changlang North,Scheduled Tribes,1,9468,7925,83.7,2,Tesam Pongte,BJP,5417,Thinghaap Taiju,INC,2402,,,,3015,38.04,Lok Dhaba (ECI),official
+AC-AR-2009-054,ar,Arunachal Pradesh,2019,4,0,54,Namsang,Scheduled Tribes,1,9186,7102,77.3,4,Wangki Lowang,BJP,3202,Ngonglin Boi,JD(U),1520,Tawang Lowang,NPEP,1466,1682,23.68,Lok Dhaba (ECI),official
+AC-AR-2009-055,ar,Arunachal Pradesh,2019,4,0,55,Khonsa East,Scheduled Tribes,1,9438,7466,79.1,3,Wanglam Sawin,BJP,5051,Danhang Phuksa,NPEP,1670,Wangman Lowangcha,JD(S),703,3381,45.29,Lok Dhaba (ECI),official
+AC-AR-2009-056,ar,Arunachal Pradesh,2019,4,0,56,Khonsa West,Scheduled Tribes,1,10293,9693,94.2,2,Tirong Aboh,NPEP,5366,Phawang Lowang,BJP,4311,,,,1055,10.88,Lok Dhaba (ECI),official
+AC-AR-2009-057,ar,Arunachal Pradesh,2019,4,0,57,Borduria Bogapani,Scheduled Tribes,1,8218,7526,91.6,6,Wanglin Lowangdong,INC,2499,Jowang Hosai,BJP,2402,Sephua Wangsu,IND,1551,97,1.29,Lok Dhaba (ECI),official
+AC-AR-2009-058,ar,Arunachal Pradesh,2019,4,0,58,Kanubari,Scheduled Tribes,1,11155,10174,91.2,3,Gabriel Denwang Wangsu,BJP,6707,Nokchai Boham,INC,2471,Manhang Loham,IND,942,4236,41.64,Lok Dhaba (ECI),official
+AC-AR-2009-059,ar,Arunachal Pradesh,2019,4,0,59,Longding Pumao,Scheduled Tribes,1,11683,10534,90.2,5,Tanpho Wangnaw,BJP,4463,Thangwang Wangham,NPEP,3768,Noksa Saham,INC,1503,695,6.6,Lok Dhaba (ECI),official
+AC-AR-2009-060,ar,Arunachal Pradesh,2019,4,0,60,Pongchau Wakka,Scheduled Tribes,1,13504,12488,92.5,3,Honchun Ngandam,BJP,6837,Thangkai Khusumchai,INC,3099,Longwang Wangham,PPA,2473,3738,29.93,Lok Dhaba (ECI),official
+AC-AR-2009-001,ar,Arunachal Pradesh,2023,2,1,1,Lumla,Scheduled Tribes,1,9214,,,1,Tsering Lhamu,BJP,0,,,,,,,,,in-rolls (ECI),"official, a figure or the month is missing"
+AC-AR-2009-001,ar,Arunachal Pradesh,2024,6,0,1,Lumla,Scheduled Tribes,1,9961,8614,86.5,2,Tsering Lhamu,BJP,5040,Jampa Thirnly Kunkhap,INC,3509,,,,1531,17.77,in-rolls (ECI),official
+AC-AR-2009-002,ar,Arunachal Pradesh,2024,6,0,2,Tawang,Scheduled Tribes,1,10777,8394,77.9,2,Namgey Tsering,NPEP,4667,Tsering Dorjee,BJP,3671,,,,996,11.87,in-rolls (ECI),official
+AC-AR-2009-003,ar,Arunachal Pradesh,2024,6,0,3,Mukto,Scheduled Tribes,1,,,,1,Hage Appa (Uncontested),BJP,0,,,,,,,,,in-rolls (ECI),"official, a figure or the month is missing"
+AC-AR-2009-004,ar,Arunachal Pradesh,2024,6,0,4,Dirang,Scheduled Tribes,1,15544,13739,88.4,2,Phurpa Tsering,BJP,7430,Yeshi Tsewang,NPEP,6228,,,,1202,8.75,in-rolls (ECI),official
+AC-AR-2009-005,ar,Arunachal Pradesh,2024,6,0,5,Kalaktang,Scheduled Tribes,1,11097,9273,83.6,2,Tseten Chombay Kee,BJP,6030,Wangdi Dorjee Khrimey,NCP,3161,,,,2869,30.94,in-rolls (ECI),official
+AC-AR-2009-006,ar,Arunachal Pradesh,2024,6,0,6,Thrizino-Buragaon,Scheduled Tribes,1,14762,10890,73.8,2,Tenzin Nyima Glow,IND,5593,Kumsi Sidisow,BJP,5193,,,,400,3.67,in-rolls (ECI),official
+AC-AR-2009-007,ar,Arunachal Pradesh,2024,6,0,7,Bomdila,Scheduled Tribes,1,,,,1,Dongru Siongju ( Uncontested ),BJP,0,,,,,,,,,in-rolls (ECI),"official, a figure or the month is missing"
+AC-AR-2009-008,ar,Arunachal Pradesh,2024,6,0,8,Bameng,Scheduled Tribes,1,13979,12518,89.5,2,Kumar Waii,INC,6554,Doba Lamnio,BJP,5919,,,,635,5.07,in-rolls (ECI),official
+AC-AR-2009-009,ar,Arunachal Pradesh,2024,6,0,9,Chayangtajo,Scheduled Tribes,1,13899,10963,78.9,2,Hayeng Mangfi,BJP,8809,Kompu Dolo,INC,2124,,,,6685,60.98,in-rolls (ECI),official
+AC-AR-2009-010,ar,Arunachal Pradesh,2024,6,0,10,Seppa East,Scheduled Tribes,1,12508,9271,74.1,2,Ealing Tallang,BJP,7412,Tame Gyadi,INC,1812,,,,5600,60.4,in-rolls (ECI),official
+AC-AR-2009-011,ar,Arunachal Pradesh,2024,6,0,11,Seppa West,Scheduled Tribes,1,8447,7620,90.2,2,Mama Natung,BJP,4430,Tani Loffa,NPEP,3181,,,,1249,16.39,in-rolls (ECI),official
+AC-AR-2009-012,ar,Arunachal Pradesh,2024,6,0,12,Pakke-Kasang,Scheduled Tribes,1,9324,8284,88.8,4,Biyuram Wahge,BJP,3933,Techi Hemu,NCP,3120,Dongli Gollo,LJPRV,997,813,9.81,in-rolls (ECI),official
+AC-AR-2009-013,ar,Arunachal Pradesh,2024,6,0,13,Itanagar,Scheduled Tribes,1,,,,1,Techi Kaso ( Uncontested ),BJP,0,,,,,,,,,in-rolls (ECI),"official, a figure or the month is missing"
+AC-AR-2009-014,ar,Arunachal Pradesh,2024,6,0,14,Doimukh,Scheduled Tribes,1,25441,20941,82.3,3,Nabam Vivek,PPA,11409,Tana Hali Tara,BJP,8879,Nabam Tado,INC,548,2530,12.08,in-rolls (ECI),official
+AC-AR-2009-015,ar,Arunachal Pradesh,2024,6,0,15,Sagalee,Scheduled Tribes,1,,,,1,Ratu Techi ( Uncontested ),BJP,0,,,,,,,,,in-rolls (ECI),"official, a figure or the month is missing"
+AC-AR-2009-016,ar,Arunachal Pradesh,2024,6,0,16,Yachuli,Scheduled Tribes,1,17576,16324,92.9,2,Toko Tatung,NCP,8255,Taba Tedir,BJP,8027,,,,228,1.4,in-rolls (ECI),official
+AC-AR-2009-017,ar,Arunachal Pradesh,2024,6,0,17,Ziro-Hapoli,Scheduled Tribes,1,,,,1,Hage Appa ( Uncontested ),BJP,0,,,,,,,,,in-rolls (ECI),"official, a figure or the month is missing"
+AC-AR-2009-018,ar,Arunachal Pradesh,2024,6,0,18,Palin,Scheduled Tribes,1,17376,15384,88.5,3,Balo Raja,BJP,10029,Mayu Taring,NPEP,4989,Tarh Johny,INC,295,5040,32.76,in-rolls (ECI),official
+AC-AR-2009-019,ar,Arunachal Pradesh,2024,6,0,19,Nyapin,Scheduled Tribes,1,16474,14620,88.8,2,Tai Nikio,BJP,7896,Tadar Mangku,PPA,6714,,,,1182,8.08,in-rolls (ECI),official
+AC-AR-2009-020,ar,Arunachal Pradesh,2024,6,0,20,Tali,Scheduled Tribes,1,,,,1,Jikke Tako ( Uncontested ),BJP,0,,,,,,,,,in-rolls (ECI),"official, a figure or the month is missing"
+AC-AR-2009-021,ar,Arunachal Pradesh,2024,6,0,21,Koloriang,Scheduled Tribes,1,14561,12807,88.0,2,Pani Taram,BJP,11594,Kahfa Bengia,PPA,1044,,,,10550,82.38,in-rolls (ECI),official
+AC-AR-2009-022,ar,Arunachal Pradesh,2024,6,0,22,Nacho,Scheduled Tribes,1,12454,9486,76.2,2,Nakap Nalo,BJP,5415,Tanga Byaling,INC,4042,,,,1373,14.47,in-rolls (ECI),official
+AC-AR-2009-023,ar,Arunachal Pradesh,2024,6,0,23,Taliha,Scheduled Tribes,1,,,,1,Nyato Dukam ( Uncontested ),BJP,0,,,,,,,,,in-rolls (ECI),"official, a figure or the month is missing"
+AC-AR-2009-024,ar,Arunachal Pradesh,2024,6,0,24,Daporijo,Scheduled Tribes,1,17107,13422,78.5,3,Taniya Soki,BJP,6671,Dikto Yekar,NPEP,6443,Reri Kirbe Dulom,INC,267,228,1.7,in-rolls (ECI),official
+AC-AR-2009-025,ar,Arunachal Pradesh,2024,6,0,25,Raga,Scheduled Tribes,1,16978,14674,86.4,2,Rotom Tebin,BJP,8791,Ajay Murtem,NPEP,5857,,,,2934,19.99,in-rolls (ECI),official
+AC-AR-2009-026,ar,Arunachal Pradesh,2024,6,0,26,Damporijo,Scheduled Tribes,1,12929,11226,86.8,2,Rode Bui,BJP,6400,Tabe Doni,NPEP,4809,,,,1591,14.17,in-rolls (ECI),official
+AC-AR-2009-027,ar,Arunachal Pradesh,2024,6,0,27,Liromoba,Scheduled Tribes,1,14061,12743,90.6,2,Pesi Jilen,NPEP,7206,Nyamar Karbak,BJP,5508,,,,1698,13.32,in-rolls (ECI),official
+AC-AR-2009-028,ar,Arunachal Pradesh,2024,6,0,28,Likabali,Scheduled Tribes,1,12536,10657,85.0,2,Kardo Nyigyor,BJP,6607,Moli Riba,IND,4002,,,,2605,24.44,in-rolls (ECI),official
+AC-AR-2009-029,ar,Arunachal Pradesh,2024,6,0,29,Basar,Scheduled Tribes,1,19424,16601,85.5,2,Nyabi Jini Dirchi,BJP,9174,Gokar Basar,NPEP,7383,,,,1791,10.79,in-rolls (ECI),official
+AC-AR-2009-030,ar,Arunachal Pradesh,2024,6,0,30,Along West,Scheduled Tribes,1,14965,13361,89.3,2,Topin Ete,BJP,7629,Nyamo Ete,NPEP,5678,,,,1951,14.6,in-rolls (ECI),official
+AC-AR-2009-031,ar,Arunachal Pradesh,2024,6,0,31,Along East,Scheduled Tribes,1,14596,11642,79.8,2,Kento Jini,BJP,7380,Jarkar Gamlin,PPA,4222,,,,3158,27.13,in-rolls (ECI),official
+AC-AR-2009-032,ar,Arunachal Pradesh,2024,6,0,32,Rumgong,Scheduled Tribes,1,12778,11171,87.4,4,Talem Taboh,BJP,5862,Taja Bonung,NPEP,4680,Tahan Mibang,NCP,540,1182,10.58,in-rolls (ECI),official
+AC-AR-2009-033,ar,Arunachal Pradesh,2024,6,0,33,Mechuka,Scheduled Tribes,1,11190,10125,90.5,2,Pasang Dorjee Sona,BJP,6320,Aju Chije,NCP,3762,,,,2558,25.26,in-rolls (ECI),official
+AC-AR-2009-034,ar,Arunachal Pradesh,2024,6,0,34,Tuting-Yingkiong,Scheduled Tribes,1,13194,11338,85.9,2,Alo Libang,BJP,6095,Nobeng Burang,PPA,5180,,,,915,8.07,in-rolls (ECI),official
+AC-AR-2009-035,ar,Arunachal Pradesh,2024,6,0,35,Pangin,Scheduled Tribes,1,14320,12857,89.8,4,Ojing Tasing,BJP,7500,Tapang Taloh,NCP,4906,Takku Jerang,INC,361,2594,20.18,in-rolls (ECI),official
+AC-AR-2009-036,ar,Arunachal Pradesh,2024,6,0,36,Nari-Koyu,Scheduled Tribes,1,8259,7501,90.8,2,Tojir Kadu,BJP,4545,Gegong Apang,ANCHDMCP,2896,,,,1649,21.98,in-rolls (ECI),official
+AC-AR-2009-037,ar,Arunachal Pradesh,2024,6,0,37,Pasighat West,Scheduled Tribes,1,14742,13527,91.8,4,Ninong Ering,BJP,8049,Tapyam Pada,NCP,5178,Kalen Taying,ANCHDMCP,153,2871,21.22,in-rolls (ECI),official
+AC-AR-2009-038,ar,Arunachal Pradesh,2024,6,0,38,Pasighat East,Scheduled Tribes,1,21923,17995,82.1,2,Tapi Darang,NPEP,9070,Kaling Moyong,BJP,8749,,,,321,1.78,in-rolls (ECI),official
+AC-AR-2009-039,ar,Arunachal Pradesh,2024,6,0,39,Mebo,Scheduled Tribes,1,12436,11693,94.0,3,Oken Tayeng,PPA,6287,Lombo Tayeng,BJP,5270,Shoney Pertin,IND,105,1017,8.7,in-rolls (ECI),official
+AC-AR-2009-040,ar,Arunachal Pradesh,2024,6,0,40,Mariyang-Geku,Scheduled Tribes,1,12249,11585,94.6,2,Oni Panyang,NPEP,6115,Olom Panyang,BJP,5442,,,,673,5.81,in-rolls (ECI),official
+AC-AR-2009-041,ar,Arunachal Pradesh,2024,6,0,41,Anini,Scheduled Tribes,1,4757,4261,89.6,2,Mopi Mihu,BJP,2711,Eri Tayu,IND,1538,,,,1173,27.53,in-rolls (ECI),official
+AC-AR-2009-042,ar,Arunachal Pradesh,2024,6,0,42,Dambuk,Scheduled Tribes,1,13081,12221,93.4,4,Puinnyo Apum,BJP,6009,Raju Tayeng,PPA,5787,Tobing Lego,INC,262,222,1.82,in-rolls (ECI),official
+AC-AR-2009-043,ar,Arunachal Pradesh,2024,6,0,43,Roing,Scheduled Tribes,1,,,,1,Mutchu Mithi ( Uncontested ),BJP,0,,,,,,,,,in-rolls (ECI),"official, a figure or the month is missing"
+AC-AR-2009-044,ar,Arunachal Pradesh,2024,6,0,44,Tezu,Scheduled Tribes,1,21029,16509,78.5,4,Dr. Mohesh Chai,BJP,8535,Karikho Kri,NPEP,5730,Badang Tayang,IND,1716,2805,16.99,in-rolls (ECI),official
+AC-AR-2009-045,ar,Arunachal Pradesh,2024,6,0,45,Hayuliang,Scheduled Tribes,1,,,,1,Dasanglu Pul ( Uncontested ),BJP,0,,,,,,,,,in-rolls (ECI),"official, a figure or the month is missing"
+AC-AR-2009-046,ar,Arunachal Pradesh,2024,6,0,46,Chowkham,Scheduled Tribes,1,,,,1,Chowna Mein ( Uncontested ),BJP,0,,,,,,,,,in-rolls (ECI),"official, a figure or the month is missing"
+AC-AR-2009-047,ar,Arunachal Pradesh,2024,6,0,47,Namsai,Scheduled Tribes,1,24624,21108,85.7,2,Chau Zingnu Namchoom,BJP,14540,Likha Saaya,NCP,5984,,,,8556,40.53,in-rolls (ECI),official
+AC-AR-2009-048,ar,Arunachal Pradesh,2024,6,0,48,Lekang,Scheduled Tribes,1,21218,17235,81.2,5,Likha Soni,NCP,7804,Chow Sujana Namchoom,BJP,7150,Tana Tamar Tara,INC,1122,654,3.79,in-rolls (ECI),official
+AC-AR-2009-049,ar,Arunachal Pradesh,2024,6,0,49,Bordumsa-Diyun,,1,23110,20567,89.0,5,Nikh Kamin,NCP,10497,Somlung Mossang,BJP,9145,Biri Joy,PPA,364,1352,6.57,in-rolls (ECI),official
+AC-AR-2009-050,ar,Arunachal Pradesh,2024,6,0,50,Miao,Scheduled Tribes,1,22687,19126,84.3,2,Kamlung Mosang,BJP,11021,Chatu Longri,INC,7894,,,,3127,16.35,in-rolls (ECI),official
+AC-AR-2009-051,ar,Arunachal Pradesh,2024,6,0,51,Nampong,Scheduled Tribes,1,9823,8819,89.8,3,Laisam Simai,IND,3180,Izmir Tikhak,BJP,3112,Khimshom Mossang,INC,2458,68,0.77,in-rolls (ECI),official
+AC-AR-2009-052,ar,Arunachal Pradesh,2024,6,0,52,Changlang South,Scheduled Tribes,1,6404,5909,92.3,3,Hamjong Tangha,BJP,3654,Timpu Ngemu,NPEP,2172,Salman Salnang Mungrey,NCP,55,1482,25.08,in-rolls (ECI),official
+AC-AR-2009-053,ar,Arunachal Pradesh,2024,6,0,53,Changlang North,Scheduled Tribes,1,10410,8732,83.9,4,Tesam Pongte,BJP,4524,Dihom Kitnya,NPEP,2522,Marina Kenglang,INC,1547,2002,22.93,in-rolls (ECI),official
+AC-AR-2009-054,ar,Arunachal Pradesh,2024,6,0,54,Namsang,Scheduled Tribes,1,9589,7615,79.4,2,Wangki Lowang,BJP,3781,Ngonglin Boi,NCP,3725,,,,56,0.74,in-rolls (ECI),official
+AC-AR-2009-055,ar,Arunachal Pradesh,2024,6,0,55,Khonsa East,Scheduled Tribes,1,10231,8141,79.6,3,Wanglam Sawin,IND,4544,Kamrang Tesia,BJP,2328,Nokju Wanghop,NPEP,1229,2216,27.22,in-rolls (ECI),official
+AC-AR-2009-056,ar,Arunachal Pradesh,2024,6,0,56,Khonsa West,Scheduled Tribes,1,11882,10213,86.0,5,Chakat Aboh,BJP,4093,Yang Sen Matey,NCP,3289,Azet Homtok,IND,1972,804,7.87,in-rolls (ECI),official
+AC-AR-2009-057,ar,Arunachal Pradesh,2024,6,0,57,Borduria-Bogapani,Scheduled Tribes,1,9197,8273,90.0,3,Wanglin Lowangdong,BJP,4731,Jowang Hosai,NCP,3279,Honting Wangpan,PPA,195,1452,17.55,in-rolls (ECI),official
+AC-AR-2009-058,ar,Arunachal Pradesh,2024,6,0,58,Kanubari,Scheduled Tribes,1,12646,11855,93.8,4,Gabriel Denwang Wangsu,BJP,5584,Panjam Wangsa,NPEP,3525,Nokchai Boham,PPA,2508,2059,17.37,in-rolls (ECI),official
+AC-AR-2009-059,ar,Arunachal Pradesh,2024,6,0,59,Longding-Pumao,Scheduled Tribes,1,14933,13284,89.0,2,Thangwang Wangham,NPEP,6702,Tanpho Wangnaw,BJP,6533,,,,169,1.27,in-rolls (ECI),official
+AC-AR-2009-060,ar,Arunachal Pradesh,2024,6,0,60,Pongchao-Wakka,Scheduled Tribes,1,16209,14706,90.7,2,Honchun Ngandam,BJP,9623,Holai Wangsa,IND,4961,,,,4662,31.7,in-rolls (ECI),official

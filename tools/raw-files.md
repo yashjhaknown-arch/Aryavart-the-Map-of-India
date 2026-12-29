@@ -93,3 +93,10 @@ The figures of the other states were read from the reports listed on the Sources
 | Folder in `work/` | What it holds | From |
 | --- | --- | --- |
 | `src/` | Anek Latin, Mukta and Yatra One, saved as `aneklatin-AnekLatin-VF.ttf`, `mukta-Mukta-Regular.ttf` (also `SemiBold` and `Bold`) and `yatraone-YatraOne-Regular.ttf` | [Google Fonts](https://github.com/google/fonts/tree/main/ofl) |
+
+## For `research/`
+
+- Election Commission of India, Lok Sabha election 2024, statistical reports 15 and 33.
+- India State and District Evolution Database, Harvard Dataverse, https://doi.org/10.7910/DVN/D1AGUR (CC BY 4.0).
+- DataMeet: outlines of the districts of 2001 and 2011, https://github.com/datameet/maps (CC BY 2.5 India); railway stations, https://github.com/datameet/railways (CC0).
+- SHRUG, Development Data Lab, https://www.devdatalab.org/shrug: population censuses of 1991, 2001 and 2011, economic censuses of 1998, 2005 and 2013, consumption and poverty of 2012, PMGSY roads (CC BY-NC-SA 4.0).

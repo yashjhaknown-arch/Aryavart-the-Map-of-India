@@ -1,0 +1,369 @@
+seat_id,state_code,state,year,month,by_election,seat_no,seat_name,reserved_for,seats_in_constituency,registered_voters,valid_votes,turnout_pct,candidates,winner,winner_party,winner_votes,second,second_party,second_votes,third,third_party,third_votes,margin_votes,margin_pct,source,confidence
+AC-UK-2002-056,uk,Uttarakhand,2002,,1,56,Ramnagar,,1,83414,44033,52.8,6,Narayan Datt Tiwari,INC,32913,Adocate Ramsingh Bisht,BJP,9693,Ram Singh,IND,665,23220,52.73,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-UK-2002-001,uk,Uttarakhand,2002,2,0,1,Purola,Scheduled Castes,1,51144,32383,63.3,8,Malchander,BJP,13209,Shanti Devi Alias Shanti Juwantha,INC,10238,Shailendra Lal,UJP,4610,2971,9.17,Lok Dhaba (ECI),official
+AC-UK-2002-002,uk,Uttarakhand,2002,2,0,2,Gangotri,,1,63007,37675,59.8,14,Vijaypal Singh Sajwan,INC,7878,Kamala Ram Nautiyal,CPI,7268,Budhi Singh Panwar,BJP,6822,610,1.62,Lok Dhaba (ECI),official
+AC-UK-2002-003,uk,Uttarakhand,2002,2,0,3,Yamunotri,,1,56408,36013,63.8,13,Pritam Singh Pawar,UKKD,9498,Kedar Singh,INC,7013,Sulochana,BJP,5584,2485,6.9,Lok Dhaba (ECI),official
+AC-UK-2002-004,uk,Uttarakhand,2002,2,0,4,Pratapnagar,,1,62328,34112,54.7,12,Phool Singh Bist,INC,10517,Vijay Singh Panwar Alias Guddu Panwar,IND,9128,Lt. Col. Pitamber Dutt Kuriyal,BJP,7076,1389,4.07,Lok Dhaba (ECI),official
+AC-UK-2002-005,uk,Uttarakhand,2002,2,0,5,Tehri,,1,86364,37282,43.2,14,Kishor Upadhyay,INC,15640,Er. Ratan Singh Gunsola,BJP,11712,Virendra Singh Negi,SAP,2092,3928,10.54,Lok Dhaba (ECI),official
+AC-UK-2002-006,uk,Uttarakhand,2002,2,0,6,Ghansali,,1,81688,42720,52.3,14,Balvir Singh Negi,NCP,11072,Abbal Singh Bist,INC,7340,Uttam Singh Kathaith,BJP,5776,3732,8.74,Lok Dhaba (ECI),official
+AC-UK-2002-007,uk,Uttarakhand,2002,2,0,7,Deoprayag,,1,72077,32865,45.6,12,Mantri Prasad Naithani,INC,9912,Raghuveer Singh Panwar,BJP,7660,Diwakar Bhatt,UKKD,5282,2252,6.85,Lok Dhaba (ECI),official
+AC-UK-2002-008,uk,Uttarakhand,2002,2,0,8,Narendranagar,,1,71334,33971,47.6,15,Subodh Uniyal,INC,9798,Lakhi Ram,BJP,8267,Surendra Singh,IND,3930,1531,4.51,Lok Dhaba (ECI),official
+AC-UK-2002-009,uk,Uttarakhand,2002,2,0,9,Dhanolti,Scheduled Castes,1,63830,32474,50.9,8,Kaul Das,INC,10612,Khajan Dass,BJP,8687,Gyan Chand,IND,4544,1925,5.93,Lok Dhaba (ECI),official
+AC-UK-2002-010,uk,Uttarakhand,2002,2,0,10,Chakrata,Scheduled Tribes,1,55172,37242,67.5,5,Preetam Singh,INC,18468,Munna Singh Chauhan,UJP,10292,Murat Ram,BJP,5554,8176,21.95,Lok Dhaba (ECI),official
+AC-UK-2002-011,uk,Uttarakhand,2002,2,0,11,Vikasnagar,,1,87386,52978,60.6,19,Nav Prabhat,INC,8971,Munna Singh Chauhan,UJP,8913,Sehdev Pundeer,BJP,8654,58,0.11,Lok Dhaba (ECI),official
+AC-UK-2002-012,uk,Uttarakhand,2002,2,0,12,Sahaspur,Scheduled Castes,1,72943,43696,59.9,18,Sadhu Ram,INC,15588,Pradeep,BJP,10392,Gulab Singh,UJP,5605,5196,11.89,Lok Dhaba (ECI),official
+AC-UK-2002-013,uk,Uttarakhand,2002,2,0,13,Laxman Chowk,,1,96660,42159,43.6,23,Dinesh Agarwal,INC,14803,Nityanand Swami,BJP,14000,Prem Batta,IND,3281,803,1.9,Lok Dhaba (ECI),official
+AC-UK-2002-014,uk,Uttarakhand,2002,2,0,14,Dehradun,,1,80418,34003,42.3,10,Harbans Kapoor,BJP,13977,Sanjay Sharma,INC,11053,Anuj Nautiyal,IND,5848,2924,8.6,Lok Dhaba (ECI),official
+AC-UK-2002-015,uk,Uttarakhand,2002,2,0,15,Rajpur,,1,93746,40195,42.9,17,Hira Singh Bist,INC,14061,Khushal Singh Ranavat,BJP,11282,Suryakant Dhasmana,NCP,6630,2779,6.91,Lok Dhaba (ECI),official
+AC-UK-2002-016,uk,Uttarakhand,2002,2,0,16,Mussoorie,,1,63120,27505,43.6,14,Jot Singh,INC,14384,Narayan Singh,BJP,8041,J. V. Karki,IND,1124,6343,23.06,Lok Dhaba (ECI),official
+AC-UK-2002-017,uk,Uttarakhand,2002,2,0,17,Rishikesh,,1,117420,58924,50.2,18,Shoor Beer Singh,INC,14898,Sandeep Gupta,BJP,14057,Harsh Vardhan Sharma,IND,8355,841,1.43,Lok Dhaba (ECI),official
+AC-UK-2002-018,uk,Uttarakhand,2002,2,0,18,Doiwala,,1,129289,60100,46.5,24,Trivendra Singh Rawat,BJP,18926,Virendra Mohan Uniyal,INC,17390,Vinod Barthwal,SP,9494,1536,2.56,Lok Dhaba (ECI),official
+AC-UK-2002-019,uk,Uttarakhand,2002,2,0,19,Bhagwanpur,Scheduled Castes,1,86171,55488,64.4,10,Chandrasekher,BJP,15875,Surendra Rakesh,IND,12527,Shish Pal,BSP,11065,3348,6.03,Lok Dhaba (ECI),official
+AC-UK-2002-020,uk,Uttarakhand,2002,2,0,20,Roorkee,,1,94641,47790,50.5,14,Suresh Chand,BJP,16338,Manohar Lal Sharma,INC,12587,Piyush,BSP,8116,3751,7.85,Lok Dhaba (ECI),official
+AC-UK-2002-021,uk,Uttarakhand,2002,2,0,21,Iqbalpur,,1,87211,62399,71.5,24,Ch. Yashveer Singh,BSP,21462,Muneer Alam,SP,10797,Ravindra,IND,8787,10665,17.09,Lok Dhaba (ECI),official
+AC-UK-2002-022,uk,Uttarakhand,2002,2,0,22,Manglor,,1,80452,52970,65.8,12,Nizamuddin,BSP,21155,Sarvat Karim,INC,14561,Nagendra Kumar,BJP,8298,6594,12.45,Lok Dhaba (ECI),official
+AC-UK-2002-023,uk,Uttarakhand,2002,2,0,23,Landhaura,Scheduled Castes,1,82178,52313,63.7,11,Hari Das,BSP,15758,Rajendra Kumar,SP,13814,Subhash,BJP,9985,1944,3.72,Lok Dhaba (ECI),official
+AC-UK-2002-024,uk,Uttarakhand,2002,2,0,24,Laksar,,1,81887,59938,73.2,17,Pranav Singh,IND,14903,Qazi Mohammad Mohiuddin,BSP,12996,Azmal Nawaz Khan,INC,7937,1907,3.18,Lok Dhaba (ECI),official
+AC-UK-2002-025,uk,Uttarakhand,2002,2,0,25,Bahadrabad,,1,105302,61233,58.1,16,Shahzad,BSP,18159,Dr. Prithvi Singh Viksit,BJP,17125,Ram Yash Singh,INC,10374,1034,1.69,Lok Dhaba (ECI),official
+AC-UK-2002-026,uk,Uttarakhand,2002,2,0,26,Hardwar,,1,125270,60663,48.4,14,Madan Kaushik,BJP,18962,Paras Kumar Jain,INC,15970,Vikas Chaudhary,BSP,12991,2992,4.93,Lok Dhaba (ECI),official
+AC-UK-2002-027,uk,Uttarakhand,2002,2,0,27,Laldhang,,1,93322,62566,67.0,23,Tasleem Ahmad,BSP,17218,Balwant Singh Chauhan,BJP,14362,Sahab Singh Saini,INC,8032,2856,4.56,Lok Dhaba (ECI),official
+AC-UK-2002-028,uk,Uttarakhand,2002,2,0,28,Yamakeshwar,,1,60616,28001,46.2,16,Vijay Barthwal,BJP,7404,Sarojani Kaintura,INC,5957,Digamber,IND,4684,1447,5.17,Lok Dhaba (ECI),official
+AC-UK-2002-029,uk,Uttarakhand,2002,2,0,29,Kotdwar,,1,76281,40520,53.1,16,Surendra Singh Negi,INC,20087,Bhuwnesh Kharkwal,IND,9250,Shashikant,BSP,4031,10837,26.74,Lok Dhaba (ECI),official
+AC-UK-2002-030,uk,Uttarakhand,2002,2,0,30,Dhumakot,,1,55238,26244,47.5,11,Tejpal Singh Rawat,INC,8830,Khushal Mani Ghildiyal,BJP,7818,Virendra Singh,IND,2728,1012,3.86,Lok Dhaba (ECI),official
+AC-UK-2002-031,uk,Uttarakhand,2002,2,0,31,Bironkhal,,1,55505,26730,48.2,16,Amrita Rawat,INC,14188,Kalpeshwari Devi,BJP,6444,Nand Kishor,UKKD,1478,7744,28.97,Lok Dhaba (ECI),official
+AC-UK-2002-032,uk,Uttarakhand,2002,2,0,32,Lansdowne,,1,55994,25878,46.2,16,Dr. Harak Singh Rawat,INC,8914,Bharat Singh Rawat,BJP,8446,Deepak Bhandari,IND,3185,468,1.81,Lok Dhaba (ECI),official
+AC-UK-2002-033,uk,Uttarakhand,2002,2,0,33,Pauri,,1,61541,29281,47.6,14,Narendra Singh Bhandri,INC,11996,Teerath Singh,BJP,9091,Sudarshan Singh Negi,IND,3563,2905,9.92,Lok Dhaba (ECI),official
+AC-UK-2002-034,uk,Uttarakhand,2002,2,0,34,Srinagar,Scheduled Castes,1,58403,24787,42.4,11,Sunderlal Mandrawal,INC,10040,Brij Mohan,BJP,8403,Sohanlal Muyal,IND,2747,1637,6.6,Lok Dhaba (ECI),official
+AC-UK-2002-035,uk,Uttarakhand,2002,2,0,35,Thalisain,,1,59551,33895,56.9,10,Ganesh Prasad Godiyal,INC,14764,Dr. Ramesh Pokhriyal ' Nishank',BJP,13767,Dr. Shivanand Nautiyal,IND,2388,997,2.94,Lok Dhaba (ECI),official
+AC-UK-2002-036,uk,Uttarakhand,2002,2,0,36,Rudraprayag,,1,79328,39923,50.3,13,Matbar Singh,BJP,15031,Gajendra Singh,INC,9275,Shrikrishna,UKKD,3432,5756,14.42,Lok Dhaba (ECI),official
+AC-UK-2002-037,uk,Uttarakhand,2002,2,0,37,Kedarnath,,1,80270,43397,54.1,16,Asha Devi,BJP,13080,Shaila Rani Rawat,INC,9615,Lakshman Singh,BSP,4646,3465,7.98,Lok Dhaba (ECI),official
+AC-UK-2002-038,uk,Uttarakhand,2002,2,0,38,Badrinath,,1,59656,32016,53.7,12,Dr. Ansuya Prasad Maikhuri,INC,11145,Kedar Singh Fonia,BJP,10154,Bharat Singh,CPI,3043,991,3.1,Lok Dhaba (ECI),official
+AC-UK-2002-039,uk,Uttarakhand,2002,2,0,39,Nandprayag,,1,55389,32785,59.2,17,Mahendra Bhatt,BJP,6790,Satendra Bartwal,INC,5159,Surdarshan Singh Kathait,NCP,4561,1631,4.97,Lok Dhaba (ECI),official
+AC-UK-2002-040,uk,Uttarakhand,2002,2,0,40,Karanprayag,,1,62688,34233,54.6,12,Anil Nautiyal,BJP,9224,Surendra Singh,NCP,7584,Bharat Singh Alias Bharat Singh Chaudhary,INC,6838,1640,4.79,Lok Dhaba (ECI),official
+AC-UK-2002-041,uk,Uttarakhand,2002,2,0,41,Pindar,Scheduled Castes,1,56521,28969,51.2,8,Govind Lal,BJP,10647,Prem Lal Bharti,INC,8849,Kishan Lal,UKKD,2607,1798,6.21,Lok Dhaba (ECI),official
+AC-UK-2002-042,uk,Uttarakhand,2002,2,0,42,Kapkot,,1,50296,30691,61.0,6,Bhagat Singh Koshyari,BJP,17617,Chamu Singh Gasyal,INC,9103,Narendra Singh Bhauryal,UJP,1648,8514,27.74,Lok Dhaba (ECI),official
+AC-UK-2002-043,uk,Uttarakhand,2002,2,0,43,Kanda,,1,49795,29365,59.0,14,Ummed Singh Majila,INC,8535,Balwant Singh Bhauryal,BJP,7503,Bahadur Ram,BSP,3229,1032,3.51,Lok Dhaba (ECI),official
+AC-UK-2002-044,uk,Uttarakhand,2002,2,0,44,Bageshwar,Scheduled Castes,1,55116,32738,59.4,6,Ram Prasad Tamta,INC,12419,Narayan Ram Das,BJP,10242,Lachham Ram,UKKD,4611,2177,6.65,Lok Dhaba (ECI),official
+AC-UK-2002-045,uk,Uttarakhand,2002,2,0,45,Dwarahat,,1,61128,30048,49.2,7,Bipin Chandra Tripathi,UKKD,11114,Puran Chandra,INC,7112,Balwant Singh,BJP,6495,4002,13.32,Lok Dhaba (ECI),official
+AC-UK-2002-046,uk,Uttarakhand,2002,2,0,46,Bhikiasain,,1,58825,26541,45.1,16,Dr. Pratap Bisht,INC,6759,Leeladhar,IND,4549,Udaya Nand,BJP,4157,2210,8.33,Lok Dhaba (ECI),official
+AC-UK-2002-047,uk,Uttarakhand,2002,2,0,47,Salt,,1,59537,28840,48.4,12,Ranjeet Singh,INC,11988,Mohan Singh,BJP,8436,Khimanand,UKKD,1789,3552,12.32,Lok Dhaba (ECI),official
+AC-UK-2002-048,uk,Uttarakhand,2002,2,0,48,Ranikhet,,1,58018,30217,52.1,10,Ajay Bhatt,BJP,10199,Pooran Singh,INC,7897,Narendra Singh,UKKD,3990,2302,7.62,Lok Dhaba (ECI),official
+AC-UK-2002-049,uk,Uttarakhand,2002,2,0,49,Someshwar,Scheduled Castes,1,53689,26597,49.5,11,Pardeep Tamta,INC,9146,Rajesh Kumar,BJP,8263,Hansi,IND,2650,883,3.32,Lok Dhaba (ECI),official
+AC-UK-2002-050,uk,Uttarakhand,2002,2,0,50,Almora,,1,69116,34904,50.5,10,Kailash Sharma,BJP,10224,Manoj Tewari,INC,8620,Dharam Singh Mehara,IND,7629,1604,4.6,Lok Dhaba (ECI),official
+AC-UK-2002-051,uk,Uttarakhand,2002,2,0,51,Jageshwar,,1,60286,31701,52.6,9,Govind Singh Kunjwal,INC,11547,Raghunath Singh Chauhan,BJP,9225,Subhash Chandra Pandey,UKKD,5447,2322,7.32,Lok Dhaba (ECI),official
+AC-UK-2002-052,uk,Uttarakhand,2002,2,0,52,Mukteshwar,Scheduled Castes,1,68518,35887,52.4,8,Yashpal Arya,INC,13531,Srichand,BJP,12107,Prakash Chandra,BSP,5618,1424,3.97,Lok Dhaba (ECI),official
+AC-UK-2002-053,uk,Uttarakhand,2002,2,0,53,Dhari,,1,99611,53574,53.8,15,Harish Chandra Durgapal,INC,20014,Govind Singh Bisht,BJP,19465,Lalit Pant,BSP,5943,549,1.02,Lok Dhaba (ECI),official
+AC-UK-2002-054,uk,Uttarakhand,2002,2,0,54,Haldwani,,1,124677,61103,49.0,13,Indira Hirdyesh,INC,23327,Banshidhar Bhagat,BJP,20269,A. Mateen,SP,9563,3058,5.0,Lok Dhaba (ECI),official
+AC-UK-2002-055,uk,Uttarakhand,2002,2,0,55,Nainital,,1,85959,40623,47.3,17,Narayan Singh Jantiwal,UKKD,10864,Jaya Bisht,INC,8517,Dr. Bhupal Singh Bhakuni,BSP,7499,2347,5.78,Lok Dhaba (ECI),official
+AC-UK-2002-056,uk,Uttarakhand,2002,2,0,56,Ramnagar,,1,83325,49210,59.1,14,Yogember Singh,INC,16271,Diwan Singh Bisht,BJP,11356,Bhagirath Lal,IND,7812,4915,9.99,Lok Dhaba (ECI),official
+AC-UK-2002-057,uk,Uttarakhand,2002,2,0,57,Jaspur,,1,82024,53315,65.0,17,Dr. Shailendra Mohan Singhal,IND,13897,Adbul Hafij,INC,12580,Rajiv Kumar,BJP,7485,1317,2.47,Lok Dhaba (ECI),official
+AC-UK-2002-058,uk,Uttarakhand,2002,2,0,58,Kashipur,,1,109454,59933,54.8,15,Harbhajan Singh Cheema,BJP,18396,K. C. Singh Baba,INC,18201,Avtar Singh,SP,10868,195,0.33,Lok Dhaba (ECI),official
+AC-UK-2002-059,uk,Uttarakhand,2002,2,0,59,Bajpur,,1,80252,50474,62.9,21,Arvind Pandey,BJP,16365,Janak Raj Sharma,IND,11186,Mohendra Jit Singh,INC,4823,5179,10.26,Lok Dhaba (ECI),official
+AC-UK-2002-060,uk,Uttarakhand,2002,2,0,60,Pantnagar-Gadarpur,,1,102882,64570,62.8,16,Premchand Mahajan,BSP,20594,Shyam Lal,IND,12240,Sitaram,BJP,8602,8354,12.94,Lok Dhaba (ECI),official
+AC-UK-2002-061,uk,Uttarakhand,2002,2,0,61,Rudrapur-Kichha,,1,117472,67597,57.5,14,Tilak Raj Behad,INC,21614,Rajesh Kumar,SP,14576,Vijay Kumar,BJP,14522,7038,10.41,Lok Dhaba (ECI),official
+AC-UK-2002-062,uk,Uttarakhand,2002,2,0,62,Sitarganj,Scheduled Castes,1,90916,55662,61.2,6,Naryan Pal,BSP,20001,Beena Arya,BJP,14339,Kanta Prasad,SP,11478,5662,10.17,Lok Dhaba (ECI),official
+AC-UK-2002-063,uk,Uttarakhand,2002,2,0,63,Khatima,Scheduled Tribes,1,101845,59573,58.5,7,Gopal Singh,INC,22588,Dan Singh,BSP,11844,Sushama Rana,BJP,8648,10744,18.04,Lok Dhaba (ECI),official
+AC-UK-2002-064,uk,Uttarakhand,2002,2,0,64,Champawat,,1,71020,38893,54.8,14,Hamesh Kharkwal,INC,8380,Madan Singh Mahrana,IND,7985,Hayat Singh Mahra,BJP,7743,395,1.02,Lok Dhaba (ECI),official
+AC-UK-2002-065,uk,Uttarakhand,2002,2,0,65,Lohaghat,,1,65980,34204,51.8,13,Mahendra Singh Mahra (Mahoo Bhai),INC,7648,Krishan Chandra Punetha,BJP,7138,Navin Murari,UKKD,6609,510,1.49,Lok Dhaba (ECI),official
+AC-UK-2002-066,uk,Uttarakhand,2002,2,0,66,Pithoragarh,,1,74494,40903,54.9,11,Prakash Pant,BJP,16015,Mayukh Mahar,INC,9889,Ravindra Bisht,UKKD,9337,6126,14.98,Lok Dhaba (ECI),official
+AC-UK-2002-067,uk,Uttarakhand,2002,2,0,67,Gangolihat,Scheduled Castes,1,54441,26374,48.5,7,Narayan Ram Arya,INC,8898,Jogaram Tamta,BJP,8428,Geeta Thakur (Gowal),IND,3286,470,1.78,Lok Dhaba (ECI),official
+AC-UK-2002-068,uk,Uttarakhand,2002,2,0,68,Didihat,,1,63644,33330,52.4,7,Bishan Singh Chuphal,BJP,13104,Ghanshyam Joshi,UKKD,8609,Ramesh Chandra Kapri,INC,7655,4495,13.49,Lok Dhaba (ECI),official
+AC-UK-2002-069,uk,Uttarakhand,2002,2,0,69,Kanalichhina,,1,46437,26826,57.8,12,Kashi Singh Hairy,UKKD,9378,Jagjeevan,BJP,6513,Manoj Ojha,INC,4977,2865,10.68,Lok Dhaba (ECI),official
+AC-UK-2002-070,uk,Uttarakhand,2002,2,0,70,Dharchula,Scheduled Tribes,1,53869,29483,54.7,12,Gagan Singh,IND,12537,Pradyuman Singh,INC,4670,Rajendra Singh Raipa,UKKD,2849,7867,26.68,Lok Dhaba (ECI),official
+AC-UK-2002-005,uk,Uttarakhand,2004,,1,5,Dwarahat,,1,64125,31429,49.0,8,Pushpesh Tripathi,UKKD,13224,Mahesh Chandra Singh Negi,INC,8160,Mohan Singh Adhikari,BJP,4359,5064,16.11,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-UK-2002-029,uk,Uttarakhand,2005,,1,29,Kotdwar,,1,87118,43602,50.0,5,Surendra Singh Negi,INC,24429,Anil Kumar Baluni,BJP,16529,Arvind Singh,UKKD(D),1430,7900,18.12,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-UK-2002-030,uk,Uttarakhand,2007,,1,30,Dhumakote,,1,53986,32093,59.5,3,Major General Bhuwan Chandra Khandoori Absm,BJP,22708,Surendra Singh Negi,INC,8537,Manish Sundriyal,IND,848,14171,44.16,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-UK-2002-001,uk,Uttarakhand,2007,2,0,1,Purola,Scheduled Castes,1,56403,41598,73.8,7,Rajesh Uraf Rajesh Juwantha,INC,15467,Malchand,IND,14942,Amrit Singh,BJP,7027,525,1.26,Lok Dhaba (ECI),official
+AC-UK-2002-002,uk,Uttarakhand,2007,2,0,2,Gangotri,,1,72462,50911,70.3,12,Gopal Singh Rawat,BJP,24250,Vijaypal Singh,INC,18704,Chaitram,BSP,2348,5546,10.89,Lok Dhaba (ECI),official
+AC-UK-2002-003,uk,Uttarakhand,2007,2,0,3,Yamunotri,,1,65797,46168,70.2,10,Kedar Singh,INC,14484,Pritam Singh Panwar,UKKD,11156,Vimla Devi,BJP,6283,3328,7.21,Lok Dhaba (ECI),official
+AC-UK-2002-004,uk,Uttarakhand,2007,2,0,4,Pratapnagar,,1,61362,35244,57.4,11,Vijay Singh (Guddu Panwar),BJP,12587,Phool Singh,INC,9943,Rajeshwar Prasad Painuly,IND,4048,2644,7.5,Lok Dhaba (ECI),official
+AC-UK-2002-005,uk,Uttarakhand,2007,2,0,5,Tehri,,1,76851,44617,58.1,10,Kishor Upadhyay,INC,15755,Khem Singh Chauhan,BJP,12557,Dinesh Dhanai,IND,9908,3198,7.17,Lok Dhaba (ECI),official
+AC-UK-2002-006,uk,Uttarakhand,2007,2,0,6,Ghansali,,1,77063,42883,55.6,9,Balbeer Singh Negi,INC,12424,Abbal Singh Bist,NCP,11058,Chandra Kishor Maithani,BJP,7691,1366,3.19,Lok Dhaba (ECI),official
+AC-UK-2002-007,uk,Uttarakhand,2007,2,0,7,Deoprayag,,1,68455,41114,60.1,8,Diwakar Bhatt,UKKD,20980,Mantri Prasad Naithani,INC,9385,Magan Singh,BJP,6515,11595,28.2,Lok Dhaba (ECI),official
+AC-UK-2002-008,uk,Uttarakhand,2007,2,0,8,Narendranagar,,1,75978,47493,62.5,10,Om Gopal,UKKD,13729,Subodh Uniyal,INC,13725,Lakhiram Joshi,BJP,11808,4,0.01,Lok Dhaba (ECI),official
+AC-UK-2002-009,uk,Uttarakhand,2007,2,0,9,Dhanolti,Scheduled Castes,1,62681,38962,62.2,7,Khajan Dass,BJP,19328,Kaul Dass,INC,12800,Pritam Bhartwan,UKKD,3129,6528,16.75,Lok Dhaba (ECI),official
+AC-UK-2002-010,uk,Uttarakhand,2007,2,0,10,Chakrata,Scheduled Tribes,1,67535,45417,67.2,4,Pritam Singh,INC,22504,Madhu Chauhan,IND,18763,Pratap Singh,BJP,2902,3741,8.24,Lok Dhaba (ECI),official
+AC-UK-2002-011,uk,Uttarakhand,2007,2,0,11,Vikasnagar,Scheduled Tribes,1,113670,72566,63.8,15,Munna Singh Chauhan,BJP,29297,Nav Prabhat,INC,24141,Major Mohd. Kadir Hussain,BSP,7742,5156,7.11,Lok Dhaba (ECI),official
+AC-UK-2002-012,uk,Uttarakhand,2007,2,0,12,Sahaspur,Scheduled Castes,1,112876,68673,60.8,17,Rajkumar,BJP,21390,Sadhu Ram,INC,16490,Shispal Singh,BSP,9855,4900,7.14,Lok Dhaba (ECI),official
+AC-UK-2002-013,uk,Uttarakhand,2007,2,0,13,Laxman Chowk,,1,132573,70969,53.5,18,Dinesh Agarwal,INC,32649,Nityanand Swami,BJP,29390,Vedkishor Jugran,UKKD,2418,3259,4.59,Lok Dhaba (ECI),official
+AC-UK-2002-014,uk,Uttarakhand,2007,2,0,14,Dehradun,,1,82475,47138,57.1,14,Harbans Kapoor,BJP,23856,Lal Chand,INC,16823,Virendra Uniyal,UKKD,2320,7033,14.92,Lok Dhaba (ECI),official
+AC-UK-2002-015,uk,Uttarakhand,2007,2,0,15,Rajpur,,1,112062,62973,56.2,21,Ganesh Joshi,BJP,24446,Hira Singh Bisht,INC,20876,Ajay Sood,BSP,8403,3570,5.67,Lok Dhaba (ECI),official
+AC-UK-2002-016,uk,Uttarakhand,2007,2,0,16,Mussoorie,,1,66991,37787,56.4,12,Jot Singh Gunsola,INC,11770,Sahdev Singh Pundir,BJP,10632,Upendra Thapli,IND,8336,1138,3.01,Lok Dhaba (ECI),official
+AC-UK-2002-017,uk,Uttarakhand,2007,2,0,17,Rishikesh,,1,148889,86092,57.8,17,Prem Chand Aggarwal,BJP,30491,Shoorbeer Singh Sajwan,INC,21414,Jaideep Singh Negi,IND,13146,9077,10.54,Lok Dhaba (ECI),official
+AC-UK-2002-018,uk,Uttarakhand,2007,2,0,18,Doiwala,,1,171169,95884,56.0,19,Trivendra Singh Rawat,BJP,37629,Virendra Mohan Uniyal,INC,23502,Vinod Barthwal,SP,9452,14127,14.73,Lok Dhaba (ECI),official
+AC-UK-2002-019,uk,Uttarakhand,2007,2,0,19,Bhagwanpur,Scheduled Castes,1,105366,70566,67.0,11,Surendra Rakesh,BSP,27776,Chandrasekhar,BJP,23643,Vaijanti Mala,SP,12724,4133,5.86,Lok Dhaba (ECI),official
+AC-UK-2002-020,uk,Uttarakhand,2007,2,0,20,Roorkee,,1,112305,64892,57.8,15,Suresh Chand Jain,BJP,27136,Furkan Ahmed,INC,20855,Ram Singh Saini,BSP,10419,6281,9.68,Lok Dhaba (ECI),official
+AC-UK-2002-021,uk,Uttarakhand,2007,2,0,21,Iqbalpur,,1,107861,71244,66.0,16,Ch. Yashveer Singh,BSP,29193,Muneer Alam,SP,15296,Chhavi,BJP,9822,13897,19.51,Lok Dhaba (ECI),official
+AC-UK-2002-022,uk,Uttarakhand,2007,2,0,22,Manglor,,1,98615,69252,70.2,9,Qazi Md. Nizamuddin,BSP,25559,Chaudhry Kulveer Singh,RLD,22166,Sarvat Karim Ansari,INC,18629,3393,4.9,Lok Dhaba (ECI),official
+AC-UK-2002-023,uk,Uttarakhand,2007,2,0,23,Landhaura,Scheduled Castes,1,111581,70765,63.4,18,Hari Das,BSP,21891,Ami Lal Singh,BJP,15387,S. P. Singh Engineer,INC,12043,6504,9.19,Lok Dhaba (ECI),official
+AC-UK-2002-024,uk,Uttarakhand,2007,2,0,24,Laksar,,1,101473,73010,72.0,14,Kuwar Pranav Singh Champion,INC,27038,Pal Singh Kashyap,BSP,21380,Ravindra Singh (Paniyala),IND,16077,5658,7.75,Lok Dhaba (ECI),official
+AC-UK-2002-025,uk,Uttarakhand,2007,2,0,25,Bahadrabad,,1,129523,84930,65.6,14,Shahzad,BSP,28759,Prithvi Singh,BJP,18413,Satish Kumar,SP,15221,10346,12.18,Lok Dhaba (ECI),official
+AC-UK-2002-026,uk,Uttarakhand,2007,2,0,26,Hardwar,,1,147631,90459,61.3,19,Madan Kaushik,BJP,45093,Ambrish Kumar,SP,16453,Purushottam Sharma,INC,14490,28640,31.66,Lok Dhaba (ECI),official
+AC-UK-2002-027,uk,Uttarakhand,2007,2,0,27,Laldhang,,1,120905,83150,68.8,24,Haji Tasleem Ahmad,BSP,19988,Sanjay Gupta,BJP,17329,Mohd Irfan,SP,9836,2659,3.2,Lok Dhaba (ECI),official
+AC-UK-2002-028,uk,Uttarakhand,2007,2,0,28,Yamakeshwar,,1,55907,29947,53.6,10,Vijay Barthwal,BJP,11172,Renu Bist,INC,8331,Digamber Kukreti,IND,4902,2841,9.49,Lok Dhaba (ECI),official
+AC-UK-2002-029,uk,Uttarakhand,2007,2,0,29,Kotdwar,,1,95762,58268,60.9,8,Shailendra Singh Rawat,BJP,26903,Surendra Singh Negi,INC,26003,Dinesh Chandra Balodhi,BSP,2417,900,1.54,Lok Dhaba (ECI),official
+AC-UK-2002-030,uk,Uttarakhand,2007,2,0,30,Dhumakot,,1,57677,31535,54.7,9,Tejpal Singh Rawat,INC,14319,Khushal Mani,BJP,12803,Anand Prakash,UKKD,1362,1516,4.81,Lok Dhaba (ECI),official
+AC-UK-2002-031,uk,Uttarakhand,2007,2,0,31,Bironkhal,,1,54391,30656,56.4,9,Amrita Rawat,INC,15179,Deepti Rawat,BJP,11424,Nand Kishor,UKKD,1077,3755,12.25,Lok Dhaba (ECI),official
+AC-UK-2002-032,uk,Uttarakhand,2007,2,0,32,Lansdowne,,1,56793,30736,54.1,10,Dr. Harak Singh Rawat,INC,12899,Bharat Singh Rawat,BJP,9081,Surya Kant Dhasmana,NCP,5335,3818,12.42,Lok Dhaba (ECI),official
+AC-UK-2002-033,uk,Uttarakhand,2007,2,0,33,Pauri,,1,61939,34869,56.3,9,Yashpal Benam,IND,10936,Tierath Singh Rawat,BJP,10925,Narendra Singh Bhandari,INC,8439,11,0.03,Lok Dhaba (ECI),official
+AC-UK-2002-034,uk,Uttarakhand,2007,2,0,34,Srinagar,Scheduled Castes,1,59416,31727,53.4,8,Brijmohan Kotwal,BJP,13551,Sunderlal Manderwal,INC,10399,Sohanlal Muyal,UKKD,5809,3152,9.93,Lok Dhaba (ECI),official
+AC-UK-2002-035,uk,Uttarakhand,2007,2,0,35,Thalisain,,1,62470,41707,66.8,10,Dr. Ramesh Pokhariyal Nishank,BJP,19582,Ganesh Godiyal,INC,17779,Lalit Bisht,UKKD,974,1803,4.32,Lok Dhaba (ECI),official
+AC-UK-2002-036,uk,Uttarakhand,2007,2,0,36,Rudraprayag,,1,80571,48207,59.8,11,Matbar Singh Kandari,BJP,16394,Virendra Singh Butola,INC,9374,Bharat Singh Chaudhry,NCP,6322,7020,14.56,Lok Dhaba (ECI),official
+AC-UK-2002-037,uk,Uttarakhand,2007,2,0,37,Kedarnath,,1,82894,51419,62.0,13,Asha,BJP,16971,Kunwar Singh Negi,INC,13992,Rajendra Singh,IND,3811,2979,5.79,Lok Dhaba (ECI),official
+AC-UK-2002-038,uk,Uttarakhand,2007,2,0,38,Badrinath,Scheduled Tribes,1,63384,39663,62.6,13,Kedar Singh Fonia,BJP,16607,Dr. Ansuya Prsad Mekhuri,INC,12742,Bhawan Singh Chuahan,IND,2821,3865,9.74,Lok Dhaba (ECI),official
+AC-UK-2002-039,uk,Uttarakhand,2007,2,0,39,Nandprayag,,1,63518,40549,63.8,9,Rajendra Singh Bhandari,IND,9849,Mahendra Prasad Bhatt,BJP,8059,Balwant Singh Negi,NCP,5581,1790,4.41,Lok Dhaba (ECI),official
+AC-UK-2002-040,uk,Uttarakhand,2007,2,0,40,Karanprayag,,1,73445,43558,59.3,16,Anil Nautiyal,BJP,15716,Prithvipal,INC,8565,Surendra Singh Bisht,IND,6558,7151,16.42,Lok Dhaba (ECI),official
+AC-UK-2002-041,uk,Uttarakhand,2007,2,0,41,Pindar,Scheduled Castes,1,67484,36481,54.1,9,Govind Lal,BJP,11695,Bhupal Ram Tamta,INC,8562,Dr. Jeet Ram,NCP,7090,3133,8.59,Lok Dhaba (ECI),official
+AC-UK-2002-042,uk,Uttarakhand,2007,2,0,42,Kapkot,,1,54272,36861,67.9,7,Bhagat Singh Koshyari,BJP,21255,Pratap Singh,INC,11739,Lokapal Singh Karmiyal,UKKD,1256,9516,25.82,Lok Dhaba (ECI),official
+AC-UK-2002-043,uk,Uttarakhand,2007,2,0,43,Kanda,,1,57018,36057,63.2,9,Balwant Singh Bhauryal,BJP,14324,Umed Singh,INC,12221,Bahadur Ram,BSP,5280,2103,5.83,Lok Dhaba (ECI),official
+AC-UK-2002-044,uk,Uttarakhand,2007,2,0,44,Bageshwar,Scheduled Castes,1,63310,41200,65.1,6,Chandan Ram Dass,BJP,17614,Ram Parsad,INC,11724,Govind Ram,UKKD,7325,5890,14.3,Lok Dhaba (ECI),official
+AC-UK-2002-045,uk,Uttarakhand,2007,2,0,45,Dwarahat,,1,66459,38978,58.6,7,Pushpesh Tripathi,UKKD,11128,Sadanand,BJP,8573,Madan Singh,IND,8184,2555,6.55,Lok Dhaba (ECI),official
+AC-UK-2002-046,uk,Uttarakhand,2007,2,0,46,Bhikiasain,,1,58057,30571,52.7,9,Surender Singh Jeena,BJP,13615,Pratap Bisht,INC,9485,Prayag Datt,UKKD,4309,4130,13.51,Lok Dhaba (ECI),official
+AC-UK-2002-047,uk,Uttarakhand,2007,2,0,47,Salt,,1,60337,34806,57.7,9,Ranjeet Singh,INC,15190,Dinesh Singh,IND,8075,Pramod Kumar,BJP,6115,7115,20.44,Lok Dhaba (ECI),official
+AC-UK-2002-048,uk,Uttarakhand,2007,2,0,48,Ranikhet,,1,60188,36659,60.9,9,Karan Mahara,INC,13503,Ajay Bhatt,BJP,13298,Puran Singh,BSP,6736,205,0.56,Lok Dhaba (ECI),official
+AC-UK-2002-049,uk,Uttarakhand,2007,2,0,49,Someshwar,Scheduled Castes,1,57359,34752,60.6,7,Ajay Tamta,BJP,15985,Pradeep Tamta,INC,14472,Yash Pal,BSP,1393,1513,4.35,Lok Dhaba (ECI),official
+AC-UK-2002-050,uk,Uttarakhand,2007,2,0,50,Almora,,1,75104,47421,63.1,6,Manoj Tewari,INC,22223,Kailash Sharma,BJP,19243,Ravinder Singh,BJSH,1877,2980,6.28,Lok Dhaba (ECI),official
+AC-UK-2002-051,uk,Uttarakhand,2007,2,0,51,Jageshwar,,1,66091,40062,60.6,6,Govind Singh,INC,18154,Raghunath Singh Chauhan,BJP,17027,Brahmanand,UKKD,1655,1127,2.81,Lok Dhaba (ECI),official
+AC-UK-2002-052,uk,Uttarakhand,2007,2,0,52,Mukteshwar,Scheduled Castes,1,70796,46015,65.0,4,Yashpal Arya,INC,26801,Shri Chand,BJP,15817,Harish Kumar,BSP,2396,10984,23.87,Lok Dhaba (ECI),official
+AC-UK-2002-053,uk,Uttarakhand,2007,2,0,53,Dhari,,1,122988,83034,67.5,11,Govind Singh Bisht,BJP,40996,Harish Chandra Durgapal,INC,30235,Prithivi Pal Singh Rawat,BSP,4336,10761,12.96,Lok Dhaba (ECI),official
+AC-UK-2002-054,uk,Uttarakhand,2007,2,0,54,Haldwani,,1,161650,109074,67.5,13,Banshi Dhar Bhagat,BJP,39248,Indira Hridayesh,INC,35013,Abdul Mateen Siddiqui,SP,18967,4235,3.88,Lok Dhaba (ECI),official
+AC-UK-2002-055,uk,Uttarakhand,2007,2,0,55,Nainital,,1,84737,50495,59.6,10,Kharak Singh Bohara,BJP,12347,Dr. Narayan Singh Jantwal,UKKD,11980,Jaya Bisht,INC,11164,367,0.73,Lok Dhaba (ECI),official
+AC-UK-2002-056,uk,Uttarakhand,2007,2,0,56,Ramnagar,,1,103996,67989,65.4,12,Diwan Singh,BJP,25949,Yogambar Singh Rawat,INC,14873,Kishori Lal,BSP,13296,11076,16.29,Lok Dhaba (ECI),official
+AC-UK-2002-057,uk,Uttarakhand,2007,2,0,57,Jaspur,,1,98342,73223,74.5,23,Dr. Shailendra Mohan Singhal,INC,25063,Mohd. Umar,IND,13368,Abdul Hafeez,SP,8851,11695,15.97,Lok Dhaba (ECI),official
+AC-UK-2002-058,uk,Uttarakhand,2007,2,0,58,Kashipur,,1,136302,94334,69.2,15,Herbhajan Singh Cheema,BJP,31756,Mohd. Zubair,SP,16295,Satyendra Chandra Gudiya,INC,15722,15461,16.39,Lok Dhaba (ECI),official
+AC-UK-2002-060,uk,Uttarakhand,2007,2,0,60,Pantnagar-Gadarpur,,1,119254,91563,76.8,19,Premanand Mahajan,BSP,28770,Rajendra Pal Singh,INC,20483,Ravinder Bajaj,BJP,19307,8287,9.05,Lok Dhaba (ECI),official
+AC-UK-2002-061,uk,Uttarakhand,2007,2,0,61,Rudrapur-Kichha,,1,157292,116099,73.8,14,Tilak Raj Behar,INC,46800,Rajesh Shukla,BJP,40568,Tasawwar Khan,BSP,23126,6232,5.37,Lok Dhaba (ECI),official
+AC-UK-2002-062,uk,Uttarakhand,2007,2,0,62,Sitarganj,Scheduled Castes,1,109870,80796,73.5,10,Narayan Pal,BSP,31745,Kanta Prasad Sagar,INC,23308,Khoob Singh Vikal,BJP,17982,8437,10.44,Lok Dhaba (ECI),official
+AC-UK-2002-063,uk,Uttarakhand,2007,2,0,63,Khatima,Scheduled Tribes,1,132349,88913,67.2,9,Gopal Singh,INC,36561,Gopal Singh,BJP,17637,K. R. Singh,UKKD,15989,18924,21.28,Lok Dhaba (ECI),official
+AC-UK-2002-064,uk,Uttarakhand,2007,2,0,64,Champawat,,1,84449,54727,64.8,11,Veena Maharana,BJP,22928,Hemesh Kharkwal,INC,15870,Bahadur Singh Patni,IND,6220,7058,12.9,Lok Dhaba (ECI),official
+AC-UK-2002-065,uk,Uttarakhand,2007,2,0,65,Lohaghat,,1,74780,42619,57.0,9,Mahendra Singh Mahra Mahun Bhai,INC,15433,Krishna Chandra Punetha,BJP,13823,Lalit Mohan Pandey,IND,4635,1610,3.78,Lok Dhaba (ECI),official
+AC-UK-2002-066,uk,Uttarakhand,2007,2,0,66,Pithoragarh,,1,84277,52801,62.6,11,Prakash Pant,BJP,26855,Ravindra Singh (Kiran Maldar),INC,20865,Shankar Ram Kohli,IND,898,5990,11.34,Lok Dhaba (ECI),official
+AC-UK-2002-067,uk,Uttarakhand,2007,2,0,67,Gangolihat,Scheduled Castes,1,63472,34761,54.8,7,Joga Ram Tamta,BJP,14755,Naryan Ram Arya,INC,11965,Fakir Ram,IND,3089,2790,8.03,Lok Dhaba (ECI),official
+AC-UK-2002-068,uk,Uttarakhand,2007,2,0,68,Didihat,,1,65148,40138,61.6,8,Vishan Singh Chufal,BJP,12512,Hem Pant,INC,10218,Gajendra Singh,AIFB,5858,2294,5.72,Lok Dhaba (ECI),official
+AC-UK-2002-069,uk,Uttarakhand,2007,2,0,69,Kanalichhina,,1,46435,30587,65.9,10,Mayukh Singh,INC,12911,Kashi Singh Airy,UKKD,8438,Shanti Bhandari,BJP,6231,4473,14.62,Lok Dhaba (ECI),official
+AC-UK-2002-070,uk,Uttarakhand,2007,2,0,70,Dharchula,Scheduled Tribes,1,54767,34686,63.3,9,Gagan Singh,IND,13308,Kundan Singh,BJP,7995,Shakuntala Devi,INC,4022,5313,15.32,Lok Dhaba (ECI),official
+AC-UK-2002-011,uk,Uttarakhand,2009,,1,11,Vikasnagar,Scheduled Tribes,1,113670,67175,59.1,13,Kuldeep Kumar,BJP,24934,Nvprabhat,INC,24338,Munna S. Chauhan,IND,14807,596,0.89,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-UK-2002-042,uk,Uttarakhand,2009,,1,42,Kapkot,,1,54272,30279,55.8,8,Sher Singh,BJP,13823,Kunti Parihar,NCP,6656,Chamu S. Gas.,INC,6413,7167,23.67,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-UK-2012-068,uk,Uttarakhand,2012,,1,68,Sitarganj,,1,91480,69695,76.2,6,V. Bahuguna,INC,53766,P. Pant,BJP,13812,S. Ali,IND,793,39954,57.33,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-UK-2012-001,uk,Uttarakhand,2012,3,0,1,Purola,Scheduled Castes,1,58640,45533,77.7,5,Malchand,BJP,18098,Rajkumar,IND,14266,Rajesh Juwantha,INC,10804,3832,8.42,Lok Dhaba (ECI),official
+AC-UK-2012-002,uk,Uttarakhand,2012,3,0,2,Yamunotri,,1,61863,43936,71.0,7,Pritam Singh Panwar,UKDP,15909,Kedar Singh Rawat,INC,13313,Jagveer Singh,BJP,11961,2596,5.91,Lok Dhaba (ECI),official
+AC-UK-2012-003,uk,Uttarakhand,2012,3,0,3,Gangotri,,1,71433,50446,70.6,10,Vijaipal Singh Sajwan,INC,20246,Gopal Singh Rawat,BJP,13223,Suresh Singh,IND,6436,7023,13.92,Lok Dhaba (ECI),official
+AC-UK-2012-004,uk,Uttarakhand,2012,3,0,4,Badrinath,,1,85758,54994,64.1,9,Rajendra Singh Bhandri,INC,21492,Prem Ballabh Bhatt,BJP,11291,Kedar Singh Fonia,UtRM,7511,10201,18.55,Lok Dhaba (ECI),official
+AC-UK-2012-005,uk,Uttarakhand,2012,3,0,5,Tharali,Scheduled Castes,1,90407,52960,58.6,14,Dr Jeet Ram,INC,17404,Magan Lal,BJP,16731,Rajpal Kanyal,CPM,4256,673,1.27,Lok Dhaba (ECI),official
+AC-UK-2012-006,uk,Uttarakhand,2012,3,0,6,Karnprayag,,1,83807,48941,58.4,11,Ansuya Prasad Maikhuri,INC,11147,Surendra Singh Negi,IND,10920,Harish Pujari,BJP,8343,227,0.46,Lok Dhaba (ECI),official
+AC-UK-2012-007,uk,Uttarakhand,2012,3,0,7,Kedarnath,,1,75489,47481,62.9,9,Shaila Rani Rawat,INC,19960,Asha,BJP,17632,Gangadhar Nautiyal,CPM,2395,2328,4.9,Lok Dhaba (ECI),official
+AC-UK-2012-008,uk,Uttarakhand,2012,3,0,8,Rudraprayag,,1,85984,52180,60.7,11,Harak Singh Rawat,INC,15469,Matbar Singh Kandari,BJP,14143,Bharat Singh Chaudhary,IND,7988,1326,2.54,Lok Dhaba (ECI),official
+AC-UK-2012-009,uk,Uttarakhand,2012,3,0,9,Ghanshali,Scheduled Castes,1,77119,41356,53.6,8,Bheem Lal Arya,BJP,24254,Dhani Lal Shah,INC,10560,Shoorveer Lal,IND,2439,13694,33.11,Lok Dhaba (ECI),official
+AC-UK-2012-010,uk,Uttarakhand,2012,3,0,10,Deoprayag,,1,71105,40166,56.5,12,Mantri Prasad Naithani,IND,12294,Diwakar Bhatt,BJP,10753,Mahipal Singh,IND,6706,1541,3.84,Lok Dhaba (ECI),official
+AC-UK-2012-011,uk,Uttarakhand,2012,3,0,11,Narendranagar,,1,75506,48816,64.7,7,Subodh Uniyal,INC,21220,Om Gopal Rawat,BJP,20819,Sardar Singh,IND,3445,401,0.82,Lok Dhaba (ECI),official
+AC-UK-2012-012,uk,Uttarakhand,2012,3,0,12,Pratapnagar,,1,73031,38673,53.0,6,Vikram Singh Negi,INC,12135,Vijay Singh,BJP,11593,Rajeshwar Prasad Painuly,IND,7927,542,1.4,Lok Dhaba (ECI),official
+AC-UK-2012-013,uk,Uttarakhand,2012,3,0,13,Tehri,,1,71981,40399,56.1,10,Dinesh Dhanai,IND,12026,Kishore Upadhyaya,INC,11649,Dhan Singh Negi,BJP,9828,377,0.93,Lok Dhaba (ECI),official
+AC-UK-2012-014,uk,Uttarakhand,2012,3,0,14,Dhanolti,,1,67079,45769,68.2,13,Mahaveer Singh,BJP,12081,Manmohan Singh,INC,10933,Jot Singh Bisht,IND,10261,1148,2.51,Lok Dhaba (ECI),official
+AC-UK-2012-015,uk,Uttarakhand,2012,3,0,15,Chakrata,Scheduled Tribes,1,86876,64873,74.7,8,Pritam Singh,INC,33187,Munna Singh Chauhan,UJP,26533,Kamla Chauhan,BJP,1943,6654,10.26,Lok Dhaba (ECI),official
+AC-UK-2012-016,uk,Uttarakhand,2012,3,0,16,Vikasnagar,,1,93524,67730,72.4,18,Nav Prabhat,INC,32742,Kuldeep Kumar,BJP,22885,Gurumel Singh,BSP,2877,9857,14.55,Lok Dhaba (ECI),official
+AC-UK-2012-017,uk,Uttarakhand,2012,3,0,17,Sahaspur,,1,111900,83335,74.5,23,Sahdev Singh Pundir,BJP,26064,Aryendra Sharma,INC,20574,Gulzar Ahmad,IND,9699,5490,6.59,Lok Dhaba (ECI),official
+AC-UK-2012-018,uk,Uttarakhand,2012,3,0,18,Dharampur,,1,120998,75191,62.1,18,Dinesh Agarwal,INC,37884,Prakash Suman Dhyani,BJP,28464,Saleem Ahmed,BSP,3805,9420,12.53,Lok Dhaba (ECI),official
+AC-UK-2012-019,uk,Uttarakhand,2012,3,0,19,Raipur,,1,120008,76577,63.8,22,Umesh Sharma (Kau),INC,29900,Trivendra Singh Rawat,BJP,29426,Ajay Sood,BSP,5142,474,0.62,Lok Dhaba (ECI),official
+AC-UK-2012-020,uk,Uttarakhand,2012,3,0,20,Rajpur Road,Scheduled Castes,1,98988,60222,60.8,9,Rajkumar,INC,28291,Ravinder Singh Kataria,BJP,25221,Tanveer Singh,BSP,5011,3070,5.1,Lok Dhaba (ECI),official
+AC-UK-2012-021,uk,Uttarakhand,2012,3,0,21,Dehradun Cantt.,,1,102402,62659,61.2,14,Harbans Kapoor,BJP,29719,Devendra Singh Sethi,INC,24624,Rajendra Pant,UtRM,3391,5095,8.13,Lok Dhaba (ECI),official
+AC-UK-2012-022,uk,Uttarakhand,2012,3,0,22,Mussoorie,,1,102702,63093,61.4,15,Ganesh Joshi,BJP,28097,Jot Singh Gunsola,INC,18321,Godavari Thapa Thapli,IND,9248,9776,15.49,Lok Dhaba (ECI),official
+AC-UK-2012-023,uk,Uttarakhand,2012,3,0,23,Doiwala,,1,107015,76430,71.4,20,Ramesh Pokhriyal Nishank,BJP,23448,Heera Singh Bisht,INC,22176,S. P. Singh,IND,11241,1272,1.66,Lok Dhaba (ECI),official
+AC-UK-2012-024,uk,Uttarakhand,2012,3,0,24,Rishikesh,,1,119646,81076,67.8,19,Premchand Aggarwal,BJP,29090,Rajpal Kharola,INC,21819,Deep Sharma,IND,17669,7271,8.97,Lok Dhaba (ECI),official
+AC-UK-2012-025,uk,Uttarakhand,2012,3,0,25,Hardwar,,1,121669,82441,67.8,17,Madan Kaushik,BJP,42297,Satpal Brahamchari,INC,33677,Gulshan Arora,BSP,3225,8620,10.46,Lok Dhaba (ECI),official
+AC-UK-2012-026,uk,Uttarakhand,2012,3,0,26,B.H.E.L. Ranipur,,1,113343,77622,68.5,23,Adesh Chauhan,BJP,26402,Ambris Kumar,IND,19791,Vishal Singh,BSP,14195,6611,8.52,Lok Dhaba (ECI),official
+AC-UK-2012-027,uk,Uttarakhand,2012,3,0,27,Jwalapur,Scheduled Castes,1,90228,70408,78.0,12,Chander Shakhar,BJP,21303,Madan Lal,BSP,20745,Braj Rani,INC,20649,558,0.79,Lok Dhaba (ECI),official
+AC-UK-2012-028,uk,Uttarakhand,2012,3,0,28,Bhagwanpur,Scheduled Castes,1,98545,78542,79.7,5,Surendra Rakesh,BSP,36828,Satyapal Singh,INC,30047,Suresh Rathor,BJP,10650,6781,8.63,Lok Dhaba (ECI),official
+AC-UK-2012-029,uk,Uttarakhand,2012,3,0,29,Jhabrera,Scheduled Castes,1,95231,69312,72.8,12,Hari Dass,BSP,22781,Rajpal,INC,18972,Vaiyajanti Mala,BJP,16173,3809,5.5,Lok Dhaba (ECI),official
+AC-UK-2012-030,uk,Uttarakhand,2012,3,0,30,Pirankaliyar,,1,91933,73813,80.3,16,Furkan Ahmad,INC,25870,Shahzad,BSP,23926,Shyambeer,BJP,21648,1944,2.63,Lok Dhaba (ECI),official
+AC-UK-2012-031,uk,Uttarakhand,2012,3,0,31,Roorkee,,1,96239,61326,63.7,13,Pardeep Batra,INC,23164,Suresh Chand Jain,BJP,22363,Nayyer Azam,BSP,9772,801,1.31,Lok Dhaba (ECI),official
+AC-UK-2012-032,uk,Uttarakhand,2012,3,0,32,Khanpur,,1,111521,87874,78.8,13,Kunwar Pranav Singh Champion,INC,23072,Ch. Kulveer Singh,BSP,20241,Ravinder Singh,BJP,19596,2831,3.22,Lok Dhaba (ECI),official
+AC-UK-2012-033,uk,Uttarakhand,2012,3,0,33,Manglore,,1,91769,72597,79.1,11,Sarwat Kareem Ansari,BSP,24706,Qazi Md. Nizamuddin,INC,24008,Gaurav Chaudhary,RLD,19354,698,0.96,Lok Dhaba (ECI),official
+AC-UK-2012-034,uk,Uttarakhand,2012,3,0,34,Laksar,,1,80150,65836,82.1,15,Sanjay Gupta,BJP,25945,Haji Taslim Ahmed,BSP,15551,Tahir Hasan,IND,13042,10394,15.79,Lok Dhaba (ECI),official
+AC-UK-2012-035,uk,Uttarakhand,2012,3,0,35,Hardwar Rural,,1,96902,77656,80.1,18,Yatishvaranand,BJP,25159,Irshad Ali,INC,21284,Sheshraj Singh,BSP,19158,3875,4.99,Lok Dhaba (ECI),official
+AC-UK-2012-036,uk,Uttarakhand,2012,3,0,36,Yamkeshwar,,1,78147,42994,55.0,12,Vijay Brathwal,BJP,13842,Sarojani Devi,INC,10301,Renu Bisht,UtRM,8541,3541,8.24,Lok Dhaba (ECI),official
+AC-UK-2012-037,uk,Uttarakhand,2012,3,0,37,Pauri,Scheduled Castes,1,85182,45283,53.2,7,Sunder Lal Mandrawal,INC,19389,Ghananand,BJP,16483,Manohar Lal,UtRM,6685,2906,6.42,Lok Dhaba (ECI),official
+AC-UK-2012-038,uk,Uttarakhand,2012,3,0,38,Srinagar,,1,92823,54603,58.8,8,Ganesh Godiyal,INC,27993,Dr Dhan Singh Rawat,BJP,22930,Shiv Singh,IND,833,5063,9.27,Lok Dhaba (ECI),official
+AC-UK-2012-039,uk,Uttarakhand,2012,3,0,39,Chaubattakhal,,1,86551,43640,50.4,9,Teerath Singh,BJP,14741,Rajpal Singh Bisht,INC,12777,Yashpal Benam,IND,6253,1964,4.5,Lok Dhaba (ECI),official
+AC-UK-2012-040,uk,Uttarakhand,2012,3,0,40,Lansdowne,,1,76445,39599,51.8,9,Daleep Singh Rawat,BJP,15324,Lt Gen (Retd) Tejpal Singh Rawat Pvsm Vsm,UtRM,9886,Km Jyoti Rautela,INC,8849,5438,13.73,Lok Dhaba (ECI),official
+AC-UK-2012-041,uk,Uttarakhand,2012,3,0,41,Kotdwar,,1,87222,62113,71.2,8,Surendra Singh Negi,INC,31797,Maj Gen (Retd) Bhuwan Chandra Khanduri Avsm,BJP,27174,Raje Singh,BSP,1486,4623,7.44,Lok Dhaba (ECI),official
+AC-UK-2012-042,uk,Uttarakhand,2012,3,0,42,Dharchula,,1,72755,47419,65.2,12,Harish Dhami,INC,15739,Khushal Singh,BJP,10433,Kashi Singh Airy,UKDP,6685,5306,11.19,Lok Dhaba (ECI),official
+AC-UK-2012-043,uk,Uttarakhand,2012,3,0,43,Didihat,,1,75458,45081,59.7,7,Bishan Singh Chuphal,BJP,21089,Rewati Joshi,INC,10472,Jagjiwan Kanyal,BSP,10183,10617,23.55,Lok Dhaba (ECI),official
+AC-UK-2012-044,uk,Uttarakhand,2012,3,0,44,Pithoragarh,,1,87580,56901,65.0,5,Mayukh Singh,INC,33976,Prakash Pant,BJP,20779,Ram Datt Joshi,BSP,918,13197,23.19,Lok Dhaba (ECI),official
+AC-UK-2012-045,uk,Uttarakhand,2012,3,0,45,Gangolihat,Scheduled Castes,1,88073,48579,55.2,7,Narayanram Arya,INC,24648,Geeta Thakur Gowal,BJP,16768,Narayan Ram Sanguri,BSP,3120,7880,16.22,Lok Dhaba (ECI),official
+AC-UK-2012-046,uk,Uttarakhand,2012,3,0,46,Kapkote,,1,85489,51346,60.1,10,Lalit Farswan,INC,22335,Balwant Singh,BJP,20966,Karam Singh Danu,BSP,1934,1369,2.67,Lok Dhaba (ECI),official
+AC-UK-2012-047,uk,Uttarakhand,2012,3,0,47,Bageshwar,Scheduled Castes,1,99035,60131,60.7,8,Chandan Ram Dass,BJP,23396,Ram Prasad Tamta,INC,21485,Bahadur Ram Dhauni,BSP,9877,1911,3.18,Lok Dhaba (ECI),official
+AC-UK-2012-048,uk,Uttarakhand,2012,3,0,48,Dwarahat,,1,84170,43576,51.8,10,Madan Singh Bisht,INC,14798,Pushpesh Tripathi,UKDP,11472,Narendra Singh,BJP,11096,3326,7.63,Lok Dhaba (ECI),official
+AC-UK-2012-049,uk,Uttarakhand,2012,3,0,49,Salt,,1,90303,46901,51.9,9,Surendra Singh Jeena,BJP,23956,Ranjeet Rawat,INC,18512,Bhuwan Joshi,IND,822,5444,11.61,Lok Dhaba (ECI),official
+AC-UK-2012-050,uk,Uttarakhand,2012,3,0,50,Ranikhet,,1,74031,39271,53.0,7,Ajay Bhatt,BJP,14089,Karan Mahara,INC,14011,Puran Singh,BSP,9346,78,0.2,Lok Dhaba (ECI),official
+AC-UK-2012-051,uk,Uttarakhand,2012,3,0,51,Someshwar,Scheduled Castes,1,75643,43609,57.6,5,Ajay Tamta,BJP,17288,Rekha Arya,IND,14597,Rajendra Barakoti,INC,9716,2691,6.17,Lok Dhaba (ECI),official
+AC-UK-2012-052,uk,Uttarakhand,2012,3,0,52,Almora,,1,78503,47577,60.6,10,Manoj Tiwari,INC,16211,Raghunath Singh Chauhan,BJP,15030,Shekhar Lakhchaura,BSP,6781,1181,2.48,Lok Dhaba (ECI),official
+AC-UK-2012-053,uk,Uttarakhand,2012,3,0,53,Jageshwar,,1,81998,46593,56.8,6,Govind Singh Kunjwal,INC,18175,Bachi Singh,BJP,14310,Subhash Pandey,UKDP,9270,3865,8.3,Lok Dhaba (ECI),official
+AC-UK-2012-054,uk,Uttarakhand,2012,3,0,54,Lohaghat,,1,93567,51510,55.0,3,Sri Puran Singh,BJP,30429,Sri Mahendra Singh Mahra,INC,18894,Sri Govind Pandey,BSP,2187,11535,22.39,Lok Dhaba (ECI),official
+AC-UK-2012-055,uk,Uttarakhand,2012,3,0,55,Champawat,,1,76311,50184,65.8,12,Sri Hemesh Kharkwal,INC,20330,Sri Madan Singh,BSP,13377,Smt Haripriya Joshi Alias Hema Joshi,BJP,8610,6953,13.86,Lok Dhaba (ECI),official
+AC-UK-2012-056,uk,Uttarakhand,2012,3,0,56,Lalkuwa,,1,90260,67403,74.7,14,Harish Chandra Durgapal,IND,25189,Nawin Chandra Dumka,BJP,16341,Harendra Singh,INC,13863,8848,13.13,Lok Dhaba (ECI),official
+AC-UK-2012-057,uk,Uttarakhand,2012,3,0,57,Bhimtal,,1,86901,56787,65.3,12,Dan Singh Bhandari,BJP,21494,Mohan Pal,BSP,15051,Ram Singh Kera,INC,14452,6443,11.35,Lok Dhaba (ECI),official
+AC-UK-2012-058,uk,Uttarakhand,2012,3,0,58,Nainital,Scheduled Castes,1,94360,51422,54.5,6,Sarita Arya,INC,25563,Hem Chandra Arya,BJP,19255,Snjay Kumar Alias Sanju,BSP,4460,6308,12.27,Lok Dhaba (ECI),official
+AC-UK-2012-059,uk,Uttarakhand,2012,3,0,59,Haldwani,,1,114739,80596,70.2,14,Indira Hridyesh,INC,42627,Renu Adhikari,BJP,19044,Abdul Matin Siddiqi,SP,13453,23583,29.26,Lok Dhaba (ECI),official
+AC-UK-2012-060,uk,Uttarakhand,2012,3,0,60,Kaladhungi,,1,113325,78729,69.5,11,Banshidhar Bhagat,BJP,22744,Prakash Joshi,INC,20374,Mahesh Sharma,IND,11809,2370,3.01,Lok Dhaba (ECI),official
+AC-UK-2012-061,uk,Uttarakhand,2012,3,0,61,Ramnagar,,1,90668,64468,71.1,14,Amrita Rawat,INC,23851,Diwan Singh,BJP,20122,Kishori Lal,BSP,11406,3729,5.78,Lok Dhaba (ECI),official
+AC-UK-2012-062,uk,Uttarakhand,2012,3,0,62,Jaspur,,1,98839,76582,77.5,12,Dr. Shailendra Mohan Singhal,INC,25533,Mohammad Umar,BSP,22753,Adesh Singh Chauhan,BJP,21604,2780,3.63,Lok Dhaba (ECI),official
+AC-UK-2012-063,uk,Uttarakhand,2012,3,0,63,Kashipur,,1,117999,81952,69.5,14,Harbhajan Singh Cheema,BJP,31734,Manoj Joshi,INC,29352,Haseen Khan,BSP,13211,2382,2.91,Lok Dhaba (ECI),official
+AC-UK-2012-064,uk,Uttarakhand,2012,3,0,64,Bajpur,Scheduled Castes,1,109343,83861,76.7,7,Yashpal Arya,INC,38524,Rajesh Kumar,BJP,23393,Maheelal Gautam,BSP,13002,15131,18.04,Lok Dhaba (ECI),official
+AC-UK-2012-065,uk,Uttarakhand,2012,3,0,65,Gadarpur,,1,103062,84768,82.2,8,Arvind Pande,BJP,27976,Jarnail Singh,IND,22843,Tarak Bachhar,BSP,14396,5133,6.06,Lok Dhaba (ECI),official
+AC-UK-2012-066,uk,Uttarakhand,2012,3,0,66,Rudrapur,,1,119500,93747,78.5,13,Raj Kumar Thukral,BJP,37291,Tilak Raj Behar,INC,33337,Premananad Mahajan,BSP,18681,3954,4.22,Lok Dhaba (ECI),official
+AC-UK-2012-067,uk,Uttarakhand,2012,3,0,67,Kichha,,1,95287,72865,76.5,10,Rajesh Shukla,BJP,33388,Sarwar Yar Khan,INC,25162,Rajesh Pratap Singh,BSP,8072,8226,11.29,Lok Dhaba (ECI),official
+AC-UK-2012-068,uk,Uttarakhand,2012,3,0,68,Sitarganj,,1,91480,73768,80.6,11,Kiran Chand Mandal,BJP,29280,Narayan Pal,BSP,16668,Suresh Kumar,INC,15508,12612,17.1,Lok Dhaba (ECI),official
+AC-UK-2012-069,uk,Uttarakhand,2012,3,0,69,Nanak Matta,Scheduled Tribes,1,90386,67363,74.5,9,Prem Singh,BJP,26652,Gopal Singh Rana,INC,21021,Bhim Singh,BSP,9521,5631,8.36,Lok Dhaba (ECI),official
+AC-UK-2012-070,uk,Uttarakhand,2012,3,0,70,Khatima,,1,91104,68830,75.5,16,Pushkar Singh Dhami,BJP,20586,Davendra Chand,INC,15192,Ramesh Singh Rana,IND,13845,5394,7.84,Lok Dhaba (ECI),official
+AC-UK-2012-023,uk,Uttarakhand,2014,,1,23,Doiwala,,1,107015,68550,64.1,12,Hira Singh Bisht,INC,35980,Trivender Singh Rawat,BJP,29468,Furkan,IND,1508,6512,9.5,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-UK-2012-042,uk,Uttarakhand,2014,,1,42,Dharchula,,1,72755,41824,57.5,2,Harish Chandra Singh Rawat,INC,31214,Bishnu Dutt Joshi,BJP,10610,,,,20604,49.26,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-UK-2012-051,uk,Uttarakhand,2014,,1,51,Someshwar,Scheduled Castes,1,75643,38013,50.2,5,Rekha Arya,INC,23241,Mohan Ram Arya,BJP,13196,Pream Ram Arya,UPP,814,10045,26.43,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-UK-2012-028,uk,Uttarakhand,2015,,1,28,Bhagwanpur,Scheduled Castes,1,112178,82842,73.8,6,Mamta Rakesh,INC,59205,Rajpal Singh,BJP,22296,Pritam Singh,IND,269,36909,44.55,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-UK-2012-001,uk,Uttarakhand,2017,3,0,1,Purola,Scheduled Castes,1,67496,49532,73.4,4,Rajkumar,INC,17798,Malchand,BJP,16785,Durgeshwar Lal,IND,13508,1013,2.05,Lok Dhaba (ECI),official
+AC-UK-2012-002,uk,Uttarakhand,2017,3,0,2,Yamunotri,,1,70393,47104,66.9,8,Kedar Singh,BJP,19800,Sanjay Dobhal,INC,13840,Prakash Chand Ramola,IND,7061,5960,12.65,Lok Dhaba (ECI),official
+AC-UK-2012-003,uk,Uttarakhand,2017,3,0,3,Gangotri,,1,82415,55652,67.5,9,Gopal Singh Rawat,BJP,25683,Vijaypal Singh Sajwan,INC,16073,Suratram Nautiyal,IND,9491,9610,17.27,Lok Dhaba (ECI),official
+AC-UK-2012-004,uk,Uttarakhand,2017,3,0,4,Badrinath,,1,101595,63408,62.4,9,Mahendra Bhatt,BJP,29676,Rajendra Singh Bhandari,INC,24042,Bharat Singh Kunwar,CPI,2380,5634,8.89,Lok Dhaba (ECI),official
+AC-UK-2012-005,uk,Uttarakhand,2017,3,0,5,Tharali,Scheduled Castes,1,102784,58593,57.0,9,Magan Lal Shah,BJP,25810,Dr. Jeet Ram,INC,20889,Guddu Lal,IND,7088,4921,8.4,Lok Dhaba (ECI),official
+AC-UK-2012-006,uk,Uttarakhand,2017,3,0,6,Karnprayag,,1,96579,54442,56.4,9,Surendra Singh Negi,BJP,28159,Dr. Ansuya Parsad Maikhuri,INC,20610,Indresh Maikhuri,CPI(ML)(L),1331,7549,13.87,Lok Dhaba (ECI),official
+AC-UK-2012-007,uk,Uttarakhand,2017,3,0,7,Kedarnath,,1,86135,56204,65.2,9,Manoj Rawat,INC,13906,Kuldeep Singh Rawat,IND,13037,Asha,IND,11786,869,1.55,Lok Dhaba (ECI),official
+AC-UK-2012-008,uk,Uttarakhand,2017,3,0,8,Rudraprayag,,1,98657,58176,59.0,11,Bharat Singh,BJP,29333,Laxmi Singh Rana,INC,14701,Pradeep Prasad Thapliyal,IND,5818,14632,25.15,Lok Dhaba (ECI),official
+AC-UK-2012-009,uk,Uttarakhand,2017,3,0,9,Ghanshali,Scheduled Castes,1,91369,44794,49.0,8,Shakti Lal Shah,BJP,22103,Dhanilal Shah,IND,10450,Bheem Lal Arya,INC,4963,11653,26.01,Lok Dhaba (ECI),official
+AC-UK-2012-010,uk,Uttarakhand,2017,3,0,10,Deoprayag,,1,82105,43541,53.0,14,Vinod Kandari,BJP,13824,Diwakar Bhatt,IND,10325,Mantri Prasad Naithani,INC,8742,3499,8.04,Lok Dhaba (ECI),official
+AC-UK-2012-011,uk,Uttarakhand,2017,3,0,11,Narendranagar,,1,84441,52545,62.2,7,Subodh Uniyal,BJP,24104,Om Gopal Rawat,IND,19132,Himanshu Bijalwan,INC,4328,4972,9.46,Lok Dhaba (ECI),official
+AC-UK-2012-012,uk,Uttarakhand,2017,3,0,12,Pratapnagar,,1,80678,41330,51.2,9,Vijay Singh Panwar (Guddu Bhai),BJP,15058,Vikram Singh Negi,INC,13119,Rajeshwar Prasad Painuly,IBUSP,5594,1939,4.69,Lok Dhaba (ECI),official
+AC-UK-2012-013,uk,Uttarakhand,2017,3,0,13,Tehri,,1,81167,44357,54.6,11,Dhan Singh Negi,BJP,20896,Dinesh Dhanai,IND,14056,Narendra Chand Ramola,INC,4466,6840,15.42,Lok Dhaba (ECI),official
+AC-UK-2012-014,uk,Uttarakhand,2017,3,0,14,Dhanolti,,1,76858,49509,64.4,8,Pritam Singh Panwar,IND,17811,Narayan Singh Rana,BJP,16196,Manmohan Singh Mall (Mannu Bhai),INC,12193,1615,3.26,Lok Dhaba (ECI),official
+AC-UK-2012-015,uk,Uttarakhand,2017,3,0,15,Chakrata,Scheduled Tribes,1,99563,71882,72.2,4,Pritam Singh,INC,34968,Madhu Chauhan,BJP,33425,Daulat Kunwar,BSP,2375,1543,2.15,Lok Dhaba (ECI),official
+AC-UK-2012-016,uk,Uttarakhand,2017,3,0,16,Vikasnagar,,1,109208,77083,70.6,12,Munna Singh Chauhan,BJP,38895,Navprabhat,INC,32477,Vipul Jain,IND,2412,6418,8.33,Lok Dhaba (ECI),official
+AC-UK-2012-017,uk,Uttarakhand,2017,3,0,17,Sahaspur,,1,149413,108777,72.8,14,Sahdev Singh Pundir,BJP,44055,Kishore Upadhaya,INC,25192,Aryendra Sharma,IND,21888,18863,17.34,Lok Dhaba (ECI),official
+AC-UK-2012-018,uk,Uttarakhand,2017,3,0,18,Dharampur,,1,184569,106003,57.4,19,Vinod Chamoli,BJP,53828,Dinesh Agarwal,INC,42875,Noor Hassan,IND,4117,10953,10.33,Lok Dhaba (ECI),official
+AC-UK-2012-019,uk,Uttarakhand,2017,3,0,19,Raipur,,1,164986,98398,59.6,19,Umesh Sharma Kau,BJP,59764,Prabhu Lal,INC,22993,Rajni Rawat,IND,7569,36771,37.37,Lok Dhaba (ECI),official
+AC-UK-2012-020,uk,Uttarakhand,2017,3,0,20,Rajpur Road,Scheduled Castes,1,119801,69459,58.0,8,Khajan Dass,BJP,36601,Raj Kumar,INC,27969,Jag Ram Singh,BSP,1959,8632,12.43,Lok Dhaba (ECI),official
+AC-UK-2012-021,uk,Uttarakhand,2017,3,0,21,Dehradun Cantt.,,1,127622,72838,57.1,12,Shri Harbans Kapoor,BJP,41142,Shri Suryakant Dhasmana,INC,24472,Shri Anoop Nautiyal,IND,3285,16670,22.89,Lok Dhaba (ECI),official
+AC-UK-2012-022,uk,Uttarakhand,2017,3,0,22,Mussoorie,,1,130488,75572,57.9,12,Ganesh Joshi,BJP,41322,Godawari Thapli,INC,29245,Rajkumar Jaiswal,IND,1692,12077,15.98,Lok Dhaba (ECI),official
+AC-UK-2012-023,uk,Uttarakhand,2017,3,0,23,Doiwala,,1,142660,96769,67.8,11,Trivendra Singh Rawat,BJP,58502,Hira Singh Bisht,INC,33633,A. Hameed,BSP,1569,24869,25.7,Lok Dhaba (ECI),official
+AC-UK-2012-024,uk,Uttarakhand,2017,3,0,24,Rishikesh,,1,151997,98348,64.7,11,Premchand Aggarwal,BJP,45082,Rajpal Singh Kharola,INC,30281,Sandeep Gupta,IND,17149,14801,15.05,Lok Dhaba (ECI),official
+AC-UK-2012-025,uk,Uttarakhand,2017,3,0,25,Hardwar,,1,143519,93549,65.2,9,Madan Kaushik,BJP,61742,Brahmswroop Brahmchari,INC,25815,Anju Mittal,BSP,2661,35927,38.4,Lok Dhaba (ECI),official
+AC-UK-2012-026,uk,Uttarakhand,2017,3,0,26,B.H.E.L. Ranipur,,1,146932,103812,70.7,15,Adesh Chauhan,BJP,56644,Ambrish Kumar,INC,34404,Prashant Rai,BSP,9971,22240,21.42,Lok Dhaba (ECI),official
+AC-UK-2012-027,uk,Uttarakhand,2017,3,0,27,Jwalapur,Scheduled Castes,1,108875,86877,79.8,7,Suresh Rathor,BJP,29513,S. P. Singh Engineer,INC,24725,Mulki Raj,BSP,19483,4788,5.51,Lok Dhaba (ECI),official
+AC-UK-2012-028,uk,Uttarakhand,2017,3,0,28,Bhagwanpur,Scheduled Castes,1,116407,93151,80.0,8,Mamta Rakesh,INC,44882,Subodh Rakesh,BJP,42369,Ram Kumar Rana,BSP,4069,2513,2.7,Lok Dhaba (ECI),official
+AC-UK-2012-029,uk,Uttarakhand,2017,3,0,29,Jhabrera,Scheduled Castes,1,110668,84415,76.3,10,Desraj Karanwal,BJP,32146,Rajpal Singh,INC,29893,Bhagavat Singh,BSP,20468,2253,2.67,Lok Dhaba (ECI),official
+AC-UK-2012-030,uk,Uttarakhand,2017,3,0,30,Pirankaliyar,,1,111058,90529,81.5,11,Furkan Ahmad,INC,29243,Jaibhagwan,BJP,27894,Shahzad,IND,23843,1349,1.49,Lok Dhaba (ECI),official
+AC-UK-2012-031,uk,Uttarakhand,2017,3,0,31,Roorkee,,1,113205,72267,63.8,8,Pradeep Batra,BJP,40000,Suresh Chand Jain,INC,27458,Ram Subhag Singh,BSP,3239,12542,17.36,Lok Dhaba (ECI),official
+AC-UK-2012-032,uk,Uttarakhand,2017,3,0,32,Khanpur,,1,135612,107134,79.0,13,Kunwar Parnav Singh Champion,BJP,53192,Mufti Riyasat Ali,BSP,39457,Choudhary Yashveer Singh,INC,6894,13735,12.82,Lok Dhaba (ECI),official
+AC-UK-2012-033,uk,Uttarakhand,2017,3,0,33,Manglore,,1,103802,81191,78.2,7,Qazi Mohd Nizamuddin,INC,31352,Sarwat Kareem Ansari,BSP,28684,Rishipal Baliyan,BJP,16964,2668,3.29,Lok Dhaba (ECI),official
+AC-UK-2012-034,uk,Uttarakhand,2017,3,0,34,Laksar,,1,95274,78070,81.9,10,Sanjay Gupta,BJP,25248,Haji Tasleem Ahmad,INC,23644,Subhash Singh Choudhary,BSP,19656,1604,2.05,Lok Dhaba (ECI),official
+AC-UK-2012-035,uk,Uttarakhand,2017,3,0,35,Hardwar Rural,,1,120195,98213,81.7,8,Yatishwaranand,BJP,44964,Harish Chandra Singh Rawat,INC,32686,Mukarram,BSP,18383,12278,12.5,Lok Dhaba (ECI),official
+AC-UK-2012-036,uk,Uttarakhand,2017,3,0,36,Yamkeshwar,,1,86774,45731,52.7,8,Ritu Khanduri Bhushan,BJP,19671,Renu Bisht,IND,10689,Shailendra Singh Rawat,INC,10283,8982,19.64,Lok Dhaba (ECI),official
+AC-UK-2012-037,uk,Uttarakhand,2017,3,0,37,Pauri,Scheduled Castes,1,94943,48651,51.2,9,Mukesh Singh Koli,BJP,26469,Naval Kishor,INC,19439,Hari Kumar,IND,593,7030,14.45,Lok Dhaba (ECI),official
+AC-UK-2012-038,uk,Uttarakhand,2017,3,0,38,Srinagar,,1,105290,60141,57.1,6,Dr. Dhan Singh Rawat,BJP,30816,Ganesh Godiyal,INC,22118,Mohan Prasad Kala,IND,4854,8698,14.46,Lok Dhaba (ECI),official
+AC-UK-2012-039,uk,Uttarakhand,2017,3,0,39,Chaubattakhal,,1,92610,42850,46.3,15,Satpal Maharaj,BJP,20921,Rajpal Singh Bisht,INC,13567,Sunder Singh Chauhan,IND,2545,7354,17.16,Lok Dhaba (ECI),official
+AC-UK-2012-040,uk,Uttarakhand,2017,3,0,40,Lansdowne,,1,84832,39776,46.9,6,Daleep Singh Rawat,BJP,22246,Lt. Gen (Retd) Tejpal Singh Rawat P. V. S. M V. S. M,INC,15771,Vikram Singh Rawat,UKKD,450,6475,16.28,Lok Dhaba (ECI),official
+AC-UK-2012-041,uk,Uttarakhand,2017,3,0,41,Kotdwar,,1,103554,71086,68.7,11,(Dr) Harak Singh Rawat,BJP,39859,Surendra Singh Negi,INC,28541,Renu Agarwal,BSP,764,11318,15.92,Lok Dhaba (ECI),official
+AC-UK-2012-042,uk,Uttarakhand,2017,3,0,42,Dharchula,,1,86441,53825,62.3,7,Harish Singh,INC,25597,Virendra Singh Pal,BJP,22512,Durga Prashad,IND,2717,3085,5.73,Lok Dhaba (ECI),official
+AC-UK-2012-043,uk,Uttarakhand,2017,3,0,43,Didihat,,1,84662,51670,61.0,6,Vishan Singh,BJP,17392,Kishan Bhandari,IND,15024,Pradeep Singh Pal,INC,14470,2368,4.58,Lok Dhaba (ECI),official
+AC-UK-2012-044,uk,Uttarakhand,2017,3,0,44,Pithoragarh,,1,107371,66658,62.1,10,Prakash Pant,BJP,32941,Mayukh Mahar,INC,30257,Lalit Mohan Bhatt,IND,613,2684,4.03,Lok Dhaba (ECI),official
+AC-UK-2012-045,uk,Uttarakhand,2017,3,0,45,Gangolihat,Scheduled Castes,1,100315,54676,54.5,7,Meena Gangola,BJP,20418,Narayan Ram Arya,INC,19613,Khajan Chandra,IND,10763,805,1.47,Lok Dhaba (ECI),official
+AC-UK-2012-046,uk,Uttarakhand,2017,3,0,46,Kapkote,,1,96741,59774,61.8,8,Balwant Singh Bhouriyal,BJP,27213,Lalit Farswan,INC,21231,Bhoopesh Upadhyay,BSP,6964,5982,10.01,Lok Dhaba (ECI),official
+AC-UK-2012-047,uk,Uttarakhand,2017,3,0,47,Bageshwar,Scheduled Castes,1,112712,67479,59.9,5,Chandan Ram Dass,BJP,33792,Balkrishan,INC,19225,Basant Kumar,BSP,11038,14567,21.59,Lok Dhaba (ECI),official
+AC-UK-2012-048,uk,Uttarakhand,2017,3,0,48,Dwarahat,,1,90620,46800,51.6,9,Mahesh Singh Negi,BJP,20221,Madan Singh Bisht,INC,13628,Pushpesh Tripathi,UKKD,6581,6593,14.09,Lok Dhaba (ECI),official
+AC-UK-2012-049,uk,Uttarakhand,2017,3,0,49,Salt,,1,95735,43895,45.9,10,Surender Singh Jeena,BJP,21581,Ganga Pancholi,INC,18677,Bhuvan Joshi,IND,669,2904,6.62,Lok Dhaba (ECI),official
+AC-UK-2012-050,uk,Uttarakhand,2017,3,0,50,Ranikhet,,1,79537,41010,51.6,5,Karan Mahara,INC,19035,Ajay Bhatt,BJP,14054,Pramod Nainwal,IND,5701,4981,12.15,Lok Dhaba (ECI),official
+AC-UK-2012-051,uk,Uttarakhand,2017,3,0,51,Someshwar,Scheduled Castes,1,85597,45883,53.6,6,Rekha Arya,BJP,21780,Rajendra Barakoti,INC,21070,Pradeep Kumar Arya,IND,841,710,1.55,Lok Dhaba (ECI),official
+AC-UK-2012-052,uk,Uttarakhand,2017,3,0,52,Almora,,1,88878,51966,58.5,11,Raghunath Singh Chauhan,BJP,26464,Manoj Tewari,INC,21085,Dr. Sanjay Tamta,BSP,1654,5379,10.35,Lok Dhaba (ECI),official
+AC-UK-2012-053,uk,Uttarakhand,2017,3,0,53,Jageshwar,,1,90388,50899,56.3,4,Govind Singh Kunjwal,INC,24132,Subhash Pandey,BJP,23733,Taradatt Pandey,BSP,1345,399,0.78,Lok Dhaba (ECI),official
+AC-UK-2012-054,uk,Uttarakhand,2017,3,0,54,Lohaghat,,1,102389,58333,57.0,6,Puran Singh Fartyal,BJP,27685,Khushal Singh,INC,26851,Prakash Singh,IND,725,834,1.43,Lok Dhaba (ECI),official
+AC-UK-2012-055,uk,Uttarakhand,2017,3,0,55,Champawat,,1,88781,58753,66.2,4,Kailash Chandra Gahtori,BJP,36601,Hemesh Kharkwal,INC,19241,Trilok Chand Sorari,UKKD,939,17360,29.55,Lok Dhaba (ECI),official
+AC-UK-2012-056,uk,Uttarakhand,2017,3,0,56,Lalkuwa,,1,111965,80812,72.2,10,Naveen Chandra Dumka,BJP,44293,Harish Chandra Durgapal,INC,17185,Harendra Singh Bora,IND,14709,27108,33.54,Lok Dhaba (ECI),official
+AC-UK-2012-057,uk,Uttarakhand,2017,3,0,57,Bhimtal,,1,96684,61230,63.3,10,Ram Singh Kaira,IND,18878,Govind Singh Bisht,BJP,15432,Dan Singh Bhandari,INC,14702,3446,5.63,Lok Dhaba (ECI),official
+AC-UK-2012-058,uk,Uttarakhand,2017,3,0,58,Nainital,Scheduled Castes,1,108069,61261,56.7,5,Sanjeev Arya,BJP,30036,Sarita Arya,INC,22789,Hem Chandra Arya,IND,5505,7247,11.83,Lok Dhaba (ECI),official
+AC-UK-2012-059,uk,Uttarakhand,2017,3,0,59,Haldwani,,1,140407,94182,67.1,8,Indira Hridayesh,INC,43786,Jogendra Pal Singh Rautela,BJP,37229,Shoeb Ahmed,SP,10337,6557,6.96,Lok Dhaba (ECI),official
+AC-UK-2012-060,uk,Uttarakhand,2017,3,0,60,Kaladhungi,,1,148431,101800,68.6,9,Bansidhar Bhagat,BJP,45704,Prakash Joshi,INC,25107,Mahesh Chandra,IND,20214,20597,20.23,Lok Dhaba (ECI),official
+AC-UK-2012-061,uk,Uttarakhand,2017,3,0,61,Ramnagar,,1,108911,77397,71.1,9,Diwan Singh Bisht,BJP,35839,Ranjeet Rawat,INC,27228,Rajeev Agarwal,BSP,10766,8611,11.13,Lok Dhaba (ECI),official
+AC-UK-2012-062,uk,Uttarakhand,2017,3,0,62,Jaspur,,1,115782,91798,79.3,10,Adesh Singh Chauhan,INC,42551,Dr. Shailendra Mohan Singhal,BJP,38347,Mohammad Umar,BSP,8666,4204,4.58,Lok Dhaba (ECI),official
+AC-UK-2012-063,uk,Uttarakhand,2017,3,0,63,Kashipur,,1,151070,104918,69.5,11,Harbhajan Singh Cheema,BJP,50156,Manoj Joshi,INC,30042,Mohd Ashraf Siddiqui,BSP,15426,20114,19.17,Lok Dhaba (ECI),official
+AC-UK-2012-064,uk,Uttarakhand,2017,3,0,64,Bajpur,Scheduled Castes,1,136194,104192,76.5,6,Yashpal Arya,BJP,54965,Suneeta Tamta,INC,42329,Ramavatar,BSP,4511,12636,12.13,Lok Dhaba (ECI),official
+AC-UK-2012-065,uk,Uttarakhand,2017,3,0,65,Gadarpur,,1,121329,98060,80.8,8,Arvind Pandey,BJP,41530,Rajendra Pal Singh,INC,27424,Jarnail Singh (Kali),BSP,26115,14106,14.39,Lok Dhaba (ECI),official
+AC-UK-2012-066,uk,Uttarakhand,2017,3,0,66,Rudrapur,,1,159208,116753,73.3,11,Rajkumar Thukral,BJP,68754,Tilak Raj Behar,INC,43983,Jaswant Singh,BSP,1471,24771,21.22,Lok Dhaba (ECI),official
+AC-UK-2012-067,uk,Uttarakhand,2017,3,0,67,Kichha,,1,119566,88178,73.8,7,Rajesh Shukla,BJP,40363,Harish Rawat,INC,38236,Rajesh Pratap Singh,BSP,7754,2127,2.41,Lok Dhaba (ECI),official
+AC-UK-2012-068,uk,Uttarakhand,2017,3,0,68,Sitarganj,,1,107295,87460,81.5,10,Saurabh Bahuguna,BJP,50597,Malti Biswas,INC,22147,Navtej Pal Singh,BSP,11892,28450,32.53,Lok Dhaba (ECI),official
+AC-UK-2012-069,uk,Uttarakhand,2017,3,0,69,Nanak Matta,Scheduled Tribes,1,108514,82839,76.3,7,Dr. Prem Singh,BJP,42785,Gopal Singh Rana,INC,33254,Shish Ram Rana,BSP,3174,9531,11.51,Lok Dhaba (ECI),official
+AC-UK-2012-070,uk,Uttarakhand,2017,3,0,70,Khatima,,1,106211,80907,76.2,10,Pushkar Singh Dhami,BJP,29539,Bhuwan Chandra Kapri,INC,26830,Ramesh Singh Rana,BSP,17804,2709,3.35,Lok Dhaba (ECI),official
+AC-UK-2012-005,uk,Uttarakhand,2018,,1,5,Tharali,Scheduled Castes,1,102569,53184,51.9,6,Munni Devi Shah 'E',BJP,25737,Dr. Jeet Ram,INC,23756,Kasbi Lal Shah,UKD,1365,1981,3.72,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-UK-2012-044,uk,Uttarakhand,2019,,1,44,Pithoragarh,,1,105711,50584,47.9,4,Chandra Pant,BJP,26086,Anju Lunthi,INC,22819,Nota,IND,844,3267,6.46,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-UK-2012-049,uk,Uttarakhand,2021,,1,49,Salt,,1,96241,41906,43.5,8,Mahesh Jeena,BJP,21874,Smt. Ganga Pancholi,INC,17177,Nota,IND,721,4697,11.21,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-UK-2012-001,uk,Uttarakhand,2022,3,0,1,Purola,Scheduled Castes,1,75364,51632,68.5,6,Durgeshwar Lal,BJP,27856,Malchand,INC,21560,Prakash,AAAP,538,6296,12.19,Lok Dhaba (ECI),official
+AC-UK-2012-002,uk,Uttarakhand,2022,3,0,2,Yamunotri,,1,77770,52153,67.1,8,Sanjay Dobhal,IND,22952,Deepak Bijalwan,INC,16313,Kedar Singh,BJP,10620,6639,12.73,Lok Dhaba (ECI),official
+AC-UK-2012-003,uk,Uttarakhand,2022,3,0,3,Gangotri,,1,89522,59649,66.6,9,Suresh Singh Chauhan,BJP,29619,Vijaypal Singh Sajwan,INC,21590,Ajay Kothiyal,AAAP,6161,8029,13.46,Lok Dhaba (ECI),official
+AC-UK-2012-004,uk,Uttarakhand,2022,3,0,4,Badrinath,,1,106330,68211,64.2,11,Rajendra Singh Bhandari,INC,32661,Mahendra Bhatt,BJP,30595,Bhagwati Prasad Mandoli,AAAP,871,2066,3.03,Lok Dhaba (ECI),official
+AC-UK-2012-005,uk,Uttarakhand,2022,3,0,5,Tharali,Scheduled Castes,1,106895,63592,59.5,9,Bhupal Ram Tamta,BJP,32852,Dr. Jeet Ram,INC,24550,Guddu Lal,AAAP,1866,8302,13.06,Lok Dhaba (ECI),official
+AC-UK-2012-006,uk,Uttarakhand,2022,3,0,6,Karnprayag,,1,97893,59010,60.3,11,Anil Nautiyal,BJP,28911,Mukesh Negi,INC,22196,Teeka Prasad Maikhuri,IND,2961,6715,11.38,Lok Dhaba (ECI),official
+AC-UK-2012-007,uk,Uttarakhand,2022,3,0,7,Kedarnath,,1,93376,60723,65.0,13,Shaila Rani Rawat,BJP,21886,Kuldeep Singh Rawat,IND,13423,Manoj Rawat,INC,12557,8463,13.94,Lok Dhaba (ECI),official
+AC-UK-2012-008,uk,Uttarakhand,2022,3,0,8,Rudraprayag,,1,107017,63397,59.2,12,Bharat Singh Chaudhary,BJP,29660,Pradeep Prasad Thapliyal,INC,19858,Matbar Singh Kandari,IND,4838,9802,15.46,Lok Dhaba (ECI),official
+AC-UK-2012-009,uk,Uttarakhand,2022,3,0,9,Ghanshali,Scheduled Castes,1,100076,49768,49.7,7,Shakti Lal Shah,BJP,20949,Dhani Lal Shah,INC,10664,Bheem Lal Arya,IND,9204,10285,20.67,Lok Dhaba (ECI),official
+AC-UK-2012-010,uk,Uttarakhand,2022,3,0,10,Deoprayag,,1,88764,47995,54.1,5,Vinod Kandari,BJP,17330,Diwakar Bhatt,UKKD,14742,Mantri Prasad Naithani,INC,13585,2588,5.39,Lok Dhaba (ECI),official
+AC-UK-2012-011,uk,Uttarakhand,2022,3,0,11,Narendranagar,,1,93383,57347,61.4,6,Subodh Uniyal,BJP,27430,Om Gopal,INC,25632,Sardar Singh Pundir,UKKD,2187,1798,3.14,Lok Dhaba (ECI),official
+AC-UK-2012-012,uk,Uttarakhand,2022,3,0,12,Pratapnagar,,1,86985,42823,49.2,6,Vikram Singh Negi,INC,19131,Vijay Singh Panwar,BJP,16790,Pankaj Vyas,IND,4842,2341,5.47,Lok Dhaba (ECI),official
+AC-UK-2012-013,uk,Uttarakhand,2022,3,0,13,Tehri,,1,86668,46801,54.0,7,Kishore Upadhyay,BJP,19802,Dinesh Dhanai,Uttarakhand Janekta Party,18851,Dhan Singh Negi,INC,6385,951,2.03,Lok Dhaba (ECI),official
+AC-UK-2012-014,uk,Uttarakhand,2022,3,0,14,Dhanolti,,1,86846,56754,65.3,7,Pritam Singh Panwar,BJP,22827,Jot Singh Bisht,INC,18143,Mahaveer Singh Rangarh,IND,12644,4684,8.25,Lok Dhaba (ECI),official
+AC-UK-2012-015,uk,Uttarakhand,2022,3,0,15,Chakrata,Scheduled Tribes,1,107574,72774,67.7,10,Pritam Singh,INC,36853,Ram Sharan Nautiyal,BJP,27417,Kamlesh Bhatt,IND,3624,9436,12.97,Lok Dhaba (ECI),official
+AC-UK-2012-016,uk,Uttarakhand,2022,3,0,16,Vikasnagar,,1,108512,81580,75.2,10,Munna Singh Chauhan,BJP,40819,Nav Prabhat,INC,35626,Praveen Bansal,AAAP,1883,5193,6.37,Lok Dhaba (ECI),official
+AC-UK-2012-017,uk,Uttarakhand,2022,3,0,17,Sahaspur,,1,173514,125850,72.5,11,Sahdev Singh Pundir,BJP,64008,Aryendra Sharma,INC,55653,Bharat Singh,AAAP,2235,8355,6.64,Lok Dhaba (ECI),official
+AC-UK-2012-018,uk,Uttarakhand,2022,3,0,18,Dharampur,,1,209869,118849,56.6,19,Vinod Chamoli,BJP,58538,Dinesh Agarwal,INC,48448,Beer Singh Panwar,IND,5206,10090,8.49,Lok Dhaba (ECI),official
+AC-UK-2012-019,uk,Uttarakhand,2022,3,0,19,Raipur,,1,179944,109316,60.8,15,Umesh Sharma Kau,BJP,65756,Hira Singh Bisht,INC,35704,Navin Pirshali,AAAP,3992,30052,27.49,Lok Dhaba (ECI),official
+AC-UK-2012-020,uk,Uttarakhand,2022,3,0,20,Rajpur Road,Scheduled Castes,1,120938,69056,57.1,9,Khajan Dass,BJP,37027,Rajkumar,INC,25864,Dimpal,AAAP,4127,11163,16.17,Lok Dhaba (ECI),official
+AC-UK-2012-021,uk,Uttarakhand,2022,3,0,21,Dehradun Cantt.,,1,136405,76892,56.4,12,Savita Kapoor,BJP,45492,Suryakant Dhasmana,INC,24554,Ravinder Singh Anand,AAAP,3265,20938,27.23,Lok Dhaba (ECI),official
+AC-UK-2012-022,uk,Uttarakhand,2022,3,0,22,Mussoorie,,1,133265,79386,59.6,7,Ganesh Joshi,BJP,44847,Godavari Thapli,INC,29522,Prem Kishan,AAAP,2759,15325,19.3,Lok Dhaba (ECI),official
+AC-UK-2012-023,uk,Uttarakhand,2022,3,0,23,Doiwala,,1,168173,113500,67.5,12,Brij Bhushan Gairola,BJP,64946,Gaurav (Ginni),INC,35925,Jitendra Singh Negi,IND,4785,29021,25.57,Lok Dhaba (ECI),official
+AC-UK-2012-024,uk,Uttarakhand,2022,3,0,24,Rishikesh,,1,169175,104838,62.0,12,Prem Chand Aggarwal,BJP,52460,Jayendra Chand Ramola,INC,33403,Kanak Dhanai,Uttarakhand Janekta Party,13080,19057,18.18,Lok Dhaba (ECI),official
+AC-UK-2012-025,uk,Uttarakhand,2022,3,0,25,Hardwar,,1,148889,95840,64.4,9,Madan Kaushik,BJP,53147,Satpal Brahamchari,INC,37910,Sanjay Saini,AAAP,2142,15237,15.9,Lok Dhaba (ECI),official
+AC-UK-2012-026,uk,Uttarakhand,2022,3,0,26,B.H.E.L. Ranipur,,1,166352,113702,68.3,12,Adesh Chauhan,BJP,57544,Rajbir Singh Chauhan,INC,43682,Ompal Singh,BSP,5880,13862,12.19,Lok Dhaba (ECI),official
+AC-UK-2012-027,uk,Uttarakhand,2022,3,0,27,Jwalapur,Scheduled Castes,1,117488,92757,79.0,8,Er. Ravi Bahadur,INC,42372,Suresh Rathore,BJP,29029,Shishpal Singh,BSP,14760,13343,14.38,Lok Dhaba (ECI),official
+AC-UK-2012-028,uk,Uttarakhand,2022,3,0,28,Bhagwanpur,Scheduled Castes,1,123927,98783,79.7,6,Mamta Rakesh,INC,44808,Subodh Rakesh,BSP,39997,Satyapal Singh,BJP,12067,4811,4.87,Lok Dhaba (ECI),official
+AC-UK-2012-029,uk,Uttarakhand,2022,3,0,29,Jhabrera,Scheduled Castes,1,122287,95433,78.0,11,Virendra Kumar,INC,39652,Rajpal Singh,BJP,31436,Aditya Brajwal,BSP,17804,8216,8.61,Lok Dhaba (ECI),official
+AC-UK-2012-030,uk,Uttarakhand,2022,3,0,30,Pirankaliyar,,1,127927,98594,77.1,10,Furkan Ahmad,INC,43539,Munish Kumar Saini,BJP,27796,Surendra Singh,BSP,11716,15743,15.97,Lok Dhaba (ECI),official
+AC-UK-2012-031,uk,Uttarakhand,2022,3,0,31,Roorkee,,1,122722,76714,62.5,9,Pradeep Batra,BJP,36986,Yashpal Rana,INC,34709,Gulbahar,ASPKR,1961,2277,2.97,Lok Dhaba (ECI),official
+AC-UK-2012-032,uk,Uttarakhand,2022,3,0,32,Khanpur,,1,148281,113435,76.5,10,Umesh Kumar,IND,38767,Ravindra Singh,BSP,31915,Kunwarani Devyani Singh,BJP,30834,6852,6.04,Lok Dhaba (ECI),official
+AC-UK-2012-033,uk,Uttarakhand,2022,3,0,33,Manglore,,1,115966,87845,75.8,11,Sarwat Kareem Ansari,BSP,32660,Qazi Mohammad Nizamuddin,INC,32062,Dinesh Singh Pawar,BJP,18763,598,0.68,Lok Dhaba (ECI),official
+AC-UK-2012-034,uk,Uttarakhand,2022,3,0,34,Laksar,,1,102914,81591,79.3,11,Shahzad,BSP,34899,Sanjay Gupta,BJP,24459,Antriksh Saini,INC,11584,10440,12.8,Lok Dhaba (ECI),official
+AC-UK-2012-035,uk,Uttarakhand,2022,3,0,35,Hardwar Rural,,1,131529,107381,81.6,13,Anupama Rawat,INC,50028,Yatishwaranand,BJP,45556,Muhammad Yunus,BSP,4547,4472,4.16,Lok Dhaba (ECI),official
+AC-UK-2012-036,uk,Uttarakhand,2022,3,0,36,Yamkeshwar,,1,89876,48138,53.6,5,Renu Bisht,BJP,28390,Shailendra Singh Rawat,INC,17980,Shanti Prasad Bhatt,UKKD,613,10410,21.63,Lok Dhaba (ECI),official
+AC-UK-2012-037,uk,Uttarakhand,2022,3,0,37,Pauri,Scheduled Castes,1,95949,49174,51.2,8,Rajkumar Pori,BJP,25865,Naval Kishor,INC,20127,Manohar Lal,AAAP,736,5738,11.67,Lok Dhaba (ECI),official
+AC-UK-2012-038,uk,Uttarakhand,2022,3,0,38,Srinagar,,1,109578,65024,59.3,7,(Dr) Dhan Singh Rawat,BJP,29618,Ganesh Godiyal,INC,29031,Mohan Kala,UKKD,4271,587,0.9,Lok Dhaba (ECI),official
+AC-UK-2012-039,uk,Uttarakhand,2022,3,0,39,Chaubattakhal,,1,94284,42447,45.0,9,Satpal Maharaj,BJP,24927,Keshar Singh,INC,13497,Digmohan Negi,AAAP,1908,11430,26.93,Lok Dhaba (ECI),official
+AC-UK-2012-040,uk,Uttarakhand,2022,3,0,40,Lansdowne,,1,86698,41407,47.8,7,Daleep Singh Rawat,BJP,24504,Anukriti Gusain Rawat,INC,14636,Anand Prakash,UKKD,843,9868,23.83,Lok Dhaba (ECI),official
+AC-UK-2012-041,uk,Uttarakhand,2022,3,0,41,Kotdwar,,1,117808,77200,65.5,11,Ritu Khanduri Bhushan,BJP,32103,Surendra Singh Negi,INC,28416,Dherandra Singh Chauhan,IND,12484,3687,4.78,Lok Dhaba (ECI),official
+AC-UK-2012-042,uk,Uttarakhand,2022,3,0,42,Dharchula,,1,90351,56325,62.3,8,Harish Singh Dhami,INC,27007,Dhan Singh Dhami (Dhan Da),BJP,25889,Jeevan Singh Thakur,IND,825,1118,1.98,Lok Dhaba (ECI),official
+AC-UK-2012-043,uk,Uttarakhand,2022,3,0,43,Didihat,,1,86048,54641,63.5,7,Vishan Singh,BJP,20594,Kishan Bhandari,IND,17368,Pradeep Singh Pal,INC,14298,3226,5.9,Lok Dhaba (ECI),official
+AC-UK-2012-044,uk,Uttarakhand,2022,3,0,44,Pithoragarh,,1,114213,70070,61.4,7,Mayukh Mahar,INC,33269,Chandra Pant,BJP,27215,Nitin Markana,IND,6585,6054,8.64,Lok Dhaba (ECI),official
+AC-UK-2012-045,uk,Uttarakhand,2022,3,0,45,Gangolihat,Scheduled Castes,1,105724,58032,54.9,6,Fakeer Ram,BJP,32296,Khajan Chandra Guddu,INC,22243,Hari Prasad,UKKD,1004,10053,17.32,Lok Dhaba (ECI),official
+AC-UK-2012-046,uk,Uttarakhand,2022,3,0,46,Kapkote,,1,102598,64052,62.4,6,Suresh Gariya,BJP,31275,Lalit Farswan,INC,27229,Bhoopesh Upadhyay,AAAP,3529,4046,6.32,Lok Dhaba (ECI),official
+AC-UK-2012-047,uk,Uttarakhand,2022,3,0,47,Bageshwar,Scheduled Castes,1,122854,74671,60.8,8,Chandan Ram Dass,BJP,32211,Ranjeet Das,INC,20070,Basant Kumar,AAAP,16109,12141,16.26,Lok Dhaba (ECI),official
+AC-UK-2012-048,uk,Uttarakhand,2022,3,0,48,Dwarahat,,1,94506,49096,52.0,10,Madan Singh Bisht,INC,17766,Anil Singh Shahi,BJP,17584,Pushpesh Tripathi,UKKD,9804,182,0.37,Lok Dhaba (ECI),official
+AC-UK-2012-049,uk,Uttarakhand,2022,3,0,49,Salt,,1,99036,45101,45.5,9,Mahesh Jeena,BJP,22393,Ranjeet Singh Rawat,INC,18705,Rakesh Nath,UKKD,1292,3688,8.18,Lok Dhaba (ECI),official
+AC-UK-2012-050,uk,Uttarakhand,2022,3,0,50,Ranikhet,,1,82345,42054,51.1,7,Pramod Nainwal,BJP,21047,Karan Mahara,INC,18463,Nandan Singh Bisht,AAAP,656,2584,6.14,Lok Dhaba (ECI),official
+AC-UK-2012-051,uk,Uttarakhand,2022,3,0,51,Someshwar,Scheduled Castes,1,89257,50225,56.3,8,Rekha Arya,BJP,26161,Rajendra Barakoti,INC,20868,Madhubala,IND,735,5293,10.54,Lok Dhaba (ECI),official
+AC-UK-2012-052,uk,Uttarakhand,2022,3,0,52,Almora,,1,92753,54428,58.7,9,Manoj Tewari,INC,24439,Kailash Sharma,BJP,24312,Vinay Kirola,IND,2067,127,0.23,Lok Dhaba (ECI),official
+AC-UK-2012-053,uk,Uttarakhand,2022,3,0,53,Jageshwar,,1,95378,52897,55.5,7,Mohan Singh,BJP,27530,Govind Singh Kunjwal,INC,21647,Manish Singh Negi,UKKD,936,5883,11.12,Lok Dhaba (ECI),official
+AC-UK-2012-054,uk,Uttarakhand,2022,3,0,54,Lohaghat,,1,109772,63800,58.1,7,Khushal Singh Adhikari,INC,32950,Puran Singh Fartyal,BJP,26912,Himesh Chandra Kalkhuriya,IND,1247,6038,9.46,Lok Dhaba (ECI),official
+AC-UK-2012-055,uk,Uttarakhand,2022,3,0,55,Champawat,,1,98113,64755,66.0,7,Kailash Chandra Gahtori,BJP,32547,Hemesh Kharkwal,INC,27243,Madan Singh Mahar,AAAP,2557,5304,8.19,Lok Dhaba (ECI),official
+AC-UK-2012-056,uk,Uttarakhand,2022,3,0,56,Lalkuwa,,1,120409,86996,72.2,13,Dr. Mohan Singh Bisht,BJP,46307,Harish Rawat,INC,28780,Sandhya Dalakoti,IND,3908,17527,20.15,Lok Dhaba (ECI),official
+AC-UK-2012-057,uk,Uttarakhand,2022,3,0,57,Bhimtal,,1,101789,66255,65.1,10,Ram Singh Kaira,BJP,25632,Dan Singh Bhandari,INC,15788,Lakhan Singh Negi,IND,12508,9844,14.86,Lok Dhaba (ECI),official
+AC-UK-2012-058,uk,Uttarakhand,2022,3,0,58,Nainital,Scheduled Castes,1,110846,60877,54.9,5,Sarita Arya,BJP,31770,Sanjeev Arya,INC,23889,Hem Chandra Arya,AAAP,2789,7881,12.95,Lok Dhaba (ECI),official
+AC-UK-2012-059,uk,Uttarakhand,2022,3,0,59,Haldwani,,1,152634,99869,65.4,13,Sumit Hridayesh,INC,50116,Dr. Jogender Pal Singh Rautela,BJP,42302,Shoeb Ahmed,SP,2196,7814,7.82,Lok Dhaba (ECI),official
+AC-UK-2012-060,uk,Uttarakhand,2022,3,0,60,Kaladhungi,,1,174353,118316,67.9,11,Banshidhar Bhagat,BJP,67847,Mahesh Chandra,INC,43916,Manju Tiwari,AAAP,1825,23931,20.23,Lok Dhaba (ECI),official
+AC-UK-2012-061,uk,Uttarakhand,2022,3,0,61,Ramnagar,,1,120529,83057,68.9,11,Diwan Singh Bisht,BJP,31094,Mahendra Singh Pal,INC,26349,Sanjay Negi,IND,16843,4745,5.71,Lok Dhaba (ECI),official
+AC-UK-2012-062,uk,Uttarakhand,2022,3,0,62,Jaspur,,1,132431,97893,73.9,10,Adesh Singh Chauhan,INC,42886,Dr. Shailendra Mohan Singhal,BJP,38714,Mohd Yoonus Chaudhari,AAAP,9454,4172,4.26,Lok Dhaba (ECI),official
+AC-UK-2012-063,uk,Uttarakhand,2022,3,0,63,Kashipur,,1,177429,113360,63.9,8,Trilok Singh Cheema,BJP,48508,Narendra Chand Singh,INC,32173,Deepak Bali,AAAP,16074,16335,14.41,Lok Dhaba (ECI),official
+AC-UK-2012-064,uk,Uttarakhand,2022,3,0,64,Bajpur,Scheduled Castes,1,152581,109508,71.8,6,Yashpal Arya,INC,40252,Rajesh Kumar,BJP,38641,Sunita Tamta,AAAP,20100,1611,1.47,Lok Dhaba (ECI),official
+AC-UK-2012-065,uk,Uttarakhand,2022,3,0,65,Gadarpur,,1,144481,108968,75.4,6,Arvind Pandey,BJP,52841,Premanand Mahajan,INC,51721,Jarnail Singh Kali,AAAP,1769,1120,1.03,Lok Dhaba (ECI),official
+AC-UK-2012-066,uk,Uttarakhand,2022,3,0,66,Rudrapur,,1,195621,132651,67.8,9,Shiv Arora,BJP,60602,Meena Sharma,INC,40852,Rajkumar Thukral,IND,26988,19750,14.89,Lok Dhaba (ECI),official
+AC-UK-2012-067,uk,Uttarakhand,2022,3,0,67,Kichha,,1,140830,100088,71.1,12,Tilak Raj Behar,INC,49552,Rajesh Shukla,BJP,39475,Ajay Kumar Tiwari,IND,6219,10077,10.07,Lok Dhaba (ECI),official
+AC-UK-2012-068,uk,Uttarakhand,2022,3,0,68,Sitarganj,,1,123384,96758,78.4,7,Saurabh Bahuguna,BJP,43354,Navtej Pal Singh,INC,32416,Ajay Jaiswal,AAAP,10135,10938,11.3,Lok Dhaba (ECI),official
+AC-UK-2012-069,uk,Uttarakhand,2022,3,0,69,Nanak Matta,Scheduled Tribes,1,124627,92075,73.9,6,Gopal Singh Rana,INC,48746,Prem Singh Rana,BJP,35726,Anand Singh Rana,AAAP,3085,13020,14.14,Lok Dhaba (ECI),official
+AC-UK-2012-070,uk,Uttarakhand,2022,3,0,70,Khatima,,1,121978,92850,76.1,8,Bhuwan Chandra Kapri,INC,48177,Pushkar Singh Dhami,BJP,41598,Ramesh Singh,BSP,937,6579,7.09,Lok Dhaba (ECI),official
+AC-UK-2012-055,uk,Uttarakhand,2022,5,1,55,Champawat,,1,97619,62683,64.2,4,Pushkar Singh Dhami,BJP,58258,Nirmala Gahtori,INC,3233,Manoj Kumar Bhatt,SP,413,55025,87.78,in-rolls (ECI),official
+AC-UK-2012-047,uk,Uttarakhand,2023,9,1,47,Bageshwar,Scheduled Castes,1,120471,67108,55.7,5,Parwati Dass,BJP,33247,Basant Kumar,INC,30842,Arjun Kumar Dev,UKKD,857,2405,3.58,in-rolls (ECI),official
+AC-UK-2012-004,uk,Uttarakhand,2024,7,1,4,Badrinath,,1,104711,54228,51.8,4,Lakhapat Singh Butola,INC,28161,Rajendra Singh Bhandari,BJP,22937,Naval Kishor Khali,IND,1813,5224,9.63,in-rolls (ECI),official
+AC-UK-2012-033,uk,Uttarakhand,2024,7,1,33,Manglore,,1,120185,83699,69.6,6,Qazi Mohammad Nizamuddin,INC,31727,Kartar Singh Bhadana,BJP,31305,Ubaidur Rahaman (Monty),BSP,19559,422,0.5,in-rolls (ECI),official
+AC-UK-2012-007,uk,Uttarakhand,2024,11,1,7,Kedarnath,,1,93824,54441,58.0,6,Asha Nautiyal,BJP,23814,Manoj Rawat,INC,18192,Tribhuwan Singh,IND,9311,5622,10.33,in-rolls (ECI),official

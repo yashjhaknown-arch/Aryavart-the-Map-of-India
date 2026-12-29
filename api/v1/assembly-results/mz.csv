@@ -1,0 +1,499 @@
+seat_id,state_code,state,year,month,by_election,seat_no,seat_name,reserved_for,seats_in_constituency,registered_voters,valid_votes,turnout_pct,candidates,winner,winner_party,winner_votes,second,second_party,second_votes,third,third_party,third_votes,margin_votes,margin_pct,source,confidence
+AC-MZ-1972-001,mz,Mizoram,1972,4,0,1,Tuipang,,1,4337,3519,81.1,3,Hiphei,IND,1391,Malai Hlycho,IND,1113,S. Hiato,IND,1015,278,7.9,Lok Dhaba (ECI),official
+AC-MZ-1972-002,mz,Mizoram,1972,4,0,2,Sangau,,1,5522,4237,76.7,8,Sangchhun,IND,1004,Ukma Gi,IND,820,Yadyu,IND,814,184,4.34,Lok Dhaba (ECI),official
+AC-MZ-1972-003,mz,Mizoram,1972,4,0,3,Saiha,,1,3759,2835,75.4,3,Sapliana Vandir,IND,1390,L. Chinzah,INC,1268,Zoliam,IND,177,122,4.3,Lok Dhaba (ECI),official
+AC-MZ-1972-004,mz,Mizoram,1972,4,0,4,Chawngte,,1,8017,4310,53.8,9,Satio Prio,INC,1630,Arun Bikash,IND,592,Roliana,IND,549,1038,24.08,Lok Dhaba (ECI),official
+AC-MZ-1972-005,mz,Mizoram,1972,4,0,5,Demagiri,,1,3972,2381,59.9,2,Hari Kristo Chakma,INC,2126,A. Midia,IND,255,,,,1871,78.58,Lok Dhaba (ECI),official
+AC-MZ-1972-006,mz,Mizoram,1972,4,0,6,Buarpui,,1,3872,2730,70.5,6,P. B. Nikhuma,IND,798,H. Lal Zawta,IND,594,Sangliana,IND,513,204,7.47,Lok Dhaba (ECI),official
+AC-MZ-1972-007,mz,Mizoram,1972,4,0,7,Lungleh,,1,5561,3931,70.7,6,K. L. Rochama,IND,1430,Sanghlira Colbert,INC,876,H. Kiavtuma,IND,655,554,14.09,Lok Dhaba (ECI),official
+AC-MZ-1972-008,mz,Mizoram,1972,4,0,8,South Vanlaiphai,,1,6117,4073,66.6,4,Saitlawma,IND,1486,F. Lallawma,INC,1453,H. Ngunhulha,IND,687,33,0.81,Lok Dhaba (ECI),official
+AC-MZ-1972-009,mz,Mizoram,1972,4,0,9,Hnahthial,,1,5521,4216,76.4,4,Thangzika,IND,2195,Thanchungnunga,INC,1690,Sangchunga,IND,183,505,11.98,Lok Dhaba (ECI),official
+AC-MZ-1972-010,mz,Mizoram,1972,4,0,10,North Vanlaiphai,,1,5397,3804,70.5,8,R. Dotinaia,IND,1029,H. Hrangdawla,INC,904,K. L. Lianchia,IND,719,125,3.29,Lok Dhaba (ECI),official
+AC-MZ-1972-011,mz,Mizoram,1972,4,0,11,Khawbung,,1,5782,3354,58.0,8,Fhrangvela,IND,1036,P. C. Sapnela,INC,735,Hming Thanchhunga,IND,478,301,8.97,Lok Dhaba (ECI),official
+AC-MZ-1972-012,mz,Mizoram,1972,4,0,12,Champhai,,1,5259,3824,72.7,4,Lalhlira,IND,1887,A. Rohnuna,INC,1503,Chnwnghnuna,IND,233,384,10.04,Lok Dhaba (ECI),official
+AC-MZ-1972-013,mz,Mizoram,1972,4,0,13,Khaw Zawl,,1,5841,4200,71.9,5,Vanlalhruata,IND,2127,V. Lalthanzauva,INC,961,K. Lalhnvna,IND,738,1166,27.76,Lok Dhaba (ECI),official
+AC-MZ-1972-014,mz,Mizoram,1972,4,0,14,Ratu,,1,5668,4294,75.8,6,Sangkhuma,IND,1979,J. Thankungh,IND,1322,Pachhunga,INC,776,657,15.3,Lok Dhaba (ECI),official
+AC-MZ-1972-015,mz,Mizoram,1972,4,0,15,Suangpuilwan,,1,5171,4153,80.3,5,H. Thansanga,IND,1630,C. La. Mawia,INC,1180,F. Lawmkima,IND,1092,450,10.84,Lok Dhaba (ECI),official
+AC-MZ-1972-016,mz,Mizoram,1972,4,0,16,Saitual,,1,4124,3318,80.5,7,Khawtinkhuma,IND,1399,Thangmawia,IND,756,Sainghaka,INC,617,643,19.38,Lok Dhaba (ECI),official
+AC-MZ-1972-017,mz,Mizoram,1972,4,0,17,Ilungvel,,1,5701,4659,81.7,4,Hrangaia,IND,2606,Bawitluanga,INC,1619,C. Pahlira,IND,309,987,21.18,Lok Dhaba (ECI),official
+AC-MZ-1972-018,mz,Mizoram,1972,4,0,18,Khawhai,,1,4647,3159,68.0,4,J. Thanghdama,INC,1447,Lal Tinbiaka,IND,924,J. H. Rothuama,IND,660,523,16.56,Lok Dhaba (ECI),official
+AC-MZ-1972-019,mz,Mizoram,1972,4,0,19,Lungpho,,1,5152,3996,77.6,4,C Lalruata,IND,2081,C Chhunbura,INC,1488,R. Romawia,IND,388,593,14.84,Lok Dhaba (ECI),official
+AC-MZ-1972-020,mz,Mizoram,1972,4,0,20,Serchhip,,1,5272,3987,75.6,6,Vaivenga,IND,1776,Z. V Lalmawia,INC,1393,Lalhmuakliana Sailo,IND,500,383,9.61,Lok Dhaba (ECI),official
+AC-MZ-1972-021,mz,Mizoram,1972,4,0,21,Phuldungsei,,1,3787,2739,72.3,5,Lalkunga,INC,1230,Lalnuntl Vanga,IND,1170,Hnuna,IND,260,60,2.19,Lok Dhaba (ECI),official
+AC-MZ-1972-022,mz,Mizoram,1972,4,0,22,Sateek,,1,5225,3891,74.5,6,Raite Zoliana,IND,1434,Hranhchhuana,INC,1343,Liantluanga,IND,469,91,2.34,Lok Dhaba (ECI),official
+AC-MZ-1972-023,mz,Mizoram,1972,4,0,23,Aizawl South,,1,4517,3314,73.4,5,Laisanguala,INC,1462,Lalbuaia,IND,1307,Thangtinkhuma,IND,399,155,4.68,Lok Dhaba (ECI),official
+AC-MZ-1972-024,mz,Mizoram,1972,4,0,24,Aizawl Central,,1,3862,2613,67.7,6,Lalrinliana,IND,1061,Vanlalchhunanga,INC,554,H. K. Bawichhuaila,IND,346,507,19.4,Lok Dhaba (ECI),official
+AC-MZ-1972-025,mz,Mizoram,1972,4,0,25,Aizawal North,,1,8970,5623,62.7,5,R. Thangliana,IND,2258,Lalthanhawla,INC,1774,Vanlalhrvaia,IND,1292,484,8.61,Lok Dhaba (ECI),official
+AC-MZ-1972-026,mz,Mizoram,1972,4,0,26,Kawnpui,,1,6624,4952,74.8,4,Ch Saprawnga,IND,2305,Vanlalbawna,INC,1608,Zairemthanga,IND,897,697,14.08,Lok Dhaba (ECI),official
+AC-MZ-1972-027,mz,Mizoram,1972,4,0,27,Kolasib,,1,6945,5090,73.3,4,Ch Chhunga,IND,2290,Dosanga,IND,1377,Lalthansanga,INC,927,913,17.94,Lok Dhaba (ECI),official
+AC-MZ-1972-028,mz,Mizoram,1972,4,0,28,Sairang,,1,4306,3347,77.7,5,Ng Vrdawla,IND,1357,B Chawnc Thuama,INC,1215,Sakhawliana,IND,439,142,4.24,Lok Dhaba (ECI),official
+AC-MZ-1972-029,mz,Mizoram,1972,4,0,29,Mamit,,1,4154,2178,52.4,5,C Chawngkunga,IND,1138,Fc Ghina,INC,633,C Lalhming Thanga,IND,203,505,23.19,Lok Dhaba (ECI),official
+AC-MZ-1972-030,mz,Mizoram,1972,4,0,30,Renguil,,1,3819,2631,68.9,4,Zalawma,INC,1388,Rochungnunga,IND,942,Hrangtawna,IND,227,446,16.95,Lok Dhaba (ECI),official
+AC-MZ-1978-001,mz,Mizoram,1978,5,0,1,Tuipang,Scheduled Tribes,1,6671,5074,76.1,2,Hiphei,IND,2979,M. Hiychho,IND,2095,,,,884,17.42,Lok Dhaba (ECI),official
+AC-MZ-1978-002,mz,Mizoram,1978,5,0,2,Sangau,Scheduled Tribes,1,5497,4129,75.1,7,K. Sangchhum,IND,1308,H. Siangknara,PPC,1167,"V, Sarghluta",IND,551,141,3.41,Lok Dhaba (ECI),official
+AC-MZ-1978-003,mz,Mizoram,1978,5,0,3,Saiha,Scheduled Tribes,1,8670,5127,59.1,7,R. T. Zachono,IND,1636,Rohnuna,IND,1316,S. Vadyu,IND,1112,320,6.24,Lok Dhaba (ECI),official
+AC-MZ-1978-004,mz,Mizoram,1978,5,0,4,Chawngte,Scheduled Tribes,1,8514,3419,40.2,5,Kistomohan,IND,1035,S. P. Dewan,IND,897,Sneha Kumar,IND,617,138,4.04,Lok Dhaba (ECI),official
+AC-MZ-1978-005,mz,Mizoram,1978,5,0,5,Demagiri,,1,6174,3273,53.0,5,Harikristo,IND,1766,Lianbuka,IND,873,Japanthanga,PPC,519,893,27.28,Lok Dhaba (ECI),official
+AC-MZ-1978-006,mz,Mizoram,1978,5,0,6,Buarpui,Scheduled Tribes,1,5059,2589,51.2,3,K. Lalsanga,PPC,2053,H. Thangkima,IND,392,Lianngenga,IND,144,1661,64.16,Lok Dhaba (ECI),official
+AC-MZ-1978-007,mz,Mizoram,1978,5,0,7,Lunglei,Scheduled Tribes,1,9065,5752,63.5,4,Lalhmingthanga,PPC,3761,C. Lalthianghlima,IND,986,Z. D. Sangliana,IND,926,2775,48.24,Lok Dhaba (ECI),official
+AC-MZ-1978-008,mz,Mizoram,1978,5,0,8,Tawi Pui,Scheduled Tribes,1,6169,4140,67.1,7,H. Kiautuma,PPC,1316,Sanghlira Colbert,IND,689,P. Siamliana,IND,637,627,15.14,Lok Dhaba (ECI),official
+AC-MZ-1978-009,mz,Mizoram,1978,5,0,9,Hnahthial,Scheduled Tribes,1,9581,5750,60.0,3,R. Romawia,PPC,3351,Thansiama Khiantle,IND,1993,V. L. Nghaka,IND,406,1358,23.62,Lok Dhaba (ECI),official
+AC-MZ-1978-010,mz,Mizoram,1978,5,0,10,N. Vanlaiphai,,1,5437,3210,59.0,5,J. H. Rothuama,PPC,1220,Ngurchhina,IND,1056,Lalh Muakliana,IND,817,164,5.11,Lok Dhaba (ECI),official
+AC-MZ-1978-011,mz,Mizoram,1978,5,0,11,Khawbung,Scheduled Tribes,1,7048,4039,57.3,5,J. Kapthianga,PPC,1752,J. Thanghuama,IND,1362,C. Lalruata,IND,848,390,9.66,Lok Dhaba (ECI),official
+AC-MZ-1978-012,mz,Mizoram,1978,5,0,12,Champhai,Scheduled Tribes,1,7281,5230,71.8,5,Lalthanhawla,IND,1835,Sakhawliana,PPC,1766,Duhvea,IND,1383,69,1.32,Lok Dhaba (ECI),official
+AC-MZ-1978-013,mz,Mizoram,1978,5,0,13,Khawhai,Scheduled Tribes,1,6077,3909,64.3,7,Vanlalhruaia,PPC,1418,Hrangthanga,IND,1328,Chalkaia,IND,443,90,2.3,Lok Dhaba (ECI),official
+AC-MZ-1978-014,mz,Mizoram,1978,5,0,14,Saitual,Scheduled Tribes,1,8579,5605,65.3,6,K. M. Baiksailova,PPC,1768,Liannela,IND,1511,Bialzauva,IND,974,257,4.59,Lok Dhaba (ECI),official
+AC-MZ-1978-015,mz,Mizoram,1978,5,0,15,Ngopa,Scheduled Tribes,1,7601,4681,61.6,3,B. P. Rosanga,PPC,2349,Vanlalhruaia,IND,1204,P. B. Nikhuma,IND,1128,1145,24.46,Lok Dhaba (ECI),official
+AC-MZ-1978-016,mz,Mizoram,1978,5,0,16,Suangpuilawn,Scheduled Tribes,1,6585,5368,81.5,5,F. Malsawma,PPC,2473,H. Thansanga,IND,2121,H. K. Bawichhuaka,IND,681,352,6.56,Lok Dhaba (ECI),official
+AC-MZ-1978-017,mz,Mizoram,1978,5,0,17,Ratu,Scheduled Tribes,1,7519,4563,60.7,5,J. Thankunga,PPC,1758,D. Hnunliana,IND,901,Lalzawmliana,IND,851,857,18.78,Lok Dhaba (ECI),official
+AC-MZ-1978-018,mz,Mizoram,1978,5,0,18,Aawntui,Scheduled Tribes,1,9259,6100,65.9,5,K. Chawngliana,PPC,2102,Robert Lalchhuana,IND,2007,Thanglawra,IND,992,95,1.56,Lok Dhaba (ECI),official
+AC-MZ-1978-019,mz,Mizoram,1978,5,0,19,Kolasit,Scheduled Tribes,1,8726,5105,58.5,5,Chawngkunga,PPC,2155,K. L. Rochama,IND,1336,Lawmthanga,IND,783,819,16.04,Lok Dhaba (ECI),official
+AC-MZ-1978-020,mz,Mizoram,1978,5,0,20,Kawrthah,Scheduled Tribes,1,9503,4904,51.6,9,C. Vulluaia,PPC,934,Zalawma,IND,883,F. C. Nghina,IND,856,51,1.04,Lok Dhaba (ECI),official
+AC-MZ-1978-021,mz,Mizoram,1978,5,0,21,Sairang,Scheduled Tribes,1,7561,4460,59.0,5,Tiangchhunga,PPC,1797,H. Hrangdawla,IND,1324,Lalhluna,IND,720,473,10.61,Lok Dhaba (ECI),official
+AC-MZ-1978-022,mz,Mizoram,1978,5,0,22,Phuldungsei,,1,6861,3418,49.8,8,P. Lalupa,PPC,1198,Rualzapa,IND,891,Thangzika,IND,321,307,8.98,Lok Dhaba (ECI),official
+AC-MZ-1978-023,mz,Mizoram,1978,5,0,23,Sateek,Scheduled Tribes,1,6616,4419,66.8,6,Lalthanzauva,PPC,1335,Thangtinkhuma,IND,1237,R. Thangliana,IND,869,98,2.22,Lok Dhaba (ECI),official
+AC-MZ-1978-024,mz,Mizoram,1978,5,0,24,Serchhip,Scheduled Tribes,1,6416,4427,69.0,5,Thanmawii,PPC,1824,Vaivenga,IND,1705,K. H. Robuanga,IND,695,119,2.69,Lok Dhaba (ECI),official
+AC-MZ-1978-025,mz,Mizoram,1978,5,0,25,Lungpho,Scheduled Tribes,1,5737,3482,60.7,4,K. Baikchungnunga,PPC,2077,F. Lalthlamuana,IND,991,H. Sangkunga,IND,386,1086,31.19,Lok Dhaba (ECI),official
+AC-MZ-1978-026,mz,Mizoram,1978,5,0,26,Tlungvel,Scheduled Tribes,1,6175,4360,70.6,4,C. L. Ruala,IND,1835,Lalsawia,PPC,1741,Lalnghakliana,IND,553,94,2.16,Lok Dhaba (ECI),official
+AC-MZ-1978-027,mz,Mizoram,1978,5,0,27,Aizawl North,Scheduled Tribes,1,9035,6416,71.0,5,Thzngphunga Sailo,PPC,3115,P. C. Bawitlunga,IND,2308,L. V. Zahnuna,IND,737,807,12.58,Lok Dhaba (ECI),official
+AC-MZ-1978-028,mz,Mizoram,1978,5,0,28,Aizawl East,Scheduled Tribes,1,8732,5593,64.0,5,Thangridema,PPC,2592,Lalsangzuala,IND,1635,R. D. Sangkhuma,IND,1198,957,17.11,Lok Dhaba (ECI),official
+AC-MZ-1978-029,mz,Mizoram,1978,5,0,29,Aizawl West,Scheduled Tribes,1,8789,5460,62.1,4,Zairemthanga,PPC,2461,C. Silvara,IND,1371,Lalkunga,IND,1261,1090,19.96,Lok Dhaba (ECI),official
+AC-MZ-1978-030,mz,Mizoram,1978,5,0,30,Aizawl South,Scheduled Tribes,1,9999,6468,64.7,5,Sainghaka,IND,2519,Dr. Thantluanga,PPC,2073,R. Thangkhuma,IND,902,446,6.9,Lok Dhaba (ECI),official
+AC-MZ-1978-001,mz,Mizoram,1979,4,0,1,Tuipang,,1,6893,5285,76.7,3,Hiphei,JNP,2467,Thawla,IND,1724,S. Pailei,IND,1094,743,14.06,Lok Dhaba (ECI),official
+AC-MZ-1978-002,mz,Mizoram,1979,4,0,2,Sangau,,1,5534,4286,77.5,4,H. Rammawi,PPC,2161,K. Sangchema,JNP,1958,Pianglawma,INC(I),163,203,4.74,Lok Dhaba (ECI),official
+AC-MZ-1978-003,mz,Mizoram,1979,4,0,3,Saiha,,1,8917,5881,66.0,3,S. Vadyu,JNP,2853,R. T. Zachono,PPC,2713,B. Sangchema,IND,315,140,2.38,Lok Dhaba (ECI),official
+AC-MZ-1978-004,mz,Mizoram,1979,4,0,4,Chawngte,,1,8771,4550,51.9,8,Sneha Kumar,IND,1368,Madan Kumar,IND,926,Atul Chandra,IND,541,442,9.71,Lok Dhaba (ECI),official
+AC-MZ-1978-005,mz,Mizoram,1979,4,0,5,Demagiri,,1,6405,3584,56.0,4,Hari Kristo Chakma,INC(I),1296,Kis-to Mohan,IND,1275,Lianchhunga,IND,940,21,0.59,Lok Dhaba (ECI),official
+AC-MZ-1978-006,mz,Mizoram,1979,4,0,6,Buarpui,,1,5155,2782,54.0,3,K. Lalsanga,PPC,2224,H. Kiautuma,IND,335,Thanchungnunga,JNP,223,1889,67.9,Lok Dhaba (ECI),official
+AC-MZ-1978-007,mz,Mizoram,1979,4,0,7,Lunglei,,1,9597,6619,69.0,3,Lalhmingthanga,PPC,3846,R. Romawia,IND,2249,Thansiama Khiangte,JNP,524,1597,24.13,Lok Dhaba (ECI),official
+AC-MZ-1978-008,mz,Mizoram,1979,4,0,8,Tawipui,,1,6707,4637,69.1,3,B. Lalchungunga,PPC,1995,Sanghlira Colbert,INC(I),1857,T. Lalmawia,JNP,785,138,2.98,Lok Dhaba (ECI),official
+AC-MZ-1978-009,mz,Mizoram,1979,4,0,9,Hnahthiaal,,1,10305,6965,67.6,4,Ellis Saidenga,PPC,3648,K. L. Roichama,INC(I),2485,C. Lalthianghlima,JNP,811,1163,16.7,Lok Dhaba (ECI),official
+AC-MZ-1978-010,mz,Mizoram,1979,4,0,10,N. Vanlaiphai,,1,5519,3595,65.1,6,Ngurchhina,IND,843,Lalnghenga,PPC,737,Thangliana,IND,632,106,2.95,Lok Dhaba (ECI),official
+AC-MZ-1978-011,mz,Mizoram,1979,4,0,11,Khawbung,,1,7252,4498,62.0,5,J. Ngurdawla,PPC,1188,C. Lalruata,INC(I),1143,J. Kapthianga,IND,1135,45,1.0,Lok Dhaba (ECI),official
+AC-MZ-1978-012,mz,Mizoram,1979,4,0,12,Champhai,,1,8364,6121,73.2,5,Lalthanhawla,INC(I),1953,Duhvea,JNP,1365,V. L. Zuala,IND,1309,588,9.61,Lok Dhaba (ECI),official
+AC-MZ-1978-013,mz,Mizoram,1979,4,0,13,Khawhai,,1,6383,4318,67.7,5,J. H. Routhuama,IND,996,J. H. Lianchungnunga,PPC,955,J. Thanghuama,JNP,891,41,0.95,Lok Dhaba (ECI),official
+AC-MZ-1978-014,mz,Mizoram,1979,4,0,14,Saitual,,1,8901,6196,69.6,6,L. Piandenga,PPC,1625,R. D. Sangkhuma,IND,1388,K. N. Biaksailova,IND,1134,237,3.83,Lok Dhaba (ECI),official
+AC-MZ-1978-015,mz,Mizoram,1979,4,0,15,Ngopa,,1,7786,5193,66.7,4,P. B. Rosanga,PPC,2663,P. B. Nikhuma,INC(I),1467,Satinkhama,JNP,924,1196,23.03,Lok Dhaba (ECI),official
+AC-MZ-1978-016,mz,Mizoram,1979,4,0,16,Suanpuilawn,,1,8232,6539,79.4,5,F. Malsawma,PPC,3035,H. Thansanga,INC(I),2896,Hranghnuna,IND,206,139,2.13,Lok Dhaba (ECI),official
+AC-MZ-1978-017,mz,Mizoram,1979,4,0,17,Ratu,,1,7875,5623,71.4,5,J. Thankunga,PPC,2091,D. Hnunliana,IND,1124,Vanlal Ruata Ralte,JNP,956,967,17.2,Lok Dhaba (ECI),official
+AC-MZ-1978-018,mz,Mizoram,1979,4,0,18,Kawnpui,,1,9950,6930,69.7,5,Kenneth Chawngliana,PPC,2336,Robert Lalchhuana,INC(I),2184,Thanglawra,IND,1302,152,2.19,Lok Dhaba (ECI),official
+AC-MZ-1978-019,mz,Mizoram,1979,4,0,19,Kolasib,,1,9408,6449,68.5,5,C. Chawngkunga,PPC,2242,Zalawma,INC(I),1565,Vanlalngaia,IND,1060,677,10.5,Lok Dhaba (ECI),official
+AC-MZ-1978-020,mz,Mizoram,1979,4,0,20,Kawrthah,,1,9920,5323,53.7,7,Saikapthianga,INC(I),1522,F. C. Nghina,IND,1117,Thangridema,IND,1033,405,7.61,Lok Dhaba (ECI),official
+AC-MZ-1978-021,mz,Mizoram,1979,4,0,21,Saisang,,1,8083,5229,64.7,6,C. Vulluaia,PPC,1872,K. Pahlira,IND,1370,Lalhuthanga,INC(I),957,502,9.6,Lok Dhaba (ECI),official
+AC-MZ-1978-022,mz,Mizoram,1979,4,0,22,Phuldungsei,,1,6110,4013,65.7,7,P. Lalupa,IND,1821,Rualyapa,INC(I),823,R. Lalhuzauva,PPC,411,998,24.87,Lok Dhaba (ECI),official
+AC-MZ-1978-023,mz,Mizoram,1979,4,0,23,Sateek,,1,6915,5181,74.9,7,Lalthanzauva,IND,1643,Thangtinkhuma,IND,987,R. Zoliana,INC(I),887,656,12.66,Lok Dhaba (ECI),official
+AC-MZ-1978-024,mz,Mizoram,1979,4,0,24,Serchhip,,1,7687,5724,74.5,5,Bualhranga,PPC,2135,Vaivenga,INC(I),2002,Hrangaia,IND,588,133,2.32,Lok Dhaba (ECI),official
+AC-MZ-1978-025,mz,Mizoram,1979,4,0,25,Lungpo,,1,6290,4303,68.4,5,K. Biakchungnunga,PPC,2288,F. Lalthlamuana,INC(I),1807,H. L. Thanseia,IND,151,481,11.18,Lok Dhaba (ECI),official
+AC-MZ-1978-026,mz,Mizoram,1979,4,0,26,Tlungvel,,1,6874,5230,76.1,5,C. L. Ruala,INC(I),2104,Tlangchhunga,PPC,1991,Laldingliana,IND,738,113,2.16,Lok Dhaba (ECI),official
+AC-MZ-1978-027,mz,Mizoram,1979,4,0,27,Aizawl North,,1,10515,7830,74.5,5,Thenphunga Sailo,PPC,2951,P. C. Bawitluanga,INC(I),2802,Vanlalhrnaia,IND,1292,149,1.9,Lok Dhaba (ECI),official
+AC-MZ-1978-028,mz,Mizoram,1979,4,0,28,Aizawl East,,1,10052,6287,62.5,5,Thanmawil,PPC,2177,Lalsangzuala,INC(I),2135,K. L. Lianchia,IND,1548,42,0.67,Lok Dhaba (ECI),official
+AC-MZ-1978-029,mz,Mizoram,1979,4,0,29,Aizawl West,,1,10034,6809,67.9,7,Zairemthanga,PPC,2448,R. Thangliana,INC(I),1429,K. Zoliana,IND,1352,1019,14.97,Lok Dhaba (ECI),official
+AC-MZ-1978-030,mz,Mizoram,1979,4,0,30,Aizawl South,,1,11510,7818,67.9,5,Sainghaka,INC(I),2630,Sakhawliana,IND,2278,C. Pahlira,IND,1385,352,4.5,Lok Dhaba (ECI),official
+AC-MZ-1978-010,mz,Mizoram,1982,,1,10,N.Vanlaiphai,,1,5519,3555,64.4,3,Lainghenga,PPC,1924,Thangtinkhuma,INC,950,Ngurchhinga,IND,681,974,27.4,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-1978-013,mz,Mizoram,1982,,1,13,Khawhai,,1,6383,3899,61.1,3,J. H. Lianchungnunga,PPC,1770,H. Thansanga,INC,1378,J. H. Rothuama,IND,751,392,10.05,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-1978-022,mz,Mizoram,1982,,1,22,Phuldungsei,,1,6110,4097,67.0,4,R. Zadinga,PPC,1885,Vaivenga,INC,1677,Lalnuntluanga,IND,487,208,5.08,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-1978-023,mz,Mizoram,1982,,1,23,Sateek,,1,6915,4059,58.7,4,C. Pahlira,IND,1504,J. Thanghuma,IND,1261,Lalsangzuala,INC,1251,243,5.99,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-1978-001,mz,Mizoram,1984,4,0,1,Tuipang,,1,7981,6438,80.7,2,Hiphei,INC,3592,R. T. Zachono,PC,2846,,,,746,11.59,Lok Dhaba (ECI),official
+AC-MZ-1978-002,mz,Mizoram,1984,4,0,2,Sangau,,1,6368,4858,76.3,9,K. Sangchhum,INC,1802,H. Rammawi,PC,1799,Dr. Albert Thangvawra Hlawnchhing,IND,514,3,0.06,Lok Dhaba (ECI),official
+AC-MZ-1978-003,mz,Mizoram,1984,4,0,3,Saiha,,1,14044,8812,62.8,4,F. Lalramliana,INC,4649,L. Chinzah,PC,3896,A. Thangruma,IND,207,753,8.55,Lok Dhaba (ECI),official
+AC-MZ-1978-004,mz,Mizoram,1984,4,0,4,Chawngtea,,1,11711,5882,50.2,4,Arun Bikash,INC,2125,N. B. Chakma,IND,1908,Nilmoni,IND,1149,217,3.69,Lok Dhaba (ECI),official
+AC-MZ-1978-005,mz,Mizoram,1984,4,0,5,Demagiri,,1,7768,4950,63.7,8,Harikristo,INC,1759,Kistomohan Chakma,IND,1637,Chalmawia,IND,723,122,2.46,Lok Dhaba (ECI),official
+AC-MZ-1978-006,mz,Mizoram,1984,4,0,6,Buarpui,,1,6423,4417,68.8,4,Brig. T. Sailo,PC,2160,P. B. Nakhuma,INC,1334,Lalthankaia,IND,818,826,18.7,Lok Dhaba (ECI),official
+AC-MZ-1978-007,mz,Mizoram,1984,4,0,7,Lunglei,,1,10942,8542,78.1,4,Lalhmingthana,PC,3975,Lalduhawma,INC,3129,Hnamte Vanthuama,IND,1141,846,9.9,Lok Dhaba (ECI),official
+AC-MZ-1978-008,mz,Mizoram,1984,4,0,8,Tawipui,,1,7163,5333,74.5,5,Z. D. Sangliana,INC,1657,B. Lalchuncnunga,IND,1374,R. Romawia,IND,803,283,5.31,Lok Dhaba (ECI),official
+AC-MZ-1978-009,mz,Mizoram,1984,4,0,9,Hnahthial,,1,9734,7629,78.4,3,Vanlalnghaka,INC,3686,F. Pazawna,PC,3682,T. Lalmawia,IND,261,4,0.05,Lok Dhaba (ECI),official
+AC-MZ-1978-010,mz,Mizoram,1984,4,0,10,Nivanlaiphai,,1,5796,,,1,C. L. Ruala,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-1978-011,mz,Mizoram,1984,4,0,11,Khawbung,,1,7574,5523,72.9,4,Rochhunga Ralte,INC,2034,C. Lalsawivela,PC,1984,Lal -thanzauva,IND,1127,50,0.91,Lok Dhaba (ECI),official
+AC-MZ-1978-012,mz,Mizoram,1984,4,0,12,Champhai,,1,8720,6699,76.8,4,Lalhlira,INC,2693,P. B. Rosanga,PC,2417,Thangkhuma,IND,1438,276,4.12,Lok Dhaba (ECI),official
+AC-MZ-1978-013,mz,Mizoram,1984,4,0,13,Khawhai,,1,5678,4215,74.2,6,R. Lalawia,IND,1062,J. H. Lianchungnunga,PC,1029,C. Lalruata,INC,996,33,0.78,Lok Dhaba (ECI),official
+AC-MZ-1978-014,mz,Mizoram,1984,4,0,14,Saitual,,1,9119,6570,72.0,5,K. Biakchungnunga,PC,2051,R. Zoliana,INC,2022,C. Pahlira,IND,1080,29,0.44,Lok Dhaba (ECI),official
+AC-MZ-1978-015,mz,Mizoram,1984,4,0,15,Ngopa,,1,7981,6150,77.1,5,Zosiama Pachuau,PC,2915,H. Zathuama,INC,2693,Zokailiana Khiangte,IND,348,222,3.61,Lok Dhaba (ECI),official
+AC-MZ-1978-016,mz,Mizoram,1984,4,0,16,Suangpuilawn,,1,7096,5944,83.8,4,H. Thansanga,INC,2782,Dr. Keneth Chawngliana,PC,2654,D. Hnuliana,IND,392,128,2.15,Lok Dhaba (ECI),official
+AC-MZ-1978-017,mz,Mizoram,1984,4,0,17,Ratu,,1,8003,6384,79.8,5,R. Thangliana,INC,2159,J. Thankunga,PC,2099,Lalthankunga,IND,979,60,0.94,Lok Dhaba (ECI),official
+AC-MZ-1978-018,mz,Mizoram,1984,4,0,18,Kawnpui,,1,7597,6644,87.5,4,Vaivenga,INC,2454,F. Lalmama,PC,2125,J. Kapthianga,IND,1475,329,4.95,Lok Dhaba (ECI),official
+AC-MZ-1978-019,mz,Mizoram,1984,4,0,19,Kolasib,,1,10657,8004,75.1,5,Zalawma,INC,3044,Joe Ngurdawla,PC,2628,Lalbiakthanga,IND,1032,416,5.2,Lok Dhaba (ECI),official
+AC-MZ-1978-020,mz,Mizoram,1984,4,0,20,Kawrthah,,1,9749,7371,75.6,5,Saaikapthaianga,INC,3023,C. Chawngkunga,PC,2571,P. Lalupa,IND,1220,452,6.13,Lok Dhaba (ECI),official
+AC-MZ-1978-021,mz,Mizoram,1984,4,0,21,Sairang,,1,7914,5767,72.9,5,Lalhuthanga,INC,2043,F. Lalnienga,PC,1870,J. H. Rothuama,IND,1504,173,3.0,Lok Dhaba (ECI),official
+AC-MZ-1978-022,mz,Mizoram,1984,4,0,22,Phuldungsei,,1,7570,5236,69.2,5,Liansuama,INC,2493,Zabiaka,PC,1471,Darchiauva,IND,1113,1022,19.52,Lok Dhaba (ECI),official
+AC-MZ-1978-023,mz,Mizoram,1984,4,0,23,Sateek,,1,6248,5147,82.4,5,J. Thanghuama,IND,1983,Thangtinkhuma,INC,1466,R. Thangkhuma,PC,1252,517,10.04,Lok Dhaba (ECI),official
+AC-MZ-1978-024,mz,Mizoram,1984,4,0,24,Serchhip,,1,6636,5349,80.6,4,Lal Thanhawla,INC,2456,C. V. Ulluaia,PC,2186,V. L. Khama,IND,511,270,5.05,Lok Dhaba (ECI),official
+AC-MZ-1978-025,mz,Mizoram,1984,4,0,25,Lungpho,,1,5168,4204,81.3,4,K. L. Lianchia,PC,2174,F. Lalthalamuana,INC,1946,R. Lalsawta,IND,80,228,5.42,Lok Dhaba (ECI),official
+AC-MZ-1978-026,mz,Mizoram,1984,4,0,26,Tlungvel,,1,5711,4873,85.3,4,Lallawmsanga Zadeng,PC,2258,C. L. Ruala,INC,2232,Neihthanglunga,IND,289,26,0.53,Lok Dhaba (ECI),official
+AC-MZ-1978-027,mz,Mizoram,1984,4,0,27,Aizawal North,,1,11293,8938,79.2,4,Zairemthanga,PC,3797,P. C. Bawitluanga,INC,3795,Hrangthanga Colney,IND,1094,2,0.02,Lok Dhaba (ECI),official
+AC-MZ-1978-028,mz,Mizoram,1984,4,0,28,Aizawal East,,1,11782,8271,70.2,4,Rokamlova,INC,3803,Tlangchhunga,PC,3381,Thangridema,IND,668,422,5.1,Lok Dhaba (ECI),official
+AC-MZ-1978-029,mz,Mizoram,1984,4,0,29,Aizawal West,,1,11217,8524,76.0,4,K. Thansiami,PC,3213,Dr. C. Silvara,INC,3025,K. Zoliana,IND,1826,188,2.21,Lok Dhaba (ECI),official
+AC-MZ-1978-030,mz,Mizoram,1984,4,0,30,Aizawal South,,1,12887,9215,71.5,4,Sainghaka,INC,3113,J. Lianchungnunga,PC,2854,Dr. R. Rothuama,IND,2767,259,2.81,Lok Dhaba (ECI),official
+AC-MZ-1987-029,mz,Mizoram,1987,,1,29,Sateek,Scheduled Tribes,1,7122,5173,72.6,3,Thankima,MNF,3160,Vanlelngaia,INC,1445,C. Chaqngkunga,PPC,568,1715,33.15,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-1987-001,mz,Mizoram,1987,2,0,1,Tuipang,Scheduled Tribes,1,6935,5482,79.0,2,Hiphei,INC,3387,Lawbei,IND,2095,,,,1292,23.57,Lok Dhaba (ECI),official
+AC-MZ-1987-002,mz,Mizoram,1987,2,0,2,Saiha,Scheduled Tribes,1,8843,6405,72.4,2,S. Hiato,INC,3579,Zakhu,IND,2826,,,,753,11.76,Lok Dhaba (ECI),official
+AC-MZ-1987-003,mz,Mizoram,1987,2,0,3,Sangau,Scheduled Tribes,1,6624,4907,74.1,3,H. Rammawi,PPC,2200,K. Sangchhum,INC,2124,Lalhmachhuana,IND,583,76,1.55,Lok Dhaba (ECI),official
+AC-MZ-1987-004,mz,Mizoram,1987,2,0,4,Lawngtlai,Scheduled Tribes,1,12337,8258,66.9,5,F. Lalramliana,INC,2910,V. Lungmuana,IND,2461,C. Thanghluna,PPC,2449,449,5.44,Lok Dhaba (ECI),official
+AC-MZ-1987-005,mz,Mizoram,1987,2,0,5,Chawngte,Scheduled Tribes,1,9835,,,1,Nirupam Chakma,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-1987-006,mz,Mizoram,1987,2,0,6,Tlabung,Scheduled Tribes,1,8544,5374,62.9,4,Harikristo,INC,2115,Baikchungnunga,IND,1424,Binode Bisu Chakma,IND,1048,691,12.86,Lok Dhaba (ECI),official
+AC-MZ-1987-007,mz,Mizoram,1987,2,0,7,Buarpui,Scheduled Tribes,1,7078,5132,72.5,3,P. Lalbiaka,INC,1908,K. Hrangthankima,IND,1653,C. Chawngkunga,PPC,1571,255,4.97,Lok Dhaba (ECI),official
+AC-MZ-1987-008,mz,Mizoram,1987,2,0,8,Lunglei South,,1,7486,5051,67.5,3,H. Lalruata,IND,2622,B. Lalchungnunga,PPC,1358,K. Muankima,INC,1071,1264,25.02,Lok Dhaba (ECI),official
+AC-MZ-1987-009,mz,Mizoram,1987,2,0,9,Lunglei North,Scheduled Tribes,1,7736,5703,73.7,4,L. Ngurchhina,IND,2514,Lalhmingthanga,PPC,1803,Rodingliana,INC,1206,711,12.47,Lok Dhaba (ECI),official
+AC-MZ-1987-010,mz,Mizoram,1987,2,0,10,Tawipui,Scheduled Tribes,1,8073,6286,77.9,4,Siamliana,IND,3092,Thanchhuma,INC,1793,C. Thangchuailova,PPC,1197,1299,20.66,Lok Dhaba (ECI),official
+AC-MZ-1987-011,mz,Mizoram,1987,2,0,11,Vanva,Scheduled Tribes,1,5742,4652,81.0,4,K. Thanfianga,IND,1889,R. Sangkawia,PPC,1368,H. Thangkima,INC,1348,521,11.2,Lok Dhaba (ECI),official
+AC-MZ-1987-012,mz,Mizoram,1987,2,0,12,Hnahthial,Scheduled Tribes,1,6937,5207,75.1,3,Vanlalnghaka,INC,1962,R. Lalthangliana,IND,1705,Lal Harima,PPC,1540,257,4.94,Lok Dhaba (ECI),official
+AC-MZ-1987-013,mz,Mizoram,1987,2,0,13,North Vanlaiphai,Scheduled Tribes,1,6539,4999,76.5,3,Lalrinmawia,IND,2170,C. L. Ruala,INC,1733,Lallawmsanga Zadeng,PPC,1096,437,8.74,Lok Dhaba (ECI),official
+AC-MZ-1987-014,mz,Mizoram,1987,2,0,14,Khawbung,Scheduled Tribes,1,8963,6689,74.6,4,K. Vanlalauva,IND,2464,C. Lalsawivela,PPC,2196,F. Lalthlamuana,INC,1865,268,4.01,Lok Dhaba (ECI),official
+AC-MZ-1987-015,mz,Mizoram,1987,2,0,15,Champhai,Scheduled Tribes,1,11254,8740,77.7,4,Zoramthanga,IND,3289,Lalduhawma,IND,2014,V. Laichhinga,PPC,1821,1275,14.59,Lok Dhaba (ECI),official
+AC-MZ-1987-016,mz,Mizoram,1987,2,0,16,Khawhai,Scheduled Tribes,1,5746,4632,80.6,3,R. Lalawia,IND,1984,Lalbiakzuala,INC,1797,R. Thangmawia,PPC,851,187,4.04,Lok Dhaba (ECI),official
+AC-MZ-1987-017,mz,Mizoram,1987,2,0,17,Saitual,Scheduled Tribes,1,5347,4557,85.2,4,Andrew L. Herliana,IND,1955,Kenneth Chawngliana,PPC,1306,K. Lalhmachhauana,INC,1266,649,14.24,Lok Dhaba (ECI),official
+AC-MZ-1987-018,mz,Mizoram,1987,2,0,18,Khawzawl,Scheduled Tribes,1,6911,5243,75.9,4,Tawnluia,IND,3009,Rcohhunga Ralte,IND,1268,Mawizuala,INC,953,1741,33.21,Lok Dhaba (ECI),official
+AC-MZ-1987-019,mz,Mizoram,1987,2,0,19,Ngopa,Scheduled Tribes,1,9786,7699,78.7,4,Zosiama Pachuau,PPC,2946,H. Rohluna,INC,2393,Lalhmingliana,IND,2117,553,7.18,Lok Dhaba (ECI),official
+AC-MZ-1987-020,mz,Mizoram,1987,2,0,20,Suangpuilawn,Scheduled Tribes,1,6310,5224,82.8,5,Vanlalngena,INC,2036,Thenphunga Sailo,PPC,2016,Lalpiandenga,IND,891,20,0.38,Lok Dhaba (ECI),official
+AC-MZ-1987-021,mz,Mizoram,1987,2,0,21,Ratu,Scheduled Tribes,1,9665,7280,75.3,5,Lalrinchhana,IND,3101,R. Thangliana,INC,2269,J. Thanhlira,PPC,1724,832,11.43,Lok Dhaba (ECI),official
+AC-MZ-1987-022,mz,Mizoram,1987,2,0,22,Kawnpui,Scheduled Tribes,1,9422,7292,77.4,4,Lalkhawnghma,IND,2814,Vaivenga,INC,2408,F. Lalmama,PPC,1938,406,5.57,Lok Dhaba (ECI),official
+AC-MZ-1987-023,mz,Mizoram,1987,2,0,23,Kolasib,Scheduled Tribes,1,7735,5559,71.9,4,Aichhinga,IND,2609,Lalsawta,INC,1485,K. Biakchungnunga,PPC,1260,1124,20.22,Lok Dhaba (ECI),official
+AC-MZ-1987-024,mz,Mizoram,1987,2,0,24,Bilkhawthlir,Scheduled Tribes,1,5237,4274,81.6,5,Vanlalhruaia,IND,1541,Zalawma,INC,1397,K. Thangkima,PPC,843,144,3.37,Lok Dhaba (ECI),official
+AC-MZ-1987-025,mz,Mizoram,1987,2,0,25,Lokicherra,,1,6097,4685,76.8,5,J. Thanghuama,IND,2176,T. C. Pachhunga,INC,1508,Lalnunmawia,PPC,777,668,14.26,Lok Dhaba (ECI),official
+AC-MZ-1987-026,mz,Mizoram,1987,2,0,26,Kawrthah,Scheduled Tribes,1,5511,4472,81.2,4,Saikapthianga,INC,2111,P. Lalapa,IND,1368,J. Lalthangliana,PPC,894,743,16.61,Lok Dhaba (ECI),official
+AC-MZ-1987-027,mz,Mizoram,1987,2,0,27,Mamit,Scheduled Tribes,1,7313,5782,79.1,4,K. Zahungliana,IND,2193,Lalhuthanga,INC,1962,F. Lalnienga,PPC,1378,231,4.0,Lok Dhaba (ECI),official
+AC-MZ-1987-028,mz,Mizoram,1987,2,0,28,Phuldungsei,Scheduled Tribes,1,8627,6331,73.4,3,Liansuama,INC,3025,Darchiauva,IND,2071,P. Lalthangzauva,PPC,1235,954,15.07,Lok Dhaba (ECI),official
+AC-MZ-1987-029,mz,Mizoram,1987,2,0,29,Sateek,Scheduled Tribes,1,7122,5672,79.6,4,Laldenga,IND,3219,Rokhawmthanga,INC,1598,Tlangchhuaka,PPC,555,1621,28.58,Lok Dhaba (ECI),official
+AC-MZ-1987-030,mz,Mizoram,1987,2,0,30,Serchhip,Scheduled Tribes,1,8763,7244,82.7,4,Lalthanhawla,INC,2711,Lalrawnliana,IND,2480,C. Vulluaia,PPC,2025,231,3.19,Lok Dhaba (ECI),official
+AC-MZ-1987-031,mz,Mizoram,1987,2,0,31,Lungpho,Scheduled Tribes,1,7625,5761,75.5,3,K. L. Lianchia,PPC,2223,Rochhuahthanga,INC,1935,Chhuanvawra,IND,1603,288,5.0,Lok Dhaba (ECI),official
+AC-MZ-1987-032,mz,Mizoram,1987,2,0,32,Tlungvel,Scheduled Tribes,1,5825,4841,83.1,3,P. C. Zoramsangliana,INC,1803,Lalzawmliana,PPC,1520,Rohmingliana,IND,1518,283,5.85,Lok Dhaba (ECI),official
+AC-MZ-1987-033,mz,Mizoram,1987,2,0,33,Aizawl North-I,Scheduled Tribes,1,7723,6112,79.1,3,Lalhlimpuii,IND,2326,Rasangliana,INC,2020,J. Lianchungnunga,PPC,1766,306,5.01,Lok Dhaba (ECI),official
+AC-MZ-1987-034,mz,Mizoram,1987,2,0,34,Aizawl North Ii,Scheduled Tribes,1,9386,6356,67.7,4,Laldenga,IND,2145,Zairemthanga,PPC,1735,K. Thangphunga,INC,1642,410,6.45,Lok Dhaba (ECI),official
+AC-MZ-1987-035,mz,Mizoram,1987,2,0,35,Aizawl East-I,Scheduled Tribes,1,10161,6364,62.6,4,Saingura Sailo,IND,2263,H. Thansanga,INC,1912,Lalkhawliana,PPC,1787,351,5.52,Lok Dhaba (ECI),official
+AC-MZ-1987-036,mz,Mizoram,1987,2,0,36,Aizawl East-Ii,Scheduled Tribes,1,8204,5155,62.8,4,Rokamlova,INC,1766,H. Vanlalauva,IND,1662,P. B. Rosanga,PPC,1435,104,2.02,Lok Dhaba (ECI),official
+AC-MZ-1987-037,mz,Mizoram,1987,2,0,37,Aizawl West I,Scheduled Tribes,1,11203,7192,64.2,3,H. Hrangdawla,IND,3311,S. T. Rualyapa,INC,2012,Biakchhunga,PPC,1869,1299,18.06,Lok Dhaba (ECI),official
+AC-MZ-1987-038,mz,Mizoram,1987,2,0,38,Aizawl West-Ii,Scheduled Tribes,1,9345,6723,71.9,3,Rualchhina,IND,3302,K. Thansiami,PPC,1899,Rualchhina,INC,1522,1403,20.87,Lok Dhaba (ECI),official
+AC-MZ-1987-039,mz,Mizoram,1987,2,0,39,Aizawl South - I,Scheduled Tribes,1,10011,6601,65.9,4,R. Tlanghmingthanga,IND,3119,Sainghaka,INC,1791,Vanlalhlana,PPC,1313,1328,20.12,Lok Dhaba (ECI),official
+AC-MZ-1987-040,mz,Mizoram,1987,2,0,40,Aizawl South - Ii,Scheduled Tribes,1,10065,6929,68.8,3,Chawngzuala,IND,3906,John Lalsangzuala,INC,2213,Lalhluna,PPC,810,1693,24.43,Lok Dhaba (ECI),official
+AC-MZ-1987-001,mz,Mizoram,1989,11,0,1,Tuipang,Scheduled Tribes,1,7544,6431,85.2,3,Hiphei,INC,3767,Roma,MNF,2630,H. C. Zahlo,PPC,34,1137,17.68,Lok Dhaba (ECI),official
+AC-MZ-1987-002,mz,Mizoram,1989,11,0,2,Saiha,Scheduled Tribes,1,10091,8255,81.8,3,S. Hiato,INC,4363,Zakhu Hlychho,MNF,3763,J. S. Ropianga,IND,129,600,7.27,Lok Dhaba (ECI),official
+AC-MZ-1987-003,mz,Mizoram,1989,11,0,3,Sangau,Scheduled Tribes,1,6549,5781,88.3,3,H. Rammawi,MNF,2854,K. Sangchhum,INC,2798,Sihmingthangi,PPC,129,56,0.97,Lok Dhaba (ECI),official
+AC-MZ-1987-004,mz,Mizoram,1989,11,0,4,Lawngtlai,Scheduled Tribes,1,13993,10603,75.8,4,F. Manghnuna,INC,5144,Sapliana,MNF,4857,Laxmi Bikash,IND,429,287,2.71,Lok Dhaba (ECI),official
+AC-MZ-1987-005,mz,Mizoram,1989,11,0,5,Chawngte,Scheduled Tribes,1,11145,7626,68.4,3,Nirupam,INC,5380,Nilmani,IND,2160,M. C. Sanglinga,MNF,86,3220,42.22,Lok Dhaba (ECI),official
+AC-MZ-1987-006,mz,Mizoram,1989,11,0,6,Tlabung,Scheduled Tribes,1,8290,6026,72.7,6,Hari Kristo Chakma,INC,3237,P. C. Laltlanthanga,MNF,1386,Binode Basu Chakma,IND,975,1851,30.72,Lok Dhaba (ECI),official
+AC-MZ-1987-007,mz,Mizoram,1989,11,0,7,Buarpui,Scheduled Tribes,1,7774,5980,76.9,5,P. Lalbiaka,INC,2114,Lalthankia,MNF,1982,K. Laltawnga,PPC,1655,132,2.21,Lok Dhaba (ECI),official
+AC-MZ-1987-008,mz,Mizoram,1989,11,0,8,Lunglei South,,1,8849,6468,73.1,4,F. Sapa,INC,2332,Saingura,MNF,2317,B. Lalchungnunga,PPC,1718,15,0.23,Lok Dhaba (ECI),official
+AC-MZ-1987-009,mz,Mizoram,1989,11,0,9,Lunglei North,Scheduled Tribes,1,9011,6853,76.0,4,R. Thangliana,MNF,2418,R. Sangkawia,PPC,2235,Lianhmingthanga,INC,2010,183,2.67,Lok Dhaba (ECI),official
+AC-MZ-1987-010,mz,Mizoram,1989,11,0,10,Tawipui,Scheduled Tribes,1,8483,7078,83.4,4,P. Siamliana,IND,3047,T. Lalmawia,MNF,2508,C. Thangchuailova,PPC,1311,539,7.62,Lok Dhaba (ECI),official
+AC-MZ-1987-011,mz,Mizoram,1989,11,0,11,Vanva,Scheduled Tribes,1,5336,4579,85.8,4,R. Romawia,MNF,1591,K. Thanfianga,IND,1500,Lalhmingthanga,PPC,1388,91,1.99,Lok Dhaba (ECI),official
+AC-MZ-1987-012,mz,Mizoram,1989,11,0,12,Hnahthial,Scheduled Tribes,1,7181,6000,83.5,4,Vanlalanghaka,INC,2240,H. Lalruata,MNF,2059,Lalhrima Sailo,PPC,1614,181,3.02,Lok Dhaba (ECI),official
+AC-MZ-1987-013,mz,Mizoram,1989,11,0,13,North Vanlaiphai,Scheduled Tribes,1,6944,5831,84.0,4,C. L. Ruala,INC,2324,J. Kapthianga,MNF,2134,T. Sailo,PPC,1289,190,3.26,Lok Dhaba (ECI),official
+AC-MZ-1987-014,mz,Mizoram,1989,11,0,14,Khawbung,Scheduled Tribes,1,8298,6802,82.0,4,K. Vanlalauva,MNF,2389,Sainghaka,INC,2212,C. Lalsawivela,PPC,2078,177,2.6,Lok Dhaba (ECI),official
+AC-MZ-1987-015,mz,Mizoram,1989,11,0,15,Champhai,Scheduled Tribes,1,11803,9481,80.3,4,Zoramthanga,MNF,3738,C. Silvera,INC,3434,B. Lalhmingthanga,PPC,1361,304,3.21,Lok Dhaba (ECI),official
+AC-MZ-1987-016,mz,Mizoram,1989,11,0,16,Khawhai,Scheduled Tribes,1,5915,4801,81.2,4,J. H. Rothuama,MNF,1656,R. Lalawia,IND,1620,K. L. Lianchia,PPC,1471,36,0.75,Lok Dhaba (ECI),official
+AC-MZ-1987-017,mz,Mizoram,1989,11,0,17,Saitual,Scheduled Tribes,1,6457,5377,83.3,4,Andrew Lalherliana,IND,1735,Ramnundanga,MNF,1718,Kenneth Chawngliana,PPC,1436,17,0.32,Lok Dhaba (ECI),official
+AC-MZ-1987-018,mz,Mizoram,1989,11,0,18,Khawzawl,Scheduled Tribes,1,7396,5969,80.7,4,Tawnluia,MNF,2662,V. L. Fakawma,INC,1356,Hmingthanga,IND,1288,1306,21.88,Lok Dhaba (ECI),official
+AC-MZ-1987-019,mz,Mizoram,1989,11,0,19,Ngopa,Scheduled Tribes,1,9052,7649,84.5,4,Zosiama Pachuau,PPC,2686,H. Rohluna,INC,2601,Lawmthanga Colney,MNF,1825,85,1.11,Lok Dhaba (ECI),official
+AC-MZ-1987-020,mz,Mizoram,1989,11,0,20,Suangpuilawn,Scheduled Tribes,1,6072,5265,86.7,5,Vanlalngena,INC,1824,K. Biakchungnunga,PPC,1629,H. Laltanpuia,MNF,1288,195,3.7,Lok Dhaba (ECI),official
+AC-MZ-1987-021,mz,Mizoram,1989,11,0,21,Ratu,Scheduled Tribes,1,10106,8459,83.7,5,Lalrinchhana,MNF,3081,R. Thangliana,INC,2867,J. C. Chhuanliana,PPC,1380,214,2.53,Lok Dhaba (ECI),official
+AC-MZ-1987-022,mz,Mizoram,1989,11,0,22,Kawnpui,Scheduled Tribes,1,9029,7676,85.0,4,Vaivenga,INC,2854,Lalthankunga,MNF,2742,J. Thankunga,PPC,1983,112,1.46,Lok Dhaba (ECI),official
+AC-MZ-1987-023,mz,Mizoram,1989,11,0,23,Kolasib,Scheduled Tribes,1,8974,7063,78.7,4,Aichhinga,MNF,2820,R. Lalzieliana,INC,2524,C. Vulluaia,PPC,1564,296,4.19,Lok Dhaba (ECI),official
+AC-MZ-1987-024,mz,Mizoram,1989,11,0,24,Bilkhawthlir,Scheduled Tribes,1,7115,5723,80.4,5,Zalawma,INC,2110,Lalthanzauva,MNF,1714,Thangkima,PPC,933,396,6.92,Lok Dhaba (ECI),official
+AC-MZ-1987-025,mz,Mizoram,1989,11,0,25,Lokicherra,Scheduled Tribes,1,6815,6018,88.3,4,Lalthanhawla,INC,2817,F. Aithanga,MNF,2675,V. Lalnunzira,PPC,426,142,2.36,Lok Dhaba (ECI),official
+AC-MZ-1987-026,mz,Mizoram,1989,11,0,26,Kawrthah,Scheduled Tribes,1,6332,5080,80.2,4,Saikapthianga,INC,2644,R. Liantluanag,MNF,1835,F. Rotluanga,PPC,433,809,15.93,Lok Dhaba (ECI),official
+AC-MZ-1987-027,mz,Mizoram,1989,11,0,27,Mamit,Scheduled Tribes,1,8097,6788,83.8,4,Lalhuthanga,INC,2820,R. Zamawia,MNF,2494,F. Lalnienga,PPC,1401,326,4.8,Lok Dhaba (ECI),official
+AC-MZ-1987-028,mz,Mizoram,1989,11,0,28,Phuldungsei,Scheduled Tribes,1,9899,8002,80.8,4,Liansuama,INC,3777,B. Lalthlengliana,MNF,2989,Lalhmingliana,PPC,1208,788,9.85,Lok Dhaba (ECI),official
+AC-MZ-1987-029,mz,Mizoram,1989,11,0,29,Sateek,Scheduled Tribes,1,8195,6882,84.0,4,Lalrawnliana,MNF,3129,Rokhawmthanga,INC,2494,K. Lalkima,PPC,934,635,9.23,Lok Dhaba (ECI),official
+AC-MZ-1987-030,mz,Mizoram,1989,11,0,30,Serchhip,Scheduled Tribes,1,9468,7383,78.0,4,Lalthanhawla,INC,3235,Lianhmingthanga,MNF,2392,J. V. Hiuna,PPC,1659,843,11.42,Lok Dhaba (ECI),official
+AC-MZ-1987-031,mz,Mizoram,1989,11,0,31,Lungpho,Scheduled Tribes,1,7306,6247,85.5,4,P. C. Bawihtluanga,INC,2236,Lalchamliana,PPC,2075,V. L. Zuala,MNF,1792,161,2.58,Lok Dhaba (ECI),official
+AC-MZ-1987-032,mz,Mizoram,1989,11,0,32,Tlungvel,Scheduled Tribes,1,5779,4990,86.3,4,P. C. Zoramsangliana,INC,1975,S. Lanzuala,MNF,1481,Lalzawmliana,PPC,1399,494,9.9,Lok Dhaba (ECI),official
+AC-MZ-1987-033,mz,Mizoram,1989,11,0,33,Aizawl North-I,Scheduled Tribes,1,7866,6839,86.9,4,Rosangliana,INC,2769,Lalhlimpuli,MNF,2147,K. Thansiami,PPC,1890,622,9.09,Lok Dhaba (ECI),official
+AC-MZ-1987-034,mz,Mizoram,1989,11,0,34,Aizawl North Ii,Scheduled Tribes,1,9161,7200,78.6,4,H. Thansanga,INC,2473,T. Sailo,PPC,2354,Laldenga,MNF,2132,119,1.65,Lok Dhaba (ECI),official
+AC-MZ-1987-035,mz,Mizoram,1989,11,0,35,Aizawl East-I,Scheduled Tribes,1,8423,6451,76.6,4,John Lalsangzuala,INC,2357,Lalkhawlina,PPC,1861,Aichhinga,MNF,1844,496,7.69,Lok Dhaba (ECI),official
+AC-MZ-1987-036,mz,Mizoram,1989,11,0,36,Aizawl East-Ii,Scheduled Tribes,1,7291,5451,74.8,4,Rokamlova,INC,2116,L. Ngurchhina,MNF,1760,Chhingpuii,PPC,1409,356,6.53,Lok Dhaba (ECI),official
+AC-MZ-1987-037,mz,Mizoram,1989,11,0,37,Aizawl West I,Scheduled Tribes,1,10490,8025,76.5,4,J. Tahnghuama,MNF,3151,H. Hrangdawala,IND,2729,J. Lalthangliana,PPC,1926,422,5.26,Lok Dhaba (ECI),official
+AC-MZ-1987-038,mz,Mizoram,1989,11,0,38,Aizawl West-Ii,Scheduled Tribes,1,9160,7226,78.9,4,Rualchhina,MNF,3045,Lalhluna,PPC,2164,Saizela,INC,1915,881,12.19,Lok Dhaba (ECI),official
+AC-MZ-1987-039,mz,Mizoram,1989,11,0,39,Aizawl South - I,Scheduled Tribes,1,8730,6806,78.0,4,R. Tlagghmingthanga,MNF,2495,V. L. Tluanga,INC,2442,Zairemthanga,PPC,1578,53,0.78,Lok Dhaba (ECI),official
+AC-MZ-1987-040,mz,Mizoram,1989,11,0,40,Aizawl South - Ii,Scheduled Tribes,1,9314,7326,78.7,4,Laldenga,MNF,3184,Chawngzuala,IND,3078,Hmingdailova,PPC,1001,106,1.45,Lok Dhaba (ECI),official
+AC-MZ-1987-001,mz,Mizoram,1993,12,0,1,Tuipang,Scheduled Tribes,1,8718,7241,83.1,2,K. Rokhaw,IND,3697,T. T. Vakhu,INC,3544,,,,153,2.11,Lok Dhaba (ECI),official
+AC-MZ-1987-002,mz,Mizoram,1993,12,0,2,Saiha,Scheduled Tribes,1,11758,9588,81.5,2,Zakhu Hlychho,MNF,5232,S. Hiato,INC,4356,,,,876,9.14,Lok Dhaba (ECI),official
+AC-MZ-1987-003,mz,Mizoram,1993,12,0,3,Sangau,Scheduled Tribes,1,6711,5773,86.0,3,S. T. Rualyapa,INC,2794,H. Rammawi,MNF,2669,Thatchema,IND,310,125,2.17,Lok Dhaba (ECI),official
+AC-MZ-1987-004,mz,Mizoram,1993,12,0,4,Lawngtlai,Scheduled Tribes,1,17153,13420,78.2,4,T. Hranghluta,MNF,5714,B. Thanchunga,INC,5622,F. Lalramliana,IND,1317,92,0.69,Lok Dhaba (ECI),official
+AC-MZ-1987-005,mz,Mizoram,1993,12,0,5,Chawngte,Scheduled Tribes,1,15093,10300,68.2,3,Nirupam,INC,6964,Nilmoni,BJP,3205,Kapliannawla,MNF,131,3759,36.5,Lok Dhaba (ECI),official
+AC-MZ-1987-006,mz,Mizoram,1993,12,0,6,Tlabung,Scheduled Tribes,1,12322,8762,71.1,4,Harikristo Chakma,INC,4375,K. Dingliana,MNF,1722,S. D. Talukder,BJP,1420,2653,30.28,Lok Dhaba (ECI),official
+AC-MZ-1987-007,mz,Mizoram,1993,12,0,7,Buarpui,Scheduled Tribes,1,9145,7365,80.5,4,P. Lalbiaka,INC,3195,Lalthankaia,MNF,2246,Prodip,BJP,992,949,12.89,Lok Dhaba (ECI),official
+AC-MZ-1987-008,mz,Mizoram,1993,12,0,8,Lunglei South,,1,9082,7088,78.0,2,H. Lalruata,MNF,3777,F. Sapa,INC,3311,,,,466,6.57,Lok Dhaba (ECI),official
+AC-MZ-1987-009,mz,Mizoram,1993,12,0,9,Lunglei North,Scheduled Tribes,1,9664,7616,78.8,2,R. Lalthangliana,MNF,4004,R. Lalrinzuala,IND,3612,,,,392,5.15,Lok Dhaba (ECI),official
+AC-MZ-1987-010,mz,Mizoram,1993,12,0,10,Tawipui,Scheduled Tribes,1,8984,7511,83.6,3,F. Lalzuala,MNF,3955,Thanchhuma,INC,3533,P. Siamliana,IND,23,422,5.62,Lok Dhaba (ECI),official
+AC-MZ-1987-011,mz,Mizoram,1993,12,0,11,Vanva,Scheduled Tribes,1,5961,4986,83.6,3,H. Thangkima,IND,2230,Malsawma,MNF,1919,R. Laldukhima,IND,837,311,6.24,Lok Dhaba (ECI),official
+AC-MZ-1987-012,mz,Mizoram,1993,12,0,12,Hnahthial,Scheduled Tribes,1,7620,6058,79.5,4,L. P. Thangzika,MNF,2190,Sanghlira Colbert,INC,2006,Lalhrima Sailo,IND,1856,184,3.04,Lok Dhaba (ECI),official
+AC-MZ-1987-013,mz,Mizoram,1993,12,0,13,North Vanlaiphai,Scheduled Tribes,1,7279,5797,79.6,3,C. L. Ruala,INC,2891,R. Khawpuithanga,MNF,2843,Rualpawla,IND,63,48,0.83,Lok Dhaba (ECI),official
+AC-MZ-1987-014,mz,Mizoram,1993,12,0,14,Khawbung,Scheduled Tribes,1,8882,7056,79.4,2,Hrangthanga Colney,IND,3754,K. Vanlalauva,MNF,3302,,,,452,6.41,Lok Dhaba (ECI),official
+AC-MZ-1987-015,mz,Mizoram,1993,12,0,15,Champhai,Scheduled Tribes,1,13911,11189,80.4,2,Zoramthanga,MNF,5712,R. Thangliana,INC,5477,,,,235,2.1,Lok Dhaba (ECI),official
+AC-MZ-1987-016,mz,Mizoram,1993,12,0,16,Khawhai,Scheduled Tribes,1,5784,4680,80.9,2,Lalbiakzuala,INC,2625,C. Liansanga,MNF,2055,,,,570,12.18,Lok Dhaba (ECI),official
+AC-MZ-1987-017,mz,Mizoram,1993,12,0,17,Saitual,Scheduled Tribes,1,7748,6270,80.9,2,C. Chawngkunga,IND,3446,Ramundanga,MNF,2824,,,,622,9.92,Lok Dhaba (ECI),official
+AC-MZ-1987-018,mz,Mizoram,1993,12,0,18,Khawzawl,Scheduled Tribes,1,8378,6966,83.2,2,C. Vulluaia,IND,3506,Tawnluia,MNF,3460,,,,46,0.66,Lok Dhaba (ECI),official
+AC-MZ-1987-019,mz,Mizoram,1993,12,0,19,Ngopa,Scheduled Tribes,1,10257,8332,81.2,2,H. Zathuama,IND,4529,J. Lalthangliana,IND,3803,,,,726,8.71,Lok Dhaba (ECI),official
+AC-MZ-1987-020,mz,Mizoram,1993,12,0,20,Suangpuilawn,Scheduled Tribes,1,6052,4969,82.1,3,F. Lawmkiam,IND,2005,J. Lianhmingthanga,IND,1832,J. H. Ramnghinglova,MNF,1132,173,3.48,Lok Dhaba (ECI),official
+AC-MZ-1987-021,mz,Mizoram,1993,12,0,21,Ratu,Scheduled Tribes,1,10122,8147,80.5,3,Lalrinchhana,MNF,2865,Kenneth Chawngliana,INC,2843,J. Thankunga,IND,2439,22,0.27,Lok Dhaba (ECI),official
+AC-MZ-1987-022,mz,Mizoram,1993,12,0,22,Kawnpui,Scheduled Tribes,1,9921,8267,83.3,3,R. L. Valla,INC,3680,J. Kapthianga,MNF,3662,Lalhlunthanga,IND,925,18,0.22,Lok Dhaba (ECI),official
+AC-MZ-1987-023,mz,Mizoram,1993,12,0,23,Kolasib,Scheduled Tribes,1,9934,8350,84.0,3,Zosiama Pachuau,IND,4231,Aichhinga,MNF,3784,Khawlremthanga,IND,335,447,5.35,Lok Dhaba (ECI),official
+AC-MZ-1987-024,mz,Mizoram,1993,12,0,24,Bilkhawthlir,Scheduled Tribes,1,7969,6731,84.5,4,Vaivenga,INC,3566,Lalduhoma,MNF,3109,H. Laltanpuia,IND,36,457,6.79,Lok Dhaba (ECI),official
+AC-MZ-1987-025,mz,Mizoram,1993,12,0,25,Lokicherra,Scheduled Tribes,1,7697,6781,88.1,7,John Rotluangliana,INC,3067,F. Aithanga,MNF,2504,A. Sawibunga,BJP,917,563,8.3,Lok Dhaba (ECI),official
+AC-MZ-1987-026,mz,Mizoram,1993,12,0,26,Kawrthah,Scheduled Tribes,1,7976,6738,84.5,6,Saikapthianga,INC,3293,K. Lalthankhuma,MNF,1430,Chawngzika Riang,BJP,1089,1863,27.65,Lok Dhaba (ECI),official
+AC-MZ-1987-027,mz,Mizoram,1993,12,0,27,Mamit,Scheduled Tribes,1,9178,7653,83.4,5,Lalthuthanga,INC,2940,F. Lalnienga,MNF,2801,K. Rosawmliana,IND,1096,139,1.82,Lok Dhaba (ECI),official
+AC-MZ-1987-028,mz,Mizoram,1993,12,0,28,Phuldungsei,Scheduled Tribes,1,11423,9287,81.3,5,Liansuama,INC,4212,F. Hrangvela,MNF,2594,Lalthlamuani,IND,1533,1618,17.42,Lok Dhaba (ECI),official
+AC-MZ-1987-029,mz,Mizoram,1993,12,0,29,Sateek,Scheduled Tribes,1,9715,8025,82.6,4,B. Lalthengliana,MNF,4034,Chawngzuala,INC,3635,Lalchhanhima Sailo,IND,317,399,4.97,Lok Dhaba (ECI),official
+AC-MZ-1987-030,mz,Mizoram,1993,12,0,30,Serchhip,Scheduled Tribes,1,11364,9248,81.4,2,Lal Thanhawla,INC,5267,R. Lalawia,MNF,3981,,,,1286,13.91,Lok Dhaba (ECI),official
+AC-MZ-1987-031,mz,Mizoram,1993,12,0,31,Lungpho,Scheduled Tribes,1,8536,7155,83.8,3,P. C. Bawitluanga,INC,2825,R. Saikhuma,MNF,2270,Vanlalhlaaa,IND,2060,555,7.76,Lok Dhaba (ECI),official
+AC-MZ-1987-032,mz,Mizoram,1993,12,0,32,Tlungvel,Scheduled Tribes,1,7581,6526,86.1,3,P. C. Zoramsangliana,INC,2772,R. Zakamlova,MNF,2530,Biakchhunga,IND,1224,242,3.71,Lok Dhaba (ECI),official
+AC-MZ-1987-033,mz,Mizoram,1993,12,0,33,Aizawl North-I,Scheduled Tribes,1,10858,8894,81.9,2,Lalhmingthanga,IND,4719,Lalhlimpuii,MNF,4175,,,,544,6.12,Lok Dhaba (ECI),official
+AC-MZ-1987-034,mz,Mizoram,1993,12,0,34,Aizawl North Ii,Scheduled Tribes,1,12969,10132,78.1,3,F. Malsawma,MNF,5108,Brig. T. Sailo,IND,4780,F. Rochhunga,IND,244,328,3.24,Lok Dhaba (ECI),official
+AC-MZ-1987-035,mz,Mizoram,1993,12,0,35,Aizawl East-I,Scheduled Tribes,1,12033,9033,75.1,2,J. Lalsangzuala,INC,4651,Lalkhawliana,MNF,4382,,,,269,2.98,Lok Dhaba (ECI),official
+AC-MZ-1987-036,mz,Mizoram,1993,12,0,36,Aizawl East-Ii,Scheduled Tribes,1,10117,7622,75.3,2,F. Lalremsiama,MNF,3831,Rokamlova,INC,3791,,,,40,0.52,Lok Dhaba (ECI),official
+AC-MZ-1987-037,mz,Mizoram,1993,12,0,37,Aizawl West I,Scheduled Tribes,1,15345,11490,74.9,2,Lalkhana,MNF,6306,K. L. Lianchia,IND,5184,,,,1122,9.77,Lok Dhaba (ECI),official
+AC-MZ-1987-038,mz,Mizoram,1993,12,0,38,Aizawl West-Ii,Scheduled Tribes,1,13140,10122,77.0,2,J. V. Hluna,IND,5087,Rualchhina,MNF,5035,,,,52,0.51,Lok Dhaba (ECI),official
+AC-MZ-1987-039,mz,Mizoram,1993,12,0,39,Aizawl South - I,Scheduled Tribes,1,12603,9899,78.5,2,R. Tlanghmingthanga,MNF,5228,F. Lalthlamunana,INC,4671,,,,557,5.63,Lok Dhaba (ECI),official
+AC-MZ-1987-040,mz,Mizoram,1993,12,0,40,Aizawl South - Ii,Scheduled Tribes,1,12686,10167,80.1,4,Lalsawta,MNF,5297,Sainghaka,INC,4414,Vanalalsawma,IND,384,883,8.68,Lok Dhaba (ECI),official
+AC-MZ-1987-001,mz,Mizoram,1998,11,0,1,Tuipang,Scheduled Tribes,1,10444,8302,79.5,2,K. T. Rokhaw,INC,4185,T. T. Vakhu,MDF,4117,,,,68,0.82,Lok Dhaba (ECI),official
+AC-MZ-1987-002,mz,Mizoram,1998,11,0,2,Saiha,Scheduled Tribes,1,14388,10333,71.8,3,Zakhu Hlychho,INC,3617,S. Vadyu,MDF,3604,Lalringa,MNF,3112,13,0.13,Lok Dhaba (ECI),official
+AC-MZ-1987-003,mz,Mizoram,1998,11,0,3,Sangau,Scheduled Tribes,1,9530,7382,77.5,4,H. Rammawi,IND,3810,S. T. Rualyapa,INC,3017,K. Sangchhum,IND,352,793,10.74,Lok Dhaba (ECI),official
+AC-MZ-1987-004,mz,Mizoram,1998,11,0,4,Lawngtlai,Scheduled Tribes,1,19644,14180,72.2,3,C. Thanghluna,INC,7456,F. Manghnuna,IND,6500,Anata Kumar,SAP,224,956,6.74,Lok Dhaba (ECI),official
+AC-MZ-1987-005,mz,Mizoram,1998,11,0,5,Chawngte,Scheduled Tribes,1,16048,10662,66.4,3,N. P. Chakma,INC,5516,Alak Bikash Chakma,BJP,4987,Biakengliana,MZPC,159,529,4.96,Lok Dhaba (ECI),official
+AC-MZ-1987-006,mz,Mizoram,1998,11,0,6,Tlabung,Scheduled Tribes,1,8639,5863,67.9,6,Nihar Kanti,INC,1820,Samson Zoramthanga,MNF,1646,Rupaya,BJP,937,174,2.97,Lok Dhaba (ECI),official
+AC-MZ-1987-007,mz,Mizoram,1998,11,0,7,Buarpui,Scheduled Tribes,1,9370,7021,74.9,6,Lalrinzuala,MZPC,2044,Rokunga Ralte,MNF,2009,P. B. Nikhuma,INC,1644,35,0.5,Lok Dhaba (ECI),official
+AC-MZ-1987-008,mz,Mizoram,1998,11,0,8,Lunglei South,,1,12215,8740,71.5,6,J. Lawmzuala,MZPC,3185,T. Neihlaia,MNF,3115,C. Thanseia,MNF(N),1172,70,0.8,Lok Dhaba (ECI),official
+AC-MZ-1987-009,mz,Mizoram,1998,11,0,9,Lunglei North,Scheduled Tribes,1,11426,8498,74.4,5,Dr. R. Lalthangliana,MNF,3419,Lalnghinglova Hauhnar,MZPC,2683,P. C. Lalthanliana,INC,1466,736,8.66,Lok Dhaba (ECI),official
+AC-MZ-1987-010,mz,Mizoram,1998,11,0,10,Tawipui,Scheduled Tribes,1,10393,8126,78.2,5,H. Ropuia,MNF,2886,K. L. Chhawnzaua,MZPC,2528,Lallunghnema,INC,1531,358,4.41,Lok Dhaba (ECI),official
+AC-MZ-1987-011,mz,Mizoram,1998,11,0,11,Vanva,Scheduled Tribes,1,7314,6210,84.9,5,C. Lalrinsanga,MNF,1891,H. Thangkima,MZPC,1825,Laldukhima,INC,1666,66,1.06,Lok Dhaba (ECI),official
+AC-MZ-1987-012,mz,Mizoram,1998,11,0,12,Hnahthial,Scheduled Tribes,1,8907,6747,75.8,8,F. Lalthanzuala,MZPC,2259,C. S. Chawngchhuma,MNF,1697,M. C. Lalrinthanga,INC,1587,562,8.33,Lok Dhaba (ECI),official
+AC-MZ-1987-013,mz,Mizoram,1998,11,0,13,North Vanlaiphai,Scheduled Tribes,1,8057,6269,77.8,5,R. Lalawia,MNF,1858,Lalkhmma,INC,1804,Lalthansanga,MZPC,1514,54,0.86,Lok Dhaba (ECI),official
+AC-MZ-1987-014,mz,Mizoram,1998,11,0,14,Khawbung,Scheduled Tribes,1,10702,8502,79.4,8,Zoramthanga,MNF,2879,Lalsawivunga,MZPC,2045,Zokailiana Khiangte,INC,1968,834,9.81,Lok Dhaba (ECI),official
+AC-MZ-1987-015,mz,Mizoram,1998,11,0,15,Champhai,Scheduled Tribes,1,15213,11693,76.9,5,Zoramthanga,MNF,5259,F. Lalthlamuana,INC,4039,Biakliana,MNF(N),2176,1220,10.43,Lok Dhaba (ECI),official
+AC-MZ-1987-016,mz,Mizoram,1998,11,0,16,Khawhai,Scheduled Tribes,1,6475,5197,80.3,4,K. L. Lianchia,MZPC,1983,Sainghaka,INC,1768,C. Liansanga,MNF(N),1403,215,4.14,Lok Dhaba (ECI),official
+AC-MZ-1987-017,mz,Mizoram,1998,11,0,17,Saitual,Scheduled Tribes,1,8756,7122,81.3,6,R. Lalzirliana,INC,1913,K. Biakchungnunga,MZPC,1907,J. H. Ramnghinglova,MNF,1629,6,0.08,Lok Dhaba (ECI),official
+AC-MZ-1987-018,mz,Mizoram,1998,11,0,18,Khawzawl,Scheduled Tribes,1,10621,8324,78.4,5,Aichhinga,MNF,3880,Andrew Lalherliana,MNF(N),2626,Vanlalngaia,INC,1743,1254,15.06,Lok Dhaba (ECI),official
+AC-MZ-1987-019,mz,Mizoram,1998,11,0,19,Ngopa,Scheduled Tribes,1,11079,9044,81.6,6,P. B. Rosanga,MZPC,3536,H. Zathuana,INC,2395,Dalgoa,IND,1630,1141,12.62,Lok Dhaba (ECI),official
+AC-MZ-1987-020,mz,Mizoram,1998,11,0,20,Suangpuilawn,Scheduled Tribes,1,7018,5705,81.3,7,H. Laltanpuia,MZPC,1988,Vanlalngena,INC,1415,Lianhmingthanga,MNF(N),1171,573,10.04,Lok Dhaba (ECI),official
+AC-MZ-1987-021,mz,Mizoram,1998,11,0,21,Ratu,Scheduled Tribes,1,11464,8605,75.1,6,Lalthankunga,MNF,3733,Lalbiakzuala,INC,2793,Vanlal Ruata Ralte,MNF(N),1949,940,10.92,Lok Dhaba (ECI),official
+AC-MZ-1987-022,mz,Mizoram,1998,11,0,22,Kawnpui,Scheduled Tribes,1,10649,8711,81.8,6,Sanghmingthanga Pautu,MNF,2819,R. L. Valla,INC,2752,Hmingdailoua,MZPC,1685,67,0.77,Lok Dhaba (ECI),official
+AC-MZ-1987-023,mz,Mizoram,1998,11,0,23,Kolasib,Scheduled Tribes,1,11272,8690,77.1,6,Rualchhina,MNF,3368,Lalthanzara,INC,2544,Hrangdailova,MZPC,2137,824,9.48,Lok Dhaba (ECI),official
+AC-MZ-1987-024,mz,Mizoram,1998,11,0,24,Bilkhawthlir,Scheduled Tribes,1,8067,6008,74.5,7,Lalchamliana,MNF,2559,Vaivenga,INC,1649,K. Laltluangkima,MNF(N),1303,910,15.15,Lok Dhaba (ECI),official
+AC-MZ-1987-025,mz,Mizoram,1998,11,0,25,Lokicherra,Scheduled Tribes,1,6682,4711,70.5,7,Tawnluia,MNF,2077,T. C. Pachhunga,INC,1199,Dengchhuana,MNF(N),777,878,18.64,Lok Dhaba (ECI),official
+AC-MZ-1987-026,mz,Mizoram,1998,11,0,26,Kawrthah,Scheduled Tribes,1,5744,3874,67.4,5,K. Sangthuama,MNF,1644,Saikapthianga,INC,1521,Lalrinmawia Ralte,MNF(N),494,123,3.18,Lok Dhaba (ECI),official
+AC-MZ-1987-027,mz,Mizoram,1998,11,0,27,Mamit,Scheduled Tribes,1,8892,6647,74.8,4,Brig. T. Sailo,MZPC,3480,Lalhuthanga,INC,2076,V. L. Nithanga,IND,1067,1404,21.12,Lok Dhaba (ECI),official
+AC-MZ-1987-028,mz,Mizoram,1998,11,0,28,Phuldungsei,Scheduled Tribes,1,10240,7461,72.9,5,J. Lalthangliana,MZPC,3309,Liansuama,INC,2718,Lalramtiama,BJP,752,591,7.92,Lok Dhaba (ECI),official
+AC-MZ-1987-029,mz,Mizoram,1998,11,0,29,Sateek,Scheduled Tribes,1,10208,8439,82.7,8,B. Lalthlengliana,MNF,2974,K. S. Thanga,INC,2171,Zosangliana,MZPC,1280,803,9.52,Lok Dhaba (ECI),official
+AC-MZ-1987-030,mz,Mizoram,1998,11,0,30,Serchhip,Scheduled Tribes,1,12457,10064,80.8,7,K. Thangzuala,MNF,4596,Lalthanhawla,INC,3900,Chalthanzauva,MNF(N),1419,696,6.92,Lok Dhaba (ECI),official
+AC-MZ-1987-031,mz,Mizoram,1998,11,0,31,Lungpho,Scheduled Tribes,1,9624,7884,81.9,9,Vanlalhlana,MZPC,2726,K. Lianzuala,INC,2126,Thangkhuma,MNF,1664,600,7.61,Lok Dhaba (ECI),official
+AC-MZ-1987-032,mz,Mizoram,1998,11,0,32,Tlungvel,Scheduled Tribes,1,8642,6966,80.6,6,L. N. Tluanga,MZPC,2202,Dr. H. Thansanga,INC,2077,Ronald Sapa Jlau,MNF(N),1279,125,1.79,Lok Dhaba (ECI),official
+AC-MZ-1987-033,mz,Mizoram,1998,11,0,33,Aizawl North-I,Scheduled Tribes,1,13116,10483,79.9,9,Dr. Lalzama,MNF,3594,C. L. Ruala,INC,2841,C. B. Thangluta,MZPC,2740,753,7.18,Lok Dhaba (ECI),official
+AC-MZ-1987-034,mz,Mizoram,1998,11,0,34,Aizawl North Ii,Scheduled Tribes,1,16322,12249,75.0,5,F. Malsawma,MNF,4407,R. Vanengliana,MZPC,3430,P. C. Zoramsangliana,INC,2450,977,7.98,Lok Dhaba (ECI),official
+AC-MZ-1987-035,mz,Mizoram,1998,11,0,35,Aizawl East-I,Scheduled Tribes,1,13097,9446,72.1,4,Lalhmingthanga,MZPC,5011,Rochhunga Ralte,INC,2333,R. D. Sangkhuma,IND,2066,2678,28.35,Lok Dhaba (ECI),official
+AC-MZ-1987-036,mz,Mizoram,1998,11,0,36,Aizawl East-Ii,Scheduled Tribes,1,11090,8053,72.6,4,H. Vanlalauva,MNF,3756,John Rotluangliana,INC,2621,Dr. H. Lallungmuana,IND,1664,1135,14.09,Lok Dhaba (ECI),official
+AC-MZ-1987-037,mz,Mizoram,1998,11,0,37,Aizawl West I,Scheduled Tribes,1,17557,12266,69.9,5,Col. Lalchungnunga Sailo,MZPC,5399,Zodintluanga,INC,3481,Lalsawta,IND,3079,1918,15.64,Lok Dhaba (ECI),official
+AC-MZ-1987-038,mz,Mizoram,1998,11,0,38,Aizawl West-Ii,Scheduled Tribes,1,15052,11670,77.5,6,Lalrinchhana,MNF,3813,Thantluanga,MZPC,3586,J. H. Rothuama,INC,2270,227,1.95,Lok Dhaba (ECI),official
+AC-MZ-1987-039,mz,Mizoram,1998,11,0,39,Aizawl South - I,Scheduled Tribes,1,14112,10748,76.2,5,R. Tlanghmingthanga,MNF,3790,Dr. J. V. Hluna,MZPC,3031,Lalthlengliana,INC,2193,759,7.06,Lok Dhaba (ECI),official
+AC-MZ-1987-040,mz,Mizoram,1998,11,0,40,Aizawl South - Ii,Scheduled Tribes,1,14840,11043,74.4,5,C. Sangzuala,MNF,4370,Lalduhawma,MNF(N),3379,Dr. C. Silvera,INC,3201,991,8.97,Lok Dhaba (ECI),official
+AC-MZ-1987-001,mz,Mizoram,2003,12,0,1,Tuipang,Scheduled Tribes,1,10717,8972,83.7,3,P. P. Thawla,MDF,3716,I. P. Junior,MNF,2877,K. T. Rokhaw,INC,2379,839,9.35,Lok Dhaba (ECI),official
+AC-MZ-1987-002,mz,Mizoram,2003,12,0,2,Saiha,Scheduled Tribes,1,16529,12312,74.5,4,S. Hiato,INC,4771,S. Vadyu,MDF,4430,Lalringa,MNF,2986,341,2.77,Lok Dhaba (ECI),official
+AC-MZ-1987-003,mz,Mizoram,2003,12,0,3,Sangau,Scheduled Tribes,1,10478,8185,78.1,5,H. Rammawi,MNF,2921,S. T. Rualyapa,IND,2675,F. Rohnuna,INC,1953,246,3.01,Lok Dhaba (ECI),official
+AC-MZ-1987-004,mz,Mizoram,2003,12,0,4,Lawngtlai,Scheduled Tribes,1,21834,16583,76.0,7,H. Vanlalthaliana,MNF,6967,C. Thanghluna,INC,5872,F. Manghnuna,MZPC,1627,1095,6.6,Lok Dhaba (ECI),official
+AC-MZ-1987-005,mz,Mizoram,2003,12,0,5,Chawngte,Scheduled Tribes,1,16933,12955,76.5,5,Rasik Mohan Chakma,MNF,4782,Nirupam Chakma,INC,3975,Alak Bikash Chakma,BJP,3657,807,6.23,Lok Dhaba (ECI),official
+AC-MZ-1987-006,mz,Mizoram,2003,12,0,6,Tlabung,Scheduled Tribes,1,10645,9004,84.6,5,Nihar Kanti,INC,4009,Samson Zoramthanga,MNF,3396,P. Lalbiaka,BJP,960,613,6.81,Lok Dhaba (ECI),official
+AC-MZ-1987-007,mz,Mizoram,2003,12,0,7,Buarpui,Scheduled Tribes,1,10145,8825,87.0,7,Zodintluanga,INC,3272,Lalnuntluanga Sailo,MZPC,2401,H. Thangrenga,MNF,2128,871,9.87,Lok Dhaba (ECI),official
+AC-MZ-1987-008,mz,Mizoram,2003,12,0,8,Lunglei South,,1,14959,10882,72.8,4,Lalhmingthanga,MZPC,3692,K. Lalsanga,MNF,3630,C. Lalhmingliana,INC,2010,62,0.57,Lok Dhaba (ECI),official
+AC-MZ-1987-009,mz,Mizoram,2003,12,0,9,Lunglei North,Scheduled Tribes,1,13639,10796,79.2,4,Dr R. Lalthangliana,MNF,4641,J. Lawmzuala,MZPC,3951,Sapliana Chongthu,ZNP,1344,690,6.39,Lok Dhaba (ECI),official
+AC-MZ-1987-010,mz,Mizoram,2003,12,0,10,Tawipui,Scheduled Tribes,1,11069,9650,87.2,6,Z. H. Ropuia,MNF,2595,V. Kapchungnunga,MZPC,1989,K. L. Chhawnzauva,INC,1978,606,6.28,Lok Dhaba (ECI),official
+AC-MZ-1987-011,mz,Mizoram,2003,12,0,11,Vanva,Scheduled Tribes,1,7923,7053,89.0,5,C. Lalrinsanga,MNF,2592,P. C. Lalthanliana,INC,2251,Lalrinzuala,MZPC,1959,341,4.83,Lok Dhaba (ECI),official
+AC-MZ-1987-012,mz,Mizoram,2003,12,0,12,Hnahthial,Scheduled Tribes,1,9450,7722,81.7,4,F. Lalthanzuala,MZPC,2323,J. Lalchhuana,ZNP,1868,Lalthuama Sailo,MNF,1775,455,5.89,Lok Dhaba (ECI),official
+AC-MZ-1987-013,mz,Mizoram,2003,12,0,13,North Vanlaiphai,Scheduled Tribes,1,9351,7481,80.0,3,D. Thangliana,MNF,2635,Lalkhama,INC,2530,Lalthansanga,MZPC,2316,105,1.4,Lok Dhaba (ECI),official
+AC-MZ-1987-014,mz,Mizoram,2003,12,0,14,Khawbung,Scheduled Tribes,1,11859,9599,80.9,6,K. Vanlalauva,MNF,2821,B. Zaliana,INC,2718,C. Lalsanglura,ZNP,1691,103,1.07,Lok Dhaba (ECI),official
+AC-MZ-1987-015,mz,Mizoram,2003,12,0,15,Champhai,Scheduled Tribes,1,18657,15094,80.9,5,Zoramthanga,MNF,5664,Lal Thanhawla,INC,5399,C. Thangkhuma,ZNP,3962,265,1.76,Lok Dhaba (ECI),official
+AC-MZ-1987-016,mz,Mizoram,2003,12,0,16,Khawhai,Scheduled Tribes,1,7495,6062,80.9,5,Lalrinliana Sailo,INC,2270,R. Lalawia,MNF,1434,K. L. Lianchia,MZPC,1271,836,13.79,Lok Dhaba (ECI),official
+AC-MZ-1987-017,mz,Mizoram,2003,12,0,17,Saitual,Scheduled Tribes,1,9858,8455,85.8,5,R. Lalzirliana,INC,2607,F. Aithanga,MNF,2267,H. Thangkima,MZPC,2066,340,4.02,Lok Dhaba (ECI),official
+AC-MZ-1987-018,mz,Mizoram,2003,12,0,18,Khawzawl,Scheduled Tribes,1,11490,9415,81.9,4,Andrew Lalherliana,ZNP,3127,Sanghmingthanga H. Pautu,MNF,3107,P. C. Laldinthara,INC,1866,20,0.21,Lok Dhaba (ECI),official
+AC-MZ-1987-019,mz,Mizoram,2003,12,0,19,Ngopa,Scheduled Tribes,1,12796,10481,81.9,5,H. Rohluna,INC,3347,Rualchhina,MNF,2644,Clement Lalrema,MZPC,2433,703,6.71,Lok Dhaba (ECI),official
+AC-MZ-1987-020,mz,Mizoram,2003,12,0,20,Suangpuilawn,Scheduled Tribes,1,7816,3014,38.6,6,H. Lalsangzuala,HPC,2195,Vaninmawia,MNF,352,Dr Ngurdingliana,INC,221,1843,61.15,Lok Dhaba (ECI),official
+AC-MZ-1987-021,mz,Mizoram,2003,12,0,21,Ratu,Scheduled Tribes,1,13206,10424,78.9,5,Lalduhawma,ZNP,3745,Lalthankunga,MNF,3509,P. Vanlalvuana,INC,3105,236,2.26,Lok Dhaba (ECI),official
+AC-MZ-1987-022,mz,Mizoram,2003,12,0,22,Kawnpui,Scheduled Tribes,1,12969,10627,81.9,4,Sailothanga Sailo,MZPC,4163,F. Malsawma,MNF,3605,R. Thangliana,INC,2812,558,5.25,Lok Dhaba (ECI),official
+AC-MZ-1987-023,mz,Mizoram,2003,12,0,23,Kolasib,Scheduled Tribes,1,13377,10849,81.1,4,Zoramthanga,MNF,3702,C. Lalbiakthanga,MZPC,3610,P. C. Zoramsangliana,INC,3473,92,0.85,Lok Dhaba (ECI),official
+AC-MZ-1987-024,mz,Mizoram,2003,12,0,24,Bilkhawthlir,Scheduled Tribes,1,10058,8561,85.1,4,Lalchamliana,MNF,3191,H. L. Hluna,ZNP,2931,Zothankimi,INC,2355,260,3.04,Lok Dhaba (ECI),official
+AC-MZ-1987-025,mz,Mizoram,2003,12,0,25,Lokicherra,Scheduled Tribes,1,7334,6011,82.0,4,Tawnluia,MNF,2472,H. Lalenvela,INC,2189,Lalhmangaiha,MZPC,1273,283,4.71,Lok Dhaba (ECI),official
+AC-MZ-1987-026,mz,Mizoram,2003,12,0,26,Kawrthah,Scheduled Tribes,1,7557,5911,78.2,5,Saikapthianga,INC,2459,R. C. Thanga,MNF,2229,H. Hmingthanzami,ZNP,969,230,3.89,Lok Dhaba (ECI),official
+AC-MZ-1987-027,mz,Mizoram,2003,12,0,27,Mamit,Scheduled Tribes,1,9875,7983,80.8,4,Lalthlengliana,MNF,2805,John Rotluangliana,INC,2638,K. L. Berema,MZPC,2494,167,2.09,Lok Dhaba (ECI),official
+AC-MZ-1987-028,mz,Mizoram,2003,12,0,28,Phuldungsei,Scheduled Tribes,1,12862,10274,79.9,6,Liansuama,INC,3788,J. Lalthangliana,MNF,3765,K. Thangzuala,ZNP,1849,23,0.22,Lok Dhaba (ECI),official
+AC-MZ-1987-029,mz,Mizoram,2003,12,0,29,Sateek,Scheduled Tribes,1,11857,10189,85.9,5,B. Lalthlengliana,MNF,3882,K. S. Thanga,INC,3714,Rokhawmthanga,ZNP,2509,168,1.65,Lok Dhaba (ECI),official
+AC-MZ-1987-030,mz,Mizoram,2003,12,0,30,Serchhip,Scheduled Tribes,1,15568,12485,80.2,3,Lal Thanhawla,INC,4937,J. Sawilaia,IND,4010,C. Lalramzauva,ZNP,3538,927,7.42,Lok Dhaba (ECI),official
+AC-MZ-1987-031,mz,Mizoram,2003,12,0,31,Lungpho,Scheduled Tribes,1,10813,9211,85.2,6,K. Lianzuala,INC,2947,Vanlalhlana,MZPC,2607,K. Lalnunmawia,MNF,2150,340,3.69,Lok Dhaba (ECI),official
+AC-MZ-1987-032,mz,Mizoram,2003,12,0,32,Tlungvel,Scheduled Tribes,1,10466,8803,84.1,5,Sainghaka,INC,2712,Lalthangliana,MZPC,2302,Lalchhandama Ralte,MNF,2200,410,4.66,Lok Dhaba (ECI),official
+AC-MZ-1987-033,mz,Mizoram,2003,12,0,33,Aizawl North-I,Scheduled Tribes,1,17360,13781,79.4,6,Dr Lalzama,MNF,4853,V. Laichhinga,MZPC,4509,C. Lalruata,INC,4214,344,2.5,Lok Dhaba (ECI),official
+AC-MZ-1987-034,mz,Mizoram,2003,12,0,34,Aizawl North Ii,Scheduled Tribes,1,22669,16414,72.4,7,H. Liansailova,INC,4743,C. Sangzuala,MNF,4548,P. B. Rosanga,MZPC,3605,195,1.19,Lok Dhaba (ECI),official
+AC-MZ-1987-035,mz,Mizoram,2003,12,0,35,Aizawl East-I,Scheduled Tribes,1,16577,11784,71.1,4,K. Sangthuama,MNF,4034,Zairemthanga,MZPC,3978,F. Lalremsiama,INC,3731,56,0.48,Lok Dhaba (ECI),official
+AC-MZ-1987-036,mz,Mizoram,2003,12,0,36,Aizawl East-Ii,Scheduled Tribes,1,13710,9828,71.7,3,H. Vanlalauva,MNF,3454,Zosiama Pachuau,INC,3217,Lalthanmawia,ZNP,3157,237,2.41,Lok Dhaba (ECI),official
+AC-MZ-1987-037,mz,Mizoram,2003,12,0,37,Aizawl West I,Scheduled Tribes,1,21907,16345,74.6,5,Aichhinga,MNF,4608,Col. Lalchungnunga Sailo,MZPC,4367,Lalsawta,INC,3964,241,1.47,Lok Dhaba (ECI),official
+AC-MZ-1987-038,mz,Mizoram,2003,12,0,38,Aizawl West-Ii,Scheduled Tribes,1,22418,17330,77.3,5,Lalrinchhana,MNF,5170,Zothantluanga,INC,4626,Lalfakzuala,MZPC,4615,544,3.14,Lok Dhaba (ECI),official
+AC-MZ-1987-039,mz,Mizoram,2003,12,0,39,Aizawl South - I,Scheduled Tribes,1,18817,14263,75.8,4,R. Tlanghmingthanga,MNF,5312,K. Liantlinga,ZNP,4774,Hiphei,INC,4109,538,3.77,Lok Dhaba (ECI),official
+AC-MZ-1987-040,mz,Mizoram,2003,12,0,40,Aizawl South - Ii,Scheduled Tribes,1,18985,14500,76.4,5,R. Khawpuithanga,MNF,4804,Lalduhawma,ZNP,4400,Tlanglawma,INC,3913,404,2.79,Lok Dhaba (ECI),official
+AC-MZ-1987-023,mz,Mizoram,2004,,1,23,Kolasib,Scheduled Tribes,1,549959,10932,2.0,2,K. Lalrinliana,MNF,6113,C. Lalbiakthanga,IND,4819,,,,1294,11.84,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-1987-026,mz,Mizoram,2005,,1,26,Kawrthah,Scheduled Tribes,1,9413,7720,82.0,2,Saikapthianga,IND,4480,Lalrinmawia Ralte,INC,3240,,,,1240,16.06,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-1987-028,mz,Mizoram,2005,,1,28,Phuldungsei,Scheduled Tribes,1,13813,11009,79.7,5,Liansuama,IND,6052,Lalrobiaka,INC,4104,Lal Hermawia,IND,532,1948,17.69,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-1987-005,mz,Mizoram,2006,,1,5,Chawngte,Scheduled Tribes,1,20101,14617,72.7,3,Alak Bikash Chakma,MNF,8194,Nirupam Chakma,INC,5354,Indra Lal,IND,1069,2840,19.43,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-1987-032,mz,Mizoram,2006,,1,32,Tlungvel,Scheduled Tribes,1,11395,9278,81.4,3,Lalchhandama Ralte,MNF,4692,Lalthanliana,IND,3544,Rualkhuma Hmar,ZNP,1042,1148,12.37,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-001,mz,Mizoram,2008,12,0,1,Hachhek,Scheduled Tribes,1,16029,13453,83.9,5,Lalrinmawia Ralte,INC,6990,H. Lalenvela,MNF,4373,John Lalngilneia,MPC,1840,2617,19.45,Lok Dhaba (ECI),official
+AC-MZ-2008-002,mz,Mizoram,2008,12,0,2,Dampa,Scheduled Tribes,1,13981,12169,87.0,6,Lalrobiaka,INC,5004,Lalrintluanga Sailo,MNF,4324,Lalhmingthanga Sailo,ZNP,2387,680,5.59,Lok Dhaba (ECI),official
+AC-MZ-2008-003,mz,Mizoram,2008,12,0,3,Mamit,Scheduled Tribes,1,16266,13824,85.0,11,John Rotluangliana,INC,4421,Lalthlengliana,MNF,2274,Lallawmsanga Apetow,IND,2211,2147,15.53,Lok Dhaba (ECI),official
+AC-MZ-2008-004,mz,Mizoram,2008,12,0,4,Tuirial,Scheduled Tribes,1,14538,11917,82.0,6,Hmingdailova Khiangte,INC,4717,Sailothanga Sailo,MPC,3695,Lalliankima,MNF,3204,1022,8.58,Lok Dhaba (ECI),official
+AC-MZ-2008-005,mz,Mizoram,2008,12,0,5,Kolasib,Scheduled Tribes,1,16011,13465,84.1,6,P. C. Zoram Sangliana,INC,5510,K. Lalrinliana,MNF,4462,Lalrawna Sailo,MPC,2805,1048,7.78,Lok Dhaba (ECI),official
+AC-MZ-2008-006,mz,Mizoram,2008,12,0,6,Serlui,Scheduled Tribes,1,14637,12144,83.0,6,K. Lalrinthanga,INC,4536,D. Thangliana,MNF,3612,H. L. Hluna,ZNP,2381,924,7.61,Lok Dhaba (ECI),official
+AC-MZ-2008-007,mz,Mizoram,2008,12,0,7,Tuivawl,Scheduled Tribes,1,14281,11653,81.6,6,R. L. Pianmawia,INC,4276,Gogo Lalremtluanga,MNF,3803,Lalduhawma,ZNP,3222,473,4.06,Lok Dhaba (ECI),official
+AC-MZ-2008-008,mz,Mizoram,2008,12,0,8,Chalfilh,Scheduled Tribes,1,16091,13198,82.0,7,Chawngtinthanga,INC,4924,Lalvenhima Hmar,MPC,4381,J. C. Chhuanliana,MNF,3374,543,4.11,Lok Dhaba (ECI),official
+AC-MZ-2008-009,mz,Mizoram,2008,12,0,9,Tawi,Scheduled Tribes,1,13174,11407,86.6,4,R. Lalzirliana,INC,4710,Lalchhandama Ralte,MNF,3499,Dr. Kenneth Chawngliana,MPC,3127,1211,10.62,Lok Dhaba (ECI),official
+AC-MZ-2008-010,mz,Mizoram,2008,12,0,10,Aizawl North - I,Scheduled Tribes,1,17370,13414,77.2,6,R. Romawia,INC,4948,Dr. Lalzama,MNF,3911,Vanlalhruaia,ZNP,3158,1037,7.73,Lok Dhaba (ECI),official
+AC-MZ-2008-011,mz,Mizoram,2008,12,0,11,Aizawl North - Ii,Scheduled Tribes,1,17769,14259,80.2,5,H. Liansailova,INC,5207,Lalthanliana,MPC,4941,Lalchamliana,MNF,3944,266,1.87,Lok Dhaba (ECI),official
+AC-MZ-2008-012,mz,Mizoram,2008,12,0,12,Aizawl North-Iii,Scheduled Tribes,1,14732,11351,77.0,5,Lal Thanzara,INC,4109,K. Sangthuama,MNF,3603,Rosiamngheta,MPC,3472,506,4.46,Lok Dhaba (ECI),official
+AC-MZ-2008-013,mz,Mizoram,2008,12,0,13,Aizawl East - I,,1,16962,13519,79.7,7,R. Lalrinawma,INC,5084,F. Malsawma,MNF,3995,Zarzoliana,ZNP,3664,1089,8.06,Lok Dhaba (ECI),official
+AC-MZ-2008-014,mz,Mizoram,2008,12,0,14,Aizawl East Ii,Scheduled Tribes,1,14845,11476,77.3,4,Lalsawta,INC,4794,H. Vanlalauva,MNF,3445,V. Laichhinga,MPC,3150,1349,11.75,Lok Dhaba (ECI),official
+AC-MZ-2008-015,mz,Mizoram,2008,12,0,15,Aizawl West I,Scheduled Tribes,1,17844,14637,82.0,4,Lalduhawma,ZNP,5705,R. Tlanghmingthanga,MNF,4963,Andrew Lalherliana,INC,3844,742,5.07,Lok Dhaba (ECI),official
+AC-MZ-2008-016,mz,Mizoram,2008,12,0,16,Aizawl West Ii,Scheduled Tribes,1,15932,12605,79.1,4,Brig. T. Sailo,MPC,4654,Zothankimi,INC,4156,Lalruatkima,MNF,3734,498,3.95,Lok Dhaba (ECI),official
+AC-MZ-2008-017,mz,Mizoram,2008,12,0,17,Aizawl West Iii,Scheduled Tribes,1,16418,12821,78.1,4,R. Selthuama,INC,5233,Col. Lalchungnunga Sailo,MPC,4120,K. Vanlalauva,MNF,3380,1113,8.68,Lok Dhaba (ECI),official
+AC-MZ-2008-018,mz,Mizoram,2008,12,0,18,Aizawl South I,Scheduled Tribes,1,17536,14136,80.6,6,K. Liantlinga,ZNP,4498,R. Vanlalvena,INC,4470,Vanlalzawma,MNF,3998,28,0.2,Lok Dhaba (ECI),official
+AC-MZ-2008-019,mz,Mizoram,2008,12,0,19,Aizawl South Ii,Scheduled Tribes,1,18055,14195,78.6,5,Lt. Col. Zosangzuala,INC,5159,Denghmingthanga,ZNP,4670,R. Khawpuithanga,MNF,4197,489,3.44,Lok Dhaba (ECI),official
+AC-MZ-2008-020,mz,Mizoram,2008,12,0,20,Aizawl South-Iii,Scheduled Tribes,1,16064,14001,87.2,4,K. S. Thanga,INC,5284,Tawnluia,MNF,4934,Dr. F. Lalnunmawia,IND,3721,350,2.5,Lok Dhaba (ECI),official
+AC-MZ-2008-021,mz,Mizoram,2008,12,0,21,Lengteng,Scheduled Tribes,1,14727,12272,83.3,4,H. Rohluna,INC,4776,L. Thangmawia,MNF,3990,T. C. Kaphmingthanga,IND,3452,786,6.4,Lok Dhaba (ECI),official
+AC-MZ-2008-022,mz,Mizoram,2008,12,0,22,Tuichang,Scheduled Tribes,1,13888,11349,81.7,4,Lalrinliana Sailo,INC,4428,Rualkhuma Hmar,ZNP,3547,R. Lalawia,MNF,3288,881,7.76,Lok Dhaba (ECI),official
+AC-MZ-2008-023,mz,Mizoram,2008,12,0,23,Champhai North,Scheduled Tribes,1,15488,12734,82.2,6,T. T. Zothansanga,INC,5699,Zoramthanga,MNF,4443,Zosiama Pachuau,MPC,2022,1256,9.86,Lok Dhaba (ECI),official
+AC-MZ-2008-024,mz,Mizoram,2008,12,0,24,Champhai South,Scheduled Tribes,1,14822,11888,80.2,5,J. H. Rothuama,INC,5345,Zoramthanga,MNF,4287,Lalhmingthangi Hmar,ZNP,2085,1058,8.9,Lok Dhaba (ECI),official
+AC-MZ-2008-025,mz,Mizoram,2008,12,0,25,East Tuipui,Scheduled Tribes,1,12947,10643,82.2,5,B. Lalthlengliana,MNF,3787,H. Thangchuanga,INC,3320,Dr. R. Rotluanga,ZNP,3276,467,4.39,Lok Dhaba (ECI),official
+AC-MZ-2008-026,mz,Mizoram,2008,12,0,26,Serchhip,Scheduled Tribes,1,13663,11956,87.5,4,Lal Thanhawla,INC,4744,C. Lalramzauva,ZNP,3792,R. Lalhnuna,MNF,3338,952,7.96,Lok Dhaba (ECI),official
+AC-MZ-2008-027,mz,Mizoram,2008,12,0,27,Tuikum,Scheduled Tribes,1,13265,11587,87.3,6,K. Lianzuala,INC,4265,Vanlalhlana,MPC,3863,T. C. Pachhunga,MNF,2341,402,3.47,Lok Dhaba (ECI),official
+AC-MZ-2008-028,mz,Mizoram,2008,12,0,28,Hrangturzo,Scheduled Tribes,1,13872,11721,84.5,4,Lalthansanga,MPC,4431,Ronald Sapa Tlau,INC,3979,Lalhlimpuii,MNF,3222,452,3.86,Lok Dhaba (ECI),official
+AC-MZ-2008-029,mz,Mizoram,2008,12,0,29,South Tuipui,Scheduled Tribes,1,12789,10639,83.2,5,Lalthanhawla,INC,3772,J. Lalchhuana,ZNP,3676,F. Lalthanzuala,MNF,2760,96,0.9,Lok Dhaba (ECI),official
+AC-MZ-2008-030,mz,Mizoram,2008,12,0,30,Lunglei North,Scheduled Tribes,1,13981,12117,86.7,4,Pc Lalthanliana,INC,4914,C. Lalrinsanga,MNF,4209,Lalrinzuala,MPC,2948,705,5.82,Lok Dhaba (ECI),official
+AC-MZ-2008-031,mz,Mizoram,2008,12,0,31,Lunglei East,Scheduled Tribes,1,12358,9795,79.3,4,Joseph Lalhimpuia,INC,3898,Samson Zoramthanga,MNF,3475,H. Lalthansanga,IND,1765,423,4.32,Lok Dhaba (ECI),official
+AC-MZ-2008-032,mz,Mizoram,2008,12,0,32,Lunglei West,Scheduled Tribes,1,12334,10177,82.5,3,Dr. R. Lalthangliana,MNF,4156,J. Lawmzuala,INC,3433,C. Zokhuma,MPC,2588,723,7.1,Lok Dhaba (ECI),official
+AC-MZ-2008-033,mz,Mizoram,2008,12,0,33,Lunglei South,Scheduled Tribes,1,14392,11846,82.3,5,S. Laldingliana,INC,5276,Z. H Ropuia,MNF,4235,Saitlawma,ZNP,2164,1041,8.79,Lok Dhaba (ECI),official
+AC-MZ-2008-034,mz,Mizoram,2008,12,0,34,Thorang,Scheduled Tribes,1,11021,9592,87.0,5,Zodintluanga,INC,4442,Lalnuntluanga Sailo,MNF,2613,Zothanpuia Sailo,IND,1629,1829,19.07,Lok Dhaba (ECI),official
+AC-MZ-2008-035,mz,Mizoram,2008,12,0,35,West Tuipui,Scheduled Tribes,1,10418,8906,85.5,4,Nihar Kanti,INC,5052,Alak Bikash Chakma,MNF,3512,Surath Kumar Chakma,BJP,192,1540,17.29,Lok Dhaba (ECI),official
+AC-MZ-2008-036,mz,Mizoram,2008,12,0,36,Tuichawng,Scheduled Tribes,1,22089,18463,83.6,4,Nirupam Chakma,INC,10421,Rasik Mohan Chakma,MNF,7309,Laxmi Bikash Chakma,BJP,435,3112,16.86,Lok Dhaba (ECI),official
+AC-MZ-2008-037,mz,Mizoram,2008,12,0,37,Lawngtlai West,Scheduled Tribes,1,19952,16918,84.8,6,C. Ramhluna,MNF,6086,Lh. Chhuanawma,INC,5286,H. Vanlalthaliana,IND,2625,800,4.73,Lok Dhaba (ECI),official
+AC-MZ-2008-038,mz,Mizoram,2008,12,0,38,Lawngtlai East,Scheduled Tribes,1,19412,15189,78.2,6,H. Zothangliana,INC,6294,H. Rammawi,MNF,5383,Manghmunga Chinzah,IND,3363,911,6.0,Lok Dhaba (ECI),official
+AC-MZ-2008-039,mz,Mizoram,2008,12,0,39,Saiha,Scheduled Tribes,1,16394,12917,78.8,5,S. Hiato,INC,4772,H. C. Lalmalsawma Zasai,MNF,4669,Dr. K. Beichhua,IND,3010,103,0.8,Lok Dhaba (ECI),official
+AC-MZ-2008-040,mz,Mizoram,2008,12,0,40,Palak,Scheduled Tribes,1,15271,12603,82.5,6,P. P. Thawla,MDF,4206,T. T. Vakhu,INC,4122,Laicho Notlia,IND,2167,84,0.67,Lok Dhaba (ECI),official
+AC-MZ-2008-029,mz,Mizoram,2009,,1,29,South Tuipui,Scheduled Tribes,1,12789,9050,70.8,2,John. Siamkunga,INC,6179,K. Lalsanga,IND,2871,,,,3308,36.55,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-008,mz,Mizoram,2013,,1,8,Chalfilh,Scheduled Tribes,1,17239,13703,79.5,7,Dr. Ngurdingliana,INC,7005,Lalvenhima Hmar,MNF,4171,Lalhmangaiha Sailo,MPC,1274,2834,20.68,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-001,mz,Mizoram,2013,12,0,1,Hachhek,Scheduled Tribes,1,21156,17315,81.8,5,Lalrinmawia Ralte,INC,7852,Saikapthianga,MNF,5519,Lalhmingthanga,NCP,2467,2333,13.47,Lok Dhaba (ECI),official
+AC-MZ-2008-002,mz,Mizoram,2013,12,0,2,Dampa,Scheduled Tribes,1,16205,14263,88.0,4,Lalrobiaka,INC,6172,Liansuama,MNF,5011,Lalrimawia,ZNP,2878,1161,8.14,Lok Dhaba (ECI),official
+AC-MZ-2008-003,mz,Mizoram,2013,12,0,3,Mamit,Scheduled Tribes,1,19781,17021,86.0,5,John Rotluangliana,INC,7798,H. B. Lianmunga,MNF,5308,Biakthuama Molshoy,NCP,2368,2490,14.63,Lok Dhaba (ECI),official
+AC-MZ-2008-004,mz,Mizoram,2013,12,0,4,Tuirial,Scheduled Tribes,1,15718,13084,83.2,3,Hmingdailova Khiangte,INC,5119,Joseph L. Ralte,ZNP,4880,Dr. Kenneth Chawngliana,MPC,2982,239,1.83,Lok Dhaba (ECI),official
+AC-MZ-2008-005,mz,Mizoram,2013,12,0,5,Kolasib,Scheduled Tribes,1,19047,15970,83.8,4,P. C. Zoram Sangliana,INC,6078,Lalchamliana,MNF,5483,Lalduhoma,ZNP,4128,595,3.73,Lok Dhaba (ECI),official
+AC-MZ-2008-006,mz,Mizoram,2013,12,0,6,Serlui,Scheduled Tribes,1,16858,13980,82.9,4,K. Lalrinthanga,INC,5664,Lalhmingliana,MNF,4258,R. Lalawia,ZNP,3549,1406,10.06,Lok Dhaba (ECI),official
+AC-MZ-2008-007,mz,Mizoram,2013,12,0,7,Tuivawl,Scheduled Tribes,1,15088,12483,82.7,4,R. L. Pianmawia,INC,5668,Gogo Lalremtluanga,MNF,4297,Lalmuanpuia Punte,ZNP,2412,1371,10.98,Lok Dhaba (ECI),official
+AC-MZ-2008-008,mz,Mizoram,2013,12,0,8,Chalfilh,Scheduled Tribes,1,17239,14111,81.9,3,Dr. Ngurdingliana,INC,7174,L. T. Kima Fanai,MPC,3446,J. Lalchhanhima,ZNP,3368,3728,26.42,Lok Dhaba (ECI),official
+AC-MZ-2008-009,mz,Mizoram,2013,12,0,9,Tawi,Scheduled Tribes,1,14566,12674,87.0,3,R Lalzirliana,INC,5757,Lalmalsawmi,MNF,4810,R. Lalthatluanga,ZNP,2023,947,7.47,Lok Dhaba (ECI),official
+AC-MZ-2008-010,mz,Mizoram,2013,12,0,10,Aizawl North - I,Scheduled Tribes,1,20356,16099,79.1,4,R. Romawia,INC,5970,Vanlalhlana,MPC,5313,C. Lalmalsawma,ZNP,4564,657,4.08,Lok Dhaba (ECI),official
+AC-MZ-2008-011,mz,Mizoram,2013,12,0,11,Aizawl North - Ii,Scheduled Tribes,1,20664,16553,80.1,4,Lalthanliana,MPC,6875,H. Liansailova,INC,6564,Lalchhanhima Pautu,ZNP,2931,311,1.88,Lok Dhaba (ECI),official
+AC-MZ-2008-012,mz,Mizoram,2013,12,0,12,Aizawl North-Iii,Scheduled Tribes,1,17264,13770,79.8,4,Lal Thanzara,INC,6262,Lalchhandama Ralte,MNF,5512,R. K. Daniela,ZNP,1878,750,5.45,Lok Dhaba (ECI),official
+AC-MZ-2008-013,mz,Mizoram,2013,12,0,13,Aizawl East - I,,1,20332,16494,81.1,4,R. Lalrinawma,INC,6221,Lalhmangaiha Sailo,MPC,5799,Zarzoliana,ZNP,4291,422,2.56,Lok Dhaba (ECI),official
+AC-MZ-2008-014,mz,Mizoram,2013,12,0,14,Aizawl East Ii,Scheduled Tribes,1,16347,13031,79.7,3,Lalsawta,INC,4992,Sailothanga Sailo,MNF,4815,K. Laltuvela,ZNP,3131,177,1.36,Lok Dhaba (ECI),official
+AC-MZ-2008-015,mz,Mizoram,2013,12,0,15,Aizawl West I,Scheduled Tribes,1,20920,17447,83.4,4,K Sangthuama,MNF,6387,Tlangthanmawii,INC,5925,Lalduhoma,ZNP,4894,462,2.65,Lok Dhaba (ECI),official
+AC-MZ-2008-016,mz,Mizoram,2013,12,0,16,Aizawl West Ii,Scheduled Tribes,1,18642,15124,81.1,3,Lalruatkima,MNF,6575,Dr. Lalmalsawma Nghaka,INC,5945,C. Ropianga,ZNP,2530,630,4.17,Lok Dhaba (ECI),official
+AC-MZ-2008-017,mz,Mizoram,2013,12,0,17,Aizawl West Iii,Scheduled Tribes,1,19154,15177,79.2,3,Vanlalzawma,MNF,5765,R. Selthuama,INC,4787,Dr. C. T. Tluanga,ZNP,4534,978,6.44,Lok Dhaba (ECI),official
+AC-MZ-2008-018,mz,Mizoram,2013,12,0,18,Aizawl South I,Scheduled Tribes,1,20082,16326,81.3,3,R. Vanlalvena,INC,6463,R. K. Lianzuala,MNF,5167,K Liantlinga,ZNP,4616,1296,7.94,Lok Dhaba (ECI),official
+AC-MZ-2008-019,mz,Mizoram,2013,12,0,19,Aizawl South Ii,Scheduled Tribes,1,21339,17284,81.0,3,Lt. Col. Zosangzuala,INC,6878,R. Tlanghmingthanga,MNF,5835,Rinzawna,ZNP,4451,1043,6.03,Lok Dhaba (ECI),official
+AC-MZ-2008-020,mz,Mizoram,2013,12,0,20,Aizawl South-Iii,Scheduled Tribes,1,17756,15891,89.5,3,K. S. Thanga,INC,6594,Tawnluia,MNF,5927,R. Vanlaltluanga,ZNP,3292,667,4.2,Lok Dhaba (ECI),official
+AC-MZ-2008-021,mz,Mizoram,2013,12,0,21,Lengteng,Scheduled Tribes,1,16191,13267,81.9,4,H. Rohluna,INC,5682,L. Thangmawia,MNF,5515,H. Ginzalala,ZNP,1944,167,1.26,Lok Dhaba (ECI),official
+AC-MZ-2008-022,mz,Mizoram,2013,12,0,22,Tuichang,Scheduled Tribes,1,15102,12860,85.2,3,Lalrinliana Sailo,INC,6258,Dr. H. Lallungmuana,MNF,3273,Lalbiakzama,ZNP,3229,2985,23.21,Lok Dhaba (ECI),official
+AC-MZ-2008-023,mz,Mizoram,2013,12,0,23,Champhai North,Scheduled Tribes,1,17048,13982,82.0,4,T. T. Zothansanga,INC,5934,T. C. Kaphmingthanga,MNF,4464,C. Lalremliana,ZNP,3373,1470,10.51,Lok Dhaba (ECI),official
+AC-MZ-2008-024,mz,Mizoram,2013,12,0,24,Champhai South,Scheduled Tribes,1,15793,12692,80.4,4,Jh. Rothuama,INC,5203,Rosiamngheta,MPC,3553,Vanlalneiha Ralte,ZNP,2471,1650,13.0,Lok Dhaba (ECI),official
+AC-MZ-2008-025,mz,Mizoram,2013,12,0,25,East Tuipui,Scheduled Tribes,1,13961,11359,81.4,4,T. Sangkunga,INC,4926,Zoramthanga,MNF,4128,W. Chhuanawma,ZNP,2204,798,7.03,Lok Dhaba (ECI),official
+AC-MZ-2008-026,mz,Mizoram,2013,12,0,26,Serchhip,Scheduled Tribes,1,16038,13788,86.0,4,Lal Thanhawla,INC,5719,C. Lalramzauva,MNF,4985,P. B. Lalsawmliana,ZNP,2899,734,5.32,Lok Dhaba (ECI),official
+AC-MZ-2008-027,mz,Mizoram,2013,12,0,27,Tuikum,Scheduled Tribes,1,14353,12573,87.6,3,Er. Lalrinawma,MNF,4467,K. Lianzuala,INC,4453,Pc Vanlalruata,ZNP,3575,14,0.11,Lok Dhaba (ECI),official
+AC-MZ-2008-028,mz,Mizoram,2013,12,0,28,Hrangturzo,Scheduled Tribes,1,14807,12254,82.8,5,Lal Thanhawla,INC,5173,Lalthansanga,MPC,3545,H. Lalduhawma,ZNP,3412,1628,13.29,Lok Dhaba (ECI),official
+AC-MZ-2008-029,mz,Mizoram,2013,12,0,29,South Tuipui,Scheduled Tribes,1,13678,11575,84.6,4,John Siamkunga,INC,4912,J. Lalchhuana,ZNP,3344,Z. H. Ropuia,MNF,3217,1568,13.55,Lok Dhaba (ECI),official
+AC-MZ-2008-030,mz,Mizoram,2013,12,0,30,Lunglei North,Scheduled Tribes,1,14784,13083,88.5,4,P. C. Lalthanliana,INC,6168,Dr. K. Vanlallawma,MNF,5298,Rd. Lalrammawia,ZNP,1373,870,6.65,Lok Dhaba (ECI),official
+AC-MZ-2008-031,mz,Mizoram,2013,12,0,31,Lunglei East,Scheduled Tribes,1,13112,10881,83.0,3,Joseph Lalhimpuia,INC,5367,Lalrinzuala,MPC,3756,Pc. Lalduhthlanga,ZNP,1661,1611,14.81,Lok Dhaba (ECI),official
+AC-MZ-2008-032,mz,Mizoram,2013,12,0,32,Lunglei West,Scheduled Tribes,1,13151,11181,85.0,3,Chalrosanga Ralte,INC,5174,Dr. R. Lalthangliana,MNF,5080,R. Lalramzauva,ZNP,846,94,0.84,Lok Dhaba (ECI),official
+AC-MZ-2008-033,mz,Mizoram,2013,12,0,33,Lunglei South,Scheduled Tribes,1,15156,13130,86.6,3,S. Laldingliana,INC,6230,Dr. K Pachhunga,MNF,5780,Dr. Aichhunga,ZNP,1037,450,3.43,Lok Dhaba (ECI),official
+AC-MZ-2008-034,mz,Mizoram,2013,12,0,34,Thorang,Scheduled Tribes,1,12352,10858,87.9,3,Zodintluanga,INC,6423,Joseph Lalzawmliana,MNF,3919,Elis Lungtiawia,ZNP,347,2504,23.06,Lok Dhaba (ECI),official
+AC-MZ-2008-035,mz,Mizoram,2013,12,0,35,West Tuipui,Scheduled Tribes,1,12503,10830,86.6,4,Nihar Kanti Chakma,INC,6914,Priti Ranjan Chakma,MNF,3580,Lalrinpuia,ZNP,180,3334,30.78,Lok Dhaba (ECI),official
+AC-MZ-2008-036,mz,Mizoram,2013,12,0,36,Tuichawng,Scheduled Tribes,1,26278,21067,80.2,3,Buddha Dhan Chakma,INC,14626,Rasik Mohan Chakma,MNF,5900,Victor Talukdar,BJP,374,8726,41.42,Lok Dhaba (ECI),official
+AC-MZ-2008-037,mz,Mizoram,2013,12,0,37,Lawngtlai West,Scheduled Tribes,1,23032,19581,85.0,3,C. Ngunlianchunga,INC,10323,C. Ramhluna,MNF,8788,Mc. Lalramchhana,ZNP,320,1535,7.84,Lok Dhaba (ECI),official
+AC-MZ-2008-038,mz,Mizoram,2013,12,0,38,Lawngtlai East,Scheduled Tribes,1,21253,16837,79.2,3,H. Zothangliana,INC,8191,Vanupa Zathang,MNF,7918,F. Sangdawna,ZNP,642,273,1.62,Lok Dhaba (ECI),official
+AC-MZ-2008-039,mz,Mizoram,2013,12,0,39,Saiha,Scheduled Tribes,1,18287,14761,80.7,3,Dr. K. Beichhua,MNF,7324,S. Hiato,INC,7102,F. Lalhmachhuana,ZNP,274,222,1.5,Lok Dhaba (ECI),official
+AC-MZ-2008-040,mz,Mizoram,2013,12,0,40,Palak,Scheduled Tribes,1,15467,12761,82.5,2,Hiphei,INC,7256,Pp. Thawla,MDF,5433,,,,1823,14.29,Lok Dhaba (ECI),official
+AC-MZ-2008-028,mz,Mizoram,2014,,1,28,Hrangturzo,Scheduled Tribes,1,14807,10939,73.9,2,Vanlalawmpull Caawngthu,INC,6721,H. Lalduhawma,IND,4218,,,,2503,22.88,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-012,mz,Mizoram,2015,,1,12,Aizawl North-Iii,Scheduled Tribes,1,17264,10852,62.9,3,Lal Thanzara 'e,INC,6175,K. Vanlalvena,MNF,2790,Lalduhoma,ZNP,1887,3385,31.19,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-001,mz,Mizoram,2018,12,0,1,Hachhek,Scheduled Tribes,1,,18612,,8,Lalrindika Ralte,INC,6202,Lalrinenga Sailo,MNF,5836,Vanlalruata Pachuau,BJP,4399,366,1.97,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-002,mz,Mizoram,2018,12,0,2,Dampa,Scheduled Tribes,1,,15371,,8,Lalrintluanga Sailo,MNF,5840,Lalrobiaka,INC,4183,Er. K. Lalrimawia,BJP,3051,1657,10.78,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-003,mz,Mizoram,2018,12,0,3,Mamit,Scheduled Tribes,1,,19426,,7,H. Lalzirliana,MNF,6874,John Rotluangliana,INC,6467,Malsawmtluanga,BJP,4528,407,2.1,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-004,mz,Mizoram,2018,12,0,4,Tuirial,Scheduled Tribes,1,,14245,,7,Andrew H. Thangliana,IND,4387,Sailothanga Sailo,MNF,4183,Joseph L. Ralte,INC,3748,204,1.43,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-005,mz,Mizoram,2018,12,0,5,Kolasib,Scheduled Tribes,1,,17811,,6,K. Lalrinliana,MNF,5940,Lalfamkima,IND,5661,Dr. Ngurdingliana,INC,5232,279,1.57,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-006,mz,Mizoram,2018,12,0,6,Serlui,Scheduled Tribes,1,,16055,,5,Lalrinsanga Ralte,MNF,6128,Lalhmachhuana,INC,5201,Lalmuanpuia Punte,IND,1995,927,5.77,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-007,mz,Mizoram,2018,12,0,7,Tuivawl,Scheduled Tribes,1,,13211,,5,Lalchhandama Ralte,MNF,5207,R. L. Pianmawia,INC,5204,Judy Zohmingliani,BJP,1607,3,0.02,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-008,mz,Mizoram,2018,12,0,8,Chalfilh,Scheduled Tribes,1,,14978,,4,Lalrinliana Sailo,MNF,5541,F. Rualhleia,IND,4534,L. T. Hrangchal,INC,4144,1007,6.72,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-009,mz,Mizoram,2018,12,0,9,Tawi,Scheduled Tribes,1,,13225,,6,R. Lalzirliana,MNF,4940,R. Lalthatluanga,IND,4756,Rosiamngheta,INC,2630,184,1.39,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-010,mz,Mizoram,2018,12,0,10,Aizawl North - I,Scheduled Tribes,1,,17694,,6,Vanlalhlana,IND,7094,Lalringliana,MNF,5929,C. Lalhlimpuia,INC,3595,1165,6.58,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-011,mz,Mizoram,2018,12,0,11,Aizawl North - Ii,Scheduled Tribes,1,,18112,,6,Vanlalthlana,IND,7775,Laltlanzova Khiangte,MNF,5974,H. Liansailova,INC,4106,1801,9.94,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-012,mz,Mizoram,2018,12,0,12,Aizawl North-Iii,Scheduled Tribes,1,,14673,,5,C Lalmuanpuia,MNF,5166,Lal Thanzara,INC,4732,Lalhmingthanga,IND,4510,434,2.96,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-013,mz,Mizoram,2018,12,0,13,Aizawl East - I,,1,,19551,,6,Zoramthanga,MNF,8358,K Sapdanga,IND,5854,K Vanlalrawna,INC,4768,2504,12.81,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-014,mz,Mizoram,2018,12,0,14,Aizawl East Ii,Scheduled Tribes,1,,14223,,4,Robert Romawia Royte,MNF,5869,B Lalchhanzova,IND,4377,Lalsawta,INC,3818,1492,10.49,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-015,mz,Mizoram,2018,12,0,15,Aizawl West I,Scheduled Tribes,1,,20378,,6,Lalduhoma,IND,7889,K. Sangthuama,MNF,6829,P. C. Laltlansanga,INC,5039,1060,5.2,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-016,mz,Mizoram,2018,12,0,16,Aizawl West Ii,Scheduled Tribes,1,,16871,,6,Lalruatkima,MNF,7626,Dr. Lalmalsawma Nghaka,INC,4906,Lalhmangaiha Sailo,IND,4070,2720,16.12,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-017,mz,Mizoram,2018,12,0,17,Aizawl West Iii,Scheduled Tribes,1,,16820,,4,V. L. Zaithanzama,IND,6934,Vanlalzawma,MNF,5908,Dr. C. T. Tluanga,INC,3521,1026,6.1,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-018,mz,Mizoram,2018,12,0,18,Aizawl South I,Scheduled Tribes,1,,17196,,6,C. Lalsawivunga,IND,6808,K. Liantlinga,MNF,5759,R. Vanlalvena,INC,4208,1049,6.1,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-019,mz,Mizoram,2018,12,0,19,Aizawl South Ii,Scheduled Tribes,1,,19481,,4,Lalchhuanthanga,IND,7294,Denghmingthanga,MNF,7115,Lt. Col. Zosangzuala,INC,4836,179,0.92,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-020,mz,Mizoram,2018,12,0,20,Aizawl South-Iii,Scheduled Tribes,1,,17387,,5,F. Lalnunmawia,MNF,7558,K. S Thanga,INC,5470,Rd Lalrammawia,IND,3175,2088,12.01,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-021,mz,Mizoram,2018,12,0,21,Lengteng,Scheduled Tribes,1,,14050,,5,L. Thangmawia,MNF,6430,H. Rohluna,INC,4658,H. Ginzalala,IND,2657,1772,12.61,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-022,mz,Mizoram,2018,12,0,22,Tuichang,Scheduled Tribes,1,,13021,,5,Tawnluia,MNF,5146,W. Chhuanawma,IND,4407,James Thanghmingmawia,INC,3171,739,5.68,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-023,mz,Mizoram,2018,12,0,23,Champhai North,Scheduled Tribes,1,,14743,,6,Dr Zr. Thiamsanga,MNF,6057,T. T. Zothansanga,INC,4964,C. Lalchhawnthanga,IND,2278,1093,7.41,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-024,mz,Mizoram,2018,12,0,24,Champhai South,Scheduled Tribes,1,,14301,,5,T. J Lalnuntluanga,MNF,5212,Lal Thanhawla,INC,4163,C. Lalremliana,IND,3957,1049,7.34,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-025,mz,Mizoram,2018,12,0,25,East Tuipui,Scheduled Tribes,1,,11746,,5,Ramthanmawia,MNF,4384,C. Laltanpuia,IND,3797,T. Sangkunga,INC,3421,587,5.0,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-026,mz,Mizoram,2018,12,0,26,Serchhip,Scheduled Tribes,1,,15543,,7,Lalduhoma,IND,5481,Lal Thanhawla,INC,5071,C Lalramzauva,MNF,4313,410,2.64,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-027,mz,Mizoram,2018,12,0,27,Tuikum,Scheduled Tribes,1,,13647,,6,Er. Lalrinawma,MNF,5439,Sangzela Tlau,INC,4042,P. C. Vanlalruata,IND,3810,1397,10.24,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-028,mz,Mizoram,2018,12,0,28,Hrangturzo,Scheduled Tribes,1,,12836,,6,Lalchamliana,MNF,4572,Vanlalawmpuii Chawngthu,INC,3815,Lalthansanga,IND,3766,757,5.9,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-029,mz,Mizoram,2018,12,0,29,South Tuipui,Scheduled Tribes,1,,12328,,4,Dr R Lalthangliana,MNF,6126,John Siamkunga,INC,4657,Phairothanga,IND,1359,1469,11.92,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-030,mz,Mizoram,2018,12,0,30,Lunglei North,Scheduled Tribes,1,,14242,,4,Vanlaltanpuia,MNF,5022,V Malsawmtluanga,IND,4627,P. C. Lalthanliana,INC,4466,395,2.77,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-031,mz,Mizoram,2018,12,0,31,Lunglei East,Scheduled Tribes,1,,12347,,4,Lawmawma Tochhawng,MNF,4063,Lalrinpuii,IND,3991,Joseph Lalhimpuia,INC,3836,72,0.58,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-032,mz,Mizoram,2018,12,0,32,Lunglei West,Scheduled Tribes,1,,11885,,4,C. Lalrinsanga,MNF,4093,Chalrosanga Ralte,INC,4016,Lalnuntluanga Sailo,IND,3587,77,0.65,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-033,mz,Mizoram,2018,12,0,33,Lunglei South,Scheduled Tribes,1,,14514,,4,K Pachhunga,MNF,6245,R Lalnunthara,INC,3804,Rev Dr K Thanzauva,IND,3492,2441,16.82,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-034,mz,Mizoram,2018,12,0,34,Thorang,Scheduled Tribes,1,,11215,,5,Zodintluanga Ralte,INC,4499,R. Rohmingliana,MNF,3259,Joseph Lalzawmliana,BJP,1629,1240,11.06,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-035,mz,Mizoram,2018,12,0,35,West Tuipui,Scheduled Tribes,1,,12968,,4,Nihar Kanti Chakma,INC,5943,Kina Ranjan Chakma,BJP,3558,F Robert Hmingthansanga,MNF,3243,2385,18.39,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-036,mz,Mizoram,2018,12,0,36,Tuichawng,Scheduled Tribes,1,,26140,,4,Buddha Dhan Chakma,BJP,11419,Rasik Mohan Chakma,MNF,9825,Kali Kumar Tongchangya,INC,4353,1594,6.1,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-037,mz,Mizoram,2018,12,0,37,Lawngtlai West,Scheduled Tribes,1,,21847,,4,C. Ngunlianchunga,INC,10678,C. Ramhluna,MNF,9883,J. B. Rualchhinga,BJP,973,795,3.64,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-038,mz,Mizoram,2018,12,0,38,Lawngtlai East,Scheduled Tribes,1,,17885,,5,H. Biakzaua,MNF,8656,H. Zothangliana,INC,7712,Vanupa Zathang,BJP,1086,944,5.28,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-039,mz,Mizoram,2018,12,0,39,Saiha,Scheduled Tribes,1,,16277,,4,Dr. K. Beichhua,MNF,8109,S. Hiato,INC,5641,S. Vadyu,BJP,2315,2468,15.16,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-040,mz,Mizoram,2018,12,0,40,Palak,Scheduled Tribes,1,,14670,,4,K. T. Rokhaw,INC,5492,M. Chakhu,MNF,4648,Hiphei,BJP,4431,844,5.75,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-015,mz,Mizoram,2019,,1,15,Aizawl West I,Scheduled Tribes,1,25913,18391,71.0,4,Zothantluanga,MNF,12489,Lalbuanga Sailo,IND,5322,Rev. Dr. Zaichhawna Hlawndo,IND,452,7167,38.97,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-004,mz,Mizoram,2021,,1,4,Tuirial,Scheduled Tribes,1,18045,14590,80.8,5,K. Laldawngliana,MNF,5820,Laltlanmawia,Zoram People’s Movement,4536,Chalrosanga Ralte,INC,3927,1284,8.8,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-026,mz,Mizoram,2021,,1,26,Serchhip,Scheduled Tribes,1,19520,16555,84.8,7,Lalduhoma,Zoram People’s Movement,8269,Vanlalzawma,MNF,5319,P. C. Laltlansanga,INC,2604,2950,17.82,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MZ-2008-001,mz,Mizoram,2023,12,0,1,Hachhek,Scheduled Tribes,1,21160,17598,83.2,4,Robert Romawia Royte,MNF,5705,K J Lalbiakngheta,ZPM,5399,Lalrindika Ralte,INC,5105,306,1.74,in-rolls (ECI),official
+AC-MZ-2008-002,mz,Mizoram,2023,12,0,2,Dampa,Scheduled Tribes,1,20090,17443,86.8,5,Lalrintluanga Sailo,MNF,6218,Vanlalsailova,ZPM,5926,Lalhmingthanga,INC,3146,292,1.67,in-rolls (ECI),official
+AC-MZ-2008-003,mz,Mizoram,2023,12,0,3,Mamit,Scheduled Tribes,1,23932,20537,85.8,5,H. Lalzirliana,MNF,7167,K. Lalthanzama,INC,5375,H. Zorempuia,ZPM,5359,1792,8.73,in-rolls (ECI),official
+AC-MZ-2008-004,mz,Mizoram,2023,12,0,4,Tuirial,Scheduled Tribes,1,18498,15855,85.7,4,K. Laldawngliana,MNF,6610,Laltlanmawia,ZPM,6597,Henry Zodinliana Pachuau,INC,2503,13,0.08,in-rolls (ECI),official
+AC-MZ-2008-005,mz,Mizoram,2023,12,0,5,Kolasib,Scheduled Tribes,1,24096,19693,81.7,4,Lalfamkima,ZPM,8657,K. Lalrinliana,MNF,7488,S. Lalrinawma,INC,3268,1169,5.94,in-rolls (ECI),official
+AC-MZ-2008-006,mz,Mizoram,2023,12,0,6,Serlui,Scheduled Tribes,1,21265,18224,85.7,5,Lalrinsanga Ralte,MNF,7242,Lalhmachhuana,INC,6336,C Lalthanfela,ZPM,4375,906,4.97,in-rolls (ECI),official
+AC-MZ-2008-007,mz,Mizoram,2023,12,0,7,Tuivawl,Scheduled Tribes,1,17997,14716,81.8,4,Lalchhandama Ralte,MNF,6501,Jms Dawngliana,ZPM,4482,R. L. Pianmawia,INC,3590,2019,13.72,in-rolls (ECI),official
+AC-MZ-2008-008,mz,Mizoram,2023,12,0,8,Chalfilh,Scheduled Tribes,1,20133,15341,76.2,4,Lalbiakzama,ZPM,6637,K. Lalhmangaiha,MNF,4804,Vanneihthanga,INC,3731,1833,11.95,in-rolls (ECI),official
+AC-MZ-2008-009,mz,Mizoram,2023,12,0,9,Tawi,Scheduled Tribes,1,17300,14734,85.2,3,Prof. Lalnilawma,ZPM,6991,Lalrinenga Sailo,MNF,5439,Lalringliana Khiangte,INC,2240,1552,10.53,in-rolls (ECI),official
+AC-MZ-2008-010,mz,Mizoram,2023,12,0,10,Aizawl North-I,Scheduled Tribes,1,27009,21011,77.8,4,Vanlalhlana,ZPM,10772,R. Lalzirliana,MNF,5287,Lalnunmawia Chuaungo,INC,4423,5485,26.11,in-rolls (ECI),official
+AC-MZ-2008-011,mz,Mizoram,2023,12,0,11,Aizawl North-Ii,Scheduled Tribes,1,24625,19735,80.1,4,Dr. Vanlalthlana,ZPM,11040,Vanlalsawma,MNF,4533,R. Lalrinmawia,INC,4028,6507,32.97,in-rolls (ECI),official
+AC-MZ-2008-012,mz,Mizoram,2023,12,0,12,Aizawl North-Iii,Scheduled Tribes,1,20569,16110,78.3,6,K. Sapdanga,ZPM,6783,C. Lalmuanpuia,MNF,4913,Lal Thanzara,INC,4032,1870,11.61,in-rolls (ECI),official
+AC-MZ-2008-013,mz,Mizoram,2023,12,0,13,Aizawl East-I,,1,29044,22404,77.1,4,Lalthansanga,ZPM,10727,Zoramthanga,MNF,8626,Lalsanglura Ralte,INC,2520,2101,9.38,in-rolls (ECI),official
+AC-MZ-2008-014,mz,Mizoram,2023,12,0,14,Aizawl East-Ii,Scheduled Tribes,1,19166,15057,78.6,5,B. Lalchhanzova,ZPM,7289,B. Lalawmpuii,MNF,4533,P. C Lalhmingthanga,INC,2923,2756,18.3,in-rolls (ECI),official
+AC-MZ-2008-015,mz,Mizoram,2023,12,0,15,Aizawl West-I,Scheduled Tribes,1,29932,23898,79.8,5,Tbc Lalvenchhunga,ZPM,11872,Zothantluanga,MNF,7205,R. Lalbiakthanga,INC,4546,4667,19.53,in-rolls (ECI),official
+AC-MZ-2008-016,mz,Mizoram,2023,12,0,16,Aizawl West-Ii,Scheduled Tribes,1,22900,18414,80.4,4,Lalnghinglova Hmar,ZPM,10770,Lalruatkima,MNF,5917,Dr. Ngurdingliana,INC,1587,4853,26.35,in-rolls (ECI),official
+AC-MZ-2008-017,mz,Mizoram,2023,12,0,17,Aizawl West-Iii,Scheduled Tribes,1,23677,18605,78.6,5,V. L. Zaithanzama,ZPM,9202,K. Lalsawmvela,MNF,4620,Lalsawta,INC,4369,4582,24.63,in-rolls (ECI),official
+AC-MZ-2008-018,mz,Mizoram,2023,12,0,18,Aizawl South-I,Scheduled Tribes,1,23066,18222,79.0,6,C. Lalsawivunga,ZPM,9124,K. Vanlalvena,MNF,5499,Vanlalawmpuii Chawngthu,INC,3124,3625,19.89,in-rolls (ECI),official
+AC-MZ-2008-019,mz,Mizoram,2023,12,0,19,Aizawl South-Ii,Scheduled Tribes,1,27933,22129,79.2,4,Lalchhuanthanga,ZPM,9117,Dr. Lalmalsawma Nghaka,INC,7478,Denghmingthanga,MNF,5352,1639,7.41,in-rolls (ECI),official
+AC-MZ-2008-020,mz,Mizoram,2023,12,0,20,Aizawl South-Iii,Scheduled Tribes,1,22631,19656,86.8,4,Baryl Vanneihsangi,ZPM,9370,F. Lalnunmawia,MNF,7956,Rosiamngheta,INC,2066,1414,7.19,in-rolls (ECI),official
+AC-MZ-2008-021,mz,Mizoram,2023,12,0,21,Lengteng,Scheduled Tribes,1,18767,14877,79.3,4,F. Rodingliana,ZPM,6171,Dr. L. Thangmawia,MNF,6124,Lalhmingthanga Pachuau,INC,2442,47,0.32,in-rolls (ECI),official
+AC-MZ-2008-022,mz,Mizoram,2023,12,0,22,Tuichang,Scheduled Tribes,1,17605,14858,84.4,4,W Chhuanawma,ZPM,6988,Tawnluia,MNF,6079,C. Lalhriatpuia,INC,1674,909,6.12,in-rolls (ECI),official
+AC-MZ-2008-023,mz,Mizoram,2023,12,0,23,Champhai North,Scheduled Tribes,1,20220,16353,80.9,4,H. Ginzalala,ZPM,7134,Dr. Zr Thiamsanga,MNF,6424,K. Lalnunmawia,INC,2477,710,4.34,in-rolls (ECI),official
+AC-MZ-2008-024,mz,Mizoram,2023,12,0,24,Champhai South,Scheduled Tribes,1,21531,17369,80.7,3,Lt Col. Clement Lalhmingthanga,ZPM,7323,T. J Lalnuntluanga,MNF,6994,Dr. Lallianchhunga,INC,2956,329,1.89,in-rolls (ECI),official
+AC-MZ-2008-025,mz,Mizoram,2023,12,0,25,East Tuipui,Scheduled Tribes,1,15910,12895,81.0,3,Ramthanmawia,MNF,6075,Dr. C. Lalrammawia,ZPM,5915,C. Lalnunthanga,INC,869,160,1.24,in-rolls (ECI),official
+AC-MZ-2008-026,mz,Mizoram,2023,12,0,26,Serchhip,Scheduled Tribes,1,20844,18128,87.0,6,Lalduhoma,ZPM,8314,J. Malsawmzuala Vanchhawng,MNF,5332,R Vanlaltluanga,INC,4241,2982,16.45,in-rolls (ECI),official
+AC-MZ-2008-027,mz,Mizoram,2023,12,0,27,Tuikum,Scheduled Tribes,1,17055,14997,87.9,4,P. C. Vanlalruata,ZPM,7136,Er. Lalrinawma,MNF,4975,T. T. Zothansanga,INC,2679,2161,14.41,in-rolls (ECI),official
+AC-MZ-2008-028,mz,Mizoram,2023,12,0,28,Hrangturzo,Scheduled Tribes,1,16780,13981,83.3,5,Lalmuanpuia Punte,ZPM,6280,Lalremruata Chhangte,MNF,5025,Lalroenga,INC,2340,1255,8.98,in-rolls (ECI),official
+AC-MZ-2008-029,mz,Mizoram,2023,12,0,29,South Tuipui,Scheduled Tribes,1,16348,13818,84.5,3,Jeje Lalpekhlua,ZPM,5468,Dr. R. Lalthangliana,MNF,5333,C. Laldintluanga,INC,2958,135,0.98,in-rolls (ECI),official
+AC-MZ-2008-030,mz,Mizoram,2023,12,0,30,Lunglei North,Scheduled Tribes,1,17867,15345,85.9,4,V. Malsawmtluanga,ZPM,7369,Dr. Vanlaltanpuia,MNF,5394,Eric R Zomuanpuia,INC,2396,1975,12.87,in-rolls (ECI),official
+AC-MZ-2008-031,mz,Mizoram,2023,12,0,31,Lunglei East,Scheduled Tribes,1,16327,13584,83.2,4,Lalrinpuii,ZPM,5641,Joseph Lalhimpuia,INC,3995,Lawmawma Tochhawng,MNF,3818,1646,12.12,in-rolls (ECI),official
+AC-MZ-2008-032,mz,Mizoram,2023,12,0,32,Lunglei West,Scheduled Tribes,1,15686,13030,83.1,6,T. Lalhlimpuia,ZPM,5029,C. Lalrinsanga,MNF,3747,Pc Lalthanliana,INC,2696,1282,9.84,in-rolls (ECI),official
+AC-MZ-2008-033,mz,Mizoram,2023,12,0,33,Lunglei South,Scheduled Tribes,1,19050,16005,84.0,5,Lalramliana Papuia,ZPM,6531,Dr K. Pachhunga,MNF,5305,Meriam L Hrangchal,INC,3899,1226,7.66,in-rolls (ECI),official
+AC-MZ-2008-034,mz,Mizoram,2023,12,0,34,Thorang,Scheduled Tribes,1,14955,13257,88.7,4,R. Rohmingliana,MNF,4141,Zodintluanga Ralte,INC,4079,C. Lalnunnema,ZPM,3146,62,0.47,in-rolls (ECI),official
+AC-MZ-2008-035,mz,Mizoram,2023,12,0,35,West Tuipui,Scheduled Tribes,1,16793,14740,87.8,4,Prova Chakma,MNF,7167,Nihar Kanti Chakma,INC,6456,Kawlhnuna,ZPM,789,711,4.82,in-rolls (ECI),official
+AC-MZ-2008-036,mz,Mizoram,2023,12,0,36,Tuichawng,Scheduled Tribes,1,36191,29956,82.8,4,Rasik Mohan Chakma,MNF,13346,Durjya Dhan Chakma,BJP,12695,Hara Prasad Chakma,INC,3232,651,2.17,in-rolls (ECI),official
+AC-MZ-2008-037,mz,Mizoram,2023,12,0,37,Lawngtlai West,Scheduled Tribes,1,29542,24937,84.4,5,C. Ngunlianchunga,INC,11296,V. Zirsanga,MNF,10864,Lalnunsema,ZPM,2312,432,1.73,in-rolls (ECI),official
+AC-MZ-2008-038,mz,Mizoram,2023,12,0,38,Lawngtlai East,Scheduled Tribes,1,25937,20280,78.2,4,Dr. Lorrain Lalpekliana Chinzah,ZPM,10072,H. Biakzaua,MNF,7971,H. Zothangliana,INC,1761,2101,10.36,in-rolls (ECI),official
+AC-MZ-2008-039,mz,Mizoram,2023,12,0,39,Saiha,Scheduled Tribes,1,24197,18810,77.7,5,Dr. K. Beichhua,BJP,6740,H. C Lalmalsawma Zasai,MNF,6124,N. Chakhai,INC,3607,616,3.27,in-rolls (ECI),official
+AC-MZ-2008-040,mz,Mizoram,2023,12,0,40,Palak,Scheduled Tribes,1,20435,16044,78.5,4,K. Hrahmo,BJP,6064,Kt Rokhaw,MNF,4823,I. P. Junior,INC,3729,1241,7.73,in-rolls (ECI),official
+AC-MZ-2008-002,mz,Mizoram,2025,11,1,2,Dampa,Scheduled Tribes,1,21003,17430,83.0,5,Dr. R. Lalthangliana,MNF,6981,Vanlalsailova,Zoram People's Movement,6419,John Rotluangliana,INC,2394,562,3.22,in-rolls (ECI),official

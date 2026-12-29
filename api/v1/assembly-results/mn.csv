@@ -1,0 +1,769 @@
+seat_id,state_code,state,year,month,by_election,seat_no,seat_name,reserved_for,seats_in_constituency,registered_voters,valid_votes,turnout_pct,candidates,winner,winner_party,winner_votes,second,second_party,second_votes,third,third_party,third_votes,margin_votes,margin_pct,source,confidence
+AC-MN-1967-001,mn,Manipur,1967,2,0,1,Sagolmang,,1,14925,10466,70.1,7,M . Ibohal,CPI,3856,T . B . Singh,INC,2268,L . Birachandra,IND,1856,1588,15.17,Lok Dhaba (ECI),official
+AC-MN-1967-002,mn,Manipur,1967,2,0,2,Khurai,,1,15887,11920,75.0,6,K. B. Sharma,SSP,4482,R. U. Singh,INC,3724,N. T. Singh,IND,2341,758,6.36,Lok Dhaba (ECI),official
+AC-MN-1967-003,mn,Manipur,1967,2,0,3,Wangkhei,,1,17299,12658,73.2,6,L. A. Singh,SSP,5110,W. I. Singh,INC,4881,Q. A. Wahid,IND,975,229,1.81,Lok Dhaba (ECI),official
+AC-MN-1967-004,mn,Manipur,1967,2,0,4,Thogju,,1,15437,12414,80.4,8,S. A. Singh,INC,4465,H. S. Singh,SSP,4251,Suleiman,IND,2017,214,1.72,Lok Dhaba (ECI),official
+AC-MN-1967-005,mn,Manipur,1967,2,0,5,Top Chingtha,,1,19203,13661,71.1,8,A . Ali,IND,3726,P . P . Singh,CPI,2783,N . N . Singh,INC,2745,943,6.9,Lok Dhaba (ECI),official
+AC-MN-1967-006,mn,Manipur,1967,2,0,6,Mayang Inphal,,1,15539,12822,82.5,4,C. Rajmohon,IND,4253,K. Gulamjat,IND,3438,T. Toyaima,INC,2995,815,6.36,Lok Dhaba (ECI),official
+AC-MN-1967-007,mn,Manipur,1967,2,0,7,Singjamei,,1,18616,13644,73.3,7,A. Biramangol,IND,3389,I. Tompok,IND,3087,T. Chandrasekhor,SSP,2896,302,2.21,Lok Dhaba (ECI),official
+AC-MN-1967-008,mn,Manipur,1967,2,0,8,Sagolband,,1,16203,12683,78.3,2,S. Gambhir,INC,6595,N. Ibomcha,IND,6088,,,,507,4.0,Lok Dhaba (ECI),official
+AC-MN-1967-009,mn,Manipur,1967,2,0,9,Keisamthong,,1,17363,13380,77.1,5,L. Thambou,INC,4488,L. Manaobi,IND,4305,L. Kullachandra,IND,3477,183,1.37,Lok Dhaba (ECI),official
+AC-MN-1967-010,mn,Manipur,1967,2,0,10,Uripok Thangmeiband,,1,17899,11021,61.6,4,N . Tombi,INC,5841,R . K . Upendra,SSP,2546,N . Tompok,IND,2075,3295,29.9,Lok Dhaba (ECI),official
+AC-MN-1967-011,mn,Manipur,1967,2,0,11,Konthoujam,,1,14636,11513,78.7,5,S. Tombi,INC,4522,A. Kullachandra,IND,4297,T. Babu,CPI,2444,225,1.95,Lok Dhaba (ECI),official
+AC-MN-1967-012,mn,Manipur,1967,2,0,12,Sekmai Lamsang,,1,13148,9888,75.2,4,K . Chaoba,INC,4206,K . Jugeshwro,CPI,2586,K . Ambika,IND,2201,1620,16.38,Lok Dhaba (ECI),official
+AC-MN-1967-013,mn,Manipur,1967,2,0,13,Namool,,1,16765,13314,79.4,5,Y . Yaima,IND,6084,S . Sharma,INC,3753,K . Keitombi,CPI,2135,2331,17.51,Lok Dhaba (ECI),official
+AC-MN-1967-014,mn,Manipur,1967,2,0,14,Bishenpur,,1,17343,12510,72.1,4,L. Ibomcha,INC,5784,A. Ketuki,SSP,3327,M. Nilachandra,IND,3220,2457,19.64,Lok Dhaba (ECI),official
+AC-MN-1967-015,mn,Manipur,1967,2,0,15,Thanga,,1,16954,12475,73.6,5,M. K. Singh,INC,5823,H. Kangjamba,SSP,4571,Ibocha,IND,1096,1252,10.04,Lok Dhaba (ECI),official
+AC-MN-1967-016,mn,Manipur,1967,2,0,16,Lilong,,1,15985,13299,83.2,3,Alimuddin,INC,5199,H. Rahaman,IND,4984,T. Jatra,IND,3116,215,1.62,Lok Dhaba (ECI),official
+AC-MN-1967-017,mn,Manipur,1967,2,0,17,Thoubal,,1,16120,12973,80.5,8,W. Mani,INC,2943,L. Chaoyaima,IND,2546,A. Ibomcha,IND,2408,397,3.06,Lok Dhaba (ECI),official
+AC-MN-1967-018,mn,Manipur,1967,2,0,18,Khangabok,,1,16845,12411,73.7,7,M. Chaoba,INC,4380,T. Achouba,IND,4060,T. Bira,CPI,3258,320,2.58,Lok Dhaba (ECI),official
+AC-MN-1967-019,mn,Manipur,1967,2,0,19,Kakching,,1,17889,13879,77.6,5,Y. Nimai,SSP,5095,M. Ibotombi,INC,3491,N. J. Singh,IND,2568,1604,11.56,Lok Dhaba (ECI),official
+AC-MN-1967-020,mn,Manipur,1967,2,0,20,Hiyanglam Sugnoo,,1,18467,13036,70.6,9,T . Anoubi,SSP,3120,N . Kanhai,INC,2703,K . N . Singh,IND,1774,417,3.2,Lok Dhaba (ECI),official
+AC-MN-1967-021,mn,Manipur,1967,2,0,21,Tengnoupal,Scheduled Tribes,1,17917,8428,47.0,5,Paokhohang,IND,2603,K. Leithil,IND,2399,S. K. Neisheil,IND,1606,204,2.42,Lok Dhaba (ECI),official
+AC-MN-1967-022,mn,Manipur,1967,2,0,22,Phungyar Phaisha,Scheduled Tribes,1,10615,4904,46.2,3,K . Envey,INC,3247,H . L . Kim,IND,850,B . S . James,SSP,807,2397,48.88,Lok Dhaba (ECI),official
+AC-MN-1967-023,mn,Manipur,1967,2,0,23,Ukhrul,Scheduled Tribes,1,11148,3442,30.9,2,L. Solomon,INC,2995,P. Mingthing,IND,447,,,,2548,74.03,Lok Dhaba (ECI),official
+AC-MN-1967-024,mn,Manipur,1967,2,0,24,Mao East,Scheduled Tribes,1,14450,1604,11.1,3,Shoukhothang,IND,848,S . Larbo,IND,732,L . Kipgen,IND,24,116,7.23,Lok Dhaba (ECI),official
+AC-MN-1967-025,mn,Manipur,1967,2,0,25,Mao West,Scheduled Tribes,1,13054,,,1,S . Larho,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MN-1967-026,mn,Manipur,1967,2,0,26,Tamei,Scheduled Tribes,1,12433,3534,28.4,5,D. Kipgen,IND,1621,H. Ngailert,IND,1297,K. Amaba,IND,352,324,9.17,Lok Dhaba (ECI),official
+AC-MN-1967-027,mn,Manipur,1967,2,0,27,Tamenglong,Scheduled Tribes,1,15246,1243,8.2,5,Kakhangai,IND,622,A. M. Tundas,INC,396,R. Mathiuhom,IND,165,226,18.18,Lok Dhaba (ECI),official
+AC-MN-1967-028,mn,Manipur,1967,2,0,28,Jiribam,,1,16965,11981,70.6,7,S. B. Singh,INC,4536,S. Hrangchal,IND,2301,Taivel,IND,1844,2235,18.65,Lok Dhaba (ECI),official
+AC-MN-1967-029,mn,Manipur,1967,2,0,29,Thanlon,Scheduled Tribes,1,19191,13171,68.6,6,Goukhenpao,INC,4198,Piangchinkhan,IND,3492,Thangkhupereng,IND,2650,706,5.36,Lok Dhaba (ECI),official
+AC-MN-1967-030,mn,Manipur,1967,2,0,30,Churachandpur,Scheduled Tribes,1,18219,13741,75.4,7,Lalroukung,IND,3558,Semkhupau,IND,2654,H. Thongjom,IND,2643,904,6.58,Lok Dhaba (ECI),official
+AC-MN-1972-001,mn,Manipur,1972,3,0,1,Sagolmang,,1,9448,7228,76.5,5,Telem Bir,INC,2768,Thingbaijam Nongyai,CPI,2111,Ngangom Herachando,NCO,926,657,9.09,Lok Dhaba (ECI),official
+AC-MN-1972-002,mn,Manipur,1972,3,0,2,Khundrakpam,,1,8512,7097,83.4,5,Thokchom Kunjo Singh,INC,1863,Maibam Hera,CPI,1649,Salam Tombi,MRP,1573,214,3.02,Lok Dhaba (ECI),official
+AC-MN-1972-003,mn,Manipur,1972,3,0,3,Kontha,,1,8099,6433,79.4,5,R. K. Udaysana,INC,2193,Nongthombam Chaoba Singh,IND,1912,Aribam Bimola Devi,MRP,1301,281,4.37,Lok Dhaba (ECI),official
+AC-MN-1972-004,mn,Manipur,1972,3,0,4,Khurai,,1,10750,7928,73.8,5,Atomba Ngairangbamcha,NCO,2027,K. Ba Thakur Sharma,SOP,1987,Khagokpam Tomba,INC,1913,40,0.5,Lok Dhaba (ECI),official
+AC-MN-1972-005,mn,Manipur,1972,3,0,5,Wangkhei,,1,10154,7124,70.2,5,Seram Angouba Singh,INC,2512,Laishram Achewsingh,SOP,2500,Ngangom Nabachandra,CPI,1177,12,0.17,Lok Dhaba (ECI),official
+AC-MN-1972-006,mn,Manipur,1972,3,0,6,Khergao,,1,10575,8675,82.0,6,Wangkhem Ibohal,INC,2561,Abdul Wahid,MRP,2003,Longjam Jnanendra,CPI,1723,558,6.43,Lok Dhaba (ECI),official
+AC-MN-1972-007,mn,Manipur,1972,3,0,7,Thungju,,1,10828,8603,79.5,4,Oinam Tomba Singh,MRP,4027,Kshetrimayum Muhori Singh,INC,2040,Hawaibam Shyama Singh,SOP,2037,1987,23.1,Lok Dhaba (ECI),official
+AC-MN-1972-008,mn,Manipur,1972,3,0,8,Keirao,,1,9291,7630,82.1,3,M. D. Jalaluddin,MRP,3964,Phanijoubam Muhol Singh,INC,2449,Thokchom Kunjo,SOP,1217,1515,19.86,Lok Dhaba (ECI),official
+AC-MN-1972-009,mn,Manipur,1972,3,0,9,Lamlai,,1,11954,8774,73.4,6,Pheiroijam Parijat,CPI,2331,Telam Nitai,INC,1912,Leishungbam Cheiteino,SOP,1669,419,4.78,Lok Dhaba (ECI),official
+AC-MN-1972-010,mn,Manipur,1972,3,0,10,Tomchingtha,,1,12558,9891,78.8,5,Loitongbam Amujou Singh,IND,3194,Ashraf Ali,MRP,2944,Abdul Haque,INC,1630,250,2.53,Lok Dhaba (ECI),official
+AC-MN-1972-011,mn,Manipur,1972,3,0,11,Mayang Impha,,1,9848,8201,83.3,5,M. D. Abdul Latif,IND,2391,Khaidem Gulamjat Singh,MRP,2054,Khaidem Mangol Singh,CPI,1472,337,4.11,Lok Dhaba (ECI),official
+AC-MN-1972-012,mn,Manipur,1972,3,0,12,Wangoi,,1,9261,8085,87.3,5,Chungkham Rajmohan Singh,MRP,3794,Wanhengbam Nipamacha,INC,3330,Salam Krishnadas,CPI,767,464,5.74,Lok Dhaba (ECI),official
+AC-MN-1972-013,mn,Manipur,1972,3,0,13,Lilong Chaji,,1,10686,8186,76.6,5,Irengbam Tompok,MRP,3379,Pukh Ambam Horedro,INC,2438,Ayepam Biramangol,IND,1620,941,11.5,Lok Dhaba (ECI),official
+AC-MN-1972-014,mn,Manipur,1972,3,0,14,Singjamei,,1,10686,8364,78.3,6,Loitongbam Sarat Singh,MRP,2024,Haobam Baruni Singh,INC,2013,Ayekpam Biramangol Singh,IND,1721,11,0.13,Lok Dhaba (ECI),official
+AC-MN-1972-015,mn,Manipur,1972,3,0,15,Sagolband,,1,6822,5750,84.3,4,Thokchom Bira,CPI,2427,Salam Gambhir,MRP,2106,Arambam Lalmani Singh,INC,729,321,5.58,Lok Dhaba (ECI),official
+AC-MN-1972-016,mn,Manipur,1972,3,0,16,Lamjaotongba,,1,9430,8339,88.4,4,Nongthombam Ibomcha,IND,4092,Thounaojam Tomba,INC,2669,Mutum Janakinath,CPI,1419,1423,17.06,Lok Dhaba (ECI),official
+AC-MN-1972-017,mn,Manipur,1972,3,0,17,Keisamthong,,1,10736,8166,76.1,6,Laishram Manaobi,IND,2066,L. Bheigyachandra Singh,IND,1665,Thiyam Mukhra,INC,1655,401,4.91,Lok Dhaba (ECI),official
+AC-MN-1972-018,mn,Manipur,1972,3,0,18,Malom Hiyanghang,,1,9983,8291,83.0,3,Tokpam Sanajao Singh,MRP,3939,Raj Kumar Ranbir Singh,INC,3217,Langoljam Iboyaima,CPI,1135,722,8.71,Lok Dhaba (ECI),official
+AC-MN-1972-019,mn,Manipur,1972,3,0,19,Uripok,,1,8217,6074,73.9,4,M. Meghachandra,CPI,2743,Khaidem Rajmani,INC,1932,K. Ibetombi Singh,NCO,1166,811,13.35,Lok Dhaba (ECI),official
+AC-MN-1972-020,mn,Manipur,1972,3,0,20,Thangmeiband,,1,11060,7379,66.7,3,Shagolsemi Bomcha,INC,3249,Maibam Gouramani,MRP,2080,Yumnam Nilamani Singh,IND,2050,1169,15.84,Lok Dhaba (ECI),official
+AC-MN-1972-021,mn,Manipur,1972,3,0,21,Lamsang,,1,9587,7563,78.9,7,Laishram Samungouba Singh,MRP,2108,K. Jugeshwar,CPI,1943,Phuritsabam Sagar Singh,INC,1626,165,2.18,Lok Dhaba (ECI),official
+AC-MN-1972-022,mn,Manipur,1972,3,0,22,Sekmai,Scheduled Castes,1,7933,5845,73.7,2,Khwairakpam Chaoba,MRP,2930,Khangembam Leirijao,INC,2915,,,,15,0.26,Lok Dhaba (ECI),official
+AC-MN-1972-023,mn,Manipur,1972,3,0,23,Konthoujam,,1,9234,7506,81.3,3,Khangembam Lakshman,MRP,2942,Thangjam Babu,CPI,2527,Rajkumar Birachandra,INC,2037,415,5.53,Lok Dhaba (ECI),official
+AC-MN-1972-024,mn,Manipur,1972,3,0,24,Patsoi,,1,8056,6907,85.7,3,L. Chandramani,IND,3002,Akojam Kulachandra,INC,2359,Sapam Ibohal,CPM,1546,643,9.31,Lok Dhaba (ECI),official
+AC-MN-1972-025,mn,Manipur,1972,3,0,25,Nambol,,1,11243,9443,84.0,2,Thounaojam Chaoba Singh,MRP,5007,H. Shamkishore Sharma,INC,4436,,,,571,6.05,Lok Dhaba (ECI),official
+AC-MN-1972-026,mn,Manipur,1972,3,0,26,Oinam,,1,9763,8166,83.6,2,Yumnam Yaima,MRP,4585,Mutu Amutombi,INC,3581,,,,1004,12.29,Lok Dhaba (ECI),official
+AC-MN-1972-027,mn,Manipur,1972,3,0,27,Bishenpur,,1,11586,9001,77.7,4,Khaidem Ratha,INC,3170,Akoijam Ketuko,SOP,2336,Sougaijam Tomba,CPI,1759,834,9.27,Lok Dhaba (ECI),official
+AC-MN-1972-028,mn,Manipur,1972,3,0,28,Thanga,,1,8802,6908,78.5,5,Haobijam Kangjamba,SOP,2878,Salam Jayanta,INC,1856,Heisnam Yatma,IND,1326,1022,14.79,Lok Dhaba (ECI),official
+AC-MN-1972-029,mn,Manipur,1972,3,0,29,Kumbi,,1,12796,9793,76.5,5,Mairembam Koireng,INC,2961,Raidali,IND,2889,Wahegbam Kamal,MRP,2304,72,0.74,Lok Dhaba (ECI),official
+AC-MN-1972-030,mn,Manipur,1972,3,0,30,Moirang,,1,9630,7709,80.0,4,Hemam Nilamani,IND,3076,Kiyam,INC,2955,Moirangthem Kusha,CPI,1458,121,1.57,Lok Dhaba (ECI),official
+AC-MN-1972-031,mn,Manipur,1972,3,0,31,Lilong,,1,8961,7745,86.4,2,Alimuddin,MRP,4456,Abdul Gani,INC,3289,,,,1167,15.07,Lok Dhaba (ECI),official
+AC-MN-1972-032,mn,Manipur,1972,3,0,32,Khekman,,1,9490,8457,89.1,3,Habibur Ramam,INC,3790,Thoudam Krishna,MRP,3779,Thongam Koireng,IND,888,11,0.13,Lok Dhaba (ECI),official
+AC-MN-1972-033,mn,Manipur,1972,3,0,33,Thoubal,,1,9249,7846,84.8,5,Langpoklakpam Chadyaima,MRP,4290,Waikhom Mani,INC,1807,Thangjam Jatra,IND,830,2483,31.65,Lok Dhaba (ECI),official
+AC-MN-1972-034,mn,Manipur,1972,3,0,34,Athokpam,,1,8535,7305,85.6,5,Md Chaoba,MRP,2055,Sorokhaibam Chourajit,IND,2034,Athokpam Tunal,IND,1815,21,0.29,Lok Dhaba (ECI),official
+AC-MN-1972-035,mn,Manipur,1972,3,0,35,Khangabox,,1,9375,7537,80.4,3,Thokchom Achouba,CPI,3623,M D Kutub Ali,IND,2460,Laisram Mani,INC,1454,1163,15.43,Lok Dhaba (ECI),official
+AC-MN-1972-036,mn,Manipur,1972,3,0,36,Heipok,,1,10609,9008,84.9,7,Mibotombi Singh,INC,3401,Moirangthem Yaima,CPI,2282,Chakpram Rameshwar Singh,MRP,1979,1119,12.42,Lok Dhaba (ECI),official
+AC-MN-1972-037,mn,Manipur,1972,3,0,37,Wangjing Tentha,,1,9791,8200,83.8,5,Naorem Kunjobapu,MRP,2679,Laisram Khomdon,NCO,2180,Sapam Chaoba,INC,1484,499,6.09,Lok Dhaba (ECI),official
+AC-MN-1972-038,mn,Manipur,1972,3,0,38,Kakching,,1,11479,9960,86.8,3,Yengkhom Nimai,SOP,3544,Mayanglambam I Botobi,INC,3345,Kshe Rimayum Irabot,CPI,3071,199,2.0,Lok Dhaba (ECI),official
+AC-MN-1972-039,mn,Manipur,1972,3,0,39,Hiyanglam,,1,11560,9142,79.1,6,Kuidraom Rajbapu Singh,SOP,2154,Naorem Kanhai Singh,INC,2067,Yumanam Kanhai Singh,CPI,2027,87,0.95,Lok Dhaba (ECI),official
+AC-MN-1972-040,mn,Manipur,1972,3,0,40,Sugnoo,,1,11513,9340,81.1,3,Mayanglambam Nilla,CPI,3512,Mayanglambam Kamal,INC,3403,Khaidem Nimaichand,MRP,2425,109,1.17,Lok Dhaba (ECI),official
+AC-MN-1972-041,mn,Manipur,1972,3,0,41,Chandel,Scheduled Tribes,1,13597,10227,75.2,2,H. T. Thungam,IND,6064,Linus Liankhohao,INC,4163,,,,1901,18.59,Lok Dhaba (ECI),official
+AC-MN-1972-042,mn,Manipur,1972,3,0,42,Tengnoupal,Scheduled Tribes,1,9504,6301,66.3,4,L Rongman,INC,3191,Solim Baite,IND,1250,Thongul,IND,1238,1941,30.8,Lok Dhaba (ECI),official
+AC-MN-1972-043,mn,Manipur,1972,3,0,43,Phungyar,Scheduled Tribes,1,6711,4385,65.3,4,Rishang,IND,2849,Stephen Angkang,INC,975,Wungnadshang,IND,415,1874,42.74,Lok Dhaba (ECI),official
+AC-MN-1972-044,mn,Manipur,1972,3,0,44,Kanjong,Scheduled Tribes,1,9029,5618,62.2,4,K Envey,IND,2922,Kongsoi Lutthui,IND,1271,Ngazak,INC,810,1651,29.39,Lok Dhaba (ECI),official
+AC-MN-1972-045,mn,Manipur,1972,3,0,45,Chingai,Scheduled Tribes,1,8154,5986,73.4,7,P. Peter,IND,1666,Som I,IND,1069,Standhops,IND,881,597,9.97,Lok Dhaba (ECI),official
+AC-MN-1972-046,mn,Manipur,1972,3,0,46,Ukhrul,Scheduled Tribes,1,9345,6829,73.1,3,Yangmaso Shaiza,IND,4055,L Solomon,INC,1892,T. Khathing,IND,882,2163,31.67,Lok Dhaba (ECI),official
+AC-MN-1972-047,mn,Manipur,1972,3,0,47,Saikul,Scheduled Tribes,1,12465,7840,62.9,8,R Voi,IND,2053,Thongkhopao,IND,1316,Shonkhothang Ashon,INC,1299,737,9.4,Lok Dhaba (ECI),official
+AC-MN-1972-048,mn,Manipur,1972,3,0,48,Liyai,Scheduled Tribes,1,11094,7722,69.6,3,S. P. Henry,IND,2853,Khos U Thikho,IND,2482,D Thoiso,INC,2387,371,4.8,Lok Dhaba (ECI),official
+AC-MN-1972-049,mn,Manipur,1972,3,0,49,Mao,Scheduled Tribes,1,9787,6168,63.0,3,Asosu Ashiho,INC,2242,James Lokho Kolakhe,IND,2013,Sibo Larho,MRP,1913,229,3.71,Lok Dhaba (ECI),official
+AC-MN-1972-050,mn,Manipur,1972,3,0,50,Karong,Scheduled Tribes,1,15586,8618,55.3,6,Athikho Daiho,INC,2747,Ngulkholam Haokip,IND,2052,Taluba,MRP,1488,695,8.06,Lok Dhaba (ECI),official
+AC-MN-1972-051,mn,Manipur,1972,3,0,51,Saitu,Scheduled Tribes,1,11700,7139,61.0,12,Paolen,INC,1224,Seikhohao,IND,1051,Seikho,IND,842,173,2.42,Lok Dhaba (ECI),official
+AC-MN-1972-052,mn,Manipur,1972,3,0,52,Tamei,Scheduled Tribes,1,8768,5076,57.9,5,Pauheu,IND,1224,R. Rajanglung,IND,1182,Id Bijuanang,INC,1180,42,0.83,Lok Dhaba (ECI),official
+AC-MN-1972-053,mn,Manipur,1972,3,0,53,Tamenglong,Scheduled Tribes,1,7294,4042,55.4,5,Tp Kiulengpou,IND,1435,Dijingang,IND,1060,Am Tundou,IND,1015,375,9.28,Lok Dhaba (ECI),official
+AC-MN-1972-054,mn,Manipur,1972,3,0,54,Nungba,Scheduled Tribes,1,7032,3577,50.9,5,Kalanlung,INC,1374,Pougailung,IND,885,K. Huriang,IND,540,489,13.67,Lok Dhaba (ECI),official
+AC-MN-1972-055,mn,Manipur,1972,3,0,55,Jiribam,,1,12492,,,1,S. Bijoy,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MN-1972-056,mn,Manipur,1972,3,0,56,Tipaimukh,Scheduled Tribes,1,9496,6656,70.1,2,Nguruingline,IND,3866,Selkai Hrangohal,INC,2790,,,,1076,16.17,Lok Dhaba (ECI),official
+AC-MN-1972-057,mn,Manipur,1972,3,0,57,Thanlon,Scheduled Tribes,1,8187,5221,63.8,3,N Gouzagin,IND,2677,Nengkhosuan,IND,1334,T. Kaigou,INC,1210,1343,25.72,Lok Dhaba (ECI),official
+AC-MN-1972-058,mn,Manipur,1972,3,0,58,Henglep,Scheduled Tribes,1,13086,10510,80.3,4,Holkhomang,IND,5140,Lhingianeng Gangte,INC,3177,L. Yamthang,IND,1362,1963,18.68,Lok Dhaba (ECI),official
+AC-MN-1972-059,mn,Manipur,1972,3,0,59,Singhat,Scheduled Tribes,1,14045,10456,74.5,3,Thangkhanlal,INC,5166,Kulzaoal,IND,3002,Ginzanang,IND,2288,2164,20.7,Lok Dhaba (ECI),official
+AC-MN-1972-060,mn,Manipur,1972,3,0,60,Churachandpur,Scheduled Tribes,1,12941,9978,77.1,5,Haokholal Thangjom,IND,2824,Goukhenpau,INC,2523,Roulneikhum,IND,2217,301,3.02,Lok Dhaba (ECI),official
+AC-MN-1974-001,mn,Manipur,1974,2,0,1,Khundrakpam,,1,11138,8403,75.4,5,Maibam Hera Lairellakpam,CPI,3567,Gourahari Singh,MRP,1747,Laitonjam Jatra Singh,IND,1664,1820,21.66,Lok Dhaba (ECI),official
+AC-MN-1974-002,mn,Manipur,1974,2,0,2,Heinganj,,1,11356,9973,87.8,6,Nongthombam Chaoba Singh,IND,4129,Aribam Bimala Devi,MRP,2859,Thouchom Kunjo Singh,INC,2360,1270,12.73,Lok Dhaba (ECI),official
+AC-MN-1974-003,mn,Manipur,1974,2,0,3,Khurai,,1,11894,10012,84.2,4,Kongbrailakpam Borthakur Sharma,SOP,3362,Atomba Ngairangbamcha,INC,2685,Chandan Manihar Singh,MRP,2648,677,6.76,Lok Dhaba (ECI),official
+AC-MN-1974-004,mn,Manipur,1974,2,0,4,Khetrigao,,1,12075,10442,86.5,3,Abdul Wahid,MRP,3749,Abdul Haque,SOP,3362,Wangkhem Ibhol Singh,INC,3331,387,3.71,Lok Dhaba (ECI),official
+AC-MN-1974-005,mn,Manipur,1974,2,0,5,Thongju,,1,12129,10643,87.8,4,Hawaibam Shyama Singh,SOP,3385,Oinam Tomba Singh,INC,2934,Mayengbam Ibobi Singh,MRP,2362,451,4.24,Lok Dhaba (ECI),official
+AC-MN-1974-006,mn,Manipur,1974,2,0,6,Keirao,,1,10663,8987,84.3,4,Mohamad Jaluddin,MRP,4344,Ngangbam Bira,INC,2645,Heikham Momom Singh,SOP,1621,1699,18.91,Lok Dhaba (ECI),official
+AC-MN-1974-007,mn,Manipur,1974,2,0,7,Andro,,1,13575,11811,87.0,3,Ashraf Ali,MRP,5085,Kshetrimayum Kirti Singh,INC,3460,Leishungbam Cheiteinyo Singh,SOP,3266,1625,13.76,Lok Dhaba (ECI),official
+AC-MN-1974-008,mn,Manipur,1974,2,0,8,Lamlai,,1,11479,9328,81.3,6,Pheiroijam Parijat,CPI,2797,Yumkhaibam Kerani Singh,IND,2019,Telem Nityai Singh,NCO,1781,778,8.34,Lok Dhaba (ECI),official
+AC-MN-1974-009,mn,Manipur,1974,2,0,9,Thangmeiband,,1,11537,8218,71.2,3,Maibam Gouramani,MRP,4235,Sagolsem Ibomcha,INC,3483,Achoibam Banbihari,IND,500,752,9.15,Lok Dhaba (ECI),official
+AC-MN-1974-010,mn,Manipur,1974,2,0,10,Uripok,,1,9014,6617,73.4,4,M. Meghachandra Singh,CPI,2547,Laisram Jugeswar Singh,MRP,2341,Yambem Tajendra Singh,IND,1307,206,3.11,Lok Dhaba (ECI),official
+AC-MN-1974-011,mn,Manipur,1974,2,0,11,Sagolband,,1,11652,8785,75.4,5,Salam Tombi,MRP,3359,Thokchom Bira,CPI,2566,Wahemgbam Tomcha Singh,NCO,1051,793,9.03,Lok Dhaba (ECI),official
+AC-MN-1974-012,mn,Manipur,1974,2,0,12,Keisamthong,,1,13371,10816,80.9,4,R. K. Ranbir Singh,INC,4033,Laisram Mawaobi,MRP,3974,Laisram Kullachandra Singh,SOP,1941,59,0.55,Lok Dhaba (ECI),official
+AC-MN-1974-013,mn,Manipur,1974,2,0,13,Singjamei,,1,9666,8354,86.4,5,Sanasam Biramani Singh,IND,2263,Laisram Joychandra,MRP,2191,Irengbam Tompok,INC,1976,72,0.86,Lok Dhaba (ECI),official
+AC-MN-1974-014,mn,Manipur,1974,2,0,14,Yaiskul,,1,10839,9032,83.3,3,R. K. Dorendra,MRP,3319,Hawaibam Nilmani,INC,2935,Laisram Achaw Singh,SOP,2778,384,4.25,Lok Dhaba (ECI),official
+AC-MN-1974-015,mn,Manipur,1974,2,0,15,Wangkhei,,1,12119,9095,75.0,5,Khaidem Pishak Singh,MRP,3421,Seram Angouba Singh,INC,2577,Takhelambam Jatishwore Singh,SOP,1990,844,9.28,Lok Dhaba (ECI),official
+AC-MN-1974-016,mn,Manipur,1974,2,0,16,Sekmai,Scheduled Castes,1,10246,8880,86.7,2,Khwairakpam Chaoba,MRP,4734,Khangembam Leirijao,INC,4146,,,,588,6.62,Lok Dhaba (ECI),official
+AC-MN-1974-017,mn,Manipur,1974,2,0,17,Lamsang,,1,12300,10598,86.2,7,Khundongbam Jugeswar,CPI,2696,Laisram Shamu Singh,MRP,2695,Haibam Angangjao,IND,2303,1,0.01,Lok Dhaba (ECI),official
+AC-MN-1974-018,mn,Manipur,1974,2,0,18,Konthoujam,,1,12162,10650,87.6,6,Heigrujan Thoithoi,IND,2878,Khangembam Lakshman,MRP,2293,Irom Chaoba Singh,CPI,2200,585,5.49,Lok Dhaba (ECI),official
+AC-MN-1974-019,mn,Manipur,1974,2,0,19,Patsoi,,1,12776,10920,85.5,4,Leisangthem Chandramani,MRP,5033,Nongthombam Ibomcha Singh,IND,2473,Rajkumar Nokulsana Singh,INC,2105,2560,23.44,Lok Dhaba (ECI),official
+AC-MN-1974-020,mn,Manipur,1974,2,0,20,Langthabal,,1,10335,8993,87.0,6,Okram Joy Singh,MRP,2415,Pukhrambam Horendra Singh,IND,2212,Laikangbam Ibotombi,IND,1966,203,2.26,Lok Dhaba (ECI),official
+AC-MN-1974-021,mn,Manipur,1974,2,0,21,Naoriya Pakanglakpa,,1,13348,11216,84.0,6,Tokpam Sanajao,MRP,3626,Wahengbam Angou Singh,INC,3082,Thounaojam Brajabidhu,IND,2432,544,4.85,Lok Dhaba (ECI),official
+AC-MN-1974-022,mn,Manipur,1974,2,0,22,Wangoi,,1,10264,8591,83.7,2,W. Nipamacha Singh,INC,4729,Ch. Rajmohan Singh,MRP,3862,,,,867,10.09,Lok Dhaba (ECI),official
+AC-MN-1974-023,mn,Manipur,1974,2,0,23,Mayang Imphal,,1,11813,9638,81.6,6,Abdul Latip,MRP,3512,Khaidem Mangol,CPI,3018,Thongram Iboyaima Singh,IND,2443,494,5.13,Lok Dhaba (ECI),official
+AC-MN-1974-024,mn,Manipur,1974,2,0,24,Nanbol,,1,12001,10751,89.6,2,Thounaojam Chaoba Singh,MRP,5396,Hidangamayum Shyamkishore Sharma,INC,5355,,,,41,0.38,Lok Dhaba (ECI),official
+AC-MN-1974-025,mn,Manipur,1974,2,0,25,Oinam,,1,11100,10091,90.9,2,Yumnam Yaima Singh,MRP,5103,Muthum Amutombi Singh,INC,4988,,,,115,1.14,Lok Dhaba (ECI),official
+AC-MN-1974-026,mn,Manipur,1974,2,0,26,Bishenpur,,1,11162,9533,85.4,3,Khaidem Rath Singh,INC,3739,Mairembam Nilachandra Singh,MRP,3008,Akoijam Ketuki Singh,SOP,2786,731,7.67,Lok Dhaba (ECI),official
+AC-MN-1974-027,mn,Manipur,1974,2,0,27,Moirang,,1,14618,12421,85.0,3,Kiyam Shyam Singh,INC,6268,Heman Nilamani Singh,MRP,6080,Mongjam Krishana Singh,IND,73,188,1.51,Lok Dhaba (ECI),official
+AC-MN-1974-028,mn,Manipur,1974,2,0,28,Thanga,,1,9998,8558,85.6,3,Salam Jayantakumar Sing,INC,3037,Heisnam Yaima Singh,MRP,2936,Haobijam Kanjamba Singh,SOP,2585,101,1.18,Lok Dhaba (ECI),official
+AC-MN-1974-029,mn,Manipur,1974,2,0,29,Kumbi,,1,11129,8879,79.8,4,Wahengbam Komol Singh,MRP,4951,Mairembam Koireng Singh,INC,3517,Postsangbam Kelijao Singh,IND,294,1434,16.15,Lok Dhaba (ECI),official
+AC-MN-1974-030,mn,Manipur,1974,2,0,30,Lilong,,1,12095,10100,83.5,2,Alimmudin,MRP,5989,Abdul Quadir Shah,INC,4111,,,,1878,18.59,Lok Dhaba (ECI),official
+AC-MN-1974-031,mn,Manipur,1974,2,0,31,Thoubal,,1,12511,11259,90.0,5,Koijam Mangi Singh,MRP,3366,Thoudam Krishna Singh,IND,3157,Ajkoijam Ibomecha Singh,INC,2841,209,1.86,Lok Dhaba (ECI),official
+AC-MN-1974-032,mn,Manipur,1974,2,0,32,Wangkhem,,1,12345,11131,90.2,6,Chaoba,MRP,2641,Laishram Modhu Singh,INC,1973,Thanjgam Jatra,IND,1827,668,6.0,Lok Dhaba (ECI),official
+AC-MN-1974-033,mn,Manipur,1974,2,0,33,Heirok,,1,12445,10734,86.2,2,Moirangthem Ibotombi Singh,INC,6171,Soibam Kushmu Singh,MRP,4563,,,,1608,14.98,Lok Dhaba (ECI),official
+AC-MN-1974-034,mn,Manipur,1974,2,0,34,Wangjing Tentha,,1,12143,10538,86.8,7,Saqam Ibomcha Singh,IND,2362,Naorem Kunjobabu,MRP,1982,Laishram Saratchandra Singh,IND,1912,380,3.61,Lok Dhaba (ECI),official
+AC-MN-1974-035,mn,Manipur,1974,2,0,35,Khangabok,,1,12122,10443,86.2,5,Thokchom Achouba,CPI,3491,Moiranghem Borajao Singh,MRP,2820,Ajoijam Dinachandra,IND,2316,671,6.43,Lok Dhaba (ECI),official
+AC-MN-1974-036,mn,Manipur,1974,2,0,36,Wabgai,,1,12355,9865,79.8,4,Habibur Rahaman,INC,4271,Naorem Moholdas,MRP,2996,Tomba,SOP,2270,1275,12.92,Lok Dhaba (ECI),official
+AC-MN-1974-037,mn,Manipur,1974,2,0,37,Kakching,,1,10735,9819,91.5,4,Kshetri Irubot,CPI,3622,Yengkhom Nimal,SOP,3004,Nongmaithem Bidhu Singh,INC,2162,618,6.29,Lok Dhaba (ECI),official
+AC-MN-1974-038,mn,Manipur,1974,2,0,38,Hiyanglam,,1,10878,9520,87.5,8,Maibam Kunjo,MRP,1908,Elangbam Babudhan,CPI,1884,Huidrom Rajbapu,SOP,1796,24,0.25,Lok Dhaba (ECI),official
+AC-MN-1974-039,mn,Manipur,1974,2,0,39,Sugnoo,,1,11804,9775,82.8,6,Khaidem Nimaichand,MRP,4090,Mayanglam Bam Nila,CPI,3430,Takhelambam Tatu,NCO,1401,660,6.75,Lok Dhaba (ECI),official
+AC-MN-1974-040,mn,Manipur,1974,2,0,40,Jiribam,,1,11224,8146,72.6,7,S. Bijoy,INC,2843,Debendro Singh,IND,2611,Khundrakpam Shyamkishore,MRP,921,232,2.85,Lok Dhaba (ECI),official
+AC-MN-1974-041,mn,Manipur,1974,2,0,41,Chandel,Scheduled Tribes,1,16047,14272,88.9,5,H. T. Thungam,MHU,3490,Nula Thumsing,INC,3303,Linus Linakhohao,IND,2812,187,1.31,Lok Dhaba (ECI),official
+AC-MN-1974-042,mn,Manipur,1974,2,0,42,Tengnoupal,Scheduled Tribes,1,13191,10465,79.3,5,L. Rongman,MHU,3207,N. G. Hermashing,INC,2558,Tomba Maring,IND,2519,649,6.2,Lok Dhaba (ECI),official
+AC-MN-1974-043,mn,Manipur,1974,2,0,43,Phungyar,Scheduled Tribes,1,11518,8446,73.3,2,Rishang Keishing,INC,4861,Stephen Angkang,MHU,3585,,,,1276,15.11,Lok Dhaba (ECI),official
+AC-MN-1974-044,mn,Manipur,1974,2,0,44,Ukhrul,Scheduled Tribes,1,12902,9924,76.9,2,Yangmaso Shaiza,MHU,5201,K. Envey,INC,4723,,,,478,4.82,Lok Dhaba (ECI),official
+AC-MN-1974-045,mn,Manipur,1974,2,0,45,Chingai,Scheduled Tribes,1,13920,10810,77.7,4,Somi A. Shimray,MHU,4847,P. Peter,INC,3834,Stand Hope,IND,1210,1013,9.37,Lok Dhaba (ECI),official
+AC-MN-1974-046,mn,Manipur,1974,2,0,46,Saikul,Scheduled Tribes,1,15114,12670,83.8,6,Shonkhothang,INC,3580,Lalkhohen,KNA,3210,R. S. Changson,IND,2316,370,2.92,Lok Dhaba (ECI),official
+AC-MN-1974-047,mn,Manipur,1974,2,0,47,Karong,Scheduled Tribes,1,14589,11657,79.9,6,K. S. Benjamin Banee,IND,4681,Vio,MHU,4225,Kundou,KNA,1354,456,3.91,Lok Dhaba (ECI),official
+AC-MN-1974-048,mn,Manipur,1974,2,0,48,Mao,Scheduled Tribes,1,15017,14065,93.7,4,Kh. Thekho,MHU,3764,Lohrii,INC,3612,Kollo Kaiho,IND,3533,152,1.08,Lok Dhaba (ECI),official
+AC-MN-1974-049,mn,Manipur,1974,2,0,49,Tabudi,Scheduled Tribes,1,14650,11316,77.2,4,Saheni Adani,MHU,3464,Khupkholam,KNA,3208,Doiho,INC,2584,256,2.26,Lok Dhaba (ECI),official
+AC-MN-1974-050,mn,Manipur,1974,2,0,50,Kangpokpi,,1,11555,9146,79.2,2,Kishore,INC,5029,Paokhosei,KNA,4117,,,,912,9.97,Lok Dhaba (ECI),official
+AC-MN-1974-051,mn,Manipur,1974,2,0,51,Saitu,Scheduled Tribes,1,14961,11796,78.8,9,Zampu,KNA,2458,Paokhosei,INC,2446,S. Punsi,IND,2297,12,0.1,Lok Dhaba (ECI),official
+AC-MN-1974-052,mn,Manipur,1974,2,0,52,Tamei,Scheduled Tribes,1,10998,7988,72.6,4,Pauheu,MHU,3287,Dizuanang,INC,2254,Lamkholen,IND,1672,1033,12.93,Lok Dhaba (ECI),official
+AC-MN-1974-053,mn,Manipur,1974,2,0,53,Tamenglong,Scheduled Tribes,1,9631,7296,75.8,5,T. P. Kiulengpou,MHU,3152,Huriang,IND,1602,M. Tundou,IND,1550,1550,21.24,Lok Dhaba (ECI),official
+AC-MN-1974-054,mn,Manipur,1974,2,0,54,Nungba,Scheduled Tribes,1,8999,6836,76.0,7,Jangamlung,MHU,1618,Pougailungpou,IND,1563,Kalanlung,INC,1545,55,0.8,Lok Dhaba (ECI),official
+AC-MN-1974-055,mn,Manipur,1974,2,0,55,Tipalmukh,Scheduled Tribes,1,8881,7417,83.5,4,Ngurdinglien,INC,3528,Hmangkhum Joute,IND,2842,Thangkhupvung,IND,543,686,9.25,Lok Dhaba (ECI),official
+AC-MN-1974-056,mn,Manipur,1974,2,0,56,Thanlon,Scheduled Tribes,1,10757,8161,75.9,2,N. Gouzagin,MHU,4337,Tunzakham,INC,3824,,,,513,6.29,Lok Dhaba (ECI),official
+AC-MN-1974-057,mn,Manipur,1974,2,0,57,Hanglep,Scheduled Tribes,1,15469,12885,83.3,3,Holkhomang,INC,7335,N. Hauneikhup,IND,5481,Kamkhomang,IND,69,1854,14.39,Lok Dhaba (ECI),official
+AC-MN-1974-058,mn,Manipur,1974,2,0,58,Churachandpur,Scheduled Tribes,1,11580,8817,76.1,3,Haukholal Thangjom,MHU,4242,T. Kaigou,INC,2313,Thanzuala,IND,2262,1929,21.88,Lok Dhaba (ECI),official
+AC-MN-1974-059,mn,Manipur,1974,2,0,59,Saikot,Scheduled Tribes,1,12339,11628,94.2,8,Ngulkhohao,KNA,3245,T. Kholly,IND,2590,Lhingjaneng,INC,2121,655,5.63,Lok Dhaba (ECI),official
+AC-MN-1974-060,mn,Manipur,1974,2,0,60,Singhat,,1,11437,9261,81.0,4,Gougin,MHU,5276,Thangkhanlal,INC,3872,Nengkhosuan,IND,59,1404,15.16,Lok Dhaba (ECI),official
+AC-MN-1974-002,mn,Manipur,1978,,1,2,Heingang,,1,,11631,,6,L. N. Singh,IND,4230,W. J. Singh,JNP,2961,N. K. Singh,IND,1604,1269,10.91,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MN-1974-001,mn,Manipur,1980,3,0,1,Khundrakpam,,1,15710,10599,67.5,10,Yumlembam Kulla,CPM,2241,Langonjan Tikendra,IND,1645,Leirenlakpam Lala,IND,1645,596,5.62,Lok Dhaba (ECI),official
+AC-MN-1974-002,mn,Manipur,1980,3,0,2,Heingang,,1,13926,11682,83.9,7,Waikhom Jagor,IND,3388,Longjan Ningthemjao,INC(I),2387,Thoudam Kumar,MPP,2268,1001,8.57,Lok Dhaba (ECI),official
+AC-MN-1974-003,mn,Manipur,1980,3,0,3,Khurai,,1,14493,11330,78.2,9,Chandam Nanihar,MPP,2577,Atomba Nagiranbamcha,INC(I),2392,Laiahram Sotin Kumar,CPI,2283,185,1.63,Lok Dhaba (ECI),official
+AC-MN-1974-004,mn,Manipur,1980,3,0,4,Khetrigao,,1,14683,12114,82.5,12,Muhammaddin,INC(U),2361,Moirangthem Ibohal,CPI,2045,Huirem Sanatomba,IND,1639,316,2.61,Lok Dhaba (ECI),official
+AC-MN-1974-005,mn,Manipur,1980,3,0,5,Thongju,,1,14638,12215,83.5,11,Oinam Tomba,IND,3241,Walkhom Tolen,MPP,2302,Thoudam Joykumar,IND,1159,939,7.69,Lok Dhaba (ECI),official
+AC-MN-1974-006,mn,Manipur,1980,3,0,6,Keirao,,1,14168,11643,82.2,8,Abdul Matalip,IND,2985,Takhellambam Tomba,CPI,2705,Konthojam Rajmani,INC(U),2369,280,2.4,Lok Dhaba (ECI),official
+AC-MN-1974-007,mn,Manipur,1980,3,0,7,Andro,,1,16816,13131,78.1,3,Lait0ngbam Amujao,INC(U),6905,Ashraf Ali,JNP,5704,Abdul Samad,MPP,522,1201,9.15,Lok Dhaba (ECI),official
+AC-MN-1974-008,mn,Manipur,1980,3,0,8,Lamlai,,1,13664,10205,74.7,5,Pheiroijam Parijat,CPI,4197,Yumkhibam Kerani,INC(I),3114,Ningthoujam Kumar,MPP,1157,1083,10.61,Lok Dhaba (ECI),official
+AC-MN-1974-009,mn,Manipur,1980,3,0,9,Thangmeiband,,1,15540,10044,64.6,10,K. Radhabinod,IND,2274,Gangummei,IND,1829,Ng. Kumarjit,MPP,1299,445,4.43,Lok Dhaba (ECI),official
+AC-MN-1974-010,mn,Manipur,1980,3,0,10,Uripok,,1,11372,7981,70.2,10,Paonam Achow,IND,2140,L. Raghumani,JNP,1242,L. Gokulchandra,MPP,1147,898,11.25,Lok Dhaba (ECI),official
+AC-MN-1974-011,mn,Manipur,1980,3,0,11,Sagolband,,1,13460,9792,72.8,11,M. Kumar,MPP,1862,Salam Damodar,IND,1134,B. K. Jaichandra,INC(I),1120,728,7.43,Lok Dhaba (ECI),official
+AC-MN-1974-012,mn,Manipur,1980,3,0,12,Keisamthong,,1,16600,13156,79.2,10,Lasihram Manobi,MPP,1998,P. Shyamkishore,INC(U),1649,Thokchom Boro,CPI,1647,349,2.65,Lok Dhaba (ECI),official
+AC-MN-1974-013,mn,Manipur,1980,3,0,13,Singjamei,,1,12561,9815,78.1,10,I. Tompok Singh,INC(U),2309,Th Chandrasekhar,JNP,1766,G. Birachandra Sharma,IND,1264,543,5.53,Lok Dhaba (ECI),official
+AC-MN-1974-014,mn,Manipur,1980,3,0,14,Yaiskul,,1,14377,10836,75.4,6,R. K. Dorendra,INC(I),4609,Ayekpam Biramangol Singh,JNP,2744,Gurumayum Joykumar,MPP,2087,1865,17.21,Lok Dhaba (ECI),official
+AC-MN-1974-015,mn,Manipur,1980,3,0,15,Wangkhei,,1,17415,12615,72.4,9,Yumkham Irabot,JNP,4052,Ahamadullah Mirza,INC(I),2914,Mutum Nanihar,IND,1459,1138,9.02,Lok Dhaba (ECI),official
+AC-MN-1974-016,mn,Manipur,1980,3,0,16,Sekmai,Scheduled Castes,1,12849,10241,79.7,5,Kh. Chaoba,JNP,3568,Khangembam Leirijao,INC(I),2580,Kh. Omor,CPI,2385,988,9.65,Lok Dhaba (ECI),official
+AC-MN-1974-017,mn,Manipur,1980,3,0,17,Lamsang,,1,14891,12131,81.5,9,Phuritsabam Sagar Singh,IND,2329,Khundongbam Jugeshwar,CPI,2260,Maibam Angangjao,IND,1882,69,0.57,Lok Dhaba (ECI),official
+AC-MN-1974-018,mn,Manipur,1980,3,0,18,Konthoujam,,1,14554,12534,86.1,8,Hemam Lokhon,INC(I),2711,Thangjam Babu,CPI,2581,Heikgrujam Thoithoi,JNP,2529,130,1.04,Lok Dhaba (ECI),official
+AC-MN-1974-019,mn,Manipur,1980,3,0,19,Patsoi,,1,15352,12180,79.3,6,Leisangthem Chandramani,JNP,3225,Nongmaithem Ibomcha,MPP,2718,Ngasepam Nimai,INC(U),2240,507,4.16,Lok Dhaba (ECI),official
+AC-MN-1974-020,mn,Manipur,1980,3,0,20,Langthabal,,1,13501,11243,83.3,7,Okram Joy,JNP,4063,Karam Babudhom,INC(U),3479,Laikangbam Ibotombi Singh,INC(I),3060,584,5.19,Lok Dhaba (ECI),official
+AC-MN-1974-021,mn,Manipur,1980,3,0,21,Naoriya Pakhanglakpa,,1,16392,13787,84.1,7,Wahengam Angau,INC(U),5320,Akoijam Ibobi,MPP,4180,Akoijam Lanngam,JNP(S),1567,1140,8.27,Lok Dhaba (ECI),official
+AC-MN-1974-022,mn,Manipur,1980,3,0,22,Wangoi,,1,12928,11239,86.9,3,Chungkhom Rajmuhon,INC(I),4749,Wahengbem Nipamcha,JNP,4063,Yumnam Birendra,INC(U),2427,686,6.1,Lok Dhaba (ECI),official
+AC-MN-1974-023,mn,Manipur,1980,3,0,23,Mayang Imphal,,1,15475,12515,80.9,6,Khunujam Amutombi,INC(I),4569,Md. Abdul Latif,JNP,2795,Meiaan Nilachandra,INC(U),2779,1774,14.17,Lok Dhaba (ECI),official
+AC-MN-1974-024,mn,Manipur,1980,3,0,24,Nambol,,1,15417,13760,89.2,5,Th. Chaoba,JNP,4678,Hidangmayum Shyam Kiswar Sharma,INC(I),4506,Namirakpam Chandeshnor Singh,IND,4215,172,1.25,Lok Dhaba (ECI),official
+AC-MN-1974-025,mn,Manipur,1980,3,0,25,Oinam,,1,14109,12327,87.4,7,Yamnam Yaima Singh,JNP,4220,Keisham Bira,INC(I),3998,Thoudam Iboyaima Singh,IND,2191,222,1.8,Lok Dhaba (ECI),official
+AC-MN-1974-026,mn,Manipur,1980,3,0,26,Bishenpur,,1,14530,12393,85.3,10,Khundrakpam Pulinkant Singh,INC(U),2531,Konthoujam Gojendro Singh,IND,2257,R. K. Dhanachandra Singh,JNP,1621,274,2.21,Lok Dhaba (ECI),official
+AC-MN-1974-027,mn,Manipur,1980,3,0,27,Moirang,,1,18577,14943,80.4,5,Mairembam Koireng,JNP,5052,Hemam Nilamani,JNP(S),4582,Abdul Matalip,MPP,2734,470,3.15,Lok Dhaba (ECI),official
+AC-MN-1974-028,mn,Manipur,1980,3,0,28,Thanga,,1,11440,10073,88.0,5,Haojam Kangjamba Singh,IND,3711,Kaisanam Yaima,JNP(S),2958,Salam Ibohal,INC(I),1907,753,7.48,Lok Dhaba (ECI),official
+AC-MN-1974-029,mn,Manipur,1980,3,0,29,Kumbi,,1,14527,11401,78.5,8,Khangembam Manimohan Singh,INC(I),2650,Shanasham Bira Singh,INC(U),2643,Ningthoujam Mangi,CPI,2546,7,0.06,Lok Dhaba (ECI),official
+AC-MN-1974-030,mn,Manipur,1980,3,0,30,Lilong,,1,14598,12420,85.1,3,Md. Helaluddin Khan,INC(I),7629,Md. Alimuddin,JNP,4680,Md. Allaudin,MPP,111,2949,23.74,Lok Dhaba (ECI),official
+AC-MN-1974-031,mn,Manipur,1980,3,0,31,Thoubal,,1,15658,13747,87.8,6,Thodam Krishna,MPP,3701,Akoijam Ibomcha,INC(U),3633,Aribam Shantikishore,JNP(S),3053,68,0.49,Lok Dhaba (ECI),official
+AC-MN-1974-032,mn,Manipur,1980,3,0,32,Wangkhem,,1,15149,13068,86.3,12,Pangambam Munal,IND,2991,Iboton,IND,2201,Konsam Gulap,INC(U),2114,790,6.05,Lok Dhaba (ECI),official
+AC-MN-1974-033,mn,Manipur,1980,3,0,33,Heirok,,1,14730,12593,85.5,3,Moirangthem Ibotombi,JNP,4936,Nongmeikapam Nilakamal,INC(I),4754,Khudongbam Kheiendro,CPI,2903,182,1.45,Lok Dhaba (ECI),official
+AC-MN-1974-034,mn,Manipur,1980,3,0,34,Wangjing Tentha,,1,14809,12499,84.4,8,Laishram Saratchandra,IND,3221,Moirangthem Nara,CPI,2432,Sapam Ibomcha,INC(I),2411,789,6.31,Lok Dhaba (ECI),official
+AC-MN-1974-035,mn,Manipur,1980,3,0,35,Khangabo,,1,15529,12590,81.1,7,Thokehom Achouba,CPI,3139,Md. Abdul Jabar,IND,2812,Haibam Tomba,INC(I),2691,327,2.6,Lok Dhaba (ECI),official
+AC-MN-1974-036,mn,Manipur,1980,3,0,36,Wabgai,,1,14868,12263,82.5,8,Abdul Salam,IND,2634,Noarem Mahondas,IND,1894,Noirangthem Sajou,MPP,1768,740,6.03,Lok Dhaba (ECI),official
+AC-MN-1974-037,mn,Manipur,1980,3,0,37,Kakching,,1,13596,11449,84.2,4,Kshetri Irabot,CPI,4365,Yengkhom Thambal,JNP,3916,Nongmaithem Modhu,INC(I),2868,449,3.92,Lok Dhaba (ECI),official
+AC-MN-1974-038,mn,Manipur,1980,3,0,38,Hiyanglam,,1,14604,12319,84.3,5,Elangbam Babudhon,CPI,3487,Elangbam Biramani,INC(U),3027,Hudirom Rajbabu,JNP,2725,460,3.73,Lok Dhaba (ECI),official
+AC-MN-1974-039,mn,Manipur,1980,3,0,39,Sugnoo,,1,14593,12345,84.6,5,Mayanglambam Nila Singh,CPI,3836,Mayanglambam Babu,INC(U),2923,Achou Singh Sorokhaibam,INC(I),2413,913,7.4,Lok Dhaba (ECI),official
+AC-MN-1974-040,mn,Manipur,1980,3,0,40,Jiribam,,1,14117,10287,72.9,4,Devendra Singh,IND,6731,S. Bijoy,JNP,3003,Nongthembam Brajamani,MPP,415,3728,36.24,Lok Dhaba (ECI),official
+AC-MN-1974-041,mn,Manipur,1980,3,0,41,Chandel,Scheduled Tribes,1,21036,17966,85.4,7,Satkholal,KNA,6075,Lh. Angno,INC(I),3251,H. T. Thungam,JNP,3133,2824,15.72,Lok Dhaba (ECI),official
+AC-MN-1974-042,mn,Manipur,1980,3,0,42,Tengnoupal,Scheduled Tribes,1,17990,14351,79.8,6,Jainson Haokip,KNA,5055,K. Leithil,INC(I),3512,R. Koshang,IND,2535,1543,10.75,Lok Dhaba (ECI),official
+AC-MN-1974-043,mn,Manipur,1980,3,0,43,Phungyar,Scheduled Tribes,1,15521,11661,75.1,5,Rishang Keishing,INC(I),5440,M. C. Ngathingkhui,JNP,3045,K. Prongo,IND,2281,2395,20.54,Lok Dhaba (ECI),official
+AC-MN-1974-044,mn,Manipur,1980,3,0,44,Ukhrul,Scheduled Tribes,1,16693,12657,75.8,4,Yangmaso Shaiza,JNP,6191,S. Zingthan,INC(I),5040,S. W. Tharmi,IND,1315,1151,9.09,Lok Dhaba (ECI),official
+AC-MN-1974-045,mn,Manipur,1980,3,0,45,Chingai,Scheduled Tribes,1,17555,13499,76.9,4,Somi A. Shimray,JNP,5472,P. Pater,IND,5060,Standhope Muivah,INC(I),2715,412,3.05,Lok Dhaba (ECI),official
+AC-MN-1974-046,mn,Manipur,1980,3,0,46,Saikul,Scheduled Tribes,1,17484,12811,73.3,10,Holkholet Khongsai,INC(U),2456,K. S. Seiboy,KNA,2136,John,IND,1884,320,2.5,Lok Dhaba (ECI),official
+AC-MN-1974-047,mn,Manipur,1980,3,0,47,Karong,Scheduled Tribes,1,20441,16686,81.6,4,Vio,IND,6057,K. S. Bengamin Banee,JNP,4407,Th. Liba,IND,3794,1650,9.89,Lok Dhaba (ECI),official
+AC-MN-1974-048,mn,Manipur,1980,3,0,48,Mao,Scheduled Tribes,1,21578,19110,88.6,4,Soshow Lorho,INC(I),6897,Kh. Thekho,JNP,5576,Mahrili Ashiho,IND,5315,1321,6.91,Lok Dhaba (ECI),official
+AC-MN-1974-049,mn,Manipur,1980,3,0,49,Tadubi,Scheduled Tribes,1,19270,15754,81.8,4,Luikang,IND,5218,Haokholet,MPP,3907,James Lokho,INC(I),3558,1311,8.32,Lok Dhaba (ECI),official
+AC-MN-1974-050,mn,Manipur,1980,3,0,50,Kangpokpi,,1,12838,11115,86.6,4,Kishore Thapa,INC(I),5353,Taokhosli Kipgen,IND,3233,Paokhothang,IND,2335,2120,19.07,Lok Dhaba (ECI),official
+AC-MN-1974-051,mn,Manipur,1980,3,0,51,Saitu,Scheduled Tribes,1,17149,14102,82.2,9,L. S. John,IND,2615,Althing (Lhingjaneng),JNP,2496,Paokhosei,INC(U),2334,119,0.84,Lok Dhaba (ECI),official
+AC-MN-1974-052,mn,Manipur,1980,3,0,52,Tamei,Scheduled Tribes,1,15413,11667,75.7,4,I. D. Dijuanang,INC(I),5211,Ilunang,IND,3054,N. Paubau,JNP,2847,2157,18.49,Lok Dhaba (ECI),official
+AC-MN-1974-053,mn,Manipur,1980,3,0,53,Tamenglong,Scheduled Tribes,1,12944,9205,71.1,6,K. Huriang,IND,3318,Phenrong,JNP,2043,T. P. Kiulengpau,IND,1196,1275,13.85,Lok Dhaba (ECI),official
+AC-MN-1974-054,mn,Manipur,1980,3,0,54,Nungba,Scheduled Tribes,1,12280,9223,75.1,5,Saikhangam,IND,2905,Jangamlung,JNP,2168,G. Gaingam,IND,2064,737,7.99,Lok Dhaba (ECI),official
+AC-MN-1974-055,mn,Manipur,1980,3,0,55,Tipaimukh,Scheduled Tribes,1,11172,9002,80.6,3,Mgurdinglien,INC(I),3872,Selkai Hrangchal,IND,3556,Hmangkhum Joute,IND,1574,316,3.51,Lok Dhaba (ECI),official
+AC-MN-1974-056,mn,Manipur,1980,3,0,56,Thanlon,Scheduled Tribes,1,13496,10553,78.2,3,Phungzathang,INC(I),5264,Thangkhangin,IND,3344,T. Sangkhum,INC(U),1945,1920,18.19,Lok Dhaba (ECI),official
+AC-MN-1974-057,mn,Manipur,1980,3,0,57,Henglep,Scheduled Tribes,1,15784,12820,81.2,9,Holkhomang,IND,3233,Mangkhothong,INC(I),3091,Khaijang Haockip,IND,1728,142,1.11,Lok Dhaba (ECI),official
+AC-MN-1974-058,mn,Manipur,1980,3,0,58,Churachandpur,Scheduled Tribes,1,14119,10943,77.5,5,K. Vungzalian,IND,4431,Baukholal Thangjem,INC(I),3231,C. Rokhuma,IND,2526,1200,10.97,Lok Dhaba (ECI),official
+AC-MN-1974-059,mn,Manipur,1980,3,0,59,Saikot,Scheduled Tribes,1,16126,13142,81.5,12,Ngulkhohau,IND,3719,T. Kholly,IND,2814,Thangkhosei Haokip,KNA,2335,905,6.89,Lok Dhaba (ECI),official
+AC-MN-1974-060,mn,Manipur,1980,3,0,60,Singhat,Scheduled Tribes,1,14163,11251,79.4,6,Thangkhanlal,INC(I),3701,Haulianthang,INC(U),3365,S. Lianzakap,KNA,1750,336,2.99,Lok Dhaba (ECI),official
+AC-MN-1974-053,mn,Manipur,1981,,1,53,Tamenglong,Scheduled Tribes,1,12944,10011,77.3,3,J. Panmei,IND,3654,N. Pamei,INC(I),3239,Penrong,IND,3118,415,4.15,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MN-1974-001,mn,Manipur,1984,12,0,1,Khundrakpam,,1,15120,11380,75.3,10,Lairellakpam Lala,IND,2797,Konsam Tomba Singh,INC,2263,Langoljam Tikendra,IND,1764,534,4.69,Lok Dhaba (ECI),official
+AC-MN-1974-002,mn,Manipur,1984,12,0,2,Heingang,,1,15274,13275,86.9,10,Waikhom Jagor,INC,3795,Thoudam Kumar,MRP,2967,Longjam Ningthemjao,IND,2579,828,6.24,Lok Dhaba (ECI),official
+AC-MN-1974-003,mn,Manipur,1984,12,0,3,Khurai,,1,17016,14346,84.3,10,Atomba Ngairangbamcha,IND,3345,Ningthoujam Radhamuhon,INC,2344,Laishram Sotinkumar,CPI,2014,1001,6.98,Lok Dhaba (ECI),official
+AC-MN-1974-004,mn,Manipur,1984,12,0,4,Khetrigao,,1,16634,13672,82.2,11,Muhammddin Shah,INC,4027,Wangkhem Basantkumar,IC(S),2719,Thingbaijam Nongyai,CPI,1948,1308,9.57,Lok Dhaba (ECI),official
+AC-MN-1974-005,mn,Manipur,1984,12,0,5,Thongju,,1,15635,13840,88.5,11,Nameirakpam Bisheshwor,IND,4517,Waikhom Tolen,MRP,2412,Shanglakpam Brajagopal Sharma,INC,2076,2105,15.21,Lok Dhaba (ECI),official
+AC-MN-1974-006,mn,Manipur,1984,12,0,6,Keirao,,1,15881,14082,88.7,7,Abdul Matlib,INC,2990,Konthoujam Rajmani Singh,IND,2900,Jalaluddin,MRP,2771,90,0.64,Lok Dhaba (ECI),official
+AC-MN-1974-007,mn,Manipur,1984,12,0,7,Andro,,1,18975,17227,90.8,5,Loitongbam Amujou,INC,7005,Asraf Ali,JNP,4818,Salam Chandrasingh,MRP,4549,2187,12.7,Lok Dhaba (ECI),official
+AC-MN-1974-008,mn,Manipur,1984,12,0,8,Lamlai,,1,15199,12170,80.1,7,Yumkhaibam Kerani Singh,INC,5218,Pheiroijam Parijat,CPI,3806,Chabungbam Khomei,IND,1374,1412,11.6,Lok Dhaba (ECI),official
+AC-MN-1974-009,mn,Manipur,1984,12,0,9,Thangmeiband,,1,17478,13025,74.5,6,Koijam Radhabinod Singh,INC,5826,Ningthoujam Benoy Singh,IND,3281,Ng. Ibochouba Singh,IND,2061,2545,19.54,Lok Dhaba (ECI),official
+AC-MN-1974-010,mn,Manipur,1984,12,0,10,Uripok,,1,11763,9056,77.0,6,Paonam Achou Singh,INC,2883,T. Gunadhwaja Singh,IND,2469,L. Rachumani Singh,BJP,1717,414,4.57,Lok Dhaba (ECI),official
+AC-MN-1974-011,mn,Manipur,1984,12,0,11,Sagolband,,1,14858,11285,76.0,11,Salam Damodar,IND,2562,M. Kumar,MRP,2073,Wahengbam Sarat,IND,1821,489,4.33,Lok Dhaba (ECI),official
+AC-MN-1974-012,mn,Manipur,1984,12,0,12,Keisamthong,,1,17189,13893,80.8,6,Laishom Lalit,INC,5196,R. K. Ranabir,JNP,4571,Laishram Manaobi,MRP,1784,625,4.5,Lok Dhaba (ECI),official
+AC-MN-1974-013,mn,Manipur,1984,12,0,13,Singjamei,,1,13151,11360,86.4,4,Rengbam Tompok Singh,INC,4860,Thokhom Chandrsekhar,JNP,3278,Thounaojam Kulabidhu Singh,MRP,2965,1582,13.93,Lok Dhaba (ECI),official
+AC-MN-1974-014,mn,Manipur,1984,12,0,14,Yaiskul,,1,15033,12176,81.0,7,R. K. Dorendra,INC,5157,Ayekpam Biramangol,IND,2796,Gurumayum Joykumar Sharma,MRP,1651,2361,19.39,Lok Dhaba (ECI),official
+AC-MN-1974-015,mn,Manipur,1984,12,0,15,Wangkhei,,1,21836,16145,73.9,5,Yumkham Erabot,INC,7901,Ahmed Dullah Mirza,IND,6599,Laishram Gokulchandra Singh,MRP,1114,1302,8.06,Lok Dhaba (ECI),official
+AC-MN-1974-016,mn,Manipur,1984,12,0,16,Sekmai,Scheduled Castes,1,13822,11188,80.9,3,Khangembam Leirijao,INC,4976,Khwai Rakpam Chaoba,MRP,3911,Khwairakpam Angang Jao,IND,2301,1065,9.52,Lok Dhaba (ECI),official
+AC-MN-1974-017,mn,Manipur,1984,12,0,17,Lamsang,,1,16325,14305,87.6,5,Mutum Deven,IND,6181,Phuritsabam Sagor,IND,3259,Khundongbam Jugeshwor,CPI,2746,2922,20.43,Lok Dhaba (ECI),official
+AC-MN-1974-018,mn,Manipur,1984,12,0,18,Konthoujam,,1,16269,14470,88.9,6,Henam Lokhon Singh,INC,3449,Heikqujam Thoithdi Singh,IND,3270,Irom Chaoba Singh,CPI,2691,179,1.24,Lok Dhaba (ECI),official
+AC-MN-1974-019,mn,Manipur,1984,12,0,19,Patsoi,,1,15766,13051,82.8,6,Leishangthem Chandramani,INC,3792,Nongthombam Ibomcha Singh,IND,2474,S. Indrajit Singh,MRP,2220,1318,10.1,Lok Dhaba (ECI),official
+AC-MN-1974-020,mn,Manipur,1984,12,0,20,Langthabal,,1,14257,11970,84.0,2,O. Joy Singh,MRP,7203,R. K. Bimol,INC,4767,,,,2436,20.35,Lok Dhaba (ECI),official
+AC-MN-1974-021,mn,Manipur,1984,12,0,21,Naoriya Pakhanglakpa,,1,17958,15990,89.0,5,Wahengbam Angou,INC,5033,Akoijam Ibobi,MRP,4130,Akoijam Lanngam,LKD,3478,903,5.65,Lok Dhaba (ECI),official
+AC-MN-1974-022,mn,Manipur,1984,12,0,22,Wangoi,,1,14181,12373,87.2,3,Wahengbam Nipamacha,JNP,6435,Chungkham Rajmohon,INC,5583,Y. Birendra,IND,355,852,6.89,Lok Dhaba (ECI),official
+AC-MN-1974-023,mn,Manipur,1984,12,0,23,Mayang Imphal,,1,18413,15008,81.5,4,Meinam Nilachandra Singh,JNP,5426,Khumukcham Amutombi,INC,4957,Abdul Latip,MRP,4495,469,3.12,Lok Dhaba (ECI),official
+AC-MN-1974-024,mn,Manipur,1984,12,0,24,Nambol,,1,16494,15200,92.2,4,Chaoba,INC,4916,Hidangmayum Shyakishor Sharma,IND,4870,Nameirakpam Chandreshwor Singh,MRP,3685,46,0.3,Lok Dhaba (ECI),official
+AC-MN-1974-025,mn,Manipur,1984,12,0,25,Oinam,,1,14795,13634,92.2,4,Keisham Bira Singh,INC,7415,Yumnam Yaima Singh,IND,5809,Laishram Khedajit Singh,BJP,354,1606,11.78,Lok Dhaba (ECI),official
+AC-MN-1974-026,mn,Manipur,1984,12,0,26,Bishenpur,,1,15119,13839,91.5,5,Thiyam Udhop Singh,IND,3584,R. K. Dhanachandra Singh,JNP,3324,Khundrakpam Pulinkant Singh,INC,3050,260,1.88,Lok Dhaba (ECI),official
+AC-MN-1974-027,mn,Manipur,1984,12,0,27,Moirang,,1,19385,16301,84.1,5,M. Koireng Singh,JNP,4660,Md. Heshamuddin,MRP,4634,M. Mangi Singh,IND,3377,26,0.16,Lok Dhaba (ECI),official
+AC-MN-1974-028,mn,Manipur,1984,12,0,28,Thanga,,1,12132,10822,89.2,5,Heisnam Sanayaima Singh,IND,2628,Salam Ibohal Singh,IND,2529,Haobijam Kangjamba Singh,INC,2485,99,0.91,Lok Dhaba (ECI),official
+AC-MN-1974-029,mn,Manipur,1984,12,0,29,Kumbi,,1,14385,12598,87.6,12,Sanasam Bira Singh,IND,2615,Khangembam Manimohan Singh,INC,2045,Ningthoujam Mangi Singh,CPI,1979,570,4.52,Lok Dhaba (ECI),official
+AC-MN-1974-030,mn,Manipur,1984,12,0,30,Lilong,,1,17701,15062,85.1,5,Allaudin,MRP,4369,Md. Hellaluddin Khan,INC,4041,Habibur Rhaman,JNP,3439,328,2.18,Lok Dhaba (ECI),official
+AC-MN-1974-031,mn,Manipur,1984,12,0,31,Thoubal,,1,18324,15714,85.8,5,Leitanthem Tomba,JNP,5316,Thoudam Krishna,INC,4050,Akoijam Ibomcha,MRP,3247,1266,8.06,Lok Dhaba (ECI),official
+AC-MN-1974-032,mn,Manipur,1984,12,0,32,Wangkhem,,1,17891,15640,87.4,9,Nahakpam Nimai Chand Luwang,IND,4193,Ibotonm Mazid,MRP,3119,Konsam Gulap,INC,2620,1074,6.87,Lok Dhaba (ECI),official
+AC-MN-1974-033,mn,Manipur,1984,12,0,33,Heirok,,1,16255,14219,87.5,3,Moirangthem Ibotombitombi,INC,6274,Nongmeikapam Nilakamal,IND,5405,Laishram Krishna,MRP,2540,869,6.11,Lok Dhaba (ECI),official
+AC-MN-1974-034,mn,Manipur,1984,12,0,34,Wangjing Tentha,,1,17570,15346,87.3,9,Moirangthem Narsing,CPI,3079,Sapem Ibomcha,IND,2599,Sagolsem Ibomchoubi Singh,MRP,2164,480,3.13,Lok Dhaba (ECI),official
+AC-MN-1974-035,mn,Manipur,1984,12,0,35,Khangabo,,1,17721,16042,90.5,7,Okram Ibobi Singh,IND,4157,M. Borojao,IND,3303,Thokchom Achouba,CPI,3020,854,5.32,Lok Dhaba (ECI),official
+AC-MN-1974-036,mn,Manipur,1984,12,0,36,Wabgai,,1,16664,14629,87.8,7,Ma Yengbam Manihar,IND,3046,Naorem Mohandas,IND,2954,Abdul Salam,MRP,2243,92,0.63,Lok Dhaba (ECI),official
+AC-MN-1974-037,mn,Manipur,1984,12,0,37,Kakching,,1,15170,13365,88.1,4,Yengkhom Thambal,IND,4741,Kshetri Iraoji,CPI,3885,Nongmaithem Nimai,INC,3661,856,6.4,Lok Dhaba (ECI),official
+AC-MN-1974-038,mn,Manipur,1984,12,0,38,Hiyanglam,,1,16051,13358,83.2,7,Elangbam Biramani,INC,3831,Maibam Kunjo,IND,3651,Huidrom Rajbabu,IC(S),3020,180,1.35,Lok Dhaba (ECI),official
+AC-MN-1974-039,mn,Manipur,1984,12,0,39,Sugnoo,,1,15820,14259,90.1,5,Mayanglambam Babu,INC,4178,Loitongbam Ibomcha,IND,3101,Mayenglambam Nilasing,CPI,2934,1077,7.55,Lok Dhaba (ECI),official
+AC-MN-1974-040,mn,Manipur,1984,12,0,40,Jiribam,,1,16176,12358,76.4,8,Devendra,INC,7172,S. Bijoy,IND,4360,Abdul Jabar Khan,IND,424,2812,22.75,Lok Dhaba (ECI),official
+AC-MN-1974-041,mn,Manipur,1984,12,0,41,Chandel,Scheduled Tribes,1,22548,20579,91.3,8,H. T. Thungam,IND,4535,Paokhhang,KNA,4110,Behring,IC(S),3874,425,2.07,Lok Dhaba (ECI),official
+AC-MN-1974-042,mn,Manipur,1984,12,0,42,Tengnoupal,Scheduled Tribes,1,20986,18130,86.4,4,Jainson Haokip,IND,7525,Morung Makunga,INC,6885,K. Leithil,MRP,3671,640,3.53,Lok Dhaba (ECI),official
+AC-MN-1974-043,mn,Manipur,1984,12,0,43,Phungyar,Scheduled Tribes,1,17553,12850,73.2,3,Rishang Keishing,INC,6881,A. Stephen,IC(S),5389,Ngathingkhui,IND,580,1492,11.61,Lok Dhaba (ECI),official
+AC-MN-1974-044,mn,Manipur,1984,12,0,44,Ukhrul,Scheduled Tribes,1,20397,16068,78.8,6,A. S. Arthur,IND,3916,Lungshim Shaiza,IND,3871,S. Zingthan,INC,3418,45,0.28,Lok Dhaba (ECI),official
+AC-MN-1974-045,mn,Manipur,1984,12,0,45,Chingai,Scheduled Tribes,1,19776,15861,80.2,6,R. V. Mingthing,INC,5348,J. Khathing,IND,5296,Somi A. Shimary,MRP,3238,52,0.33,Lok Dhaba (ECI),official
+AC-MN-1974-046,mn,Manipur,1984,12,0,46,Saikul,Scheduled Tribes,1,19657,18106,92.1,7,Holkholet Khongsai,IND,6515,Ramthing Hungy,INC,3418,John,IND,2546,3097,17.1,Lok Dhaba (ECI),official
+AC-MN-1974-047,mn,Manipur,1984,12,0,47,Karong,Scheduled Tribes,1,25274,23246,92.0,4,Benjamin Banee,IND,7370,R. Vio,IND,7213,S. P. Henry,IND,4811,157,0.68,Lok Dhaba (ECI),official
+AC-MN-1974-048,mn,Manipur,1984,12,0,48,Mao,Scheduled Tribes,1,25167,23039,91.5,6,Lorho,INC,7841,Puni Beso,IND,7705,Kh. Thekho,IND,4420,136,0.59,Lok Dhaba (ECI),official
+AC-MN-1974-049,mn,Manipur,1984,12,0,49,Tadubi,Scheduled Tribes,1,24047,22034,91.6,4,N. G. Luikang,INC,8163,Hangzing,IND,7086,S. Adani,IND,3542,1077,4.89,Lok Dhaba (ECI),official
+AC-MN-1974-050,mn,Manipur,1984,12,0,50,Kangpokpi,,1,17200,15942,92.7,7,Kishore Thapa,IND,6782,Thangkholet Kipgen,IND,3686,Seikam,IND,3582,3096,19.42,Lok Dhaba (ECI),official
+AC-MN-1974-051,mn,Manipur,1984,12,0,51,Saitu,Scheduled Tribes,1,21138,19134,90.5,8,S. L. Paokhosei,INC,5146,Jampao Haokip,KNA,3957,L. S. John,IND,2974,1189,6.21,Lok Dhaba (ECI),official
+AC-MN-1974-052,mn,Manipur,1984,12,0,52,Tamei,Scheduled Tribes,1,18681,14729,78.8,7,I. D. Dijuanang,IND,5455,N. Pouhe,INC,3259,Chungthang,KNA,2503,2196,14.91,Lok Dhaba (ECI),official
+AC-MN-1974-053,mn,Manipur,1984,12,0,53,Tamenglong,Scheduled Tribes,1,14154,11401,80.5,6,Jangamlung Panmei,INC,5035,Ningthan Panmei,IND,2420,G. Phenrong,IND,1770,2615,22.94,Lok Dhaba (ECI),official
+AC-MN-1974-054,mn,Manipur,1984,12,0,54,Nungba,Scheduled Tribes,1,14532,11992,82.5,2,Gaikhangam,INC,6484,Gangmumei,IND,5508,,,,976,8.14,Lok Dhaba (ECI),official
+AC-MN-1974-055,mn,Manipur,1984,12,0,55,Tipaimukh,Scheduled Tribes,1,11491,9581,83.4,3,Ngurdinglien,IND,3961,Selkai Hrangchal,INC,3630,Chaltonlien,IND,1990,331,3.45,Lok Dhaba (ECI),official
+AC-MN-1974-056,mn,Manipur,1984,12,0,56,Thanlon,Scheduled Tribes,1,13975,11328,81.1,5,Phungzathang,INC,4801,N. Gouzagin,IND,2979,Thangkhangin,IND,2650,1822,16.08,Lok Dhaba (ECI),official
+AC-MN-1974-057,mn,Manipur,1984,12,0,57,Henglep,Scheduled Tribes,1,15339,13736,89.5,8,Sehpu,IND,6216,Holkhmoang,INC,4916,Khaikap,IND,1549,1300,9.46,Lok Dhaba (ECI),official
+AC-MN-1974-058,mn,Manipur,1984,12,0,58,Churachandpur,Scheduled Tribes,1,16568,12622,76.2,9,J. F. Rothangliana,KNA,2797,K. Vungzalian,INC,2707,Haokholal Thangjom,IND,2276,90,0.71,Lok Dhaba (ECI),official
+AC-MN-1974-059,mn,Manipur,1984,12,0,59,Saikot,Scheduled Tribes,1,15330,13861,90.4,3,Ngulkhohao,MRP,5005,Lala Khobung,IND,4856,K. Lalkhopaokom,INC,4000,149,1.07,Lok Dhaba (ECI),official
+AC-MN-1974-060,mn,Manipur,1984,12,0,60,Singhat,Scheduled Tribes,1,14181,12595,88.8,4,T. Gouzadou,INC,6567,Thangkhanlal,IND,4683,Goukhenpau,IND,1140,1884,14.96,Lok Dhaba (ECI),official
+AC-MN-1974-011,mn,Manipur,1988,,1,11,Sagolband,,1,14858,14019,94.3,2,R. K. Jaichandra,INC,11939,M. K. Singh,MPP,2080,,,,9859,70.33,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MN-1974-003,mn,Manipur,1990,12,0,3,Khurai,,1,20213,17641,87.3,7,Chandam Manihar Singh,MPP,6111,Atomba Nrairanbomcha,ICS(SCS),5344,Laishram Sotinkumar,CPI,3466,767,4.35,Lok Dhaba (ECI),official
+AC-MN-1974-006,mn,Manipur,1990,12,0,6,Keirao,,1,19461,18310,94.1,5,Hidam Bidur Singh,JD,7034,Konthoujam Rajmani Singh,ICS(SCS),4289,Jalaludin,MPP,3797,2745,14.99,Lok Dhaba (ECI),official
+AC-MN-1974-007,mn,Manipur,1990,12,0,7,Andro,,1,21586,19996,92.6,3,L. Amujou,INC,7776,Salam Chandra Singh,MPP,6724,Naoram Binoykumar Singh,JD,5496,1052,5.26,Lok Dhaba (ECI),official
+AC-MN-1974-008,mn,Manipur,1990,12,0,8,Lamlai,,1,19035,16222,85.2,5,Pheiroijam Parijat,CPI,4817,Kshetrimayum Biren Singh,MPP,4669,Y. Kerani Singh,NPP,2912,148,0.91,Lok Dhaba (ECI),official
+AC-MN-1974-009,mn,Manipur,1990,12,0,9,Thangmeiband,,1,20499,16562,80.8,3,Ngangbam Kumarjit,MPP,9885,Koijam Radhabinod,INC,6476,Gurumayum Nimaichand Sharma,JD,201,3409,20.58,Lok Dhaba (ECI),official
+AC-MN-1974-010,mn,Manipur,1990,12,0,10,Uripok,,1,14559,11929,81.9,6,T. Gunadhwaja Singh,INC,4159,Achou Singh Paonam,ICS(SCS),3324,Nameirakpam Nodiya Chand Singh,MPP,2904,835,7.0,Lok Dhaba (ECI),official
+AC-MN-1974-011,mn,Manipur,1990,12,0,11,Sagolband,,1,18509,14810,80.0,3,R. K. Jaichandra,INC,7443,M. Kumar,MPP,5795,Salam Damudor,JD,1572,1648,11.13,Lok Dhaba (ECI),official
+AC-MN-1974-012,mn,Manipur,1990,12,0,12,Keisamthong,,1,20029,17091,85.3,5,Raj Kumar Ranbir,MPP,6987,Lai Som Lalit Singh,INC,6061,R. K. Mukhra Devi,ICS(SCS),2091,926,5.42,Lok Dhaba (ECI),official
+AC-MN-1974-013,mn,Manipur,1990,12,0,13,Singjamei,,1,15795,13747,87.0,3,Irengbam Tompok Singh,INC,6915,Haobam Bhuban Singh,MPP,6689,Gurumayum Molecule Sharma,JD,143,226,1.64,Lok Dhaba (ECI),official
+AC-MN-1974-014,mn,Manipur,1990,12,0,14,Yaiskul,,1,17863,15762,88.2,3,R. K. Dorendra,INC,6708,Elangbam Kunjeswar,JD,5047,G. Joykumar Sharma,MPP,4007,1661,10.54,Lok Dhaba (ECI),official
+AC-MN-1974-015,mn,Manipur,1990,12,0,15,Wangkhei,,1,26737,20493,76.7,4,Haobam Borobabu,MPP,11487,Yumkham Erabot,INC,8758,Yumkham Nandakiswor,BJP,132,2729,13.32,Lok Dhaba (ECI),official
+AC-MN-1974-016,mn,Manipur,1990,12,0,16,Sekmai,Scheduled Castes,1,15978,14240,89.1,4,Ningthoujam Biren,INC,4188,Khwirakpam Chaoba,MPP,3823,Khwairakpam Angangjao,JD,3310,365,2.56,Lok Dhaba (ECI),official
+AC-MN-1974-017,mn,Manipur,1990,12,0,17,Lamsang,,1,18727,17033,91.0,5,Deven,MPP,5454,Ph. Sagar Singh,JD,4995,H. Kwaklei,CPI,2886,459,2.69,Lok Dhaba (ECI),official
+AC-MN-1974-018,mn,Manipur,1990,12,0,18,Konthoujam,,1,18244,17727,97.2,3,Heigrujam Thoithoi,MPP,8817,Henam Lokhon,INC,6734,Irom. Chaoba,CPI,2176,2083,11.75,Lok Dhaba (ECI),official
+AC-MN-1974-019,mn,Manipur,1990,12,0,19,Patsoi,,1,20622,18268,88.6,4,N. Ibomcha,ICS(SCS),9103,L. Chadramani,INC,6854,S. Indrajit,MPP,1361,2249,12.31,Lok Dhaba (ECI),official
+AC-MN-1974-022,mn,Manipur,1990,12,0,22,Wangoi,,1,16091,15003,93.2,6,Nipamacha Singh,ICS(SCS),4645,Chungkham Rajmohon,INC,3895,Oinam Jugindro Singh,MPP,3268,750,5.0,Lok Dhaba (ECI),official
+AC-MN-1974-023,mn,Manipur,1990,12,0,23,Mayang Imphal,,1,22198,19308,87.0,3,Khumujam Amutombi Singh,JD,7907,Meinam Nilachandra Singh,INC,6301,Md. Abdul Latif,MPP,5100,1606,8.32,Lok Dhaba (ECI),official
+AC-MN-1974-024,mn,Manipur,1990,12,0,24,Nambol,,1,19365,17911,92.5,5,Th. Chaoba Singh,INC,8759,Hidangmayum Shyamkishwar Sharma,ICS(SCS),4939,Nameirakpam Chandreshwor Singh,MPP,4177,3820,21.33,Lok Dhaba (ECI),official
+AC-MN-1974-025,mn,Manipur,1990,12,0,25,Oinam,,1,17309,15905,91.9,4,Keisham Bira Singh,INC,6047,Yumnam Yaima Singh,MPP,4944,Thoudam Ibohal Singh,ICS(SCS),3302,1103,6.93,Lok Dhaba (ECI),official
+AC-MN-1974-026,mn,Manipur,1990,12,0,26,Bishenpur,,1,18755,16926,90.2,6,Khundrakpam Jibon Singh,JD,4654,Khundrakpam Pulinkant Singh,BJP,3876,Thiyam Udhob Singh,INC,3856,778,4.6,Lok Dhaba (ECI),official
+AC-MN-1974-027,mn,Manipur,1990,12,0,27,Moirang,,1,23826,20036,84.1,8,Mairembam Koireng Singh,INC,3779,Hemam Bir Singh,IND,3574,Laishram Kerani Singh,JD,3407,205,1.02,Lok Dhaba (ECI),official
+AC-MN-1974-028,mn,Manipur,1990,12,0,28,Thanga,,1,14722,13128,89.2,5,Salam Ibohal Singh,MPP,3210,Heisnam Sanayaima Singh,INC,2845,Haobijam Kangjamba Singh,BJP,2786,365,2.78,Lok Dhaba (ECI),official
+AC-MN-1974-029,mn,Manipur,1990,12,0,29,Kumbi,,1,17537,14884,84.9,6,Ningthoujam Mangi,CPI,3758,Sanasam Bira Singh,INC,3451,Khangembam Manimohon Singh,JD,2903,307,2.06,Lok Dhaba (ECI),official
+AC-MN-1974-030,mn,Manipur,1990,12,0,30,Lilong,,1,17248,16043,93.0,4,Md. Helaluddin,INC,8814,Alauddin,MPP,7178,Asem Amuba Singh,IND,38,1636,10.2,Lok Dhaba (ECI),official
+AC-MN-1974-031,mn,Manipur,1990,12,0,31,Thoubal,,1,21277,19317,90.8,2,Thoudam Krishna,JD,9956,Leitanthem Toma,INC,9361,,,,595,3.08,Lok Dhaba (ECI),official
+AC-MN-1974-032,mn,Manipur,1990,12,0,32,Wangkhem,,1,19410,18317,94.4,3,Nimaichand Luwang,INC,11022,Nong Thombam Shamu,MPP,6875,Pangabam Ibothoi,IND,420,4147,22.64,Lok Dhaba (ECI),official
+AC-MN-1974-033,mn,Manipur,1990,12,0,33,Heirok,,1,20598,18462,89.6,4,Nongmeikapam Komon Singh,JD,8207,Moirangthem Ibotombi,INC,7566,Laishram Krishna Das Singh,MPP,1716,641,3.47,Lok Dhaba (ECI),official
+AC-MN-1974-034,mn,Manipur,1990,12,0,34,Wangjing Tentha,,1,21692,19239,88.7,5,Moirang Them Narsing,CPI,6078,Moirangthem Hemanta,INC,5409,Sagolsem Ibochoubi Singh,IND,3774,669,3.48,Lok Dhaba (ECI),official
+AC-MN-1974-035,mn,Manipur,1990,12,0,35,Khangabo,,1,22192,20787,93.7,5,Okram Ibobi,INC,7320,Moirangthem Borajao,MPP,4998,Maibam Tomba,IND,4748,2322,11.17,Lok Dhaba (ECI),official
+AC-MN-1974-036,mn,Manipur,1990,12,0,36,Wabgai,,1,18181,17124,94.2,5,Mayengbam Manihar,INC,4757,Abdul Salam,MPP,4553,Naorem Mohendro,JD,3992,204,1.19,Lok Dhaba (ECI),official
+AC-MN-1974-037,mn,Manipur,1990,12,0,37,Kakching,,1,19108,16141,84.5,5,N. Nimai Singh,INC,7963,Ksh. Irabot,CPI,6264,Y. Thambal,JD,1786,1699,10.53,Lok Dhaba (ECI),official
+AC-MN-1974-038,mn,Manipur,1990,12,0,38,Hiyanglam,,1,16481,14630,88.8,5,Elangbam Biramani,INC,5047,Maibam Kunjo Singh,JD,4904,Huidrom Rajbapu,IND,3130,143,0.98,Lok Dhaba (ECI),official
+AC-MN-1974-039,mn,Manipur,1990,12,0,39,Sugnoo,,1,20292,17745,87.5,5,Loitongbam Ibomcha Singh,JD,7708,Mayengbam Babu Singh,INC,5468,Khumukcham Sanayaima,CPI,3502,2240,12.62,Lok Dhaba (ECI),official
+AC-MN-1974-040,mn,Manipur,1990,12,0,40,Jiribam,,1,21015,16545,78.7,4,Th. Devendra,INC,8069,Habib Ali Laskar,JD,3760,Z. Biren,MPP,3280,4309,26.04,Lok Dhaba (ECI),official
+AC-MN-1974-041,mn,Manipur,1990,12,0,41,Chandel,Scheduled Tribes,1,27808,26182,94.2,7,Bd. Behring,JD,6653,Ht. Thungam,INC,6633,Paokhohang Haokip,ICS(SCS),5793,20,0.08,Lok Dhaba (ECI),official
+AC-MN-1974-042,mn,Manipur,1990,12,0,42,Tengnoupal,Scheduled Tribes,1,23666,21273,89.9,6,W. Morung Makunga,INC,11626,Paokholun Haokip,ICS(SCS),2981,Jainson H,KNA,2371,8645,40.64,Lok Dhaba (ECI),official
+AC-MN-1974-043,mn,Manipur,1990,12,0,43,Phungyar,Scheduled Tribes,1,21346,17627,82.6,5,Rishang Keishing,INC,6798,N. Solomon,ICS(SCS),4462,Ngathingkhui Hungyo,JD,4107,2336,13.25,Lok Dhaba (ECI),official
+AC-MN-1974-044,mn,Manipur,1990,12,0,44,Ukhrul,Scheduled Tribes,1,21027,17858,84.9,4,Hangmi Shaiza,JD,7922,A. S. Arthur,INC,6828,Kongsui Luithui,MPP,2988,1094,6.13,Lok Dhaba (ECI),official
+AC-MN-1974-045,mn,Manipur,1990,12,0,45,Chingai,Scheduled Tribes,1,28011,23106,82.5,5,Somi A. Shimray,MPP,6180,Mashangthei Horam,INC,6174,R. Ngalengai,JD,6003,6,0.03,Lok Dhaba (ECI),official
+AC-MN-1974-046,mn,Manipur,1990,12,0,46,Saikul,Scheduled Tribes,1,24207,21787,90.0,7,Chungkhokai,ICS(SCS),8508,Holkholet Khongsai,INC,5023,Paojakhup,BJP,2856,3485,16.0,Lok Dhaba (ECI),official
+AC-MN-1974-047,mn,Manipur,1990,12,0,47,Karong,Scheduled Tribes,1,31516,30433,96.6,3,K. S. Benjamin Banee,INC,12272,L. Jonathan,JD,10312,R. Vio,MPP,7849,1960,6.44,Lok Dhaba (ECI),official
+AC-MN-1974-048,mn,Manipur,1990,12,0,48,Mao,Scheduled Tribes,1,32457,31715,97.7,4,Lorho,INC,10425,M. Thohrii,ICS(SCS),9576,Kh. Thekho,JD,9212,849,2.68,Lok Dhaba (ECI),official
+AC-MN-1974-049,mn,Manipur,1990,12,0,49,Tadubi,Scheduled Tribes,1,31127,28138,90.4,3,Ng. Luikang,INC,11244,S. Hangzing,ICS(SCS),10675,Kholi,JD,6219,569,2.02,Lok Dhaba (ECI),official
+AC-MN-1974-050,mn,Manipur,1990,12,0,50,Kangpokpi,,1,20400,18515,90.8,8,L. S. John,JD,4529,Shehkhogin Pagin Kipgen,ICS(SCS),4502,Tongkhohao Hangshing,MPP,3770,27,0.15,Lok Dhaba (ECI),official
+AC-MN-1974-051,mn,Manipur,1990,12,0,51,Saitu,Scheduled Tribes,1,22262,20857,93.7,7,Nagamthang Haokip,MPP,8468,S. L. Paokhosei,INC,6829,Sh. Kaipingeou,ICS(SCS),3146,1639,7.86,Lok Dhaba (ECI),official
+AC-MN-1974-052,mn,Manipur,1990,12,0,52,Tamei,Scheduled Tribes,1,22985,21621,94.1,5,I. D. Dijuanang,INC,7725,N. Pauheu,IND,4807,Mangatbou,MPP,4406,2918,13.5,Lok Dhaba (ECI),official
+AC-MN-1974-053,mn,Manipur,1990,12,0,53,Tamenglong,Scheduled Tribes,1,17469,15248,87.3,4,Daisin Pamei,JD,5024,G. Phenrong,INC,3797,Jangamlung Panmei,ICS(SCS),3716,1227,8.05,Lok Dhaba (ECI),official
+AC-MN-1974-054,mn,Manipur,1990,12,0,54,Nungba,Scheduled Tribes,1,16939,15827,93.4,2,Gaikhangam,INC,8235,Gangmumei Kamei,JD,7592,,,,643,4.06,Lok Dhaba (ECI),official
+AC-MN-1974-055,mn,Manipur,1990,12,0,55,Tipaimukh,Scheduled Tribes,1,13270,11299,85.2,2,Selkai Hrangchal,JD,8506,Ngurdinglien,INC,2793,,,,5713,50.56,Lok Dhaba (ECI),official
+AC-MN-1974-056,mn,Manipur,1990,12,0,56,Thanlon,Scheduled Tribes,1,16531,13598,82.3,6,T. Phungzathang,INC,6522,Songchinkhup,JD,5231,Thangkhangin,IND,1687,1291,9.49,Lok Dhaba (ECI),official
+AC-MN-1974-057,mn,Manipur,1990,12,0,57,Henglep,Scheduled Tribes,1,21382,19783,92.5,4,Holkhomang,ICS(SCS),5813,Sehpu,INC,4884,Paokholal,JD,4608,929,4.7,Lok Dhaba (ECI),official
+AC-MN-1974-058,mn,Manipur,1990,12,0,58,Churachandpur,Scheduled Tribes,1,22710,19664,86.6,10,V. Hangkhanlian,NPP,3705,S. Ngulsing,JD,2858,K. Vungzalian,IND,2816,847,4.31,Lok Dhaba (ECI),official
+AC-MN-1974-059,mn,Manipur,1990,12,0,59,Saikot,Scheduled Tribes,1,23509,21147,90.0,5,T. N. Haokip,KNA,7267,Vanlainghak F. Tusing,JD,5770,Nglkhohao,INC,5518,1497,7.08,Lok Dhaba (ECI),official
+AC-MN-1974-060,mn,Manipur,1990,12,0,60,Singhat,Scheduled Tribes,1,19077,17027,89.2,4,Thanghanlal,KNA,6464,T. Gouzadou,INC,4441,Paughuam,ICS(SCS),4440,2023,11.88,Lok Dhaba (ECI),official
+AC-MN-1974-013,mn,Manipur,1991,,1,13,Singjamei,,1,15795,13848,87.7,8,I. H. Singh,INC,4475,H. S. Kumar,MPP,3127,H. B. Singh,BJP,2978,1348,9.73,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MN-1974-025,mn,Manipur,1991,,1,25,Oinam,,1,17309,15755,91.0,5,K. A. Devi,INC,5452,Y. J. Singh,MPP,4831,Th. I. Singh,ICS(SCS),3865,621,3.94,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MN-1974-001,mn,Manipur,1995,2,0,1,Khundrakpam,,1,18146,15585,85.9,6,Konjengbam Binoy,MPP,6440,Lairellakpam Lala Singh,FPM,3341,Thoudam Nilakamal,CPM,1961,3099,19.88,Lok Dhaba (ECI),official
+AC-MN-1974-002,mn,Manipur,1995,2,0,2,Heingang,,1,20025,18411,91.9,8,Wakambam Thoiba Singh,FPM,6225,Yanglem Mangi Singh,IND,3727,Thongam Angoton,SJP(R),3712,2498,13.57,Lok Dhaba (ECI),official
+AC-MN-1974-003,mn,Manipur,1995,2,0,3,Khurai,,1,20929,19284,92.1,9,Ningthoujam Bihari Singh,IND,5452,Laishram Sotinkumar,CPI,4901,Atomba Ngairangbamcha,INC,3043,551,2.86,Lok Dhaba (ECI),official
+AC-MN-1974-004,mn,Manipur,1995,2,0,4,Khetrigao,,1,21900,20684,94.5,5,Basant Kumar Wangkhem,JD,7993,Muhammuddin Shah,INC,7307,Athokpam Lala,CPI,3493,686,3.32,Lok Dhaba (ECI),official
+AC-MN-1974-005,mn,Manipur,1995,2,0,5,Thongju,,1,20590,19106,92.8,8,Dr. Sapam Dhananjoy,MPP,5829,Thingujam Chatukini,JD,5039,Sanglakpam Brajagopal Sharma,INC,3602,790,4.13,Lok Dhaba (ECI),official
+AC-MN-1974-006,mn,Manipur,1995,2,0,6,Keirao,,1,18259,16786,91.9,9,Hidam Bidur Singh,INC,4695,Chingakham Shyamjai Singh,MPP,3095,Abdul Matalip,SJP(R),2491,1600,9.53,Lok Dhaba (ECI),official
+AC-MN-1974-007,mn,Manipur,1995,2,0,7,Andro,,1,21056,19400,92.1,5,Salam Chandra Singh,MPP,7678,Dr. Angou Singh Chingakham,IND,5376,Loitongbam Amujao Singh,INC,5217,2302,11.87,Lok Dhaba (ECI),official
+AC-MN-1974-008,mn,Manipur,1995,2,0,8,Lamlai,,1,18017,16626,92.3,4,Kshetrimayum Biren Singh,MPP,6202,Pheiroijam Parijat,CPI,5135,Khongbantabam Ibomcha Singh,INC,4802,1067,6.42,Lok Dhaba (ECI),official
+AC-MN-1974-009,mn,Manipur,1995,2,0,9,Thangmeiband,,1,20644,16606,80.4,6,Radhabinod Koijam,INC,7666,Ningthoujam Binoy Singh,SAP,5947,Meinam Bharat Singh,BJP,1848,1719,10.35,Lok Dhaba (ECI),official
+AC-MN-1974-010,mn,Manipur,1995,2,0,10,Uripok,,1,15661,13276,84.8,6,N. Nodiachand Singh,MPP,3646,Laishram Nandakumar Singh,FPM,3347,Paonam Achaou Singh,INC,3151,299,2.25,Lok Dhaba (ECI),official
+AC-MN-1974-011,mn,Manipur,1995,2,0,11,Sagolband,,1,18030,14952,82.9,5,Moirangthem Kumar Singh,MPP,5037,Khweirarpam Loken Singh,JD,3515,R. K. Ongbi Sorojini Devi,INC,2678,1522,10.18,Lok Dhaba (ECI),official
+AC-MN-1974-012,mn,Manipur,1995,2,0,12,Keisamthong,,1,20613,18138,88.0,4,R. K. Ranbir,MPP,10091,Laishrom Lalit Singh,INC,7066,Ahanthem Hemchand,BJP,559,3025,16.68,Lok Dhaba (ECI),official
+AC-MN-1974-013,mn,Manipur,1995,2,0,13,Singjamei,,1,16070,13982,87.0,9,Irengbam Hemochandra Singh,INC,5714,Haobam Bhubon Singh,BJP,4821,Huidrom Surendra Kumar,MPP,2311,893,6.39,Lok Dhaba (ECI),official
+AC-MN-1974-014,mn,Manipur,1995,2,0,14,Yaiskul,,1,18617,16303,87.6,6,Elangbam Kunjeswar Singh,BJP,5932,Gurumayum Joykumar Sharma,MPP,5461,Hanjabam Kunjakishor Sharma,INC,2613,471,2.89,Lok Dhaba (ECI),official
+AC-MN-1974-015,mn,Manipur,1995,2,0,15,Wangkhei,,1,25771,21673,84.1,6,Yumkham Erabot,INC,7977,Dr. Haobam Borobabu Singh,MPP,6275,Anohbam Rajen Sharma,JD,3680,1702,7.85,Lok Dhaba (ECI),official
+AC-MN-1974-016,mn,Manipur,1995,2,0,16,Sekmai,Scheduled Castes,1,17638,15631,88.6,4,Ningthoujam Biren,INC,5197,Shri Khwairakpam Chaoba,MPP,4465,Usham Leirijao,IND,3682,732,4.68,Lok Dhaba (ECI),official
+AC-MN-1974-017,mn,Manipur,1995,2,0,17,Lamsang,,1,20163,18909,93.8,8,Sorokhaibam Rajen Singh,INC,4184,Wangkheimayum Brajabidhu Singh,IND,3857,Phuritsabam Shyamo Singh,IND,3167,327,1.73,Lok Dhaba (ECI),official
+AC-MN-1974-018,mn,Manipur,1995,2,0,18,Konthoujam,,1,19616,18131,92.4,5,Henam Lokhon,INC,6313,Heigrujam Thoithoi,MPP,6261,Okram Ibotombi,CPI,5116,52,0.29,Lok Dhaba (ECI),official
+AC-MN-1974-019,mn,Manipur,1995,2,0,19,Patsoi,,1,21881,19730,90.2,7,Leisangthem Chandramani Singh,INC,5787,N. Muhindro Singh,MPP,3742,Leisangthem Thoiren Singh,CPI,3616,2045,10.36,Lok Dhaba (ECI),official
+AC-MN-1974-020,mn,Manipur,1995,2,0,20,Langthabal,,1,17756,16229,91.4,6,K. Babudhon Singh,INC,6674,O. Joy,MPP,6582,H. Somarendrao Singh,SAP,1762,92,0.57,Lok Dhaba (ECI),official
+AC-MN-1974-021,mn,Manipur,1995,2,0,21,Naoriya Pakhanglakpa,,1,22001,20573,93.5,7,A. K. Lanngam,IND,6711,W. Angou Singh,INC,5916,A. K. Ibobi,MPP,5237,795,3.86,Lok Dhaba (ECI),official
+AC-MN-1974-022,mn,Manipur,1995,2,0,22,Wangoi,,1,17036,16289,95.6,5,W. Nipamacha Singh,INC,3868,Y. Mani Singh,FPM,3519,O. Jugindra,MPP,3319,349,2.14,Lok Dhaba (ECI),official
+AC-MN-1974-023,mn,Manipur,1995,2,0,23,Mayang Imphal,,1,18318,17078,93.2,6,M. Nilchandra Singh,INC,5488,Amutombi Khumujam Singh,JD,4541,Abdul Salam,IND,4336,947,5.55,Lok Dhaba (ECI),official
+AC-MN-1974-024,mn,Manipur,1995,2,0,24,Nambol,,1,20771,19499,93.9,5,Nameirakpam Loken,MPP,7003,Th. Chaoba,INC,6521,Kongkham Jadumani,JD,3129,482,2.47,Lok Dhaba (ECI),official
+AC-MN-1974-025,mn,Manipur,1995,2,0,25,Oinam,,1,18218,16943,93.0,6,Yumnam Jiten,MPP,6651,Keisham Apabi Devi,INC,6373,Oinam Tombi,FPM,2416,278,1.64,Lok Dhaba (ECI),official
+AC-MN-1974-026,mn,Manipur,1995,2,0,26,Bishenpur,,1,19695,18417,93.5,8,Govindas Kongthoujam,INC,3766,Khundrakpam Jibon Singh,JD,3550,Khundrakpam Pulinkant,BJP,3258,216,1.17,Lok Dhaba (ECI),official
+AC-MN-1974-027,mn,Manipur,1995,2,0,27,Moirang,,1,24229,22369,92.3,6,Md. Heshamuddin,MPP,5586,Hemam Bir,IND,5204,Laishram Kerani,JD,5109,382,1.71,Lok Dhaba (ECI),official
+AC-MN-1974-028,mn,Manipur,1995,2,0,28,Thanga,,1,15389,14167,92.1,4,Tongbram Mangibabu,JD,4277,Heisnam Sanaima,INC,3414,Salam Ibohal,MPP,3310,863,6.09,Lok Dhaba (ECI),official
+AC-MN-1974-029,mn,Manipur,1995,2,0,29,Kumbi,,1,19046,17505,91.9,6,Ningthoujam Mangi,CPI,4164,Sanasam Bira,INC,3531,Aheibam Angousana,BJP,3164,633,3.62,Lok Dhaba (ECI),official
+AC-MN-1974-030,mn,Manipur,1995,2,0,30,Lilong,,1,18455,16888,91.5,6,Md. Helaluddin Khan,INC,6371,Alauddin,MPP,5369,Abdul Gani,JD,3422,1002,5.93,Lok Dhaba (ECI),official
+AC-MN-1974-031,mn,Manipur,1995,2,0,31,Thoubal,,1,19907,18673,93.8,5,Leitanthem Tomba,MPP,11239,Thoudam Krishna Singh,INC,4860,Puyam Khogendro,CPI,1589,6379,34.16,Lok Dhaba (ECI),official
+AC-MN-1974-032,mn,Manipur,1995,2,0,32,Wangkhem,,1,19103,17773,93.0,3,Dr. Nimai Chand Luwang,INC,7873,Longjam Ibotomba Singh,MPP,6249,Pangabam Munal Singh,SAP,3651,1624,9.14,Lok Dhaba (ECI),official
+AC-MN-1974-033,mn,Manipur,1995,2,0,33,Heirok,,1,19073,17735,93.0,6,Moirangthem Okendro,INC,6456,Nongmeikapam Komol Singh,MPP,5258,Khundongbam Khelendra Singh,CPI,2773,1198,6.76,Lok Dhaba (ECI),official
+AC-MN-1974-034,mn,Manipur,1995,2,0,34,Wangjing Tentha,,1,19676,18200,92.5,5,Moirangthem Hemanta Singh,INC,7638,Moirangthem Nara Singh,CPI,5925,Sagolshem Ibochoubi Singh,SAP,4450,1713,9.41,Lok Dhaba (ECI),official
+AC-MN-1974-035,mn,Manipur,1995,2,0,35,Khangabo,,1,20986,20058,95.6,3,Laishram Jatra Singh,MPP,8021,Okram Ibobi Singh,INC,6884,Md. Abdurahaman,CPI,5153,1137,5.67,Lok Dhaba (ECI),official
+AC-MN-1974-036,mn,Manipur,1995,2,0,36,Wabgai,,1,18492,17708,95.8,6,Abdul Salam,MPP,6766,Mayanglambam Manihar Singh,INC,4861,Khomdram Tamphajao Singh,CPI,3230,1905,10.76,Lok Dhaba (ECI),official
+AC-MN-1974-037,mn,Manipur,1995,2,0,37,Kakching,,1,18933,17039,90.0,4,Kshetrimayum Irabot Singh,CPI,6773,Nongmaithem Nimai Singh,INC,6526,Yengkhom Thambal Singh,JD,3552,247,1.45,Lok Dhaba (ECI),official
+AC-MN-1974-038,mn,Manipur,1995,2,0,38,Hiyanglam,,1,17662,16300,92.3,4,Maibam Kunjo Singh,JD,6817,Elangbam Biramani Singh,INC,5637,Huidrom Rajbapu Singh,MPP,3779,1180,7.24,Lok Dhaba (ECI),official
+AC-MN-1974-039,mn,Manipur,1995,2,0,39,Sugnoo,,1,19036,17356,91.2,5,Mayanglambam Babu Singh,JD,4404,Loitongbam Ibomcha Singh,INC,4159,Achou Singh Sorokhaibam,BJP,3264,245,1.41,Lok Dhaba (ECI),official
+AC-MN-1974-040,mn,Manipur,1995,2,0,40,Jiribam,,1,21777,17875,82.1,3,Th. Debendra,INC,8706,A. Biren,IND,8334,K. Ningtangpau,FPM,835,372,2.08,Lok Dhaba (ECI),official
+AC-MN-1974-041,mn,Manipur,1995,2,0,41,Chandel,Scheduled Tribes,1,30531,28684,94.0,10,Hangkhanpao,JD,13030,L. Benjamin,FPM,10464,Kl. Rocky,SAP,4868,2566,8.95,Lok Dhaba (ECI),official
+AC-MN-1974-042,mn,Manipur,1995,2,0,42,Tengnoupal,Scheduled Tribes,1,26857,24849,92.5,3,W. Morung Makunga,INC,13058,Holkhomang Haokip,MPP,11423,Silanki Chothe,IND,368,1635,6.58,Lok Dhaba (ECI),official
+AC-MN-1974-043,mn,Manipur,1995,2,0,43,Phungyar,Scheduled Tribes,1,18555,14772,79.6,5,Rishang Keishing,INC,7467,Solomon,MPP,3328,Paul,JD,2023,4139,28.02,Lok Dhaba (ECI),official
+AC-MN-1974-044,mn,Manipur,1995,2,0,44,Ukhrul,Scheduled Tribes,1,25016,20458,81.8,3,A. S. Arthur,INC,9982,Danny Shaiza,JD,8358,Ako Shaiza,SAP,2118,1624,7.94,Lok Dhaba (ECI),official
+AC-MN-1974-045,mn,Manipur,1995,2,0,45,Chingai,Scheduled Tribes,1,27126,22990,84.8,7,Dr. Mashangthei Horam,INC,8716,David Ng. Zimik,SAP,5054,Khathing,IND,2980,3662,15.93,Lok Dhaba (ECI),official
+AC-MN-1974-046,mn,Manipur,1995,2,0,46,Saikul,Scheduled Tribes,1,23796,21710,91.2,5,Chungkhokai Doungel,MPP,10730,Holkholet Khongsai,INC,7302,Thangjakam,IC(S),2422,3428,15.79,Lok Dhaba (ECI),official
+AC-MN-1974-047,mn,Manipur,1995,2,0,47,Karong,Scheduled Tribes,1,34913,33377,95.6,4,L. Jonathan,SAP,13360,Th. Rapei,MPP,10712,K. S. Bengamin Banee,INC,8751,2648,7.93,Lok Dhaba (ECI),official
+AC-MN-1974-048,mn,Manipur,1995,2,0,48,Mao,Scheduled Tribes,1,36121,35439,98.1,3,M. Thohrii,IC(S),22310,S. Lorho,INC,13108,P. Besii,JP,21,9202,25.97,Lok Dhaba (ECI),official
+AC-MN-1974-049,mn,Manipur,1995,2,0,49,Tadubi,Scheduled Tribes,1,31372,28912,92.2,4,O. Lohrii,JD,10614,S. Hangzing,IC(S),7303,K. Raina,FPM,5613,3311,11.45,Lok Dhaba (ECI),official
+AC-MN-1974-050,mn,Manipur,1995,2,0,50,Kangpokpi,,1,22312,20515,92.0,4,Thangminlen,MPP,9134,Kishore Thapa,SAP,7062,L. S. John,INC,4011,2072,10.1,Lok Dhaba (ECI),official
+AC-MN-1974-051,mn,Manipur,1995,2,0,51,Saitu,Scheduled Tribes,1,26418,25122,95.1,8,Ngamthang Haokip,MPP,9680,Alar Thoitak,IND,7303,Haokholet,JD,5765,2377,9.46,Lok Dhaba (ECI),official
+AC-MN-1974-052,mn,Manipur,1995,2,0,52,Tamei,Scheduled Tribes,1,21970,20011,91.1,6,D. P. Panmei,IND,5047,Mangaibou,MPP,4405,Pauheu,INC,4036,642,3.21,Lok Dhaba (ECI),official
+AC-MN-1974-053,mn,Manipur,1995,2,0,53,Tamenglong,Scheduled Tribes,1,18031,15777,87.5,5,Samuel,SAP,6515,Daisin Pamei,INC,6029,Thuankubui Pamei,NPP,2079,486,3.08,Lok Dhaba (ECI),official
+AC-MN-1974-054,mn,Manipur,1995,2,0,54,Nungba,Scheduled Tribes,1,15516,13615,87.8,4,Gangmumei Kamei,FPM,4982,Gaikhangam,INC,4772,P. Gaijinlung,MPP,2431,210,1.54,Lok Dhaba (ECI),official
+AC-MN-1974-055,mn,Manipur,1995,2,0,55,Tipaimukh,Scheduled Tribes,1,12806,10976,85.7,4,Dr. Chaltonlian Amo,INC,5299,Selkai Hrangchal,JD,2886,Songlienthang Songate,MPP,2750,2413,21.98,Lok Dhaba (ECI),official
+AC-MN-1974-056,mn,Manipur,1995,2,0,56,Thanlon,Scheduled Tribes,1,15665,12735,81.3,12,Songchinkhup,MPP,5854,T. Phungzathang,INC,4250,C. Than,IND,2430,1604,12.6,Lok Dhaba (ECI),official
+AC-MN-1974-057,mn,Manipur,1995,2,0,57,Henglep,Scheduled Tribes,1,18957,16752,88.4,6,Sehpu Haokip,JD,5798,T. Manga Vaiphei,INC,4992,Thangzalam,MPP,3085,806,4.81,Lok Dhaba (ECI),official
+AC-MN-1974-058,mn,Manipur,1995,2,0,58,Churachandpur,Scheduled Tribes,1,31141,24995,80.3,11,V. Hangkhanlian,NPP,14641,K. Vungzalian,MPP,6335,Jamkholam,JD,2560,8306,33.23,Lok Dhaba (ECI),official
+AC-MN-1974-059,mn,Manipur,1995,2,0,59,Saikot,Scheduled Tribes,1,33045,29166,88.3,10,T. N. Haokip,MPP,8938,Ngulkhohao Lhungdim,JD,7599,T. Kholy,NPP,7347,1339,4.59,Lok Dhaba (ECI),official
+AC-MN-1974-060,mn,Manipur,1995,2,0,60,Singhat,Scheduled Tribes,1,20413,17223,84.4,4,T. Gouzadou,NPP,6327,T. Ngaizanem,MPP,5223,Thangkhanlal,INC,4696,1104,6.41,Lok Dhaba (ECI),official
+AC-MN-1974-001,mn,Manipur,1998,,1,1,Khundrakpam,,1,18736,15576,83.1,9,Lairellakpam Lala,MSCP,2817,Konsam Tomba,MPP,2613,Thangjam Shyam,INC,2349,204,1.31,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MN-1974-004,mn,Manipur,1998,,1,4,Kshetrigao,,1,21972,19793,90.1,6,Md. Muhammuddin Shah,MSCP,5630,Basant Kumar Wangkhem,SAP,5140,Md. Rameezuddin,INC,3487,490,2.48,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MN-1974-049,mn,Manipur,1998,,1,49,Tadubi,Scheduled Tribes,1,33407,,,1,Haokholet Kipgen,FPM,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MN-1974-057,mn,Manipur,1998,,1,57,Henglep,Scheduled Tribes,1,20176,16275,80.7,6,T. Thangzalam Haokip,MSCP,7094,Jainson Haokip,KNA,4724,T. Manga Vaiphei,INC,3467,2370,14.56,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MN-1974-060,mn,Manipur,1998,,1,60,Singhat,Scheduled Tribes,1,21633,18839,87.1,2,Thangkhanlal,INC,9670,T. Ngaizanem,MSCP,9169,,,,501,2.66,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MN-1974-012,mn,Manipur,2000,,1,12,Keisamthong,,1,22390,20122,89.9,4,L. Jayantakumar,FPM,9214,L. Lalit Singh,MSCP,5300,M. Ibotombi Singh,BJP,4947,3914,19.45,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MN-1974-001,mn,Manipur,2000,2,0,1,Khundrakpam,,1,19264,16410,85.2,10,Konsam Tomba Singh,MPP,4279,Lairelakpam Lala,MSCP,3789,Thokchom Navakumar Singh,JD(S),2422,490,2.99,Lok Dhaba (ECI),official
+AC-MN-1974-002,mn,Manipur,2000,2,0,2,Heingang,,1,22009,19833,90.1,6,Dr. Wakambam Thoiba,FPM,6250,Yanglem Mangi Singh,MSCP,6066,Thongam Angoton Singh,BJP,4238,184,0.93,Lok Dhaba (ECI),official
+AC-MN-1974-003,mn,Manipur,2000,2,0,3,Khurai,,1,23356,21292,91.2,7,Ningthoujam Bihari Singh,MSCP,8372,Thoidingjam Jogimohon,MPP,4459,Laishram Sotinkumar,CPI,4095,3913,18.38,Lok Dhaba (ECI),official
+AC-MN-1974-004,mn,Manipur,2000,2,0,4,Khetrigao,,1,23613,21724,92.0,7,Basant Kumar Wangkhem,SAP,10602,Md. Muhammuddin Shah,MSCP,7249,Athokpam Lala,CPI,2254,3353,15.43,Lok Dhaba (ECI),official
+AC-MN-1974-005,mn,Manipur,2000,2,0,5,Thongju,,1,22436,20775,92.6,9,Dr. S. Dhananjoy,MSCP,5790,Bijoy Koijam,IND,4416,Brajagopal Sharma,FPM,3765,1374,6.61,Lok Dhaba (ECI),official
+AC-MN-1974-006,mn,Manipur,2000,2,0,6,Keirao,,1,19460,18630,95.7,9,H. Bidur,MSCP,4713,Th. Gerani Meitei,BJP,2805,Alaodin,JD(S),2419,1908,10.24,Lok Dhaba (ECI),official
+AC-MN-1974-007,mn,Manipur,2000,2,0,7,Andro,,1,22385,20728,92.6,7,S. Chandra Singh,MPP,6239,L. Amujao Singh,MSCP,3607,Md. Sahid Ahemed,JD(U),3190,2632,12.7,Lok Dhaba (ECI),official
+AC-MN-1974-008,mn,Manipur,2000,2,0,8,Lamlai,,1,20969,18093,86.3,5,Kshetrimayum Biren Singh,MSCP,6148,Pheiroijam Parijat,CPI,5427,Khongbantabam Ibomcha Singh,BJP,3663,721,3.98,Lok Dhaba (ECI),official
+AC-MN-1974-009,mn,Manipur,2000,2,0,9,Thangmeiband,,1,22664,17899,79.0,4,Radhabinod Koijam,INC,5983,Meinam Bharat Singh,BJP,5120,Ningthoujam Benoy Singh,MSCP,3818,863,4.82,Lok Dhaba (ECI),official
+AC-MN-1974-010,mn,Manipur,2000,2,0,10,Uripok,,1,17747,14892,83.9,7,P. Achou Singh,MSCP,4866,Laishram Nandakumar Singh,FPM,4540,Nameirakpam Nodiachand Singh,MPP,2577,326,2.19,Lok Dhaba (ECI),official
+AC-MN-1974-011,mn,Manipur,2000,2,0,11,Sagolband,,1,19451,16003,82.3,5,Dr. Khwairakpam Loken Singh,JD(S),5235,M. Kumar Singh,MSCP,4598,Soram Natum Singh,FPM,3694,637,3.98,Lok Dhaba (ECI),official
+AC-MN-1974-012,mn,Manipur,2000,2,0,12,Keisamthong,,1,22391,19795,88.4,6,L. Bhagyachandra Singh,FPM,4731,Mayengbam Ibotombi Singh,BJP,4565,R. K. Ranbir,MPP,3736,166,0.84,Lok Dhaba (ECI),official
+AC-MN-1974-013,mn,Manipur,2000,2,0,13,Singjamei,,1,17350,15700,90.5,4,Haobam Bhubon Singh,BJP,8277,Irengbam Hemochandra Singh,MSCP,7006,Aribam Chaoba Sharma,CPI,370,1271,8.1,Lok Dhaba (ECI),official
+AC-MN-1974-014,mn,Manipur,2000,2,0,14,Yaiskul,,1,21434,19019,88.7,2,R. K. Dorendro Singh,BJP,9798,Elangbam Kunjeshwar Singh,MSCP,9221,,,,577,3.03,Lok Dhaba (ECI),official
+AC-MN-1974-015,mn,Manipur,2000,2,0,15,Wangkhei,,1,27963,23469,83.9,6,Dr. Haobam Borobabu Singh,BJP,7670,Yumkhan Erabot,INC,6891,A. Rajen,FPM,6135,779,3.32,Lok Dhaba (ECI),official
+AC-MN-1974-016,mn,Manipur,2000,2,0,16,Sekmai,Scheduled Castes,1,18921,16703,88.3,4,Khwairakpam Chandra,BJP,5745,Ningthoujam Biren,MSCP,5609,Dr. Heikham Borajao Singh,INC,4507,136,0.81,Lok Dhaba (ECI),official
+AC-MN-1974-017,mn,Manipur,2000,2,0,17,Lamsang,,1,22167,20010,90.3,9,Sorokhaibam Rajen Singh,MSCP,6840,Wangkheimayum Brajabidhu Singh,BJP,6678,Khomdram Robindro Singh,INC,3353,162,0.81,Lok Dhaba (ECI),official
+AC-MN-1974-018,mn,Manipur,2000,2,0,18,Konthoujam,,1,21262,19735,92.8,5,Henam Lokhon,MSCP,6903,Nongmaithem Joykumar,CPI,4798,Dr. Sapam Budhichandra Singh,INC,4357,2105,10.67,Lok Dhaba (ECI),official
+AC-MN-1974-019,mn,Manipur,2000,2,0,19,Patsoi,,1,23833,20451,85.8,6,Dr. Leishangthem Chandramani,MSCP,7882,Leishangthem Thoiren,CPI,4206,Akoijam Mirabai Devi,INC,3591,3676,17.97,Lok Dhaba (ECI),official
+AC-MN-1974-020,mn,Manipur,2000,2,0,20,Langthabal,,1,18166,16755,92.2,5,Okram Joy Singh,MPP,6753,Karam Babudhon Singh,MSCP,6518,Naorem Tombi,NCP,2547,235,1.4,Lok Dhaba (ECI),official
+AC-MN-1974-021,mn,Manipur,2000,2,0,21,Naoriya Pakhanglakpa,,1,23510,21485,91.4,10,Wahengbam Leima Devi,IND,5418,Akoijam Ibobi,SAP,3716,Keisham Rojenkumar Singh,MPP,3490,1702,7.92,Lok Dhaba (ECI),official
+AC-MN-1974-022,mn,Manipur,2000,2,0,22,Wangoi,,1,18243,17100,93.7,5,Wahengbam Nipamacha Singh,MSCP,7113,Yumnam Mani Singh,BJP,5575,Sagolsem Achouba Singh,INC,1796,1538,8.99,Lok Dhaba (ECI),official
+AC-MN-1974-023,mn,Manipur,2000,2,0,23,Mayang Imphal,,1,18940,17349,91.6,11,Khumujam Amutombi Singh,INC,4780,Meinam Nilchandra Singh,MSCP,4685,Abdul Salam,SAP,4138,95,0.55,Lok Dhaba (ECI),official
+AC-MN-1974-024,mn,Manipur,2000,2,0,24,Nambol,,1,23478,21955,93.5,5,Thounaojam Bira Singh,MSCP,8990,Nameirakpam Loken Singh,MPP,8070,Kongkham Jadumani Singh,INC,2398,920,4.19,Lok Dhaba (ECI),official
+AC-MN-1974-025,mn,Manipur,2000,2,0,25,Oinam,,1,20394,18040,88.5,3,Dr. Yumnam Jiten,MSCP,8752,Laishram Radhakishwor Singh,NCP,5388,Keisham Apabi Devi,INC,3900,3364,18.65,Lok Dhaba (ECI),official
+AC-MN-1974-026,mn,Manipur,2000,2,0,26,Bishenpur,,1,22420,20947,93.4,3,Konthoujam Govindas Singh,MSCP,9821,Ningthoujam Sanajaoba Singh,BJP,6724,Khundrakpam Jibon Singh,MPP,4402,3097,14.78,Lok Dhaba (ECI),official
+AC-MN-1974-027,mn,Manipur,2000,2,0,27,Moirang,,1,27357,24624,90.0,9,Laishram Kerani Singh,INC,5140,Salam Gopal Singh,FPM,4771,Muhammad Heshamuddin,MSCP,3929,369,1.5,Lok Dhaba (ECI),official
+AC-MN-1974-028,mn,Manipur,2000,2,0,28,Thanga,,1,17137,15501,90.5,4,Heisnam Sanayaima Singh,MSCP,3992,Haobijam Kangjamba Singh,BJP,3936,Salam Ibohal Singh,MPP,3860,56,0.36,Lok Dhaba (ECI),official
+AC-MN-1974-029,mn,Manipur,2000,2,0,29,Kumbi,,1,21044,18571,88.2,7,Sanasam Bir Singh,MSCP,4777,Ningthoujam Mangi,CPI,4698,Aheibam Angousana Singh,BJP,4212,79,0.43,Lok Dhaba (ECI),official
+AC-MN-1974-030,mn,Manipur,2000,2,0,30,Lilong,,1,20420,18343,89.8,3,Allaudin,NCP,6706,Dr. Md. Maniruddin Shaikh,INC,6553,Md. Helaluddin Khan,MSCP,5084,153,0.83,Lok Dhaba (ECI),official
+AC-MN-1974-031,mn,Manipur,2000,2,0,31,Thoubal,,1,21745,19999,92.0,5,Leitanthem Tomba,MSCP,7527,Abdul Rouf (Temba),MPP,4768,Mukhes Tourangbam,INC,4118,2759,13.8,Lok Dhaba (ECI),official
+AC-MN-1974-032,mn,Manipur,2000,2,0,32,Wangkhem,,1,21354,19802,92.7,7,Dr. Nimai Chand Luwang,INC,7057,Dr. Ibochouba Longjam,SAP,3985,L. Kadamjit Singh,FPM,3159,3072,15.51,Lok Dhaba (ECI),official
+AC-MN-1974-033,mn,Manipur,2000,2,0,33,Heirok,,1,21034,19025,90.5,5,Moirangthem Okendro,INC,7665,Nongmeikapam Komol Singh,BJP,5956,N. Borchandra Singh,MSCP,4338,1709,8.98,Lok Dhaba (ECI),official
+AC-MN-1974-034,mn,Manipur,2000,2,0,34,Wangjing Tentha,,1,22686,20737,91.4,6,Moirangthem Hemanta Singh,MSCP,7288,Moirangthem Nara Singh,CPI,6703,Sapam Suresh Singh,BJP,3205,585,2.82,Lok Dhaba (ECI),official
+AC-MN-1974-035,mn,Manipur,2000,2,0,35,Khangabo,,1,23909,22870,95.7,5,Laishram Jatra Singh,MPP,11144,Okram Ibobi Singh,INC,11092,Moirangthem Borajao Singh,FPM,523,52,0.23,Lok Dhaba (ECI),official
+AC-MN-1974-036,mn,Manipur,2000,2,0,36,Wabgai,,1,20391,19265,94.5,7,Mayengbam Manihar Singh,INC,6282,Md. Abdul Salam,MPP,4066,Khomdram Tamphajao,CPI,3276,2216,11.5,Lok Dhaba (ECI),official
+AC-MN-1974-037,mn,Manipur,2000,2,0,37,Kakching,,1,20462,18345,89.7,6,N. Nimai Singh,INC,5398,Thokchom Tomba Singh,CPI,3966,Kshetrimayum Irabot,MSCP,3515,1432,7.81,Lok Dhaba (ECI),official
+AC-MN-1974-038,mn,Manipur,2000,2,0,38,Hiyanglam,,1,20157,18264,90.6,6,Maibam Kunjo Singh,MSCP,5498,Elangbam Biramani Singh,MPP,3774,Elangbam Dwijamani Singh,INC,2835,1724,9.44,Lok Dhaba (ECI),official
+AC-MN-1974-039,mn,Manipur,2000,2,0,39,Sugnoo,,1,20871,19060,91.3,9,Kangujam Ranjit Singh,BJP,5204,Mayanglambam Babu Singh,MSCP,4743,Khumukcham Raghumani Singh,MPP,4504,461,2.42,Lok Dhaba (ECI),official
+AC-MN-1974-040,mn,Manipur,2000,2,0,40,Jiribam,,1,23455,18410,78.5,3,Ashangbam Biren,MSCP,10911,Thoudam Debendra,INC,5438,Elangbam Dipti,BJP,2061,5473,29.73,Lok Dhaba (ECI),official
+AC-MN-1974-041,mn,Manipur,2000,2,0,41,Chandel,Scheduled Tribes,1,35176,33576,95.5,13,Hangkhanpao,RJD,13187,Bd. Behring Anal,MSCP,11333,Kl. Rocky,INC,6440,1854,5.52,Lok Dhaba (ECI),official
+AC-MN-1974-042,mn,Manipur,2000,2,0,42,Tengnoupal,Scheduled Tribes,1,31936,30497,95.5,5,Onjamang Haokip,NCP,13900,W. Morung Mkunga,INC,10018,D. K. Korungthang,SAP,5715,3882,12.73,Lok Dhaba (ECI),official
+AC-MN-1974-043,mn,Manipur,2000,2,0,43,Phungyar,Scheduled Tribes,1,21345,14643,68.6,8,Rishang Keishing,INC,4539,Wungnaoshang Keishing,JD(U),3342,Somi Keishing,SAP,2665,1197,8.17,Lok Dhaba (ECI),official
+AC-MN-1974-044,mn,Manipur,2000,2,0,44,Ukhrul,Scheduled Tribes,1,28627,20919,73.1,11,D. Shaiza,BJP,10578,A. S. Arthur,INC,4549,K. S. Zimik,MSCP,2836,6029,28.82,Lok Dhaba (ECI),official
+AC-MN-1974-045,mn,Manipur,2000,2,0,45,Chingai,Scheduled Tribes,1,30442,17078,56.1,7,Dr. Khashim Ruivah,FPM,3950,R. N. Chihanpam,BJP,3290,David N. K. Shimray,SAP,2948,660,3.86,Lok Dhaba (ECI),official
+AC-MN-1974-046,mn,Manipur,2000,2,0,46,Saikul,Scheduled Tribes,1,29788,26799,90.0,9,Chungkhokai Doungel,NCP,14746,Johnson Keishing,FPM,3841,Yamthong Haokip,INC,3377,10905,40.69,Lok Dhaba (ECI),official
+AC-MN-1974-047,mn,Manipur,2000,2,0,47,Karong,Scheduled Tribes,1,42022,39672,94.4,10,L. Jonathan,INC,11210,P. S. Henry Paotei,FPM,9575,D. D. Thaisii,SAP,6340,1635,4.12,Lok Dhaba (ECI),official
+AC-MN-1974-048,mn,Manipur,2000,2,0,48,Mao,Scheduled Tribes,1,42608,39333,92.3,4,M. Thohrii,INC,23149,Soso Lorho,MSCP,13813,N. Loli,FPM,1827,9336,23.74,Lok Dhaba (ECI),official
+AC-MN-1974-049,mn,Manipur,2000,2,0,49,Tadubi,Scheduled Tribes,1,34715,33106,95.4,8,K. Raina,FPM,7903,Francis Ngajokpa,INC,7802,Lenkhomang Chongloi,IND,4933,101,0.31,Lok Dhaba (ECI),official
+AC-MN-1974-050,mn,Manipur,2000,2,0,50,Kangpokpi,,1,25253,23103,91.5,6,Thangminlien Kipgen,NCP,14565,Ranjit Gurung,INC,5432,Hari Prasad Nepal,BJP,3010,9133,39.53,Lok Dhaba (ECI),official
+AC-MN-1974-051,mn,Manipur,2000,2,0,51,Saitu,Scheduled Tribes,1,31647,30221,95.5,7,Haokholet Kipgen,FPM,14580,Ngamthang Haokip,MSCP,14394,Bonthaolung Panmei,INC,731,186,0.62,Lok Dhaba (ECI),official
+AC-MN-1974-052,mn,Manipur,2000,2,0,52,Tamei,Scheduled Tribes,1,24079,22202,92.2,10,Mangaibou,MSCP,9506,Athuan Abonmai,FPM,3926,D. P. Panmei,NCP,3665,5580,25.13,Lok Dhaba (ECI),official
+AC-MN-1974-053,mn,Manipur,2000,2,0,53,Tamenglong,Scheduled Tribes,1,20047,17029,85.0,6,Samuel Jendai,MSCP,7572,Khangthuanang Panmei,SAP,4361,Achong Gangmei,JD(U),2540,3211,18.86,Lok Dhaba (ECI),official
+AC-MN-1974-054,mn,Manipur,2000,2,0,54,Nungba,Scheduled Tribes,1,16849,14822,88.0,10,Gangmumei Kamei,FPM,6282,Gaikhangam,INC,5291,Amu Kamei,NCP,1500,991,6.69,Lok Dhaba (ECI),official
+AC-MN-1974-055,mn,Manipur,2000,2,0,55,Tipaimukh,Scheduled Tribes,1,13832,11708,84.6,7,Ngursanglur,NCP,2407,Dr. Chaltonlien,INC,2393,Selkai Hrangchal,RJD,1942,14,0.12,Lok Dhaba (ECI),official
+AC-MN-1974-056,mn,Manipur,2000,2,0,56,Thanlon,Scheduled Tribes,1,16620,15332,92.2,4,Songchinkhup,MSCP,8864,C. Than,SAP,5329,John K. Ngaihte,INC,935,3535,23.06,Lok Dhaba (ECI),official
+AC-MN-1974-057,mn,Manipur,2000,2,0,57,Henglep,Scheduled Tribes,1,21590,19776,91.6,13,T. Manga Vaiphei,INC,5409,T. Thangzalam Haokip,MSCP,3762,Jainson Haokip,SAP,3280,1647,8.33,Lok Dhaba (ECI),official
+AC-MN-1974-058,mn,Manipur,2000,2,0,58,Churachandpur,Scheduled Tribes,1,37135,30907,83.2,4,V. Hangkhanlian,MSCP,15666,T. Phungzathang,INC,14818,Khualkhanthang,NCP,278,848,2.74,Lok Dhaba (ECI),official
+AC-MN-1974-059,mn,Manipur,2000,2,0,59,Saikot,Scheduled Tribes,1,34666,31787,91.7,10,M. Chungkhosei,MSCP,9286,T. N. Haokip,MPP,7174,L. Ngaium,IND,6788,2112,6.64,Lok Dhaba (ECI),official
+AC-MN-1974-060,mn,Manipur,2000,2,0,60,Singhat,Scheduled Tribes,1,21708,19973,92.0,7,N. Zatawn,JD(U),6450,Smt. T. Ngaizanem (Nenem Haokip),SAP,5066,Thangkhenkhup,FPM,4283,1384,6.93,Lok Dhaba (ECI),official
+AC-MN-1974-004,mn,Manipur,2001,,1,4,Kshetrigao,,1,23832,20756,87.1,2,Vivek Raj Wangkhem,SAP,12655,Irengbam Sanatomba Singh,INC,8101,,,,4554,21.94,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MN-1974-001,mn,Manipur,2002,2,0,1,Khundrakpam,,1,19753,16758,84.8,10,Lairellakpam Lala,SAP,3258,Konsam Tomba Singh,FPM,2824,Thangjam Shyam Singh,BJP,2614,434,2.59,Lok Dhaba (ECI),official
+AC-MN-1974-002,mn,Manipur,2002,2,0,2,Heingang,,1,22847,20194,88.4,6,Nongthombam Biren,DRPP,5869,Yanglem Mangi Singh,MSCP,5621,Waikhom Jagor Singh,INC,3928,248,1.23,Lok Dhaba (ECI),official
+AC-MN-1974-003,mn,Manipur,2002,2,0,3,Khurai,,1,24184,21343,88.2,6,Ningthoujam Bihari Singh,FPM,7417,Laishram Sotinkumar,CPI,6120,Thoidingjam Jogimohon,INC,5014,1297,6.08,Lok Dhaba (ECI),official
+AC-MN-1974-004,mn,Manipur,2002,2,0,4,Khetrigao,,1,24313,21976,90.4,7,Vivekraj Wangkhem,MSCP,6510,Mahammuddin Shah,INC,6138,Athokpam Lala,CPI,3352,372,1.69,Lok Dhaba (ECI),official
+AC-MN-1974-005,mn,Manipur,2002,2,0,5,Thongju,,1,23391,21299,91.1,7,Bijoy Koijam,MSCP,7510,Dr. Sapam Dhananjoy,NCP,5729,P. Premananda,DRPP,4103,1781,8.36,Lok Dhaba (ECI),official
+AC-MN-1974-006,mn,Manipur,2002,2,0,6,Keirao,,1,19864,18788,94.6,5,Md. Alauddin Khan,INC,5293,Karam Thamarjit Singh,MNC,3771,Hidam Bidur,FPM,3492,1522,8.1,Lok Dhaba (ECI),official
+AC-MN-1974-007,mn,Manipur,2002,2,0,7,Andro,,1,22931,21048,91.8,6,Salam Chandra Singh,FPM,5402,Sahid Ahamad,SAP,5188,Thounaojam Shyamkumar Singh,INC,4513,214,1.02,Lok Dhaba (ECI),official
+AC-MN-1974-008,mn,Manipur,2002,2,0,8,Lamlai,,1,20811,18589,89.3,7,Pheiroijam Parijat,CPI,5652,Khongbantabam Ibomcha Singh,NCP,5457,Kshetrimayum Biren Singh,FPM,5359,195,1.05,Lok Dhaba (ECI),official
+AC-MN-1974-009,mn,Manipur,2002,2,0,9,Thangmeiband,,1,22739,17292,76.0,9,Meinam Bhorot Singh,BJP,6686,Radhabinod Koijam,SAP,5066,Salam Nabachandra,INC,2235,1620,9.37,Lok Dhaba (ECI),official
+AC-MN-1974-010,mn,Manipur,2002,2,0,10,Uripok,,1,18494,15073,81.5,7,Laishram Nandakumar Singh,INC,7037,P. Achou Singh,FPM,4740,Ningthoukhongjam Tombi Raj,DRPP,1637,2297,15.24,Lok Dhaba (ECI),official
+AC-MN-1974-011,mn,Manipur,2002,2,0,11,Sagolband,,1,19926,15721,78.9,11,Soram Natum Singh,MNC,5394,Dr. Khwairakpam Loken Singh,INC,4572,M. Kumar Singh,FPM,3594,822,5.23,Lok Dhaba (ECI),official
+AC-MN-1974-012,mn,Manipur,2002,2,0,12,Keisamthong,,1,24071,20998,87.2,6,L. Ibomcha Singh,FPM,6479,Langpoklakpam Jayantakumar Singh,INC,6392,Potsangbam Kulachandra Singh,DRPP,3573,87,0.41,Lok Dhaba (ECI),official
+AC-MN-1974-013,mn,Manipur,2002,2,0,13,Singjamei,,1,17906,15786,88.2,6,I. Hemochandra Singh,FPM,7150,Haobam Bhuban Singh,NCP,6172,Heigrujam Nabashyam,DRPP,1542,978,6.2,Lok Dhaba (ECI),official
+AC-MN-1974-014,mn,Manipur,2002,2,0,14,Yaiskul,,1,21816,18013,82.6,5,R. K. Dorendra Singh,BJP,8107,Elangbam Kunjeswar Singh,INC,6981,G. Joykumar Sharma,MNC,1669,1126,6.25,Lok Dhaba (ECI),official
+AC-MN-1974-015,mn,Manipur,2002,2,0,15,Wangkhei,,1,26993,22550,83.5,6,Erabot Yumkham,MSCP,7999,Anoubam Rajen Sharma,FPM,7500,Dr. Haobam Borobabu Singh,BJP,6231,499,2.21,Lok Dhaba (ECI),official
+AC-MN-1974-016,mn,Manipur,2002,2,0,16,Sekmai,Scheduled Castes,1,20038,17709,88.4,4,Ningthoujam Biren,FPM,6023,Khwairakpam Chandra,NCP,4739,Dr. Heikham Borajao Singh,SAP,3602,1284,7.25,Lok Dhaba (ECI),official
+AC-MN-1974-017,mn,Manipur,2002,2,0,17,Lamsang,,1,23936,21639,90.4,4,Wangkheimayum Brajabidhu Singh,INC,11859,Sorokhaibam Rajen Singh,FPM,9579,Thoudam Nabachandra Singh,BJP,155,2280,10.54,Lok Dhaba (ECI),official
+AC-MN-1974-018,mn,Manipur,2002,2,0,18,Konthoujam,,1,22326,20349,91.1,8,Dr. Thokchom Meinya,DRPP,5152,Henam Lokhon,MSCP,4223,Sapam Budhichandra Singh,INC,4027,929,4.57,Lok Dhaba (ECI),official
+AC-MN-1974-019,mn,Manipur,2002,2,0,19,Patsoi,,1,24962,21800,87.3,6,Moirangthem Nabadwip,CPI,8622,Leishangthem Chandramani,FPM,7700,Km. Akoijam Mirabai Devi,INC,4333,922,4.23,Lok Dhaba (ECI),official
+AC-MN-1974-020,mn,Manipur,2002,2,0,20,Langthabal,,1,19251,17779,92.3,8,Okram Joy Singh,MPP,4353,Karam Babudhon Singh,MNC,3614,Naorem Tombi Singh,MSCP,3099,739,4.16,Lok Dhaba (ECI),official
+AC-MN-1974-021,mn,Manipur,2002,2,0,21,Naoriya Pakhanglakpa,,1,25117,23291,92.7,8,Wahengbam Leima Devi,INC,5712,R. K. Anand,DRPP,4990,Keisham Rojenkumar Singh,MPP,4555,722,3.1,Lok Dhaba (ECI),official
+AC-MN-1974-022,mn,Manipur,2002,2,0,22,Wangoi,,1,19393,18378,94.8,4,Yumnam Mani Singh,MSCP,7526,Wahengbam Nipamacha Singh,MNC,6911,Sagolsem Achouba Singh,INC,3805,615,3.35,Lok Dhaba (ECI),official
+AC-MN-1974-023,mn,Manipur,2002,2,0,23,Mayang Imphal,,1,20039,18499,92.3,5,Meinam Nilchandra Singh,FPM,5688,Abdul Salam,MNC,5612,Kh. Amutombi Singh,INC,4789,76,0.41,Lok Dhaba (ECI),official
+AC-MN-1974-024,mn,Manipur,2002,2,0,24,Nambol,,1,24922,23029,92.4,3,Nameirakpam Loken Singh,INC,10599,Thounaojam Bira Singh,MSCP,9661,Konjengbam Kumarjit Singh,MNC,2769,938,4.07,Lok Dhaba (ECI),official
+AC-MN-1974-025,mn,Manipur,2002,2,0,25,Oinam,,1,21803,19419,89.1,7,Laishram Radhakishore Singh,NCP,7182,Dr. Yumnam Jiten Singh,MSCP,6595,Dr. Mutum Angouba Singh,INC,5055,587,3.02,Lok Dhaba (ECI),official
+AC-MN-1974-026,mn,Manipur,2002,2,0,26,Bishenpur,,1,23784,21682,91.2,6,Konthoujam Govindas Singh,MSCP,10833,Ningthoujam Sanajaoba Singh,DRPP,9548,Sorokhaibam Nilkamal Singh,CPI,698,1285,5.93,Lok Dhaba (ECI),official
+AC-MN-1974-027,mn,Manipur,2002,2,0,27,Moirang,,1,28201,26067,92.4,5,Salam Gopal Singh,FPM,7975,Mohammad Abdul Matalib,MSCP,6604,Laishram Kerani Singh,MPP,5881,1371,5.26,Lok Dhaba (ECI),official
+AC-MN-1974-028,mn,Manipur,2002,2,0,28,Thanga,,1,17886,16210,90.6,6,Salam Ibohal,FPM,3781,Haobijam Manisana Singh,MSCP,3765,Haobijam Kangjamba Singh,BJP,3220,16,0.1,Lok Dhaba (ECI),official
+AC-MN-1974-029,mn,Manipur,2002,2,0,29,Kumbi,,1,21759,19050,87.5,7,Ningthoujam Mangi Singh,CPI,5148,Aheibam Angousana Singh,BJP,4518,Sanasam Bira Singh,MSCP,4173,630,3.31,Lok Dhaba (ECI),official
+AC-MN-1974-030,mn,Manipur,2002,2,0,30,Lilong,,1,21162,19303,91.2,6,Dr. Md. Maniruddin Shaikh,INC,7561,Md. Helaluddin Khan,MNC,6066,Burhanuddin,FPM,5465,1495,7.74,Lok Dhaba (ECI),official
+AC-MN-1974-031,mn,Manipur,2002,2,0,31,Thoubal,,1,22722,20802,91.5,5,Leitanthem Tomba,FPM,5502,Shri Tourangbam Mukhesh Singh,INC,4777,Md. Abdul Rouf,MPP,4733,725,3.49,Lok Dhaba (ECI),official
+AC-MN-1974-032,mn,Manipur,2002,2,0,32,Wangkhem,,1,22170,20733,93.5,5,Dr. Nimai Chand Luwang,MPP,6139,Thokchom Chandra Singh,MSCP,6065,Sorokhaibam Joychandra Singh,INC,3239,74,0.36,Lok Dhaba (ECI),official
+AC-MN-1974-033,mn,Manipur,2002,2,0,33,Heirok,,1,22094,20182,91.3,6,Nongmeikapam Sovakiran Singh,FPM,9376,Moirangthem Okendro,INC,8772,Ningthoujam Borchandra Singh,MSCP,1254,604,2.99,Lok Dhaba (ECI),official
+AC-MN-1974-034,mn,Manipur,2002,2,0,34,Wangjing Tentha,,1,23412,21129,90.2,6,Moirangthem Nara,CPI,9249,Moirangthem Hemanta Singh,MSCP,7720,Shri Sapam Suresh Singh,INC,3491,1529,7.24,Lok Dhaba (ECI),official
+AC-MN-1974-035,mn,Manipur,2002,2,0,35,Khangabo,,1,24966,24087,96.5,5,Okram Ibobi Singh,INC,12897,Laishram Jatra,FPM,10567,Thokchom Achouba,CPI,389,2330,9.67,Lok Dhaba (ECI),official
+AC-MN-1974-036,mn,Manipur,2002,2,0,36,Wabgai,,1,21170,19678,93.0,4,Md. Abdul Salam,INC,7512,Mayengbam Manihar Singh,MSCP,7496,Khomdram Tamphajao,CPI,4626,16,0.08,Lok Dhaba (ECI),official
+AC-MN-1974-037,mn,Manipur,2002,2,0,37,Kakching,,1,21162,18150,85.8,3,Thokchom Tomba,CPI,9377,Nongmaithem Nimai Singh,INC,7483,Yengkhom Thambal,IND,1290,1894,10.44,Lok Dhaba (ECI),official
+AC-MN-1974-038,mn,Manipur,2002,2,0,38,Hiyanglam,,1,21126,19344,91.6,6,Elangbam Biramani Singh,NCP,6095,Maibam Kunjo,FPM,4841,Elangbam Dwijamani Singh,INC,3832,1254,6.48,Lok Dhaba (ECI),official
+AC-MN-1974-039,mn,Manipur,2002,2,0,39,Sugnoo,,1,21444,19024,88.7,7,Kangujam Ranjit,INC,7318,Khwairakpam Iboyaima,DRPP,5675,Khumukcham Raghumani,MSCP,3658,1643,8.64,Lok Dhaba (ECI),official
+AC-MN-1974-040,mn,Manipur,2002,2,0,40,Jiribam,,1,24444,17482,71.5,6,Th. Debendra,INC,5527,Ashangbam Biren,MNC,4588,Md. Habib Ali,SAP,3786,939,5.37,Lok Dhaba (ECI),official
+AC-MN-1974-041,mn,Manipur,2002,2,0,41,Chandel,Scheduled Tribes,1,37521,35879,95.6,6,B. D. Behring,BJP,23219,T. Chungsei Haokip,MSCP,8750,Pr Silanki,MPP,3797,14469,40.33,Lok Dhaba (ECI),official
+AC-MN-1974-042,mn,Manipur,2002,2,0,42,Tengnoupal,Scheduled Tribes,1,33451,32954,98.5,3,D. K. Korungthang,SAP,17140,Onjamang Haokip,NCP,15529,M. Yanglet,BJP,285,1611,4.89,Lok Dhaba (ECI),official
+AC-MN-1974-043,mn,Manipur,2002,2,0,43,Phungyar,Scheduled Tribes,1,22342,19076,85.4,8,Wungnaoshang,MSCP,4412,Rishang Keishing,INC,3403,K. Somi,FPM,3084,1009,5.29,Lok Dhaba (ECI),official
+AC-MN-1974-044,mn,Manipur,2002,2,0,44,Ukhrul,Scheduled Tribes,1,30002,23909,79.7,3,D. Shaiza,BJP,12285,A. S. Arthur,INC,8023,A. S. Shimreiyo,FPM,3601,4262,17.83,Lok Dhaba (ECI),official
+AC-MN-1974-045,mn,Manipur,2002,2,0,45,Chingai,Scheduled Tribes,1,32038,27714,86.5,6,A. Aza,INC,7761,Dr. Khashim Ruivah,FPM,7294,David N. K. Shimray,SAP,6459,467,1.69,Lok Dhaba (ECI),official
+AC-MN-1974-046,mn,Manipur,2002,2,0,46,Saikul,Scheduled Tribes,1,31251,28249,90.4,9,Chungkhokai Doungel,NCP,9989,Doukhomang Khongsai,SAP,7827,Yamthong Haokip,INC,7733,2162,7.65,Lok Dhaba (ECI),official
+AC-MN-1974-047,mn,Manipur,2002,2,0,47,Karong,Scheduled Tribes,1,44304,43280,97.7,6,P. S. Henry Paotei,FPM,10304,D. D. Thaisii,INC,9000,R. V. Shirang,BJP,7125,1304,3.01,Lok Dhaba (ECI),official
+AC-MN-1974-048,mn,Manipur,2002,2,0,48,Mao,Scheduled Tribes,1,44706,43781,97.9,5,R. K. Thekho,INC,13387,Soso Lorho,FPM,12936,M. Thohrii,SAP,10628,451,1.03,Lok Dhaba (ECI),official
+AC-MN-1974-049,mn,Manipur,2002,2,0,49,Tadubi,Scheduled Tribes,1,36571,35463,97.0,10,Francis Ngajokpa,INC,8766,K. Raina,BJP,8416,O. Lohrii,SAP,5841,350,0.99,Lok Dhaba (ECI),official
+AC-MN-1974-050,mn,Manipur,2002,2,0,50,Kangpokpi,,1,26369,23132,87.7,8,Thangminlien,FPM,9265,Hari Prasad Nepal,BJP,5869,V. L. Chongloi,INC,4690,3396,14.68,Lok Dhaba (ECI),official
+AC-MN-1974-051,mn,Manipur,2002,2,0,51,Saitu,Scheduled Tribes,1,33153,31504,95.0,6,Ngamthang Haokip,INC,13675,Haokholet Kipgen,SAP,8359,Paseh,FPM,8343,5316,16.87,Lok Dhaba (ECI),official
+AC-MN-1974-052,mn,Manipur,2002,2,0,52,Tamei,Scheduled Tribes,1,24962,23804,95.4,3,Z. Mangaibou,INC,9893,Athuan Abonmai,BJP,8742,Lungsu Panmei,SAP,5169,1151,4.84,Lok Dhaba (ECI),official
+AC-MN-1974-053,mn,Manipur,2002,2,0,53,Tamenglong,Scheduled Tribes,1,20724,17985,86.8,3,Samuel Jendai,FPM,9696,Khangthuanang Panmei,INC,7302,Achong Gangmei,BJP,987,2394,13.31,Lok Dhaba (ECI),official
+AC-MN-1974-054,mn,Manipur,2002,2,0,54,Nungba,Scheduled Tribes,1,17248,15377,89.2,4,Gaikhangam,INC,6977,Prof. Gangmumei Kamei,FPM,6085,Ashinpou Gangmei,BJP,1679,892,5.8,Lok Dhaba (ECI),official
+AC-MN-1974-055,mn,Manipur,2002,2,0,55,Tipaimukh,Scheduled Tribes,1,14297,11185,78.2,5,Dr. Chaltonlien,INC,3602,Ngursanglur,NCP,3566,Dr. Vanlalnghak,FPM,2714,36,0.32,Lok Dhaba (ECI),official
+AC-MN-1974-056,mn,Manipur,2002,2,0,56,Thanlon,Scheduled Tribes,1,16741,13298,79.4,5,Songchinkhup,INC,4825,John K Ngaihte,SAP,3817,Chin-gouthang,NCP,3416,1008,7.58,Lok Dhaba (ECI),official
+AC-MN-1974-057,mn,Manipur,2002,2,0,57,Henglep,Scheduled Tribes,1,22431,20531,91.5,9,T Manga Vaiphei,SAP,7660,T. Thangzalam Haokip,INC,3662,Jainson Haokip,FPM,3320,3998,19.47,Lok Dhaba (ECI),official
+AC-MN-1974-058,mn,Manipur,2002,2,0,58,Churachandpur,Scheduled Tribes,1,38634,31760,82.2,10,T. Phungzathang,INC,15271,V. Hangkhanlian,NCP,15043,Lalhriet,SAP,615,228,0.72,Lok Dhaba (ECI),official
+AC-MN-1974-059,mn,Manipur,2002,2,0,59,Saikot,Scheduled Tribes,1,35162,32212,91.6,6,T. N. Haokip,INC,16699,M. Chungkhosei,NCP,11966,Albert Gen Goukhup Mate,SAP,2001,4733,14.69,Lok Dhaba (ECI),official
+AC-MN-1974-060,mn,Manipur,2002,2,0,60,Singhat,Scheduled Tribes,1,21684,18829,86.8,9,Thangso Baite,MSCP,6815,Hangkhanpao,INC,5314,N. Zatawn,FPM,3305,1501,7.97,Lok Dhaba (ECI),official
+AC-MN-1974-018,mn,Manipur,2004,,1,18,Konthoujam,,1,23102,20663,89.4,6,Dr. Sapam Budhichandra Singh,INC,6402,Konthoujam Ranbir Singh,MPP,4439,Soraisam Ibobi Singh,IND,3744,1963,9.5,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MN-1974-001,mn,Manipur,2007,,1,1,Khundrakpam,,1,23208,21042,90.7,6,Thokehom Lokeshwar Singh,INC,9570,Laishram Premchandra Singh,CPI,7402,Konsam Tomba Singh,NCP,3066,2168,10.3,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MN-1974-035,mn,Manipur,2007,,1,35,Khongbok,,1,29158,26325,90.3,3,Gkram Landhoni Devi,INC,22245,Md. Qutub Ali,NCP,3613,Khundrakpam Angou Singh,SP,467,18632,70.78,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MN-1974-001,mn,Manipur,2007,2,0,1,Khundrakpam,,1,23210,19098,82.3,12,Thokchom Navakumar Singh,NCP,3305,Laishram Premchandra Singh,CPI,2723,Konsam Tomba Singh,INC,2711,582,3.05,Lok Dhaba (ECI),official
+AC-MN-1974-002,mn,Manipur,2007,2,0,2,Heingang,,1,27007,23425,86.7,6,Nongthombam Biren,INC,10697,Mutum Babita Devi,MPP,6674,Yanglem Mangi Singh,MSCP,5660,4023,17.17,Lok Dhaba (ECI),official
+AC-MN-1974-003,mn,Manipur,2007,2,0,3,Khurai,,1,28843,26444,91.7,4,Dr. Ngairangbam Bijoy Singh,MPP,13326,Ningthoujam Bihari Singh,INC,8118,Laishram Sotinkumar Singh,CPI,4841,5208,19.69,Lok Dhaba (ECI),official
+AC-MN-1974-004,mn,Manipur,2007,2,0,4,Khetrigao,,1,27827,25492,91.6,5,Thangjam Nandakishor Singh,NCP,7470,Mohd. Amin Shah,INC,7116,Athokpam Lala,CPI,5896,354,1.39,Lok Dhaba (ECI),official
+AC-MN-1974-005,mn,Manipur,2007,2,0,5,Thongju,,1,26502,23708,89.5,3,Bijoy Koijam,INC,11941,Thokchom Ajit,IND,7167,Dr. Sapam Dhananjoy,SP,4600,4774,20.14,Lok Dhaba (ECI),official
+AC-MN-1974-006,mn,Manipur,2007,2,0,6,Keirao,,1,23898,21457,89.8,5,Md. Alauddin Khan,INC,7648,Karam Thamarjit Singh,MSCP,7646,Thongram Tony Meitei,JD(S),5350,2,0.01,Lok Dhaba (ECI),official
+AC-MN-1974-007,mn,Manipur,2007,2,0,7,Andro,,1,27125,24607,90.7,6,Thounaojam Shyamkumar,MPP,18388,Salam Chandra Singh,INC,5157,Keisham Ningthemjao Singh,RJD,581,13231,53.77,Lok Dhaba (ECI),official
+AC-MN-1974-008,mn,Manipur,2007,2,0,8,Lamlai,,1,24441,22662,92.7,3,Pheiroijam Parijat,CPI,7696,Kshetrimayum Biren Singh,INC,7670,Khongbantabam Ibomcha Singh,NCP,7296,26,0.11,Lok Dhaba (ECI),official
+AC-MN-1974-009,mn,Manipur,2007,2,0,9,Thangmeiband,,1,26032,20132,77.3,5,Radhabinod Koijam,NCP,7073,Jyotin Waikhom,INC,5945,Meinam Bhorot Singh,BJP,4367,1128,5.6,Lok Dhaba (ECI),official
+AC-MN-1974-010,mn,Manipur,2007,2,0,10,Uripok,,1,20944,17052,81.4,7,Laishram Nandakumar Singh,INC,7066,P. Achou Singh,MPP,6120,Dr. Nando Singh,RJD,2132,946,5.55,Lok Dhaba (ECI),official
+AC-MN-1974-011,mn,Manipur,2007,2,0,11,Sagolband,,1,21760,17162,78.9,4,Dr. Khwairakpam Loken Singh,INC,8792,Soram Natum Singh,RJD,7306,Shri M. Kumar Singh,NCP,925,1486,8.66,Lok Dhaba (ECI),official
+AC-MN-1974-012,mn,Manipur,2007,2,0,12,Keishamthong,,1,26078,22252,85.3,3,Shri Langpoklakpam Jayentakumar Singh,INC,11266,Laisom Ibomcha,MPP,10431,Smt. Lairenjam Sumatibala,CPI,555,835,3.75,Lok Dhaba (ECI),official
+AC-MN-1974-013,mn,Manipur,2007,2,0,13,Singjamei,,1,19783,16442,83.1,5,Irengbam Hemochandra Singh,INC,7791,Sapam Tiken Singh,MPP,5324,Haobam Bhuban Singh,SP,2763,2467,15.0,Lok Dhaba (ECI),official
+AC-MN-1974-014,mn,Manipur,2007,2,0,14,Yaiskul,,1,23574,19313,81.9,4,Shri Elangbam Kunjeswar Singh,INC,11567,Rajkumar Dorendra Singh,MPP,7321,Huidrom Badankumar Singh,RJD,356,4246,21.99,Lok Dhaba (ECI),official
+AC-MN-1974-015,mn,Manipur,2007,2,0,15,Wangkhei,,1,30820,25141,81.6,6,Yumkham Erabot Singh,INC,7917,Anoubam Rajen,MPP,6681,Moirangthem Praphullo,NCP,5761,1236,4.92,Lok Dhaba (ECI),official
+AC-MN-1974-016,mn,Manipur,2007,2,0,16,Sekmai,Scheduled Castes,1,23973,19849,82.8,5,Dr. Heikham Borajao,CPI,7072,Ningthoujam Biren,INC,6284,Khwairakpam Dinamani Singh,MPP,5943,788,3.97,Lok Dhaba (ECI),official
+AC-MN-1974-017,mn,Manipur,2007,2,0,17,Lamsang,,1,27465,25092,91.4,2,Wangkheimayum Brajabidhu,INC,13468,Sorokhaibam Rajen Singh,MPP,11624,,,,1844,7.35,Lok Dhaba (ECI),official
+AC-MN-1974-018,mn,Manipur,2007,2,0,18,Konthoujam,,1,25083,22926,91.4,8,Dr. Sapam Budhichandra Singh,INC,5475,Konthoujam Sharat Singh,NPP,5391,Nongmaithem Kuber,NCP,3856,84,0.37,Lok Dhaba (ECI),official
+AC-MN-1974-019,mn,Manipur,2007,2,0,19,Patsoi,,1,29182,26133,89.5,7,Sapam Kunjakeswor (Keba) Singh,IND,8936,Dr. Leishangthem Chandramani Singh,MPP,7292,Akoijam Mirabai Devi,INC,7196,1644,6.29,Lok Dhaba (ECI),official
+AC-MN-1974-020,mn,Manipur,2007,2,0,20,Langthabal,,1,22967,20862,90.8,7,Okram Joy Singh,MPP,5805,Rebika Naorem,NCP,4226,Karam Shyam,LJP,3837,1579,7.57,Lok Dhaba (ECI),official
+AC-MN-1974-021,mn,Manipur,2007,2,0,21,Naoriya Pakhanglakpa,,1,29434,26893,91.4,5,R. K. Anand,MPP,10598,Keisham Rojenkumar Singh,RJD,7861,Wahengbam Leima Devi,INC,6561,2737,10.18,Lok Dhaba (ECI),official
+AC-MN-1974-022,mn,Manipur,2007,2,0,22,Wangoi,,1,22868,21848,95.5,6,Salam Joy Singh,NCP,7171,Wahengbam Nipamacha Singh,RJD,5033,Yumnam Mani Singh,MSCP,4903,2138,9.79,Lok Dhaba (ECI),official
+AC-MN-1974-023,mn,Manipur,2007,2,0,23,Mayang Imphal,,1,23386,21756,93.0,6,Dr. Khumujam Ratan Kumar Singh,INC,8265,Maulana Abdus Salam,NCP,7272,Meinam Nilchandra Singh,MPP,5927,993,4.56,Lok Dhaba (ECI),official
+AC-MN-1974-024,mn,Manipur,2007,2,0,24,Nambol,,1,27721,25261,91.1,6,Shri Nameirakpam Loken Singh,INC,13147,Thounaojam Chaoba,MPP,11528,Maibam Bijoy Singh,SP,317,1619,6.41,Lok Dhaba (ECI),official
+AC-MN-1974-025,mn,Manipur,2007,2,0,25,Oinam,,1,25042,22839,91.2,5,Irengbam Ibohalbi,MPP,7443,L. Radhakishore,INC,6677,Dr. Yumnam Jitendra,NCP,6603,766,3.35,Lok Dhaba (ECI),official
+AC-MN-1974-026,mn,Manipur,2007,2,0,26,Bishenpur,,1,27415,24690,90.1,4,Konthoujam Govindas,INC,12077,Ningthoujam Sanajaoba Singh,MPP,7919,Khundrakpam Jibon Singh,NCP,4574,4158,16.84,Lok Dhaba (ECI),official
+AC-MN-1974-027,mn,Manipur,2007,2,0,27,Moirang,,1,32325,27044,83.7,5,M. Manindra,INC,9340,Salam Gopal Singh,MPP,8364,Md. Heshamuddin,NCP,5708,976,3.61,Lok Dhaba (ECI),official
+AC-MN-1974-028,mn,Manipur,2007,2,0,28,Thanga,,1,20022,17958,89.7,5,Tongbram Mangibabu Singh,INC,6412,Shri Haobijam Manisana Singh,MPP,5252,Salam Ibohal Singh,SP,3485,1160,6.46,Lok Dhaba (ECI),official
+AC-MN-1974-029,mn,Manipur,2007,2,0,29,Kumbi,,1,25021,22072,88.2,6,Ningthoujam Mangi,CPI,7368,Shri Sanasam Bira Singh,INC,5639,Aheibam Angousana Singh,MPP,5515,1729,7.83,Lok Dhaba (ECI),official
+AC-MN-1974-030,mn,Manipur,2007,2,0,30,Lilong,,1,25730,23839,92.7,3,Md. Helaluddin Khan,RJD,9848,Dr. Md. Maniruddin Shaikh,INC,8283,Md. Alaudin,NCP,5708,1565,6.56,Lok Dhaba (ECI),official
+AC-MN-1974-031,mn,Manipur,2007,2,0,31,Thoubal,,1,26078,23871,91.5,3,Shri Okram Ibobi Singh,INC,17393,Shri Leitanthem Tomba Singh,MPP,6316,Shri Dr. Akoijam Manglemjao Singh,IND,162,11077,46.4,Lok Dhaba (ECI),official
+AC-MN-1974-032,mn,Manipur,2007,2,0,32,Wangkhem,,1,25565,23072,90.2,6,Keisham Meghachandra Singh,INC,10801,Dr. Nimaichand Luwang,MPP,7762,Lisham Chandrakishor Singh,RJD,4111,3039,13.17,Lok Dhaba (ECI),official
+AC-MN-1974-033,mn,Manipur,2007,2,0,33,Heirok,,1,26048,23868,91.6,4,M. Okendro,INC,13775,N. Sovakiran Singh,MPP,9947,M. Tombi Singh,JD(U),74,3828,16.04,Lok Dhaba (ECI),official
+AC-MN-1974-034,mn,Manipur,2007,2,0,34,Wangjing Tentha,,1,27036,24537,90.8,4,Moirangthem Hemanta Singh,INC,11007,Moirangthem Nara Singh,CPI,10375,Shri Sagolsem Ibochoubi Singh,RJD,1944,632,2.58,Lok Dhaba (ECI),official
+AC-MN-1974-035,mn,Manipur,2007,2,0,35,Khangabok,,1,29159,26646,91.4,3,Shri Okram Ibobi Singh,INC,16782,Shri Laishram Jatra Singh,MPP,9684,Haji Asrab,SP,180,7098,26.64,Lok Dhaba (ECI),official
+AC-MN-1974-036,mn,Manipur,2007,2,0,36,Wabgai,,1,24799,21900,88.3,4,Dr. Usham Deben Singh,CPI,6780,Shri Mayengbam Manihar Singh,MSCP,6702,Md. Fajur Rahim,NCP,5387,78,0.36,Lok Dhaba (ECI),official
+AC-MN-1974-037,mn,Manipur,2007,2,0,37,Kakching,Scheduled Castes,1,24218,21219,87.6,3,Yengkhom Surchandra Singh,INC,10881,Shri Thokchom Tomba,CPI,8894,Kshetrimayum Irabot Singh,MPP,1444,1987,9.36,Lok Dhaba (ECI),official
+AC-MN-1974-038,mn,Manipur,2007,2,0,38,Hiyanglam,,1,24384,21921,89.9,4,Elangbam Dwijamani Singh,INC,7141,Shri Maibam Kunjo Singh,NCP,6756,Elangbam Biramani,CPI,6189,385,1.76,Lok Dhaba (ECI),official
+AC-MN-1974-039,mn,Manipur,2007,2,0,39,Sugnoo,,1,24766,21067,85.1,4,Kangujam Ranjit Singh,INC,11420,Mayanglambam Binod (Chaoba),MPP,6186,Khwairakpam Iboyaima,RJD,3302,5234,24.84,Lok Dhaba (ECI),official
+AC-MN-1974-040,mn,Manipur,2007,2,0,40,Jiribam,,1,25684,19386,75.5,8,Thoudam Debendra,INC,6488,A. Biren,NCP,5434,Elangbam Dipti,IND,4188,1054,5.44,Lok Dhaba (ECI),official
+AC-MN-1974-041,mn,Manipur,2007,2,0,41,Chandel,Scheduled Tribes,1,42764,39446,92.2,10,Thangkholun Haokip,RJD,17424,L. Benjamin,IND,7563,Francis Huten,IND,7519,9861,25.0,Lok Dhaba (ECI),official
+AC-MN-1974-042,mn,Manipur,2007,2,0,42,Tengnoupal,Scheduled Tribes,1,47352,44348,93.7,6,W. Morung Makunga,IND,21408,Chungsei,RJD,19321,D. K. Korungthang,INC,3267,2087,4.71,Lok Dhaba (ECI),official
+AC-MN-1974-043,mn,Manipur,2007,2,0,43,Phungyar,Scheduled Tribes,1,26623,21839,82.0,3,K. Wungnaoshang,IND,10700,Victor Keishing,INC,10577,Valley Rose Hungyo,NNLP,562,123,0.56,Lok Dhaba (ECI),official
+AC-MN-1974-044,mn,Manipur,2007,2,0,44,Ukhrul,Scheduled Tribes,1,35600,25935,72.8,4,D. Shaiza,IND,10267,A. S. Arthur,INC,8399,A. S. Shimreiyo,IND,7129,1868,7.2,Lok Dhaba (ECI),official
+AC-MN-1974-045,mn,Manipur,2007,2,0,45,Chingai,Scheduled Tribes,1,37702,29141,77.3,4,Dr. Khashim Ruivah,IND,17796,A. Aza,INC,9731,R. V. Mingthing,MSCP,1503,8065,27.68,Lok Dhaba (ECI),official
+AC-MN-1974-046,mn,Manipur,2007,2,0,46,Saikul,Scheduled Tribes,1,35358,30061,85.0,3,Doukhomang Khongsai,NCP,11664,Chungkhokai Doungel,INC,11206,Yamthong Haokip,IND,7191,458,1.52,Lok Dhaba (ECI),official
+AC-MN-1974-047,mn,Manipur,2007,2,0,47,Karong,Scheduled Tribes,1,48307,46407,96.1,6,D. D. Thaisii,INC,14655,L. Jonathan,IND,13328,R. V. Shirang,IND,10321,1327,2.86,Lok Dhaba (ECI),official
+AC-MN-1974-048,mn,Manipur,2007,2,0,48,Mao,Scheduled Tribes,1,49383,39510,80.0,5,M. Thohrii,IND,16521,Woba Joram,IND,11000,S. Kho John,IND,6358,5521,13.97,Lok Dhaba (ECI),official
+AC-MN-1974-049,mn,Manipur,2007,2,0,49,Tadubi,Scheduled Tribes,1,41537,39260,94.5,4,K. Raina,IND,14126,N. Kayisii,IND,13512,Francis Ngajokpa,INC,11535,614,1.56,Lok Dhaba (ECI),official
+AC-MN-1974-050,mn,Manipur,2007,2,0,50,Kangpokpi,Scheduled Tribes,1,29762,22580,75.9,6,Thangminlen Kipgen,NPP,8693,Kishor Thapa,IND,6522,Haokholal Hangshing,INC,5589,2171,9.61,Lok Dhaba (ECI),official
+AC-MN-1974-051,mn,Manipur,2007,2,0,51,Saitu,Scheduled Tribes,1,38904,32786,84.3,4,Haokholet Kipgen,IND,17637,Ngamthang Haokip,INC,14150,Semkholal @ L. S. Haokip,RJD,564,3487,10.64,Lok Dhaba (ECI),official
+AC-MN-1974-052,mn,Manipur,2007,2,0,52,Tamei,Scheduled Tribes,1,29134,25265,86.7,6,Awangbow Newmei,IND,7042,Z. Mangaibou,INC,6646,Haimasuang,IND,4266,396,1.57,Lok Dhaba (ECI),official
+AC-MN-1974-053,mn,Manipur,2007,2,0,53,Tamenglong,Scheduled Tribes,1,25310,20548,81.2,5,Khangthuanang Panmei,IND,8498,Samuel Jendai,IND,6217,Jangamlung,INC,2952,2281,11.1,Lok Dhaba (ECI),official
+AC-MN-1974-054,mn,Manipur,2007,2,0,54,Nungba,Scheduled Tribes,1,21063,18161,86.2,4,Gaikhangam,INC,11595,Gangmumei Kamei,IND,6012,Sangamlung,IND,439,5583,30.74,Lok Dhaba (ECI),official
+AC-MN-1974-055,mn,Manipur,2007,2,0,55,Tipaimukh,Scheduled Tribes,1,17252,12488,72.4,4,Ngursanglur,RJD,4946,Dr. Chaltonlien Amo,INC,4622,Selkai Hrangchal,NCP,2839,324,2.59,Lok Dhaba (ECI),official
+AC-MN-1974-056,mn,Manipur,2007,2,0,56,Thanlon,Scheduled Tribes,1,19313,15588,80.7,9,V. Hangkhanlian,NPP,7695,Zabiaksang,BJP,1709,Songchinkhup,PDA,1508,5986,38.4,Lok Dhaba (ECI),official
+AC-MN-1974-057,mn,Manipur,2007,2,0,57,Henglep,Scheduled Tribes,1,27008,21814,80.8,9,T. Manga Vaiphei,INC,5653,T. Thangjalam Haokip,LJP,4198,Smt. Tinkhonei Haokip,RJD,3822,1455,6.67,Lok Dhaba (ECI),official
+AC-MN-1974-058,mn,Manipur,2007,2,0,58,Churachandpur,Scheduled Tribes,1,45339,35632,78.6,6,Phungzathang Tonsing,INC,18233,V. Langkhanpau Guite,NPP,16554,G. Thangboy,IND,441,1679,4.71,Lok Dhaba (ECI),official
+AC-MN-1974-059,mn,Manipur,2007,2,0,59,Saikot,Scheduled Tribes,1,41543,35919,86.5,6,T. N. Haokip,INC,13010,Lalthalien,NCP,9347,M. Chungkhosei,LJP,9092,3663,10.2,Lok Dhaba (ECI),official
+AC-MN-1974-060,mn,Manipur,2007,2,0,60,Singhat,Scheduled Tribes,1,24901,22599,90.8,3,T. Hangkhanpao,NPP,12859,Thangso Baite,INC,9673,Thangliankhup,SP,67,3186,14.1,Lok Dhaba (ECI),official
+AC-MN-1974-014,mn,Manipur,2009,,1,14,Yaiskul,,1,23574,19616,83.2,4,Elamgram S. S,INC,9799,Hanjabam J. Shr,IND,8856,Soubam R. Kr.,JD,834,943,4.81,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MN-2012-001,mn,Manipur,2012,3,0,1,Khundrakpam,,1,22312,18598,83.3,7,Thokchom Lokeshwar Singh,INC,9182,I. Mangiton,BJP,3678,L. Premchandra,CPI,2096,5504,29.59,Lok Dhaba (ECI),official
+AC-MN-2012-002,mn,Manipur,2012,3,0,2,Heingang,,1,26694,23054,86.4,5,N. Biren,INC,11872,Naoroibam Ratan (Kapu) Meetei,NCP,9790,Y. Mangi,MPP,604,2082,9.03,Lok Dhaba (ECI),official
+AC-MN-2012-003,mn,Manipur,2012,3,0,3,Khurai,,1,28973,25865,89.3,4,Dr. Ng. Bijoy Singh,INC,11618,Leishangthem Shusindro Meitei @yaima,AITC,6529,Ningthoujam Bihari Singh,MSCP,5917,5089,19.68,Lok Dhaba (ECI),official
+AC-MN-2012-004,mn,Manipur,2012,3,0,4,Kshetrigao,,1,28675,25493,88.9,8,Md. Amin Shah,INC,7981,Thangjam Nandakishor Singh,NCP,4987,Athokpam Lala,CPI,4439,2994,11.74,Lok Dhaba (ECI),official
+AC-MN-2012-005,mn,Manipur,2012,3,0,5,Thongju,,1,27476,24630,89.6,5,Thongam Biswajit Singh,AITC,10299,Bijoy Koijam,INC,9696,Kangujam Mangi Singh,NCP,2641,603,2.45,Lok Dhaba (ECI),official
+AC-MN-2012-006,mn,Manipur,2012,3,0,6,Keirao,,1,25179,22899,90.9,8,Karam Thamarjit Singh,MSCP,8865,Md. Alauddin Khan,INC,7415,Md. Islamuddin,IND,3391,1450,6.33,Lok Dhaba (ECI),official
+AC-MN-2012-007,mn,Manipur,2012,3,0,7,Andro,,1,28289,25006,88.4,6,Thounaojam Shyamkumar,AITC,16989,Alhaj Md. Ahamed Ali,INC,6557,Yumkhaibam Dr. Mani Singh,CPI,903,10432,41.72,Lok Dhaba (ECI),official
+AC-MN-2012-008,mn,Manipur,2012,3,0,8,Lamlai,,1,24833,23035,92.8,3,Kshetrimayum Biren Singh,INC,9923,Pheiroijam Parijat Singh,CPI,8139,Kh. Ibomcha,AITC,4973,1784,7.74,Lok Dhaba (ECI),official
+AC-MN-2012-009,mn,Manipur,2012,3,0,9,Thangmeiband,,1,27215,21301,78.3,5,Khumukcham Joykisan Singh,AITC,7670,Jyotin Waikhom,INC,6686,Radhabinod Koijam,NCP,3872,984,4.62,Lok Dhaba (ECI),official
+AC-MN-2012-010,mn,Manipur,2012,3,0,10,Uripok,,1,21458,17470,81.4,7,L. Nandakumar Singh,INC,4864,N. Dwijamani Singh,IND,3779,N. Shyamananda Singh,MSCP,3712,1085,6.21,Lok Dhaba (ECI),official
+AC-MN-2012-011,mn,Manipur,2012,3,0,11,Sagolband,,1,22557,18095,80.2,5,Rajkumar Imo Singh,MSCP,9150,Dr. Khwairakpam Loken Singh,INC,8731,Kshetrimayum Shantakumar Singh,CPM,83,419,2.32,Lok Dhaba (ECI),official
+AC-MN-2012-012,mn,Manipur,2012,3,0,12,Keishamthong,,1,25440,20950,82.3,6,L. Ibomcha Singh,NCP,9795,Langpoklakpam Jayantakumar Singh,INC,8336,Rajkumar Shivchandra,AITC,2530,1459,6.96,Lok Dhaba (ECI),official
+AC-MN-2012-013,mn,Manipur,2012,3,0,13,Singjamei,,1,19259,16074,83.5,3,Irengbam Hemochandra Singh,INC,7975,Yumnam Khemchand Singh,AITC,7818,Heigrujam Nabashyam Singh,MPP,281,157,0.98,Lok Dhaba (ECI),official
+AC-MN-2012-014,mn,Manipur,2012,3,0,14,Yaiskul,,1,23579,19770,83.8,4,Elangbam Chand Singh,INC,6650,Hanjabam Jayadeva Sharma,IND,6325,Hareshwar Goshwami,AITC,4662,325,1.64,Lok Dhaba (ECI),official
+AC-MN-2012-015,mn,Manipur,2012,3,0,15,Wangkhei,,1,30860,24555,79.6,4,Yumkham Erabot Singh,INC,10981,Henry Okram,MSCP,9405,Moirangthem Praphullo Singh,NCP,3594,1576,6.42,Lok Dhaba (ECI),official
+AC-MN-2012-016,mn,Manipur,2012,3,0,16,Sekmai,Scheduled Castes,1,23534,20733,88.1,4,Khwairakpam Devendro Singh,INC,5897,Heikham Dingo Singh,AITC,5242,Ayangbam Oken Singh,CPI,4983,655,3.16,Lok Dhaba (ECI),official
+AC-MN-2012-017,mn,Manipur,2012,3,0,17,Lamsang,,1,27347,24896,91.0,6,Wangkheimayum Brajabidhu Singh,INC,10053,Sorokhaibam Rajen Singh,NCP,6909,Pakchao Phijam,CPI,6500,3144,12.63,Lok Dhaba (ECI),official
+AC-MN-2012-018,mn,Manipur,2012,3,0,18,Konthoujam,,1,26249,23560,89.8,4,Konthoujam Sharat Singh,AITC,10807,Dr. Sapam Ranjan Singh,INC,10293,Nongmaithem Herojit,MPP,1637,514,2.18,Lok Dhaba (ECI),official
+AC-MN-2012-019,mn,Manipur,2012,3,0,19,Patsoi,,1,31235,27077,86.7,5,Akoijam Mirabai Devi,INC,14257,Sapam Kunjakeswor Singh,AITC,8710,Leishangthem Chandramani Singh,MPP,2515,5547,20.49,Lok Dhaba (ECI),official
+AC-MN-2012-020,mn,Manipur,2012,3,0,20,Langthabal,,1,24381,21174,86.8,6,Karam Shyam,LJP,7575,Okram Joy Singh,MPP,6540,Nongthombam Singhajit,CPI,4107,1035,4.89,Lok Dhaba (ECI),official
+AC-MN-2012-021,mn,Manipur,2012,3,0,21,Naoriya Pakhanglakpa,,1,31157,26617,85.4,5,R. K. Anand,INC,8750,Keisham Rojenkumar Singh,AITC,6735,Soibam Subhachandra Singh,NCP,6324,2015,7.57,Lok Dhaba (ECI),official
+AC-MN-2012-022,mn,Manipur,2012,3,0,22,Wangoi,,1,25719,23656,92.0,4,Oinam Lukhoi Singh,AITC,9154,Salam Joy Singh,NCP,8972,Sagolsem Achouba Singh,INC,5312,182,0.77,Lok Dhaba (ECI),official
+AC-MN-2012-023,mn,Manipur,2012,3,0,23,Mayang Imphal,,1,25575,23584,92.2,4,Khumujam Ratankumar Singh,INC,10353,Kongkham Manglem Singh,AITC,9562,Meinam Khagemba,MSCP,2377,791,3.35,Lok Dhaba (ECI),official
+AC-MN-2012-024,mn,Manipur,2012,3,0,24,Nambol,,1,29094,26716,91.8,4,Shri Nameirakpam Loken Singh,INC,13708,Shri Chaoba,MPP,12902,Shri Khaidem Premchand Singh,IND,62,806,3.02,Lok Dhaba (ECI),official
+AC-MN-2012-025,mn,Manipur,2012,3,0,25,Oinam,,1,25174,22915,91.0,4,Irengbam Ibohalbi Singh,AITC,7074,L. Radhakishore Singh,MSCP,6118,Dr. Yumnam Jitendra Singh,INC,5958,956,4.17,Lok Dhaba (ECI),official
+AC-MN-2012-026,mn,Manipur,2012,3,0,26,Bishnupur,,1,27826,24080,86.5,7,Konthoujam Govindas,INC,13308,Thiyam Yaima,MSCP,6655,Khundrakpam Jibon,AITC,2189,6653,27.63,Lok Dhaba (ECI),official
+AC-MN-2012-027,mn,Manipur,2012,3,0,27,Moirang,,1,33603,27884,83.0,2,Mairembam Prithviraj Singh,INC,14521,Pukhrem Sharatchandra Singh,NCP,13363,,,,1158,4.15,Lok Dhaba (ECI),official
+AC-MN-2012-028,mn,Manipur,2012,3,0,28,Thanga,,1,20271,18253,90.0,6,Tongbram Mangibabu,INC,4881,Tongbram Robindro Singh,AITC,4710,Shri Moirangthem Asnikumar Singh,CPI,3492,171,0.94,Lok Dhaba (ECI),official
+AC-MN-2012-029,mn,Manipur,2012,3,0,29,Kumbi,,1,24928,21395,85.8,5,Sanasam Bira Singh,INC,8572,Ningthoujam Mangi,CPI,7557,Dr. Khangembam Menjor Singh,AITC,4296,1015,4.74,Lok Dhaba (ECI),official
+AC-MN-2012-030,mn,Manipur,2012,3,0,30,Lilong,,1,27849,25233,90.6,7,Md. Abdul Nasir,INC,10668,Md. Azizul Haque Khan,IND,6711,Md. Alauddin,AITC,6332,3957,15.68,Lok Dhaba (ECI),official
+AC-MN-2012-031,mn,Manipur,2012,3,0,31,Thoubal,,1,27236,23046,84.6,3,Okram Ibobi Singh,INC,19121,Oinam Indira,BJP,3668,Dr. Ak Manglemjao Singh,AITC,257,15453,67.05,Lok Dhaba (ECI),official
+AC-MN-2012-032,mn,Manipur,2012,3,0,32,Wangkhem,,1,26866,23900,89.0,4,Keisham Meghachandra Singh,INC,9418,Dr. Nimaichand Luwang,MPP,6462,Md. Abdul Kadir,AITC,6321,2956,12.37,Lok Dhaba (ECI),official
+AC-MN-2012-033,mn,Manipur,2012,3,0,33,Heirok,,1,26503,25435,96.0,3,Moirangthem Okendro,INC,13535,Nongmeikapam Sovakiran Singh,MPP,7764,Sumatibala Ningthoujam,MSCP,4136,5771,22.69,Lok Dhaba (ECI),official
+AC-MN-2012-034,mn,Manipur,2012,3,0,34,Wangjing Tentha,,1,29094,26829,92.2,4,Paonam Brojen,MSCP,12207,Moirangthem Hemanta Singh,INC,8454,Moirangthem Nara,CPI,5950,3753,13.99,Lok Dhaba (ECI),official
+AC-MN-2012-035,mn,Manipur,2012,3,0,35,Khangabok,,1,30641,26959,88.0,3,Okram Landhoni Devi,INC,18339,Laishram Jatra Singh,MPP,8468,Haji Ashrab,LJP,152,9871,36.61,Lok Dhaba (ECI),official
+AC-MN-2012-036,mn,Manipur,2012,3,0,36,Wabgai,,1,24837,22904,92.2,4,Md. Fajur Rahim,INC,10021,Dr. Usham Deben Singh,AITC,6673,Mayengbam Manihar Singh,NCP,6085,3348,14.62,Lok Dhaba (ECI),official
+AC-MN-2012-037,mn,Manipur,2012,3,0,37,Kakching,,1,23746,20177,85.0,2,Yengkhom Surchandra Singh,INC,12543,Naorem Achouba,CPI,7634,,,,4909,24.33,Lok Dhaba (ECI),official
+AC-MN-2012-038,mn,Manipur,2012,3,0,38,Hiyanglam,,1,22825,21099,92.4,5,Maibam Kunjo,AITC,6574,Elangbam Dwijamani Singh,INC,6557,Dr. Yumnam Radheshyam,CPI,6489,17,0.08,Lok Dhaba (ECI),official
+AC-MN-2012-039,mn,Manipur,2012,3,0,39,Sugnu,,1,22940,19883,86.7,4,Kangujam Ranjit Singh,INC,11534,Yumnam Jiban (Shangba),CPI,3579,Mayanglambam Binod (Chaoba),MPP,3221,7955,40.01,Lok Dhaba (ECI),official
+AC-MN-2012-040,mn,Manipur,2012,3,0,40,Jiribam,,1,24825,19255,77.6,5,Thoudam Debendra Singh,INC,8424,A. Biren,AITC,7346,E. Dipti,IND,1862,1078,5.6,Lok Dhaba (ECI),official
+AC-MN-2012-041,mn,Manipur,2012,3,0,41,Chandel,Scheduled Tribes,1,44762,35650,79.6,8,St. Nunghlung Victor,NPF,13324,Thangkholun Haokip,INC,13158,Ss Olish,IND,5512,166,0.47,Lok Dhaba (ECI),official
+AC-MN-2012-042,mn,Manipur,2012,3,0,42,Tengnoupal,Scheduled Tribes,1,49457,30422,61.5,6,D. Korungthang,INC,13434,Kh. David Charanga,NPF,6807,H. Shokhopao Mate,AITC,4908,6627,21.78,Lok Dhaba (ECI),official
+AC-MN-2012-043,mn,Manipur,2012,3,0,43,Phungyar,Scheduled Tribes,1,26797,16377,61.1,4,Victor Keishing,INC,8525,Honreikhui Kashung,NPF,6830,Bountia Keishing,MSCP,967,1695,10.35,Lok Dhaba (ECI),official
+AC-MN-2012-044,mn,Manipur,2012,3,0,44,Ukhrul,Scheduled Tribes,1,35987,22214,61.7,6,Samuel Risom,NPF,4831,Alfred Kan-ngam Arthur,INC,4761,Danny Shaiza,BJP,3995,70,0.32,Lok Dhaba (ECI),official
+AC-MN-2012-045,mn,Manipur,2012,3,0,45,Chingai,Scheduled Tribes,1,38018,26687,70.2,4,M. K. Preshow,INC,9865,Khashim Vashum,IND,9050,Paul Muinao,NPF,7659,815,3.05,Lok Dhaba (ECI),official
+AC-MN-2012-046,mn,Manipur,2012,3,0,46,Saikul,Scheduled Tribes,1,35629,20980,58.9,3,Yamthong Haokip,INC,8700,Chungkhokai Doungel,AITC,7211,Doukhomang Khongsai,NCP,5069,1489,7.1,Lok Dhaba (ECI),official
+AC-MN-2012-047,mn,Manipur,2012,3,0,47,Karong,Scheduled Tribes,1,50786,37646,74.1,2,Dr. V. Alexander Pao,NPF,21891,D. D. Thaisii,INC,15755,,,,6136,16.3,Lok Dhaba (ECI),official
+AC-MN-2012-048,mn,Manipur,2012,3,0,48,Mao,Scheduled Tribes,1,52360,44846,85.7,3,Dikho,NPF,21634,P. T. Arhai,INC,12704,Woba Joram,AITC,10508,8930,19.91,Lok Dhaba (ECI),official
+AC-MN-2012-049,mn,Manipur,2012,3,0,49,Tadubi,Scheduled Tribes,1,43075,32486,75.4,3,Francis Ngajokpa,INC,18006,K. Raina,NPF,11951,Athikho Solomon Enah,AITC,2529,6055,18.64,Lok Dhaba (ECI),official
+AC-MN-2012-050,mn,Manipur,2012,3,0,50,Kangpokpi,,1,27934,17024,60.9,5,Mrs. Nemcha Kipgen,MSCP,6639,Khadga Bahadur,AITC,6196,Haokholal Hangshing,INC,3420,443,2.6,Lok Dhaba (ECI),official
+AC-MN-2012-051,mn,Manipur,2012,3,0,51,Saitu,Scheduled Tribes,1,38795,28033,72.3,4,Ngamthang Haokip,INC,15695,Haokholet Kipgen,NPP,9509,Mairikiu John,AITC,2456,6186,22.07,Lok Dhaba (ECI),official
+AC-MN-2012-052,mn,Manipur,2012,3,0,52,Tamei,Scheduled Tribes,1,31149,22970,73.7,4,Z. Kikhonbou Newmai,INC,10977,Awangbow Newmai,MSCP,9579,Athuan Abonmei,NPF,1530,1398,6.09,Lok Dhaba (ECI),official
+AC-MN-2012-053,mn,Manipur,2012,3,0,53,Tamenglong,Scheduled Tribes,1,25103,18602,74.1,3,Janghemlung Panmei,MSCP,7675,Khangthuanang Panmei,INC,7009,Samuel Jendai,NPF,3918,666,3.58,Lok Dhaba (ECI),official
+AC-MN-2012-054,mn,Manipur,2012,3,0,54,Nungba,Scheduled Tribes,1,22586,16842,74.6,3,Gaikhangam,INC,9040,Adim Pamei,MSCP,6710,G. Gaingam,NPF,1092,2330,13.83,Lok Dhaba (ECI),official
+AC-MN-2012-055,mn,Manipur,2012,3,0,55,Tipaimukh,Scheduled Tribes,1,17409,11183,64.2,4,Dr. Chaltonlien Amo,INC,4551,Dr. Lalumkhum Fimate,AITC,3639,Ngursanglur,IND,2894,912,8.16,Lok Dhaba (ECI),official
+AC-MN-2012-056,mn,Manipur,2012,3,0,56,Thanlon,Scheduled Tribes,1,18452,8050,43.6,6,Vungzagin Valte,INC,3486,V. Hangkhanlian,NPP,3195,Tuanzalian,CPI,962,291,3.61,Lok Dhaba (ECI),official
+AC-MN-2012-057,mn,Manipur,2012,3,0,57,Henglep,Scheduled Tribes,1,27288,17410,63.8,6,T. Manga Vaiphei,INC,4793,T. Thangzalam Haokip,AITC,4428,Sehpu Haokip,NPF,3326,365,2.1,Lok Dhaba (ECI),official
+AC-MN-2012-058,mn,Manipur,2012,3,0,58,Churachandpur,Scheduled Tribes,1,46933,30098,64.1,5,Phungzathang Tonsing,INC,18093,P. Songlianlal,AITC,10342,K. Vungzalian,NCP,1408,7751,25.75,Lok Dhaba (ECI),official
+AC-MN-2012-059,mn,Manipur,2012,3,0,59,Saikot,Scheduled Tribes,1,45739,30010,65.6,6,T. N. Haokip,INC,13684,Lunkholal,AITC,5527,M. Chungkhosei Haokip,BJP,4905,8157,27.18,Lok Dhaba (ECI),official
+AC-MN-2012-060,mn,Manipur,2012,3,0,60,Singhat,Scheduled Tribes,1,23886,15383,64.4,4,Ginsuanhau,INC,12875,T. Hangkhanpau,AITC,2185,Lunkhomang,CPI,274,10690,69.49,Lok Dhaba (ECI),official
+AC-MN-2012-038,mn,Manipur,2014,,1,38,Hiyanglam,,1,,23201,,5,E. D. Singh,INC,9008,Dr. Y. R. Singh,AITC,7179,M. D. Singh,BJP,6306,1829,7.88,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MN-2012-005,mn,Manipur,2015,,1,5,Thongju,,1,27476,26053,94.8,3,Thongam Biswajit Singh,BJP,14606,Bijoy Koijam,INC,11393,Dr. Gurumayum Tonsana Sharma,MDPF,54,3213,12.33,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MN-2012-009,mn,Manipur,2015,,1,9,Thangmeiband,,1,27215,22356,82.2,3,Khumukcham Joykishan (E),BJP,12104,Jyotin Waikhom,INC,10197,Dr. Gurumayum Tonsana Sharma,MDPF,55,1907,8.53,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MN-2012-001,mn,Manipur,2017,3,0,1,Khundrakpam,,1,25500,22896,89.8,4,Thokchom Lokeshwar Singh,INC,12849,Thangjam Mohendro Singh,BJP,9790,Yumlembam Jogendro,CPM,129,3059,13.36,Lok Dhaba (ECI),official
+AC-MN-2012-002,mn,Manipur,2017,3,0,2,Heingang,,1,30459,27394,89.9,6,Nongthombam Biren Singh,BJP,10439,Pangeijam Saratchandra Singh,AITC,9233,Naoroibam Ratan Meetei (Kapu),INC,7329,1206,4.4,Lok Dhaba (ECI),official
+AC-MN-2012-003,mn,Manipur,2017,3,0,3,Khurai,,1,31958,29188,91.3,3,Leishangthem Susindro Meitei,BJP,15005,Dr. Ngairangbam Bijoy Singh,INC,13061,R. K. Amusana,CPI,800,1944,6.66,Lok Dhaba (ECI),official
+AC-MN-2012-004,mn,Manipur,2017,3,0,4,Kshetrigao,,1,33096,30303,91.6,7,Nahakpam Indrajit Singh,BJP,10411,Md. Amin Shah,INC,10031,Th. Nandakishor Singh,MNDF,9190,380,1.25,Lok Dhaba (ECI),official
+AC-MN-2012-005,mn,Manipur,2017,3,0,5,Thongju,,1,30135,26846,89.1,3,Thongam Biswajit Singh,BJP,16809,Thokchom Ajit Singh,INC,9508,L. Geetaranjan Sharma,AITC,131,7301,27.2,Lok Dhaba (ECI),official
+AC-MN-2012-006,mn,Manipur,2017,3,0,6,Keirao,,1,27732,26130,94.2,8,Lourembam Rameshwor Meetei,BJP,5959,Md. Nasiruddin Khan,IND,5421,Karam Thamarjit Singh,INC,4715,538,2.06,Lok Dhaba (ECI),official
+AC-MN-2012-007,mn,Manipur,2017,3,0,7,Andro,,1,33075,29850,90.2,3,Thounaojam Shyamkumar,INC,18761,Dr. Nimaichand Luwang,BJP,10775,Keisham Ningthemjao Singh,MNDF,162,7986,26.75,Lok Dhaba (ECI),official
+AC-MN-2012-008,mn,Manipur,2017,3,0,8,Lamlai,,1,27210,25696,94.4,3,Ksh. Biren Singh,INC,12339,Khongbantabam Ibomcha,BJP,11487,Huirem Bimol,CPI,1712,852,3.32,Lok Dhaba (ECI),official
+AC-MN-2012-009,mn,Manipur,2017,3,0,9,Thangmeiband,,1,28479,23745,83.4,3,Khumukcham Joykisan Singh,INC,11596,Jyotin Waikhom,BJP,11439,Erendro Leichombam,PRJA,573,157,0.66,Lok Dhaba (ECI),official
+AC-MN-2012-010,mn,Manipur,2017,3,0,10,Uripok,,1,23762,20195,85.0,4,Yumnam Joykumar Singh,NPEP,6469,Laishram Nandakumar Singh,INC,6124,Dr. Nameirakpam Dwijamani Singh,BJP,5986,345,1.71,Lok Dhaba (ECI),official
+AC-MN-2012-011,mn,Manipur,2017,3,0,11,Sagolband,,1,23064,19567,84.8,4,Rajkumar Imo Singh,INC,9211,Dr. Khwairakpam Loken Singh,BJP,9192,G. Satyabati Devi,NPEP,982,19,0.1,Lok Dhaba (ECI),official
+AC-MN-2012-012,mn,Manipur,2017,3,0,12,Keishamthong,,1,26494,23107,87.2,8,Langpoklakpam Jayantakumar Singh,NPEP,10000,Laisom Ibomcha Singh,INC,6739,Rajkumar Shivachandra Singh,BJP,5003,3261,14.11,Lok Dhaba (ECI),official
+AC-MN-2012-013,mn,Manipur,2017,3,0,13,Singjamei,,1,19929,17570,88.2,4,Yumnam Khemchand Singh,BJP,9459,Irengbam Hemochandra Singh,INC,7625,Heigrujam Nabashyam,AITC,176,1834,10.44,Lok Dhaba (ECI),official
+AC-MN-2012-014,mn,Manipur,2017,3,0,14,Yaiskul,,1,25363,21897,86.3,5,Thokchom Satyabrata Singh,BJP,8014,Elangbam Chand Singh,INC,7444,N. Helendro Singh,IND,5621,570,2.6,Lok Dhaba (ECI),official
+AC-MN-2012-015,mn,Manipur,2017,3,0,15,Wangkhei,,1,34914,29660,85.0,3,Okram Henry Singh,INC,16753,Yumkham Erabot Singh,BJP,12417,Rajkumar Priyobarta Singh,AITC,149,4336,14.62,Lok Dhaba (ECI),official
+AC-MN-2012-016,mn,Manipur,2017,3,0,16,Sekmai,Scheduled Castes,1,26982,24013,89.0,2,Heikham Dingo Singh,BJP,13163,Khwairakpam Devendro Singh,INC,10631,,,,2532,10.54,Lok Dhaba (ECI),official
+AC-MN-2012-017,mn,Manipur,2017,3,0,17,Lamsang,,1,30267,28028,92.6,3,Sorokhaibam Rajen Singh,BJP,12593,Wangkheimayum Brajabidhu Singh,INC,11313,Phijam Pakchao Singh,NEINDP,3956,1280,4.57,Lok Dhaba (ECI),official
+AC-MN-2012-018,mn,Manipur,2017,3,0,18,Konthoujam,,1,27943,26029,93.2,3,Dr. Sapam Ranjan Singh,BJP,14313,Konthoujam Sharat Singh,INC,11541,Nongmaithem Santa Singh,IND,83,2772,10.65,Lok Dhaba (ECI),official
+AC-MN-2012-019,mn,Manipur,2017,3,0,19,Patsoi,,1,34916,31460,90.1,5,Km. Ak. Mirabai Devi,INC,13405,Sapam Kunjakeswor (Keba) Singh,NEINDP,13291,S. Premananda Sharma,BJP,3173,114,0.36,Lok Dhaba (ECI),official
+AC-MN-2012-020,mn,Manipur,2017,3,0,20,Langthabal,,1,27012,24681,91.4,6,Karam Shyam,LJP,9625,O. Joy Singh,BJP,7294,Ningombam Nilakumar Singh,NEINDP,2806,2331,9.44,Lok Dhaba (ECI),official
+AC-MN-2012-021,mn,Manipur,2017,3,0,21,Naoriya Pakhanglakpa,,1,32603,30334,93.0,6,Soibam Subhaschandra Singh,BJP,8609,R. K. Anand,INC,6994,Soraisham Manaoton Singh,AITC,6121,1615,5.32,Lok Dhaba (ECI),official
+AC-MN-2012-022,mn,Manipur,2017,3,0,22,Wangoi,,1,27714,26225,94.6,5,Oinam Lukhoi Singh,INC,7443,Khuraijam Loken Singh,NPEP,7407,Salam Joy Singh,BJP,6590,36,0.14,Lok Dhaba (ECI),official
+AC-MN-2012-023,mn,Manipur,2017,3,0,23,Mayang Imphal,,1,28932,27473,95.0,2,Kongkham Robindro Singh,BJP,15221,Dr. Khumujam Ratankumar Singh,INC,12127,,,,3094,11.26,Lok Dhaba (ECI),official
+AC-MN-2012-024,mn,Manipur,2017,3,0,24,Nambol,,1,31092,29307,94.3,2,Nameirakpam Loken Singh,INC,14736,Thounaojam Chaoba,BJP,14456,,,,280,0.96,Lok Dhaba (ECI),official
+AC-MN-2012-025,mn,Manipur,2017,3,0,25,Oinam,,1,26415,24516,92.8,4,Laishram Radhakishore Singh,BJP,12029,Dr. Irengbam Ibohalbi Singh,INC,11186,Khundrakpam Romio,NCP,1030,843,3.44,Lok Dhaba (ECI),official
+AC-MN-2012-026,mn,Manipur,2017,3,0,26,Bishnupur,,1,29559,26641,90.1,4,Konthoujam Govindas,INC,14150,Konthoujam Krishna Kumar Singh,BJP,8872,Khundrakpam Bhabeshwor Singh,LJP,3333,5278,19.81,Lok Dhaba (ECI),official
+AC-MN-2012-027,mn,Manipur,2017,3,0,27,Moirang,,1,35364,31613,89.4,3,Pukhrem Sharatchandra Singh,BJP,11708,Mairembam Prithviraj Singh,INC,11333,Thongam Shanti Singh,IND,8369,375,1.19,Lok Dhaba (ECI),official
+AC-MN-2012-028,mn,Manipur,2017,3,0,28,Thanga,,1,20921,19547,93.4,4,Tongbram Robindro Singh,AITC,6462,Moirangthem Asnikumar Singh,BJP,5457,Tongbram Mangibabu Singh,INC,5070,1005,5.14,Lok Dhaba (ECI),official
+AC-MN-2012-029,mn,Manipur,2017,3,0,29,Kumbi,,1,26032,23805,91.5,4,Sanasam Bira Singh,INC,11881,Ningthoujam Mangi,BJP,10570,Ningombam Ibohal Meitei,LJP,1057,1311,5.51,Lok Dhaba (ECI),official
+AC-MN-2012-030,mn,Manipur,2017,3,0,30,Lilong,,1,31182,29337,94.1,6,Muhammad Abdul Nasir,INC,10765,Y. Antas Khan,IND,9497,Md. Anwar Hussain,BJP,8456,1268,4.32,Lok Dhaba (ECI),official
+AC-MN-2012-031,mn,Manipur,2017,3,0,31,Thoubal,,1,30002,27271,90.9,5,Okram Ibobi Singh,INC,18649,Leitanthem Basanta Singh,BJP,8179,Leishangthem Suresh Singh,AITC,144,10470,38.39,Lok Dhaba (ECI),official
+AC-MN-2012-032,mn,Manipur,2017,3,0,32,Wangkhem,,1,31247,28578,91.5,5,Keisham Meghachandra Singh,INC,11293,Yumnam Nabachandra Singh,NEINDP,8413,Oinam Haridas Singh,BJP,4573,2880,10.08,Lok Dhaba (ECI),official
+AC-MN-2012-033,mn,Manipur,2017,3,0,33,Heirok,,1,30297,28715,94.8,5,Thokchom Radheshyam Singh,BJP,13389,Moirangthem Okendro,INC,11742,Ningthoujam Diten,NCP,3321,1647,5.74,Lok Dhaba (ECI),official
+AC-MN-2012-034,mn,Manipur,2017,3,0,34,Wangjing Tentha,,1,32097,29585,92.2,4,Paonam Brojen Singh,INC,12830,Moirangthem Hemanta,BJP,10967,Haobam Robindro Singh,CPI,5562,1863,6.3,Lok Dhaba (ECI),official
+AC-MN-2012-035,mn,Manipur,2017,3,0,35,Khangabok,,1,34887,32359,92.8,3,Surjakumar Okram,INC,20781,Thokchom Jadumani Singh,BJP,11329,Haji Asraf Ali,NPEP,116,9452,29.21,Lok Dhaba (ECI),official
+AC-MN-2012-036,mn,Manipur,2017,3,0,36,Wabgai,,1,29634,27622,93.2,6,Md. Fajur Rahim,INC,12474,Dr. Usham Deben Singh,BJP,7713,Mayengbam Ranjit Singh,NEINDP,5264,4761,17.24,Lok Dhaba (ECI),official
+AC-MN-2012-037,mn,Manipur,2017,3,0,37,Kakching,,1,27879,24100,86.4,3,Yengkhom Surchandra Singh,INC,11133,M. Rameshwar Singh (Ramay),BJP,10503,Naorem Achouba,CPI,2215,630,2.61,Lok Dhaba (ECI),official
+AC-MN-2012-038,mn,Manipur,2017,3,0,38,Hiyanglam,,1,26450,25190,95.2,2,Dr. Radheshyam Yumnam,BJP,13394,Elangbam Dwijamani Singh,INC,11669,,,,1725,6.85,Lok Dhaba (ECI),official
+AC-MN-2012-039,mn,Manipur,2017,3,0,39,Sugnu,,1,26775,23725,88.6,2,Kangujam Ranjit Singh,INC,13331,Yumnam Jiban Singh,BJP,10198,,,,3133,13.21,Lok Dhaba (ECI),official
+AC-MN-2012-040,mn,Manipur,2017,3,0,40,Jiribam,,1,28232,22940,81.3,6,Ashab Uddin,IND,8189,Thoudam Debendra Singh,INC,6539,Thounaojam Ranabir Singh,BJP,3199,1650,7.19,Lok Dhaba (ECI),official
+AC-MN-2012-041,mn,Manipur,2017,3,0,41,Chandel,Scheduled Tribes,1,47545,42336,89.0,7,Letpao Haokip,NPEP,14216,Ts Warngam,IND,12091,S. S. Olish,BJP,9842,2125,5.02,Lok Dhaba (ECI),official
+AC-MN-2012-042,mn,Manipur,2017,3,0,42,Tengnoupal,Scheduled Tribes,1,46242,41689,90.2,4,D. Korungthang,INC,16940,Yangkholet Haokip,BJP,12284,Khulpuwa Armstrong Charang,NPF,11015,4656,11.17,Lok Dhaba (ECI),official
+AC-MN-2012-043,mn,Manipur,2017,3,0,43,Phungyar,Scheduled Tribes,1,30167,24956,82.7,5,K. Leishiyo,NPF,11900,Somi Awungshi,BJP,7122,Victor Keishing,INC,5313,4778,19.15,Lok Dhaba (ECI),official
+AC-MN-2012-044,mn,Manipur,2017,3,0,44,Ukhrul,Scheduled Tribes,1,41673,32078,77.0,5,Alfred Kanngam Arthur,INC,11510,Somatai Shaiza,BJP,11214,Samuel Risom,NPF,8883,296,0.92,Lok Dhaba (ECI),official
+AC-MN-2012-045,mn,Manipur,2017,3,0,45,Chingai,Scheduled Tribes,1,41200,32071,77.8,4,Khashim Vashum,NPF,16582,Sword Vashum,BJP,8932,Preshow M. K Shimray,INC,6370,7650,23.85,Lok Dhaba (ECI),official
+AC-MN-2012-046,mn,Manipur,2017,3,0,46,Saikul,Scheduled Tribes,1,36301,29322,80.8,11,Yamthong Haokip,INC,8677,Chungkhokai Doungel,NCP,5416,Paojalet Touthang,BJP,4439,3261,11.12,Lok Dhaba (ECI),official
+AC-MN-2012-047,mn,Manipur,2017,3,0,47,Karong,Scheduled Tribes,1,52295,44096,84.3,6,D. D. Thaisii,INC,14038,R. Yuh Jonathan Tao,BJP,9745,Thaiba Sanii,IND,7322,4293,9.74,Lok Dhaba (ECI),official
+AC-MN-2012-048,mn,Manipur,2017,3,0,48,Mao,Scheduled Tribes,1,53841,49216,91.4,4,Losii Dikho,NPF,25933,Woba Joram,BJP,10519,P. T. Arhai,INC,7604,15414,31.32,Lok Dhaba (ECI),official
+AC-MN-2012-049,mn,Manipur,2017,3,0,49,Tadubi,Scheduled Tribes,1,46584,40757,87.5,6,N. Kayisii,NPEP,17115,M. Francis Ngajokpa,BJP,15816,K. Raina,NPF,6614,1299,3.19,Lok Dhaba (ECI),official
+AC-MN-2012-050,mn,Manipur,2017,3,0,50,Kangpokpi,,1,30088,26065,86.6,4,Nemcha Kipgen,BJP,13485,Kharga Tamang,IND,11188,Athikho Solomon Enah,NPF,875,2297,8.81,Lok Dhaba (ECI),official
+AC-MN-2012-051,mn,Manipur,2017,3,0,51,Saitu,Scheduled Tribes,1,42141,36393,86.4,3,Ngamthang Haokip,INC,19467,Haokholet Kipgen,BJP,15650,Sehpu Haokip,NPF,1166,3817,10.49,Lok Dhaba (ECI),official
+AC-MN-2012-052,mn,Manipur,2017,3,0,52,Tamei,Scheduled Tribes,1,36427,32295,88.7,3,Awangbow Newmai,NPF,15933,Z. Kikhonbou Newmai,BJP,15186,G. N. Kumuiteung (Dr. Aku),INC,1136,747,2.31,Lok Dhaba (ECI),official
+AC-MN-2012-053,mn,Manipur,2017,3,0,53,Tamenglong,Scheduled Tribes,1,31970,24371,76.2,3,Samuel Jendai Kamei,BJP,13023,Janghemlung Panmei,NPF,11019,Jangamlung Panmei,INC,215,2004,8.22,Lok Dhaba (ECI),official
+AC-MN-2012-054,mn,Manipur,2017,3,0,54,Nungba,Scheduled Tribes,1,25392,19659,77.4,4,Gaikhangam,INC,10255,Adim Pamei,BJP,5108,Pou Mathiupuang Gonmei,LJP,4111,5147,26.18,Lok Dhaba (ECI),official
+AC-MN-2012-055,mn,Manipur,2017,3,0,55,Tipaimukh,Scheduled Tribes,1,17862,11798,66.0,5,Dr. Chaltonlien Amo,INC,4997,Dr. Lallukhum Fimate,BJP,4371,Ngursanglur Sanate,NPEP,2167,626,5.31,Lok Dhaba (ECI),official
+AC-MN-2012-056,mn,Manipur,2017,3,0,56,Thanlon,Scheduled Tribes,1,18076,13687,75.7,5,Vungzagin Valte,BJP,9752,Chinkholal Thangsing,INC,2583,Thangkhangin,LJP,795,7169,52.38,Lok Dhaba (ECI),official
+AC-MN-2012-057,mn,Manipur,2017,3,0,57,Henglep,Scheduled Tribes,1,29449,23782,80.8,6,T. Thangzalam Haokip,BJP,8438,T. Manga Vaiphei,INC,8170,Letzamang Haokip,NPEP,5146,268,1.13,Lok Dhaba (ECI),official
+AC-MN-2012-058,mn,Manipur,2017,3,0,58,Churachandpur,Scheduled Tribes,1,54113,33840,62.5,7,V. Hangkhanlian,BJP,10246,Phungzathang Tonsing,NPEP,9632,Paukhansuan Khuptong,NEINDP,6411,614,1.81,Lok Dhaba (ECI),official
+AC-MN-2012-059,mn,Manipur,2017,3,0,59,Saikot,Scheduled Tribes,1,50889,33892,66.6,3,T. N. Haokip,INC,16354,Paokholal Haokip,BJP,11253,Holkholun Lhungdim,LJP,6096,5101,15.05,Lok Dhaba (ECI),official
+AC-MN-2012-060,mn,Manipur,2017,3,0,60,Singhat,Scheduled Tribes,1,26684,18335,68.7,3,Ginsuanhau,INC,8131,Chinlunthang,BJP,6969,Henlianthang Thanglet,NPEP,3124,1162,6.34,Lok Dhaba (ECI),official
+AC-MN-2012-022,mn,Manipur,2020,,1,22,Wangoi,,1,28561,27350,95.8,4,Oinam Lukhoi Singh,BJP,10960,Khuraijam Loken Singh,NPP,10703,Salam Joy Singh,INC,5591,257,0.94,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MN-2012-030,mn,Manipur,2020,,1,30,Lilong,,1,33506,31429,93.8,4,Y. Antas Khan,IND,17106,Mohd. Abdul Nasir,IND,14028,Nota,IND,153,3078,9.79,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MN-2012-034,mn,Manipur,2020,,1,34,Wangjing Tentha,,1,31472,29619,94.1,4,Paonam Brojen Singh,BJP,15321,Moirangthem Hemanta Singh,INC,13808,Sarangthem Manaobi,IND,331,1513,5.11,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MN-2012-051,mn,Manipur,2020,,1,51,Saitu,Scheduled Tribes,1,40257,36958,91.8,3,Ngamthang Haokip,BJP,24549,Lamtinthang Haokip,INC,12292,Nota,IND,117,12257,33.16,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MN-2012-060,mn,Manipur,2020,,1,60,Singhat,Scheduled Tribes,1,26163,,,2,Ginsuanhau,BJP,0,Nota,IND,0,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MN-2012-001,mn,Manipur,2022,3,0,1,Khundrakpam,,1,27864,24911,89.4,4,Thokchom Lokeshwar Singh,INC,12211,Thangjam Mohendro Singh,BJP,11996,Elangbam Sovid Singh,RPI(A),497,215,0.86,Lok Dhaba (ECI),official
+AC-MN-2012-002,mn,Manipur,2022,3,0,2,Heingang,,1,34448,31596,91.7,2,Nongthombam Biren Singh,BJP,24814,Pangeijam Saratchandra Singh,INC,6543,,,,18271,57.83,Lok Dhaba (ECI),official
+AC-MN-2012-003,mn,Manipur,2022,3,0,3,Khurai,,1,36233,33110,91.4,7,Leishangthem Susindro Meitei,BJP,11131,Laitonjam Jayananda Singh,NPP,8894,Khagokpam Khamba Singh,RPI(A),6792,2237,6.76,Lok Dhaba (ECI),official
+AC-MN-2012-004,mn,Manipur,2022,3,0,4,Kshetrigao,,1,37227,34100,91.6,5,Sheikh Noorul Hassan,NPP,13118,Nahakpam Indrajit Singh,BJP,12376,Wahengbam Rojit Singh @ Bullet,JD(U),5437,742,2.18,Lok Dhaba (ECI),official
+AC-MN-2012-005,mn,Manipur,2022,3,0,5,Thongju,,1,32723,29510,90.2,3,Thongam Biswajit Singh,BJP,15338,Seram Neken Singh,INC,8649,Sanglakpam Preshyojit Sharma,JD(U),4849,6689,22.67,Lok Dhaba (ECI),official
+AC-MN-2012-006,mn,Manipur,2022,3,0,6,Keirao,,1,30824,28103,91.2,6,Lourembam Rameshwor Meetei,BJP,17335,Md. Nasiruddin Khan,NPP,9126,M. I. Khan,NCP,983,8209,29.21,Lok Dhaba (ECI),official
+AC-MN-2012-007,mn,Manipur,2022,3,0,7,Andro,,1,36353,33423,91.9,4,Thounaojam Shyamkumar,BJP,16739,Lourembam Sanjoy Singh,NPP,15282,Asheibam Bele Singh,IND,894,1457,4.36,Lok Dhaba (ECI),official
+AC-MN-2012-008,mn,Manipur,2022,3,0,8,Lamlai,,1,30608,28665,93.7,5,Khongbantabam Ibomcha,BJP,10105,Kshetrimayum Biren Singh,JD(U),9984,Achoibam Deben Singh,INC,7049,121,0.42,Lok Dhaba (ECI),official
+AC-MN-2012-009,mn,Manipur,2022,3,0,9,Thangmeiband,,1,28845,24302,84.2,3,Khumukcham Joykisan Singh,JD(U),13629,Jotin Waikhom,BJP,9856,Hijam Nutanchandra Singh,INC,457,3773,15.53,Lok Dhaba (ECI),official
+AC-MN-2012-010,mn,Manipur,2022,3,0,10,Uripok,,1,26281,23041,87.7,4,Khwairakpam Raghumani Singh,BJP,8335,Yumnam Joykumar Singh,NPP,7426,Khombongmayum Suresh Singh,JD(U),5472,909,3.95,Lok Dhaba (ECI),official
+AC-MN-2012-011,mn,Manipur,2022,3,0,11,Sagolband,,1,23454,20244,86.3,3,Rajkumar Imo Singh,BJP,11054,Dr. Khwairakpam Loken Singh,JD(U),8398,Moirangthem Momo Singh,INC,564,2656,13.12,Lok Dhaba (ECI),official
+AC-MN-2012-012,mn,Manipur,2022,3,0,12,Keishamthong,,1,28310,25352,89.5,5,Sapam Nishikant Singh,IND,8874,Maheshwar Thounaojam,RPI(A),8687,Langpoklakpam Jayanta Kumar Singh,NPP,5760,187,0.74,Lok Dhaba (ECI),official
+AC-MN-2012-013,mn,Manipur,2022,3,0,13,Singjamei,,1,21205,19015,89.7,4,Yumnam Khemchand Singh,BJP,8709,Oinam Romen Singh,NPP,6414,Ngangbam Robert Singh,JD(U),2164,2295,12.07,Lok Dhaba (ECI),official
+AC-MN-2012-014,mn,Manipur,2022,3,0,14,Yaiskul,,1,27416,24157,88.1,5,Thokchom Satyabrata Singh,BJP,9724,Huidrom Vikramjit Singh,NPP,9092,Thounaojam Brinda,JD(U),4574,632,2.62,Lok Dhaba (ECI),official
+AC-MN-2012-015,mn,Manipur,2022,3,0,15,Wangkhei,,1,37644,32461,86.2,4,Thangjam Arunkumar,JD(U),11593,Okram Henry,BJP,10840,Yumkham Erabot Singh,NPP,9275,753,2.32,Lok Dhaba (ECI),official
+AC-MN-2012-016,mn,Manipur,2022,3,0,16,Sekmai,Scheduled Castes,1,30518,27201,89.1,8,Heikham Dingo Singh,BJP,10010,Ayangbam Oken Singh,NPP,6677,Khwairakpam Devendro Singh,JD(U),5966,3333,12.25,Lok Dhaba (ECI),official
+AC-MN-2012-017,mn,Manipur,2022,3,0,17,Lamsang,,1,34004,31770,93.4,5,Sorokhaibam Rajen Singh,BJP,15185,Pukhrambam Sumati Devi,NPP,14785,Arambam Karamjit Singh,IND,733,400,1.26,Lok Dhaba (ECI),official
+AC-MN-2012-018,mn,Manipur,2022,3,0,18,Konthoujam,,1,30557,28400,92.9,5,Dr. Sapam Ranjan Singh,BJP,13432,Konthoujam Sharat Singh,NPP,13038,Laishram Nando Singh,INC,895,394,1.39,Lok Dhaba (ECI),official
+AC-MN-2012-019,mn,Manipur,2022,3,0,19,Patsoi,,1,38151,34836,91.3,4,Sapam Kunjakeswor (Keba) Singh,BJP,12186,Akoijam Mirabai Devi,INC,11499,R. K. Rameshwar Singh,NPP,10741,687,1.97,Lok Dhaba (ECI),official
+AC-MN-2012-020,mn,Manipur,2022,3,0,20,Langthabal,,1,28635,26267,91.7,4,Karam Shyam,BJP,10815,Okram Joy Singh,INC,8762,Karam Nabakishor Singh,NPP,5949,2053,7.82,Lok Dhaba (ECI),official
+AC-MN-2012-021,mn,Manipur,2022,3,0,21,Naoriya Pakhanglakpa,,1,35625,32964,92.5,4,Sagolshem Kebi Devi,BJP,11058,Soibam Subhaschandra Singh,NPP,10527,Soraisham Manaoton Singh,INC,9444,531,1.61,Lok Dhaba (ECI),official
+AC-MN-2012-022,mn,Manipur,2022,3,0,22,Wangoi,,1,29784,28224,94.8,3,Khuraijam Loken Singh,NPP,15606,Oinam Lukhoi Singh,BJP,12340,Salam Joy Singh,INC,156,3266,11.57,Lok Dhaba (ECI),official
+AC-MN-2012-023,mn,Manipur,2022,3,0,23,Mayang Imphal,,1,32599,30679,94.1,3,Kongkham Robindro Singh,BJP,14642,Dr. Khumujam Ratankumar Singh,INC,8513,Urikhimbam Ramesh Singh,NPP,7374,6129,19.98,Lok Dhaba (ECI),official
+AC-MN-2012-024,mn,Manipur,2022,3,0,24,Nambol,,1,33330,30834,92.5,2,Thounaojam Basanta Kumar Singh,BJP,16885,Nameirakpam Loken Singh,INC,13825,,,,3060,9.92,Lok Dhaba (ECI),official
+AC-MN-2012-025,mn,Manipur,2022,3,0,25,Oinam,,1,29090,26641,91.6,7,Irengbam Nalini Devi,NPP,10808,Laishram Radhakishore Singh,BJP,10366,Thokchom Ithoibi Devi,INC,3289,442,1.66,Lok Dhaba (ECI),official
+AC-MN-2012-026,mn,Manipur,2022,3,0,26,Bishnupur,,1,32740,29558,90.3,3,Konthoujam Govindas Singh,BJP,13611,Oinam Nabakishore Singh,JD(U),12202,Ningthoujam Joykumar Singh,INC,3395,1409,4.77,Lok Dhaba (ECI),official
+AC-MN-2012-027,mn,Manipur,2022,3,0,27,Moirang,,1,39960,36096,90.3,3,Thongam Shanti Singh,NPP,14349,Mairembam Prithviraj Singh,BJP,12118,Pukhrem Sharatchandra Singh,INC,9358,2231,6.18,Lok Dhaba (ECI),official
+AC-MN-2012-028,mn,Manipur,2022,3,0,28,Thanga,,1,23559,21135,89.7,2,Tongbram Robindro Singh,BJP,13095,Birla Haobijam,INC,7844,,,,5251,24.85,Lok Dhaba (ECI),official
+AC-MN-2012-029,mn,Manipur,2022,3,0,29,Kumbi,,1,28309,26087,92.2,5,Sanasam Premchandra Singh,BJP,8513,Ahanthem Shanjoy Singh,JD(U),8141,Ningthoujam Mangi Singh,NPP,7787,372,1.43,Lok Dhaba (ECI),official
+AC-MN-2012-030,mn,Manipur,2022,3,0,30,Lilong,,1,36774,33969,92.4,5,Mohd Abdul Nasir,JD(U),16886,Y. Antas Khan,BJP,16316,Syed Anwar Hussain,INC,445,570,1.68,Lok Dhaba (ECI),official
+AC-MN-2012-031,mn,Manipur,2022,3,0,31,Thoubal,,1,33207,29581,89.1,4,Okram Ibobi Singh,INC,15085,Leitanthem Basanta Singh,BJP,12542,Konsam Michael Singh,SHS,1622,2543,8.6,Lok Dhaba (ECI),official
+AC-MN-2012-032,mn,Manipur,2022,3,0,32,Wangkhem,,1,33626,30277,90.0,8,Keisham Meghachandra Singh,INC,8889,Yumnam Nabachandra Singh,BJP,7597,Prof. (Dr.) Nimai Chand Luwang,RPI(A),7100,1292,4.27,Lok Dhaba (ECI),official
+AC-MN-2012-033,mn,Manipur,2022,3,0,33,Heirok,,1,34115,31748,93.1,4,Thokchom Radheshyam Singh,BJP,13589,Moirangthem Okendro,INC,13186,Ningthoujam Diten Singh,NPP,4766,403,1.27,Lok Dhaba (ECI),official
+AC-MN-2012-034,mn,Manipur,2022,3,0,34,Wangjing Tentha,,1,33610,30498,90.7,3,Paonam Brojen Singh,BJP,15765,Moirangthem Hemanta Singh,INC,13852,Usham Manglem,NPP,723,1913,6.27,Lok Dhaba (ECI),official
+AC-MN-2012-035,mn,Manipur,2022,3,0,35,Khangabok,,1,38172,35035,91.8,3,Surjakumar Okram,INC,17435,Khundrakpam Menjor Mangang,BJP,9632,Thokchom Jadumani Singh,JD(U),7555,7803,22.27,Lok Dhaba (ECI),official
+AC-MN-2012-036,mn,Manipur,2022,3,0,36,Wabgai,,1,32118,29353,91.4,5,Dr. Usham Deben Singh,BJP,9138,Md. Fajur Rahim,INC,9088,Mayengbam Ranjit Singh,NPP,5873,50,0.17,Lok Dhaba (ECI),official
+AC-MN-2012-037,mn,Manipur,2022,3,0,37,Kakching,,1,30595,27135,88.7,6,Mayanglambam Rameshwar Singh,NPP,8546,Yengkhom Surchandra Singh,BJP,7341,Kshetrimayum Kennedy Singh,INC,5873,1205,4.44,Lok Dhaba (ECI),official
+AC-MN-2012-038,mn,Manipur,2022,3,0,38,Hiyanglam,,1,28112,26263,93.4,5,Dr. Yumnam Radheshyam Singh,BJP,8613,Dr. Huidrom Jiten Singh,INC,6584,Elangbam Dwijamani Singh,JD(U),6559,2029,7.73,Lok Dhaba (ECI),official
+AC-MN-2012-039,mn,Manipur,2022,3,0,39,Sugnu,,1,27796,25031,90.0,3,Kangujam Ranjit Singh,INC,12673,Mayanglambam Binod,BJP,11657,Kakyenpaibam Muktasana Singh,IND,555,1016,4.06,Lok Dhaba (ECI),official
+AC-MN-2012-040,mn,Manipur,2022,3,0,40,Jiribam,,1,29523,26648,90.3,4,Md. Achab Uddin,JD(U),12313,Nameirakpam Budhachandra Singh,BJP,11897,Makakmayum Abbas Khan,NPP,1113,416,1.56,Lok Dhaba (ECI),official
+AC-MN-2012-041,mn,Manipur,2022,3,0,41,Chandel,Scheduled Tribes,1,49721,46882,94.3,2,Ss. Olish,BJP,37066,Langhu Paulhring Anal,NPF,9725,,,,27341,58.32,Lok Dhaba (ECI),official
+AC-MN-2012-042,mn,Manipur,2022,3,0,42,Tengnoupal,Scheduled Tribes,1,44791,41902,93.5,6,Letpao Haokip,BJP,21663,D. Korungthang,NPF,15252,Wairok Morung Makunga,INC,4099,6411,15.3,Lok Dhaba (ECI),official
+AC-MN-2012-043,mn,Manipur,2022,3,0,43,Phungyar,Scheduled Tribes,1,34390,30838,89.7,5,Leishiyo Keishing,NPF,11642,Awung Shimray Hopingson,BJP,10863,Victor Keishing,INC,7453,779,2.53,Lok Dhaba (ECI),official
+AC-MN-2012-044,mn,Manipur,2022,3,0,44,Ukhrul,Scheduled Tribes,1,51395,40073,78.0,3,Ram Muivah,NPF,15503,Alfred Kanngam S. Arthur,INC,14561,Somatai Shaiza,BJP,9961,942,2.35,Lok Dhaba (ECI),official
+AC-MN-2012-045,mn,Manipur,2022,3,0,45,Chingai,Scheduled Tribes,1,48405,40898,84.5,4,Khashim Vashum,NPF,12837,Ningam Chamroy,NPP,10501,Preshow Mk Shimray,BJP,9349,2336,5.71,Lok Dhaba (ECI),official
+AC-MN-2012-046,mn,Manipur,2022,3,0,46,Saikul,Scheduled Tribes,1,28888,26436,91.5,8,Kimneo Haokip Hangshing,KPA,6710,Kenn Raikhan,IND,5461,Chungkhokai Doungel,IND,5107,1249,4.72,Lok Dhaba (ECI),official
+AC-MN-2012-047,mn,Manipur,2022,3,0,47,Karong,Scheduled Tribes,1,58490,49360,84.4,5,J Kumo Sha,IND,17191,R Yuh Jonathan Tao,BJP,13649,Khoho Siile Anthony,NPF,10483,3542,7.18,Lok Dhaba (ECI),official
+AC-MN-2012-048,mn,Manipur,2022,3,0,48,Mao,Scheduled Tribes,1,55478,50974,91.9,3,Losii Dikho,NPF,29591,Woba Joram,IND,21078,Sanii Alexander Maikho,BJP,279,8513,16.7,Lok Dhaba (ECI),official
+AC-MN-2012-049,mn,Manipur,2022,3,0,49,Tadubi,Scheduled Tribes,1,51252,45179,88.2,4,N. Kayisii,NPP,21601,M. Francis Ngajokpa,NPF,21052,Robert Tailu Maram,IND,2277,549,1.22,Lok Dhaba (ECI),official
+AC-MN-2012-050,mn,Manipur,2022,3,0,50,Kangpokpi,,1,27768,25119,90.5,3,Nemcha Kipgen,BJP,14412,Soshim Gurung,JD(U),9016,Ngamkhohen Kipgen,INC,1376,5396,21.48,Lok Dhaba (ECI),official
+AC-MN-2012-051,mn,Manipur,2022,3,0,51,Saitu,Scheduled Tribes,1,44370,39512,89.0,6,Haokholet Kipgen,IND,12456,Ngamthang Haokip,BJP,9762,Lamtinthang Haokip,INC,7133,2694,6.82,Lok Dhaba (ECI),official
+AC-MN-2012-052,mn,Manipur,2022,3,0,52,Tamei,Scheduled Tribes,1,42059,38644,91.9,4,Awangbow Newmai,NPF,19643,Z. Kikhonbou Newmai,NPP,17945,Wilubou Newmai,BJP,627,1698,4.39,Lok Dhaba (ECI),official
+AC-MN-2012-053,mn,Manipur,2022,3,0,53,Tamenglong,Scheduled Tribes,1,37101,30653,82.6,4,Janghemlung Panmei,NPP,10456,Huri Golmei,BJP,9147,Samuel Jendai,JD(U),6447,1309,4.27,Lok Dhaba (ECI),official
+AC-MN-2012-054,mn,Manipur,2022,3,0,54,Nungba,Scheduled Tribes,1,30169,25201,83.5,2,Dinganglung Gangmei,BJP,14464,Gaikhangam,INC,10678,,,,3786,15.02,Lok Dhaba (ECI),official
+AC-MN-2012-055,mn,Manipur,2022,3,0,55,Tipaimukh,Scheduled Tribes,1,18398,12728,69.2,3,Ngursanglur Sanate,JD(U),6267,Chalton Lien Amo,BJP,5018,Thangthatling Sinate,NPP,1315,1249,9.81,Lok Dhaba (ECI),official
+AC-MN-2012-056,mn,Manipur,2022,3,0,56,Thanlon,Scheduled Tribes,1,17374,13340,76.8,6,Vungzagin Valte,BJP,4863,Khanthang Tonsing,NPP,4112,Langkhanpau Guite,IND,2789,751,5.63,Lok Dhaba (ECI),official
+AC-MN-2012-057,mn,Manipur,2022,3,0,57,Henglep,Scheduled Tribes,1,31767,27596,86.9,6,Letzamang Haokip,BJP,13897,T. Manga Vaiphei,INC,6049,Nehminthang Haokip,NPP,3824,7848,28.44,Lok Dhaba (ECI),official
+AC-MN-2012-058,mn,Manipur,2022,3,0,58,Churachandpur,Scheduled Tribes,1,65338,47671,73.0,7,L. M. Khaute,JD(U),18231,V Hangkhanlian,BJP,17607,H. Mangchinkhup Paite,INC,8482,624,1.31,Lok Dhaba (ECI),official
+AC-MN-2012-059,mn,Manipur,2022,3,0,59,Saikot,Scheduled Tribes,1,62199,52590,84.5,8,Paolienlal Haokip,BJP,18457,Khaipao Haokip,NPP,12586,T. N Haokip,INC,10250,5871,11.16,Lok Dhaba (ECI),official
+AC-MN-2012-060,mn,Manipur,2022,3,0,60,Singhat,Scheduled Tribes,1,27753,23632,85.2,4,Chinlunthang,KPA,12098,Ginsuanhau Zou,BJP,10179,T. Hangkhanpau,JD(U),1031,1919,8.12,Lok Dhaba (ECI),official

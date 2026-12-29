@@ -1,0 +1,326 @@
+seat_id,state_code,state,year,month,by_election,seat_no,seat_name,reserved_for,seats_in_constituency,registered_voters,valid_votes,turnout_pct,candidates,winner,winner_party,winner_votes,second,second_party,second_votes,third,third_party,third_votes,margin_votes,margin_pct,source,confidence
+AC-SK-1979-001,sk,Sikkim,1979,12,0,1,Yoksam,,1,3743,2385,63.7,6,Sanchaman Limboo,SJP,754,Ashok Kumar Subba,IND,556,Mohan Kumar Gurung,SPC,468,198,8.3,Lok Dhaba (ECI),official
+AC-SK-1979-002,sk,Sikkim,1979,12,0,2,Tashiding,Scheduled Tribes,1,2716,1547,57.0,6,Dawgyal Pentso Bhutia,SJP,729,Phurba Wangyal Lassopa,JNP,502,Lago Tsering Bhutia,SPC,131,227,14.67,Lok Dhaba (ECI),official
+AC-SK-1979-003,sk,Sikkim,1979,12,0,3,Geyzing,,1,3322,2435,73.3,11,Indra Bahadur Limboo,SJP,811,Nanda Kumar Subedi,SCR,643,Dudraj Gurung,JNP,296,168,6.9,Lok Dhaba (ECI),official
+AC-SK-1979-004,sk,Sikkim,1979,12,0,4,Dentam,,1,3253,2195,67.5,9,Padam Lal Gurung,SCR,949,Pahalman Subba,SJP,379,Kedar Jang Basnet,IND,362,570,25.97,Lok Dhaba (ECI),official
+AC-SK-1979-005,sk,Sikkim,1979,12,0,5,Barmiok,,1,3108,2072,66.7,9,Til Bahadur Limbu,SJP,688,Manita Pradhan,SCR,419,Bhakta Bahadur Chettri,SPC,419,269,12.98,Lok Dhaba (ECI),official
+AC-SK-1979-006,sk,Sikkim,1979,12,0,6,Rinchenpong,Scheduled Tribes,1,3677,2145,58.3,6,Katuk Bhutia,SJP,598,Degey Bhutia,JNP,480,Loday Tshering Bhutia,SCR,457,118,5.5,Lok Dhaba (ECI),official
+AC-SK-1979-007,sk,Sikkim,1979,12,0,7,Chakung,,1,3509,2444,69.7,6,B. B. Gurung,SCR,1605,Kulman Mukhia,SJP,378,Rastaman Rai,JNP,242,1227,50.2,Lok Dhaba (ECI),official
+AC-SK-1979-008,sk,Sikkim,1979,12,0,8,Soreong,,1,4387,2609,59.5,7,Nar Bahadur Bhandari,SJP,1833,Kuldip Gurung,SCR,375,Ful Maya Limbuni,IND,140,1458,55.88,Lok Dhaba (ECI),official
+AC-SK-1979-009,sk,Sikkim,1979,12,0,9,Daramdin,,1,3723,2591,69.6,5,Padam Bahadur Gurung,SJP,1770,Phurba Sangey Sherpa,JNP,323,Ram Chandra Sharma,SCR,241,1447,55.85,Lok Dhaba (ECI),official
+AC-SK-1979-010,sk,Sikkim,1979,12,0,10,Jorthang-Nayabazar,,1,4208,3129,74.4,8,Bhim Bahadur Gurung,SCR,754,Lila Kumar Rai,SJP,693,Hastdas Rai,SPC,599,61,1.95,Lok Dhaba (ECI),official
+AC-SK-1979-011,sk,Sikkim,1979,12,0,11,Ralong,Scheduled Tribes,1,2530,1663,65.7,8,Chamla Tshering,SCR,438,Sonam Pintso Takapa,IND,371,Tashi Wangdi Bhutia,SJP,336,67,4.03,Lok Dhaba (ECI),official
+AC-SK-1979-012,sk,Sikkim,1979,12,0,12,Wak,,1,2770,1466,52.9,10,Garjaman Gurung,SPC,504,Durga Prasad Rajalim,SJP,408,Pandu Ram Rai,JNP,175,96,6.55,Lok Dhaba (ECI),official
+AC-SK-1979-013,sk,Sikkim,1979,12,0,13,Damthang,,1,3788,2537,67.0,12,Pradeep Yanzone,SCR,661,Mani Raj Rai,SJP,622,Badri Lall Pradhan,SPC,323,39,1.54,Lok Dhaba (ECI),official
+AC-SK-1979-014,sk,Sikkim,1979,12,0,14,Melli,,1,3394,2488,73.3,10,Mohan Prasad Sharma,SJP,669,Sailesh Chandra Pradhan,IND,528,Lal Das Rai,SPC,295,141,5.67,Lok Dhaba (ECI),official
+AC-SK-1979-015,sk,Sikkim,1979,12,0,15,Rateypani - West Pendam,Scheduled Castes,1,4127,2481,60.1,7,Bir Bahadur Lohar,SCR,1348,Isory Majhee,SPC,784,Durga Singh Cintury,SJP,134,564,22.73,Lok Dhaba (ECI),official
+AC-SK-1979-016,sk,Sikkim,1979,12,0,16,Temi-Tarku,,1,3136,2023,64.5,9,Nar Bahadur Khatiwada,SPC,762,Harikrishna Sharma,SJP,455,Adhikalal Pradhan,SCR,267,307,15.18,Lok Dhaba (ECI),official
+AC-SK-1979-017,sk,Sikkim,1979,12,0,17,Central Pendam-East Pendam,,1,6076,3548,58.4,10,Bhuwani Prasad Kharel,SCR,1346,Toga Nidhi Bhandari,SJP,775,Kundan Mull Sarda,IND,658,571,16.09,Lok Dhaba (ECI),official
+AC-SK-1979-018,sk,Sikkim,1979,12,0,18,Rhenock,,1,3214,2186,68.0,10,Kharananda Upreti,SCR,504,Bhuwani Prasad Dahal,JNP,358,Sunder Kumar Newar,INC,352,146,6.68,Lok Dhaba (ECI),official
+AC-SK-1979-019,sk,Sikkim,1979,12,0,19,Regu,,1,4179,2408,57.6,9,Tulshi Sharma,SJP,622,Karna Bahadur,IND,560,Udai Chandra Vasistha,INC,375,62,2.57,Lok Dhaba (ECI),official
+AC-SK-1979-020,sk,Sikkim,1979,12,0,20,Pathing,Scheduled Tribes,1,3774,2326,61.6,9,Ram Lepcha,SCR,713,Chitim Bhutia,SJP,525,Sangey Dorjee Bhutia,JNP,358,188,8.08,Lok Dhaba (ECI),official
+AC-SK-1979-021,sk,Sikkim,1979,12,0,21,Loosing Pachekhani,,1,3660,2007,54.8,10,Jagat Bandhu Pradhan,SCR,889,Bans Bahadur Basnet,SJP,334,Rup Raj Rai,SPC,325,555,27.65,Lok Dhaba (ECI),official
+AC-SK-1979-022,sk,Sikkim,1979,12,0,22,Khamdong,Scheduled Castes,1,3304,2445,74.0,6,Dal Bahadur Damai,SPC,879,Tilochan,SJP,705,Man Bahadur Dorjee,SCR,696,174,7.12,Lok Dhaba (ECI),official
+AC-SK-1979-023,sk,Sikkim,1979,12,0,23,Djongu,Scheduled Tribes,1,2921,1889,64.7,4,Athup Lepcha,SJP,865,Kazi Lhendup Dorjee Kangsarpa,JNP,503,Pintook Lepcha,SPC,343,362,19.16,Lok Dhaba (ECI),official
+AC-SK-1979-024,sk,Sikkim,1979,12,0,24,Lachen Mangshila,Scheduled Tribes,1,3811,1894,49.7,5,Tenzing Dadul Bhutia,SJP,864,Tasha Tengay Lepcha,JNP,525,Sangay Dubo Kazi,IND,252,339,17.9,Lok Dhaba (ECI),official
+AC-SK-1979-025,sk,Sikkim,1979,12,0,25,Kabi Tingda,Scheduled Tribes,1,2860,1682,58.8,5,Sonam Tshering,SJP,852,Kalzang Gyatso,JNP,713,Nima Kazi,IND,51,139,8.26,Lok Dhaba (ECI),official
+AC-SK-1979-026,sk,Sikkim,1979,12,0,26,Rakdong Tintek,Scheduled Tribes,1,3816,2408,63.1,5,Dugo Bhutia,SPC,1387,Loden Tsering Bhutia,SJP,498,Rinzing Tongden Lepcha,JNP,332,889,36.92,Lok Dhaba (ECI),official
+AC-SK-1979-027,sk,Sikkim,1979,12,0,27,Martam,Scheduled Tribes,1,3586,1979,55.2,6,Samten Tshering,SJP,731,Rapzang Lama,SPC,597,Paldan Wangchuk,JNP,359,134,6.77,Lok Dhaba (ECI),official
+AC-SK-1979-028,sk,Sikkim,1979,12,0,28,Rumtek,Scheduled Tribes,1,4316,2429,56.3,8,Dadul Bhutia,SJP,948,Karma Gyampo Bhutia,SPC,602,Namgyal Tsering Bhutia,JNP,405,346,14.24,Lok Dhaba (ECI),official
+AC-SK-1979-029,sk,Sikkim,1979,12,0,29,Assam Lingjey,Scheduled Tribes,1,3113,1755,56.4,4,Sherab Palden,SJP,1120,Phuchung Tshering,SCR,405,Tshering Dedup,SPC,129,715,40.74,Lok Dhaba (ECI),official
+AC-SK-1979-030,sk,Sikkim,1979,12,0,30,Ranka,Scheduled Tribes,1,3114,2006,64.4,5,Dorji Tshering Bhutia,SCR,679,Sonam Tshering Bhutia,SJP,660,Rinchen Lapcha,SPC,388,19,0.95,Lok Dhaba (ECI),official
+AC-SK-1979-031,sk,Sikkim,1979,12,0,31,Gangtok,,1,7908,4389,55.5,17,Lall Bahadur Basnet,SJP,1707,Dorjee Dadul,JNP,1174,D. P. Bhawanipuri,IND,420,533,12.14,Lok Dhaba (ECI),official
+AC-SK-1979-032,sk,Sikkim,1979,12,0,32,Sangha,,1,2114,778,36.8,2,Lhachen Ganchen Rimpuchhi,IND,733,Pema Lama,SPC,45,,,,688,88.43,Lok Dhaba (ECI),official
+AC-SK-1979-007,sk,Sikkim,1980,,1,7,Chakung,,1,3509,2315,66.0,3,C. B. Rai,SCR,1152,S. K. Rai,SJP,861,T. Gurung,SPC,302,291,12.57,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-SK-1979-001,sk,Sikkim,1985,5,0,1,Yoksam,,1,5347,3109,58.1,8,Sancha Man Subba,SSP,1535,Shrijetha Subba,INC,546,Ashok Kumar Subba,JNP,426,989,31.81,Lok Dhaba (ECI),official
+AC-SK-1979-002,sk,Sikkim,1985,5,0,2,Tashiding,Scheduled Tribes,1,3879,2405,62.0,6,Ugen Pintso Bhutia,SSP,1586,Dawgyal Pintso Bhutia,INC,643,Sonam Yongda,IND,119,943,39.21,Lok Dhaba (ECI),official
+AC-SK-1979-003,sk,Sikkim,1985,5,0,3,Geyzing,,1,5153,3095,60.1,9,Man Bahadur Dahal,SSP,1702,Dawa Norbu Kazi,IND,689,Nanda Kumar Subedi,INC,502,1013,32.73,Lok Dhaba (ECI),official
+AC-SK-1979-004,sk,Sikkim,1985,5,0,4,Dentam,,1,4759,3051,64.1,7,Padam Lall Gurung,SSP,2355,Laxmi Prasad Subba,INC,515,Padam Singh Subba,JNP,56,1840,60.31,Lok Dhaba (ECI),official
+AC-SK-1979-005,sk,Sikkim,1985,5,0,5,Barmiok,,1,4214,2939,69.7,8,Birbal Subba,SSP,1287,Manita Prdhan,INC,1216,Birkha Bahadur Subba,IND,314,71,2.42,Lok Dhaba (ECI),official
+AC-SK-1979-006,sk,Sikkim,1985,5,0,6,Rinchenpong,Scheduled Tribes,1,5105,3087,60.5,6,Ongdi Bhutia,SSP,1418,Degay Bhutia,IND,658,Phur Tskering Lepvha,INC,384,760,24.62,Lok Dhaba (ECI),official
+AC-SK-1979-007,sk,Sikkim,1985,5,0,7,Chakung,,1,5129,3400,66.3,5,Taraman Rai,SSP,1944,Bhim Bahadur Gurung,INC,1275,Kulman Mukhia,IND,113,669,19.68,Lok Dhaba (ECI),official
+AC-SK-1979-008,sk,Sikkim,1985,5,0,8,Soreong,,1,5618,3683,65.6,5,Nar Bahadur Bhandari,SSP,2964,Durga Lama Pradhan,INC,633,Maina Lall Rai,IND,39,2331,63.29,Lok Dhaba (ECI),official
+AC-SK-1979-009,sk,Sikkim,1985,5,0,9,Daramdin,,1,5088,3345,65.7,5,Padam Bahadur Gurung,SSP,2131,Ram Bahadur Subba,INC,1051,Birkha Singh Subba,IND,124,1080,32.29,Lok Dhaba (ECI),official
+AC-SK-1979-010,sk,Sikkim,1985,5,0,10,Jorthang-Nayabazar,,1,5510,3844,69.8,8,Bhim Raj Rai,SSP,2648,Asharman Rai,INC,573,Bircha Rai,IND,408,2075,53.98,Lok Dhaba (ECI),official
+AC-SK-1979-011,sk,Sikkim,1985,5,0,11,Ralong,Scheduled Tribes,1,3823,2517,65.8,7,Sonam Gyatso,SSP,1697,Kazi Lhendup Dorjee Khangsharpa,INC,576,Dawa Tsering Bhutia,IND,97,1121,44.54,Lok Dhaba (ECI),official
+AC-SK-1979-012,sk,Sikkim,1985,5,0,12,Wak,,1,3996,2466,61.7,6,Bedu Singh Chettri,SSP,1704,Chandra Das Rai,INC,638,Sonam Pintso Takapa,IND,78,1066,43.23,Lok Dhaba (ECI),official
+AC-SK-1979-013,sk,Sikkim,1985,5,0,13,Damthang,,1,4911,3091,62.9,8,Pawan Kumar Chamling,SSP,2281,Pradeep Yonzong,INC,519,S. K. Rai,IND,156,1762,57.0,Lok Dhaba (ECI),official
+AC-SK-1979-014,sk,Sikkim,1985,5,0,14,Melli,,1,5094,3474,68.2,5,Dilli Ram Basnet,SSP,2460,Grish Chandra Rai,INC,814,Chandra Khaling,IND,189,1646,47.38,Lok Dhaba (ECI),official
+AC-SK-1979-015,sk,Sikkim,1985,5,0,15,Rateypani - West Pendam,Scheduled Castes,1,5381,3467,64.4,5,Chandra Kumar Mihora,SSP,2373,Badri Thatal,INC,584,Madhukar Darjee,IND,349,1789,51.6,Lok Dhaba (ECI),official
+AC-SK-1979-016,sk,Sikkim,1985,5,0,16,Temi-Tarku,,1,4579,2933,64.0,8,Indra Bahadur Rai,SSP,2048,D. B. Basnet,INC,315,Nar Bahadur Khatiwara,SPC,232,1733,59.09,Lok Dhaba (ECI),official
+AC-SK-1979-017,sk,Sikkim,1985,5,0,17,Central Pendam-East Pendam,,1,7379,4322,58.6,6,Sukumar Pradhan,SSP,2742,B. Khrel,INC,1406,Lok Narayan Pradhan,IND,92,1336,30.91,Lok Dhaba (ECI),official
+AC-SK-1979-018,sk,Sikkim,1985,5,0,18,Rhenock,,1,4577,3028,66.2,7,K. N. Upretti,SSP,1809,B. P. Dahal,INC,709,K. N. Adhikari,IND,231,1100,36.33,Lok Dhaba (ECI),official
+AC-SK-1979-019,sk,Sikkim,1985,5,0,19,Regu,,1,5026,3195,63.6,7,Tulshi Sharma,SSP,1462,Karna Bahadur,INC,913,Khusnarayan Pradhan,IND,379,549,17.18,Lok Dhaba (ECI),official
+AC-SK-1979-020,sk,Sikkim,1985,5,0,20,Pathing,Scheduled Tribes,1,4971,3310,66.6,4,Ram Lepcha,SSP,2407,Sangay Dorjee Bhutia,INC,840,Kesang Dorjee Bhutia,IND,33,1567,47.34,Lok Dhaba (ECI),official
+AC-SK-1979-021,sk,Sikkim,1985,5,0,21,Loosing Pachekhani,,1,4403,2648,60.1,3,Bhakia Bhadur Khulal,SSP,1787,Ram Chandra Pandyal,INC,845,Ram Krishna Rai,JNP,16,942,35.57,Lok Dhaba (ECI),official
+AC-SK-1979-022,sk,Sikkim,1985,5,0,22,Khamdong,Scheduled Castes,1,5393,3509,65.1,5,Birkhaman Ramukami,SSP,2834,Purna Bahadur,INC,591,Dal Bahadur Thatal,IND,44,2243,63.92,Lok Dhaba (ECI),official
+AC-SK-1979-023,sk,Sikkim,1985,5,0,23,Djongu,Scheduled Tribes,1,3589,2338,65.1,5,Sonam Choda Lepcha,SSP,1469,Athup Lepcha,INC,765,Ongden Lepcha,JNP,46,704,30.11,Lok Dhaba (ECI),official
+AC-SK-1979-024,sk,Sikkim,1985,5,0,24,Lachen Mangshila,Scheduled Tribes,1,4760,2941,61.8,4,Thokchok Bhutia,SSP,1737,Tenzing Dadul,INC,1077,Shupan Kazi,IND,117,660,22.44,Lok Dhaba (ECI),official
+AC-SK-1979-025,sk,Sikkim,1985,5,0,25,Kabi Tingda,Scheduled Tribes,1,3644,2263,62.1,7,Kalzang Gyatso,INC,1102,Geyching Bhutia,SSP,763,Azing Lepcha,IND,324,339,14.98,Lok Dhaba (ECI),official
+AC-SK-1979-026,sk,Sikkim,1985,5,0,26,Rakdong Tentek,Scheduled Tribes,1,4668,2925,62.7,6,Phuchung Bhutia,SSP,1829,Sonam Tshering Bhutia,INC,566,Rinzing Tongden Lepcha,IND,456,1263,43.18,Lok Dhaba (ECI),official
+AC-SK-1979-027,sk,Sikkim,1985,5,0,27,Martam,Scheduled Tribes,1,4090,2871,70.2,4,Chamla Tsering Bhutia,SSP,2113,Palden Wangchun,INC,646,Dugo Bhutia,IND,84,1467,51.1,Lok Dhaba (ECI),official
+AC-SK-1979-028,sk,Sikkim,1985,5,0,28,Rumtek,,1,5406,3146,58.2,6,Ongay Tob Shutia,SSP,1933,Rinzing Ongmo,INC,634,Namayal Tsering Bhutia,IND,414,1299,41.29,Lok Dhaba (ECI),official
+AC-SK-1979-029,sk,Sikkim,1985,5,0,29,Assam-Lingjey,Scheduled Tribes,1,3621,2400,66.3,6,Sonam Dapden Lepcha,SSP,1341,Sherab Palden,INC,824,Phurba Wangdi,IND,172,517,21.54,Lok Dhaba (ECI),official
+AC-SK-1979-030,sk,Sikkim,1985,5,0,30,Ranka,Scheduled Tribes,1,4311,2867,66.5,5,Dorjee Tshering Bhutia,SSP,1880,Namgyal Topgay Bhutia,INC,920,Lobsang Palden,IND,48,960,33.48,Lok Dhaba (ECI),official
+AC-SK-1979-031,sk,Sikkim,1985,5,0,31,Gangtok,,1,9321,4656,50.0,12,Balchand Sarda,IND,2010,Dil Kumari Bhandari,SSP,1749,M. K. Chetri,INC,469,261,5.61,Lok Dhaba (ECI),official
+AC-SK-1979-032,sk,Sikkim,1985,5,0,32,Sangha,,1,2296,732,31.9,2,Namkha Gyaltsen,SSP,383,Lachen Gomchen Rinpochi,INC,349,,,,34,4.64,Lok Dhaba (ECI),official
+AC-SK-1979-001,sk,Sikkim,1989,11,0,1,Yoksam,,1,7202,4329,60.1,4,Sanchaman Subba,SSP,2609,Ashok Kumar Subba,INC,1540,Perthiraj Subba,DPC,124,1069,24.69,Lok Dhaba (ECI),official
+AC-SK-1979-002,sk,Sikkim,1989,11,0,2,Tashiding Bl,,1,5435,3648,67.1,3,Ugen Pritso Bhutia,SSP,3249,Chewang Bhutia,INC,347,Tshering Wongdi Bhutia,RIS,52,2902,79.55,Lok Dhaba (ECI),official
+AC-SK-1979-003,sk,Sikkim,1989,11,0,3,Geyzing,,1,6472,4385,67.8,3,Man Bahadur Dahal,SSP,3175,Garjaman Subba,RIS,932,Ram Maya Chetri,INC,278,2243,51.15,Lok Dhaba (ECI),official
+AC-SK-1979-004,sk,Sikkim,1989,11,0,4,Dentam,,1,6097,4184,68.6,3,Padam Lall Gurung,SSP,3102,Puspa Mani Chettri,RIS,566,Laxmi Prasad Subba,INC,516,2536,60.61,Lok Dhaba (ECI),official
+AC-SK-1979-005,sk,Sikkim,1989,11,0,5,Barmiok,,1,5492,3789,69.0,5,Bir Bal Subba,SSP,2624,Ram Chandra Poudyal,RIS,1001,Janardhan Limboo,DPC,83,1623,42.83,Lok Dhaba (ECI),official
+AC-SK-1979-006,sk,Sikkim,1989,11,0,6,Rinchenpong Bl,,1,6495,4160,64.0,5,Chong Lamu Bhutia,SSP,2914,Phur Tsering Lepcha,INC,1011,Ugen Palzor Gyalsten,RIS,127,1903,45.75,Lok Dhaba (ECI),official
+AC-SK-1979-007,sk,Sikkim,1989,11,0,7,Chakung,,1,6755,4568,67.6,5,Tara Man Rai,SSP,3804,Rastaman Rai,IND,550,Chakra Bahadur Gurung,INC,115,3254,71.23,Lok Dhaba (ECI),official
+AC-SK-1979-008,sk,Sikkim,1989,11,0,8,Soreong,,1,7355,5148,70.0,3,Nar Bahadur Bhandari,SSP,4712,Pahal Man Subba,INC,400,Mandodra Sharma,RIS,36,4312,83.76,Lok Dhaba (ECI),official
+AC-SK-1979-009,sk,Sikkim,1989,11,0,9,Daramdin,,1,7033,4805,68.3,4,Padam Bahadur Gurung,SSP,3745,Ram Bahadur Limbu,INC,957,Passang Sherpa,IND,75,2788,58.02,Lok Dhaba (ECI),official
+AC-SK-1979-010,sk,Sikkim,1989,11,0,10,Jorthang-Nayabazar,,1,7356,5286,71.9,3,Bhim Raj Rai,SSP,4023,Rajan Gurung,INC,1062,Birkha Rai,RIS,201,2961,56.02,Lok Dhaba (ECI),official
+AC-SK-1979-011,sk,Sikkim,1989,11,0,11,Ralong Bl,,1,4848,3235,66.7,3,Sonam Gyatso Kaleon,SSP,2903,Dorjee Dozom Bhutia,INC,291,Passang Sherpa,RIS,41,2612,80.74,Lok Dhaba (ECI),official
+AC-SK-1979-012,sk,Sikkim,1989,11,0,12,Wak,,1,5253,3306,62.9,3,Bedu Singh Pant,SSP,2930,Suk Bahadur Rai,INC,231,Kul Bahadur Rai,RIS,145,2699,81.64,Lok Dhaba (ECI),official
+AC-SK-1979-013,sk,Sikkim,1989,11,0,13,Damthang,,1,6387,4484,70.2,2,Pawan Kumar Chamling,SSP,4227,Suraj Kumar Khartan,INC,257,,,,3970,88.54,Lok Dhaba (ECI),official
+AC-SK-1979-014,sk,Sikkim,1989,11,0,14,Melli,,1,6402,4492,70.2,4,Dilliram Basnet,SSP,3400,Girish Chandra Rai,IND,627,Man Bahadur Tamang,RIS,287,2773,61.73,Lok Dhaba (ECI),official
+AC-SK-1979-015,sk,Sikkim,1989,11,0,15,Rateypani - West Pendam,Scheduled Castes,1,6879,4522,65.7,3,Chandra Kumar Mohora,SSP,3401,Madhukar Darjee,INC,603,K. K. Thatal,RIS,518,2798,61.88,Lok Dhaba (ECI),official
+AC-SK-1979-016,sk,Sikkim,1989,11,0,16,Temi-Tarku,,1,6264,4116,65.7,4,I. B. Rai,SSP,3091,Badrinath Pradhan,IND,707,Nar Bahadur Khatiwara,INC,183,2384,57.92,Lok Dhaba (ECI),official
+AC-SK-1979-017,sk,Sikkim,1989,11,0,17,Central Pendam-East Pendam,,1,7426,5383,72.5,3,Sukumar Pradhan,SSP,3168,Yoganidhi Bhandari,RIS,1817,Madan Kumar Chetri,INC,398,1351,25.1,Lok Dhaba (ECI),official
+AC-SK-1979-018,sk,Sikkim,1989,11,0,18,Rhenock,,1,5072,3808,75.1,4,Kharananda Uprety,SSP,2295,Kiran Chettri,INC,1271,Bal Krishna Uprety,RIS,226,1024,26.89,Lok Dhaba (ECI),official
+AC-SK-1979-019,sk,Sikkim,1989,11,0,19,Regu,,1,5532,4297,77.7,5,Rajendra Prasad Uprety,SSP,2479,Karna Bahadur,INC,1558,Surmadan Chetri,RIS,196,921,21.43,Lok Dhaba (ECI),official
+AC-SK-1979-020,sk,Sikkim,1989,11,0,20,Pathing Bl,,1,6379,4691,73.5,3,Ram Lepcha,SSP,3225,Sangey Dorjee,INC,1360,Palden Bhutia,RIS,106,1865,39.76,Lok Dhaba (ECI),official
+AC-SK-1979-021,sk,Sikkim,1989,11,0,21,Loosing Pachekhani,,1,4821,3557,73.8,3,Rupraj Rai,SSP,1859,Ram Chandra Poudyal,RIS,1566,Bharat Singh Rai,INC,132,293,8.24,Lok Dhaba (ECI),official
+AC-SK-1979-022,sk,Sikkim,1989,11,0,22,Khamdong,Scheduled Castes,1,7043,4673,66.3,5,Birkhaman Ramudamu,SSP,3330,Ganga Darjee,RIS,973,Purna Bahadur Lamichaney,INC,273,2357,50.44,Lok Dhaba (ECI),official
+AC-SK-1979-023,sk,Sikkim,1989,11,0,23,Djongu Bl,,1,4102,3180,77.5,3,Sonam Chhyoda Lepcha,SSP,2322,Athup Lepcha,INC,810,Chuden Lepcha,RIS,48,1512,47.55,Lok Dhaba (ECI),official
+AC-SK-1979-024,sk,Sikkim,1989,11,0,24,Lachen Mangshila Bl,,1,5072,3601,71.0,4,Tasa Tengey Lepcha,SSP,2452,Nimching Lepcha,INC,1032,Sonam Wangchuk Lepcha,IND,75,1420,39.43,Lok Dhaba (ECI),official
+AC-SK-1979-025,sk,Sikkim,1989,11,0,25,Kabi Tingda Bl,,1,4240,3111,73.4,3,Hangu Tshering Bhutia,SSP,1806,Kalzang Gyatso,INC,1268,Sonam Dorjee,RIS,37,538,17.29,Lok Dhaba (ECI),official
+AC-SK-1979-026,sk,Sikkim,1989,11,0,26,Rakdong Tentek Bl,,1,5540,4031,72.8,3,Phuchung Bhutia,SSP,2650,Rinzing Tongden,RIS,1230,Dawa Lhamu,INC,151,1420,35.23,Lok Dhaba (ECI),official
+AC-SK-1979-027,sk,Sikkim,1989,11,0,27,Martam Bl,,1,5405,3986,73.8,6,Chamla Tshering,SSP,1968,Samten Tshering,INC,1118,Rinchen Topden,IND,692,850,21.32,Lok Dhaba (ECI),official
+AC-SK-1979-028,sk,Sikkim,1989,11,0,28,Rumtek Bl,,1,6623,4788,72.3,3,O. T. Bhutia,SSP,3126,Sonam Pintso Wangdi,INC,1377,Phigu Tshering,RIS,285,1749,36.53,Lok Dhaba (ECI),official
+AC-SK-1979-029,sk,Sikkim,1989,11,0,29,Assam-Lingjey Bl,,1,4891,3822,78.1,3,Sonam Dupden Lepcha,SSP,2359,Sherab Palden,INC,1184,Sonam Tshering Bhutia,RIS,279,1175,30.74,Lok Dhaba (ECI),official
+AC-SK-1979-030,sk,Sikkim,1989,11,0,30,Ranka Bl,,1,6423,4706,73.3,3,Dorjee Tshering,SSP,2909,Sonam Tsh. Lepcha,INC,1644,Nephew Bhutia,RIS,153,1265,26.88,Lok Dhaba (ECI),official
+AC-SK-1979-031,sk,Sikkim,1989,11,0,31,Gangtok,,1,9109,6055,66.5,4,Manita Pradhan,SSP,3415,Dilli Prasad Dhungel,INC,2494,Lall Bahadur Basnett,RIS,129,921,15.21,Lok Dhaba (ECI),official
+AC-SK-1979-032,sk,Sikkim,1989,11,0,32,Sangha,,1,3216,1473,45.8,6,Nanjha Gyaltsen,SSP,806,Bazing,IND,422,Rikzing Lama,INC,200,384,26.07,Lok Dhaba (ECI),official
+AC-SK-1979-001,sk,Sikkim,1994,11,0,1,Yoksam,,1,6868,5480,79.8,4,Ashok Kumar Subba,IND,2231,Sanchaman Subba,INC,2086,Kalawati Subba,SDF,1018,145,2.65,Lok Dhaba (ECI),official
+AC-SK-1979-002,sk,Sikkim,1994,11,0,2,Tashiding,Scheduled Tribes,1,5658,4562,80.6,7,Thutop Bhutia,SSP,1644,Rinzing Wangyal Kazi,SDF,1512,Dawgyal P. Bhutia,INC,621,132,2.89,Lok Dhaba (ECI),official
+AC-SK-1979-003,sk,Sikkim,1994,11,0,3,Geyzing,,1,7008,5643,80.5,6,Dal Bahadur Gurung,SDF,2893,Dal Bahadur Karki,SSP,1412,Bhim Narayan Tewari,INC,930,1481,26.24,Lok Dhaba (ECI),official
+AC-SK-1979-004,sk,Sikkim,1994,11,0,4,Dentam,,1,6393,5370,84.0,4,Chakra Bahadur Subba,SDF,2193,Padam Lal Gurung,SSP,1844,Kharka Dhoj Subba,INC,1042,349,6.5,Lok Dhaba (ECI),official
+AC-SK-1979-005,sk,Sikkim,1994,11,0,5,Barmiok,,1,5619,4615,82.1,6,Tulshi Pd. Pradhan,SDF,2007,Birendra Subba,SSP,1552,Birbal Tamling,INC,967,455,9.86,Lok Dhaba (ECI),official
+AC-SK-1979-006,sk,Sikkim,1994,11,0,6,Rinchenpong,Scheduled Tribes,1,6859,5267,76.8,5,Phur Tsh. Lepcha,SDF,3181,Phurba Sherpa,SSP,1456,Kintup Bhutia,INC,482,1725,32.75,Lok Dhaba (ECI),official
+AC-SK-1979-007,sk,Sikkim,1994,11,0,7,Chakung,,1,6881,5669,82.4,4,Prem Singh Tamang,SDF,3372,Tika Gurung,SSP,1766,Prem Prakash Gurung,INC,515,1606,28.33,Lok Dhaba (ECI),official
+AC-SK-1979-008,sk,Sikkim,1994,11,0,8,Soreong,,1,7792,6349,81.5,4,Nar Bahadur Bhandari,SSP,3291,Man Bahadur Subba,SDF,2886,Ashok Kumar Subba,IND,156,405,6.38,Lok Dhaba (ECI),official
+AC-SK-1979-009,sk,Sikkim,1994,11,0,9,Daramdin,,1,7448,6151,82.6,5,Ran Bahadur Subba,SDF,3832,Padam Bahadur Gurung,SSP,2022,Sunita Pradhan,IND,167,1810,29.43,Lok Dhaba (ECI),official
+AC-SK-1979-010,sk,Sikkim,1994,11,0,10,Jorthang-Nayabazar,,1,8619,7051,81.8,5,Bhoj Raj Rai,SDF,4160,Dil Kumari Bhandari,SSP,2519,Budha Maya Subba,INC,315,1641,23.27,Lok Dhaba (ECI),official
+AC-SK-1979-011,sk,Sikkim,1994,11,0,11,Ralong,Scheduled Tribes,1,5237,4411,84.2,5,Dorjee Dazom Bhutia,SDF,2017,Ugen Tashi Bhutia,SSP,1135,Sonam Gyatso Kaleon,INC,1052,882,20.0,Lok Dhaba (ECI),official
+AC-SK-1979-012,sk,Sikkim,1994,11,0,12,Wak,,1,5369,4340,80.8,5,Kedar Nath Rai,SDF,2301,Bedu Singh Panth,SSP,1469,Chandra Lal Rai,INC,495,832,19.17,Lok Dhaba (ECI),official
+AC-SK-1979-013,sk,Sikkim,1994,11,0,13,Damthang,,1,7054,5556,78.8,4,Pawan Kumar Chamling,SDF,3904,Kumar Subba,SSP,1463,Anand Lama,INC,136,2441,43.93,Lok Dhaba (ECI),official
+AC-SK-1979-014,sk,Sikkim,1994,11,0,14,Melli,,1,7120,5905,82.9,6,Girish Chandra Rai,SDF,3108,Manita Pradhan,SSP,2153,Deo Narayan Pradhan,INC,559,955,16.17,Lok Dhaba (ECI),official
+AC-SK-1979-015,sk,Sikkim,1994,11,0,15,Rateypani - West Pendam,Scheduled Castes,1,7658,6127,80.0,7,Aita Singh Kami,SDF,3409,Madan Kumar Cintury,SSP,2186,B. B. Lohar,INC,357,1223,19.96,Lok Dhaba (ECI),official
+AC-SK-1979-016,sk,Sikkim,1994,11,0,16,Temi-Tarku,,1,7580,5722,75.5,5,Garjaman Gurung,SDF,3273,Indra Bahadur Rai,SSP,2148,Nar Bahadur Khatiwada,INC,256,1125,19.66,Lok Dhaba (ECI),official
+AC-SK-1979-017,sk,Sikkim,1994,11,0,17,Central Pendam-East Pendam,,1,9593,7564,78.8,8,Dilli Pd. Kharel,SDF,2712,Sang Dorjee Tamang,SSP,2530,Kundan Mull Sarda,IND,1047,182,2.41,Lok Dhaba (ECI),official
+AC-SK-1979-018,sk,Sikkim,1994,11,0,18,Rhenock,,1,6140,5021,81.8,5,Khara Nanda Upreti,SSP,2336,Biraj Adhikari,SDF,1645,Bhawani Pd. Dahal,INC,710,691,13.76,Lok Dhaba (ECI),official
+AC-SK-1979-019,sk,Sikkim,1994,11,0,19,Regu,,1,6442,5328,82.7,6,Karna Bdr. Chamling,SDF,2619,Krishna Bdr. Rai,SSP,2435,Tulshi Ram Sharma,BJP,137,184,3.45,Lok Dhaba (ECI),official
+AC-SK-1979-020,sk,Sikkim,1994,11,0,20,Pathing,Scheduled Tribes,1,7432,6048,81.4,8,Ram Lepcha,SSP,2625,Sonam Dorjee,SDF,1848,Sangey Dorjee Bhutia,INC,1030,777,12.85,Lok Dhaba (ECI),official
+AC-SK-1979-021,sk,Sikkim,1994,11,0,21,Loosing Pachekhani,,1,5880,4783,81.3,6,Dil Bdr. Thapa,SDF,1497,Jai Kr. Bhandari,SSP,1485,Ram Chandra Poudyal,RSP,1378,12,0.25,Lok Dhaba (ECI),official
+AC-SK-1979-022,sk,Sikkim,1994,11,0,22,Khamdong,Scheduled Castes,1,7860,6244,79.4,7,Gopal Lamichaney,SDF,3260,Ganju Thatal,SSP,2164,Birkha Man Ramudamu,INC,501,1096,17.55,Lok Dhaba (ECI),official
+AC-SK-1979-023,sk,Sikkim,1994,11,0,23,Djongu,Scheduled Tribes,1,4761,3844,80.7,4,Sonam Ghyoda Lepcha,INC,1550,Sonam Dorjee Lepcha,SSP,1503,Chophel Lepcha,SDF,782,47,1.22,Lok Dhaba (ECI),official
+AC-SK-1979-024,sk,Sikkim,1994,11,0,24,Lachen Mangshila,Scheduled Tribes,1,6424,5099,79.4,3,Hishey Lachungpa,SDF,2316,Tseten Lepcha,INC,1420,Ganden Tsh. Lachungpa,SSP,1363,896,17.57,Lok Dhaba (ECI),official
+AC-SK-1979-025,sk,Sikkim,1994,11,0,25,Kabi Tingda,Scheduled Tribes,1,5330,3980,74.7,4,Thenlay Tsering Bhutia,SDF,1554,T. Lachungpa,INC,1499,Pema Sherap Lepcha,SSP,909,55,1.38,Lok Dhaba (ECI),official
+AC-SK-1979-026,sk,Sikkim,1994,11,0,26,Rakdong Tentek,Scheduled Tribes,1,6556,5198,79.3,9,Mingma Tsh. Sherpa,SSP,2835,Phuchung Bhutia,INC,880,Dawa Tshering Sherpa,SDF,475,1955,37.61,Lok Dhaba (ECI),official
+AC-SK-1979-027,sk,Sikkim,1994,11,0,27,Martam,Scheduled Tribes,1,7273,5913,81.3,5,Dorjee Tsh. Lepcha,SSP,2955,Samten Tsh. Bhutia,SDF,1647,Rinchen Topden,INC,1267,1308,22.12,Lok Dhaba (ECI),official
+AC-SK-1979-028,sk,Sikkim,1994,11,0,28,Rumtek,Scheduled Tribes,1,8511,6688,78.6,6,Menlom Lepcha,SSP,2934,Karma Tempo Namgyal Gyaltsen,SDF,1969,O. T. Bhutia,INC,1496,965,14.43,Lok Dhaba (ECI),official
+AC-SK-1979-029,sk,Sikkim,1994,11,0,29,Assam-Lingjey,Scheduled Tribes,1,5992,4969,82.9,7,Tseten Tashi,SSP,1574,Namgey Bhutia,SDF,1388,Kunga Zangpo Bhutia,IND,810,186,3.74,Lok Dhaba (ECI),official
+AC-SK-1979-030,sk,Sikkim,1994,11,0,30,Ranka,Scheduled Tribes,1,7340,5857,79.8,8,Rinzing Ongmu,SSP,2200,Tseten Lepcha,SDF,2182,Drug Truk Gyatso Lepcha,INC,1375,18,0.31,Lok Dhaba (ECI),official
+AC-SK-1979-031,sk,Sikkim,1994,11,0,31,Gangtok,,1,9960,7074,71.0,12,Narendra Kr. Pradhan,SSP,2798,Dilli Pd. Dhungel,INC,2070,Sher Bdr. Subedi,SDF,1253,728,10.29,Lok Dhaba (ECI),official
+AC-SK-1979-032,sk,Sikkim,1994,11,0,32,Sangha,,1,3086,1629,52.8,6,Namkhagyaltsen Lama,INC,767,Palden Lama,SDF,643,Sherab Dorji,IND,150,124,7.61,Lok Dhaba (ECI),official
+AC-SK-1979-001,sk,Sikkim,1999,10,0,1,Yoksam,,1,7668,6136,80.0,4,Kalawati Subba,SDF,3240,Mangalbir Subba,SSP,1749,Sanchaman Subba,INC,1136,1491,24.3,Lok Dhaba (ECI),official
+AC-SK-1979-002,sk,Sikkim,1999,10,0,2,Tashiding,Scheduled Tribes,1,6014,5007,83.3,3,Thutop Bhutia,SDF,2740,Sonam Dadul Kazi,SSP,2148,Lovzang Sonam Wangyal,INC,119,592,11.82,Lok Dhaba (ECI),official
+AC-SK-1979-003,sk,Sikkim,1999,10,0,3,Geyzing,,1,7571,6077,80.3,3,Sher Bahadur Subedi,SDF,3316,Puspak Ram Subba,SSP,2504,Man Bahadur Dahal,INC,257,812,13.36,Lok Dhaba (ECI),official
+AC-SK-1979-004,sk,Sikkim,1999,10,0,4,Dentam,,1,6934,5938,85.6,3,Narendra Kumar Subba,SDF,3112,Padam Lall Gurung,SSP,2636,Laxmi Pd. Subba,INC,190,476,8.02,Lok Dhaba (ECI),official
+AC-SK-1979-005,sk,Sikkim,1999,10,0,5,Barmiok,,1,6443,5143,79.8,3,Tulshi Pd. Pradhan,SDF,2353,Birendra Subba,SSP,2020,Laxmi Prashad Tiwari,INC,770,333,6.47,Lok Dhaba (ECI),official
+AC-SK-1979-006,sk,Sikkim,1999,10,0,6,Rinchenpong,Scheduled Tribes,1,7326,5924,80.9,3,Ongden Tshering Lepcha,SDF,3640,Pema Kinzang Bhutia,SSP,2001,Phur Tsh. Lepcha,INC,283,1639,27.67,Lok Dhaba (ECI),official
+AC-SK-1979-007,sk,Sikkim,1999,10,0,7,Chakung,,1,7543,6165,81.7,3,Prem Singh Tamang,SDF,3572,Tika Gurung,SSP,2420,Tara Man Rai,INC,173,1152,18.69,Lok Dhaba (ECI),official
+AC-SK-1979-008,sk,Sikkim,1999,10,0,8,Soreong,,1,8511,6939,81.5,3,Ram Bahadur Subba,SDF,3456,Nar Bdr. Bhandari,SSP,3390,Iman Singh Limbu,INC,93,66,0.95,Lok Dhaba (ECI),official
+AC-SK-1979-009,sk,Sikkim,1999,10,0,9,Daramdin,,1,8268,6777,82.0,3,Ran Bahadur Subba,SDF,4194,Akar Dhoj Subba,SSP,2532,Pushker Limbu,INC,51,1662,24.52,Lok Dhaba (ECI),official
+AC-SK-1979-010,sk,Sikkim,1999,10,0,10,Jorthang-Nayabazar,,1,10782,8657,80.3,4,Bhoj Raj Rai,SDF,4791,Bhim Raj Rai,SSP,3598,Biren Chandra,IND,196,1193,13.78,Lok Dhaba (ECI),official
+AC-SK-1979-011,sk,Sikkim,1999,10,0,11,Ralong,Scheduled Tribes,1,5901,4918,83.3,4,Dorji Dazom Bhutia,SDF,2671,Ugen Tashi Bhutia,SSP,1291,Chewang Sherpa,IND,759,1380,28.06,Lok Dhaba (ECI),official
+AC-SK-1979-012,sk,Sikkim,1999,10,0,12,Wak,,1,6142,4992,81.3,3,Kedar Nath Rai,SDF,3284,Manoj Rai,SSP,1683,Purna Bahadur Rai,INC,25,1601,32.07,Lok Dhaba (ECI),official
+AC-SK-1979-013,sk,Sikkim,1999,10,0,13,Damthang,,1,8425,6853,81.3,3,Pawan Kumar Chamling,SDF,4952,Kamal Kumar Rai,SSP,1866,Hom Nath Rai,INC,35,3086,45.03,Lok Dhaba (ECI),official
+AC-SK-1979-014,sk,Sikkim,1999,10,0,14,Melli,,1,8361,6902,82.5,3,Girish Chandra Rai,SDF,4059,G. S. Lama,SSP,2800,Hari Basnet,INC,43,1259,18.24,Lok Dhaba (ECI),official
+AC-SK-1979-015,sk,Sikkim,1999,10,0,15,Rateypani - West Pendam,Scheduled Castes,1,8809,7255,82.4,3,Chandra Kumar Mohora,SDF,4073,Madan Kr. Cintury,SSP,3115,Ravindra Madan Rasaily,INC,67,958,13.2,Lok Dhaba (ECI),official
+AC-SK-1979-016,sk,Sikkim,1999,10,0,16,Temi-Tarku,,1,9168,7488,81.7,3,Garjaman Gurung,SDF,4396,Dil Kri. Bhandari,SSP,3071,Bhim Kumar Rai,INC,21,1325,17.69,Lok Dhaba (ECI),official
+AC-SK-1979-017,sk,Sikkim,1999,10,0,17,Central Pendam-East Pendam,,1,11322,9006,79.5,3,Sang Dorjee Tamang,SSP,4575,Dilli Prasad Kharel,SDF,4329,Reeta Karki,INC,102,246,2.73,Lok Dhaba (ECI),official
+AC-SK-1979-018,sk,Sikkim,1999,10,0,18,Rhenock,,1,7579,6010,79.3,4,Nar Bdr. Bhandari,SSP,3364,Bedu Singh Panth,SDF,2576,Padam Dhakal,INC,37,788,13.11,Lok Dhaba (ECI),official
+AC-SK-1979-019,sk,Sikkim,1999,10,0,19,Regu,,1,8226,6704,81.5,3,Karna Bdr. Chamling,SDF,3413,Krishan Bdr. Rai,SSP,3253,Damber Singh Gurung,INC,38,160,2.39,Lok Dhaba (ECI),official
+AC-SK-1979-020,sk,Sikkim,1999,10,0,20,Pathing,Scheduled Tribes,1,8624,7135,82.7,3,Sonam Dorjee,SSP,3755,Ram Lepcha,SDF,2903,Penzo Delay Namgyal,INC,477,852,11.94,Lok Dhaba (ECI),official
+AC-SK-1979-021,sk,Sikkim,1999,10,0,21,Loosing Pachekhani,,1,7144,5893,82.5,3,Jai Kr. Bhandari,SSP,2826,Vinod Pradhan,SDF,2821,Arun Kr. Rai,INC,246,5,0.08,Lok Dhaba (ECI),official
+AC-SK-1979-022,sk,Sikkim,1999,10,0,22,Khamdong,Scheduled Castes,1,9190,7521,81.8,3,Gopal Lamichaney,SDF,4507,Lall Bdr. Das,SSP,2954,Jitman Darjee,INC,60,1553,20.65,Lok Dhaba (ECI),official
+AC-SK-1979-023,sk,Sikkim,1999,10,0,23,Djongu,Scheduled Tribes,1,5469,4644,84.9,3,Sonam Gyatso Lepcha,SSP,2399,Sonam Chyoda Lepcha,SDF,2228,Norden Tshering Lepcha,INC,17,171,3.68,Lok Dhaba (ECI),official
+AC-SK-1979-024,sk,Sikkim,1999,10,0,24,Lachen Mangshila,Scheduled Tribes,1,7378,6334,85.8,3,Hishey Lachungpa,SDF,3772,Nedup Tsh. Lachenpa,SSP,2540,Topden Lepcha,IND,22,1232,19.45,Lok Dhaba (ECI),official
+AC-SK-1979-025,sk,Sikkim,1999,10,0,25,Kabi Tingda,Scheduled Tribes,1,5557,4709,84.7,3,Thinley Tshering Bhutia,SDF,2028,T. Lachungpa,INC,1418,Palden Bhutia,SSP,1263,610,12.95,Lok Dhaba (ECI),official
+AC-SK-1979-026,sk,Sikkim,1999,10,0,26,Rakdong Tentek,Scheduled Tribes,1,7157,5478,76.5,5,Mingma Tsh. Sherpa,SSP,2823,Danorbu Sherpa,SDF,1140,Sonam Tsh. Bhutia,IND,987,1683,30.72,Lok Dhaba (ECI),official
+AC-SK-1979-027,sk,Sikkim,1999,10,0,27,Martam,Scheduled Tribes,1,8589,6845,79.7,3,Dorjee Tsh. Lepcha,SDF,4262,Nuk Tsh. Bhutia,SSP,2485,Naku Lepcha,INC,98,1777,25.96,Lok Dhaba (ECI),official
+AC-SK-1979-028,sk,Sikkim,1999,10,0,28,Rumtek,Scheduled Tribes,1,11235,8613,76.7,3,Karma Tempo Namgyal Gyaltsen,SDF,4326,O. T. Bhutia,SSP,4132,Ugen Tsh. Lepcha,INC,155,194,2.25,Lok Dhaba (ECI),official
+AC-SK-1979-029,sk,Sikkim,1999,10,0,29,Assam-Lingjey,Scheduled Tribes,1,7983,6512,81.6,4,Tseten Tashi Bhutia,SDF,2951,Kunga Zangpo Bhutia,SSP,2850,Sonam Dupden Lepcha,IND,624,101,1.55,Lok Dhaba (ECI),official
+AC-SK-1979-030,sk,Sikkim,1999,10,0,30,Ranka,Scheduled Tribes,1,9465,7567,80.0,3,Tseten Dorjee Lepcha,SDF,4274,Pintso Chopel Lepcha,SSP,3182,Yangchen Doma Bhutia,INC,111,1092,14.43,Lok Dhaba (ECI),official
+AC-SK-1979-031,sk,Sikkim,1999,10,0,31,Gangtok,,1,13303,8812,66.2,5,Narendra Kr. Pradhan,SSP,4308,K. B. Gurung,SDF,3835,Anand Lama,INC,548,473,5.37,Lok Dhaba (ECI),official
+AC-SK-1979-032,sk,Sikkim,1999,10,0,32,Sangha,,1,3290,1973,60.0,3,Palden Lama,IND,1309,Namkha Gyaltsen Lama,INC,370,Dorjee Dadul Lama,SSP,294,939,47.59,Lok Dhaba (ECI),official
+AC-SK-1979-001,sk,Sikkim,2004,5,0,1,Yoksam,,1,8035,6481,80.7,3,Kalawati Subba,SDF,3947,Mangal Bir Subba,INC,2427,Akar Dhoj Limbu,SHRP,107,1520,23.45,Lok Dhaba (ECI),official
+AC-SK-1979-002,sk,Sikkim,2004,5,0,2,Tashiding,BL,1,6365,5372,84.4,3,Dawa Narbu Takarpa,SDF,3509,Sonam Dadul Kazi,INC,1778,Pulling Lepcha,IND,85,1731,32.22,Lok Dhaba (ECI),official
+AC-SK-1979-003,sk,Sikkim,2004,5,0,3,Geyzing,,1,8574,6770,79.0,4,Sher Bahadur Subedi,SDF,4227,Dal Bdr. Gurung,INC,2410,Dhan Bahadur Gurung,IND,69,1817,26.84,Lok Dhaba (ECI),official
+AC-SK-1979-004,sk,Sikkim,2004,5,0,4,Dentam,,1,7480,6356,85.0,3,Deepak Kumar Gurung,SDF,4158,Sher Hang Subba,INC,2093,Mangal Dhoj Subba,IND,105,2065,32.49,Lok Dhaba (ECI),official
+AC-SK-1979-005,sk,Sikkim,2004,5,0,5,Barmiok,,1,6888,5602,81.3,4,Narendra Kumar Subba,SDF,4029,Puspak Ram Subba,INC,1479,Om Prakash Bista,IND,48,2550,45.52,Lok Dhaba (ECI),official
+AC-SK-1979-006,sk,Sikkim,2004,5,0,6,Rinchenpong,BL,1,7948,6500,81.8,4,Dawcho Lepcha,SDF,5303,Pema Kinzang Bhutia,INC,1061,Nima Sherpa,IND,79,4242,65.26,Lok Dhaba (ECI),official
+AC-SK-1979-007,sk,Sikkim,2004,5,0,7,Chakung,,1,8435,7098,84.2,4,Prem Singh Tamang,SDF,6702,Satish Mohan Pradhan,INC,201,Kul Man Mukhia,CPM,144,6501,91.59,Lok Dhaba (ECI),official
+AC-SK-1979-008,sk,Sikkim,2004,5,0,8,Soreong,,1,9419,7644,81.2,3,Ram Bdr. Limbu (Subba),SDF,5553,Ashok Kumar Subba,INC,1871,Akar Dhoj Limbu,SHRP,220,3682,48.17,Lok Dhaba (ECI),official
+AC-SK-1979-009,sk,Sikkim,2004,5,0,9,Daramdin,,1,9248,7322,79.2,3,Ran Bahadur Subba,SDF,6380,Amar Subba,INC,819,Pushker Limbu,IND,123,5561,75.95,Lok Dhaba (ECI),official
+AC-SK-1979-010,sk,Sikkim,2004,5,0,10,Jorthang-Nayabazar,,1,12442,9623,77.3,3,Kedar Nath Rai,SDF,7863,Purna Kri. Rai,INC,1536,Padam Prasad Sharma,BJP,224,6327,65.75,Lok Dhaba (ECI),official
+AC-SK-1979-011,sk,Sikkim,2004,5,0,11,Ralang,BL,1,6395,5343,83.5,2,Dorjee Dazom Bhutia,SDF,4131,Chozang Bhutia,INC,1212,,,,2919,54.63,Lok Dhaba (ECI),official
+AC-SK-1979-015,sk,Sikkim,2004,5,0,15,Rateypani - West Pendam,Scheduled Castes,1,10253,7852,76.6,3,Aita Singh Baraily (Kami),SDF,6553,Janga Bir Darnal,INC,1170,Tek Bahadur Thatal,IND,129,5383,68.56,Lok Dhaba (ECI),official
+AC-SK-1979-016,sk,Sikkim,2004,5,0,16,Temi-Tarku,,1,10680,8467,79.3,3,Garjaman Gurung,SDF,6403,Laxmi Prasad Tiwari,INC,1947,Man Bdr. Rai,IND,117,4456,52.63,Lok Dhaba (ECI),official
+AC-SK-1979-017,sk,Sikkim,2004,5,0,17,Central Pendam-East Pendam,,1,11966,9507,79.5,4,Somnath Poudyal,SDF,5620,Nar Bahadur Bhandari,INC,2165,Garjaman Rai,IND,1565,3455,36.34,Lok Dhaba (ECI),official
+AC-SK-1979-018,sk,Sikkim,2004,5,0,18,Rhenock,,1,7607,6159,81.0,3,Bhim Pd. Dhungel,SDF,4647,Kharananda Upreti,INC,1354,Shanti Chhetri,BJP,158,3293,53.47,Lok Dhaba (ECI),official
+AC-SK-1979-019,sk,Sikkim,2004,5,0,19,Regu,,1,8345,6718,80.5,2,Karna Bdr. Chamling,SDF,5662,Arun Kumar Rai,INC,1056,,,,4606,68.56,Lok Dhaba (ECI),official
+AC-SK-1979-020,sk,Sikkim,2004,5,0,20,Pathing,BL,1,8866,7313,82.5,3,Mingma Tshering Sherpa,SDF,4930,Tseten Tashi Bhutia,INC,2275,Karsang Sherpa,SHRP,108,2655,36.31,Lok Dhaba (ECI),official
+AC-SK-1979-021,sk,Sikkim,2004,5,0,21,Loosing Pachekhani,,1,7530,6126,81.3,3,Manita Thapa,SDF,4394,Bharat Basnett,INC,1651,Passang Tamang,SHRP,81,2743,44.78,Lok Dhaba (ECI),official
+AC-SK-1979-022,sk,Sikkim,2004,5,0,22,Khamdong,Scheduled Castes,1,10516,8259,78.5,3,Birkha Man Ramudamu,SDF,6160,Santosh Kumar Bardewa,INC,1929,Dil Kumari Darnal,SHRP,170,4231,51.23,Lok Dhaba (ECI),official
+AC-SK-1979-023,sk,Sikkim,2004,5,0,23,Djongu,BL,1,5903,5118,86.7,2,Sonam Gyatso Lepcha,SDF,3344,Sonam Chyoda Lepcha,INC,1774,,,,1570,30.68,Lok Dhaba (ECI),official
+AC-SK-1979-024,sk,Sikkim,2004,5,0,24,Lachen Mangshila,BL,1,7713,6493,84.2,2,Hishey Lachungpa,SDF,4906,Anil Lachenpa,INC,1587,,,,3319,51.12,Lok Dhaba (ECI),official
+AC-SK-1979-026,sk,Sikkim,2004,5,0,26,Rakdong Tentek,BL,1,7602,6158,81.0,3,Norzong Lepcha,SDF,3809,Phuchung Bhutia,INC,2116,Nima Rapzang Lama,BJP,233,1693,27.49,Lok Dhaba (ECI),official
+AC-SK-1979-027,sk,Sikkim,2004,5,0,27,Martam,BL,1,9316,7614,81.7,2,Dorjee Tshering Lepcha,SDF,5668,Sonam Tsh. Bhutia,INC,1946,,,,3722,48.88,Lok Dhaba (ECI),official
+AC-SK-1979-028,sk,Sikkim,2004,5,0,28,Rumtek,BL,1,13726,9962,72.6,2,Menlom Lepcha,SDF,5639,Delay Namgyal Barfungpa,INC,4323,,,,1316,13.21,Lok Dhaba (ECI),official
+AC-SK-1979-029,sk,Sikkim,2004,5,0,29,Assam-Lingjey,BL,1,9052,7165,79.2,3,Kunga Zangpo Bhutia,SDF,4641,Kunga Nima Lepcha,INC,2415,Lall Bdr. Lepcha,SHRP,109,2226,31.07,Lok Dhaba (ECI),official
+AC-SK-1979-030,sk,Sikkim,2004,5,0,30,Ranka,BL,1,11258,8430,74.9,3,Nimthit Lepcha,SDF,5083,Pintso Chopel Lepcha,INC,3230,Tashi Topgay Bhutia,SHRP,117,1853,21.98,Lok Dhaba (ECI),official
+AC-SK-1979-031,sk,Sikkim,2004,5,0,31,Gangtok,,1,14280,8925,62.5,4,Narendra Kr. Pradhan,SDF,5952,Nar Bahadur Bhandari,INC,2829,Devi Pd. Dahal,SSP,90,3123,34.99,Lok Dhaba (ECI),official
+AC-SK-1979-032,sk,Sikkim,2004,5,0,32,Sangha,,1,3117,2088,67.0,6,Tshering Lama,INC,675,Palden Lama,IND,587,Namkha Gyaltse Bhutia,SDF,449,88,4.21,Lok Dhaba (ECI),official
+AC-SK-2009-011,sk,Sikkim,2009,,1,11,Namchi-Singhithang,,1,9086,6104,67.2,5,Binod Kumar Rai,SDF,4930,Youa Raj Rai,INC,590,N. Dorgee Bhutia,IND,516,4340,71.1,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-SK-2009-001,sk,Sikkim,2009,5,0,1,Yoksam-Tashiding,BL,1,9472,8235,86.9,4,Dawcho Lepcha,SDF,5909,Aden Tshering Lepcha,INC,1666,Nedup Tshering Bhutia,SHRP,430,4243,51.52,Lok Dhaba (ECI),official
+AC-SK-2009-002,sk,Sikkim,2009,5,0,2,Yangthang,,1,9169,7884,86.0,6,Prem Lall Subba,SDF,5770,Depan Hang Limbu,INC,1545,Padam Bahadur Chettri,BJP,218,4225,53.59,Lok Dhaba (ECI),official
+AC-SK-2009-003,sk,Sikkim,2009,5,0,3,Maneybung-Dentam,,1,10012,8685,86.8,7,Chandra Maya Subba,SDF,6252,Laxuman Gurung,INC,1899,Dilip Kumar Gurung,BJP,153,4353,50.12,Lok Dhaba (ECI),official
+AC-SK-2009-004,sk,Sikkim,2009,5,0,4,Gyalshing-Barnyak,,1,8647,7291,84.3,5,Man Bahadur Dahal,SDF,4967,Youa Raj Rai,INC,1557,Laxmi Pd. Tiwari,SHRP,361,3410,46.77,Lok Dhaba (ECI),official
+AC-SK-2009-005,sk,Sikkim,2009,5,0,5,Rinchenpong,BL,1,10185,8857,87.0,4,Dawa Norbu Takarpa,SDF,6438,Pema Kinzang Bhutia,INC,2145,Phurba Sherpa,SGPP,160,4293,48.47,Lok Dhaba (ECI),official
+AC-SK-2009-006,sk,Sikkim,2009,5,0,6,Daramdin,BL,1,11122,9435,84.8,5,Tenzi Sherpa,SDF,6507,Pem Nuri Sherpa,INC,1807,Laden Lepcha,SHRP,834,4700,49.81,Lok Dhaba (ECI),official
+AC-SK-2009-007,sk,Sikkim,2009,5,0,7,Soreong-Chakung,,1,11546,9770,84.6,5,Ran Bahadur Subba,SDF,6497,Nar Bahadur Bhandari,INC,2378,Akar Dhoj Limbu,SHRP,503,4119,42.16,Lok Dhaba (ECI),official
+AC-SK-2009-008,sk,Sikkim,2009,5,0,8,Salghari-Zoo,Scheduled Castes,1,8050,6812,84.6,6,Madan Cintury,SDF,4437,Janga Bir Darnal,INC,2139,Nirmala Kami,SJEP,104,2298,33.73,Lok Dhaba (ECI),official
+AC-SK-2009-009,sk,Sikkim,2009,5,0,9,Barfung,BL,1,10023,8598,85.8,3,Sonam Gyatso Bhutia,SDF,6049,Lobzang Bhutia,INC,2197,Sonam Pintso Bhutia,IND,352,3852,44.8,Lok Dhaba (ECI),official
+AC-SK-2009-010,sk,Sikkim,2009,5,0,10,Poklok-Kamrang,,1,10595,9146,86.3,6,Pawan Chamling,SDF,7379,Purna Kumari Rai,INC,1423,Padam Pd Sharma,BJP,167,5956,65.12,Lok Dhaba (ECI),official
+AC-SK-2009-011,sk,Sikkim,2009,5,0,11,Namchi-Singhithang,,1,9086,6982,76.8,6,Pawan Chamling,SDF,5653,Khush Bdr Rai,INC,1009,Basant Kr. Rai,SJEP,127,4644,66.51,Lok Dhaba (ECI),official
+AC-SK-2009-012,sk,Sikkim,2009,5,0,12,Melli,,1,11150,9347,83.8,8,Tulshi Devi Rai,SDF,6307,Dil Kri. Chhetri,INC,2454,Bhola Chawan,BJP,148,3853,41.22,Lok Dhaba (ECI),official
+AC-SK-2009-013,sk,Sikkim,2009,5,0,13,Namthang-Rateypani,,1,11011,9106,82.7,6,Tilu Gurung,SDF,5988,Suk Bdr. Tamang,INC,2777,Arun Kr. Gurung,SGPP,132,3211,35.26,Lok Dhaba (ECI),official
+AC-SK-2009-014,sk,Sikkim,2009,5,0,14,Temi-Namphing,,1,10332,8778,85.0,5,Bedu Singh Panth,SDF,4577,Lalit Sharma,INC,2837,Garja Man Rai,IND,985,1740,19.82,Lok Dhaba (ECI),official
+AC-SK-2009-015,sk,Sikkim,2009,5,0,15,Rangang-Yangang,,1,9533,8145,85.4,4,Chandra Bdr Karki,SDF,5558,Avinash Yakha,INC,2361,Tika Ram Chettri,IND,125,3197,39.25,Lok Dhaba (ECI),official
+AC-SK-2009-016,sk,Sikkim,2009,5,0,16,Tumen-Lingi,BL,1,10700,9084,84.9,5,Ugen T Gyatso Bhutia,SDF,5026,Phuchung Bhutia,INC,3702,Mingma Tharbu Sherpa,SGPP,160,1324,14.58,Lok Dhaba (ECI),official
+AC-SK-2009-017,sk,Sikkim,2009,5,0,17,Khamdong-Singtam,,1,9051,7625,84.2,3,Am Prasad Sharma,SDF,4298,Nar Bahadur Bhandari,INC,3032,Arun Kr. Pradhan,SGPP,295,1266,16.6,Lok Dhaba (ECI),official
+AC-SK-2009-018,sk,Sikkim,2009,5,0,18,West Penda,Scheduled Castes,1,9350,7755,82.9,7,Neeru Sewa,SDF,4151,Jagdish Cintury,INC,3088,S. K. Bardewa,BJP,212,1063,13.71,Lok Dhaba (ECI),official
+AC-SK-2009-019,sk,Sikkim,2009,5,0,19,Rhenock,,1,12293,10445,85.0,7,Bhim Prasad Dhungel,SDF,5611,Kedar Nath Sharma,INC,4168,Biraj Adhikari,IND,226,1443,13.82,Lok Dhaba (ECI),official
+AC-SK-2009-020,sk,Sikkim,2009,5,0,20,Chujachen,,1,12944,10863,83.9,8,Puran Kr. Gurung,SDF,8077,Harka Raj Gurung,INC,2114,Gajen Rizal,BJP,220,5963,54.89,Lok Dhaba (ECI),official
+AC-SK-2009-021,sk,Sikkim,2009,5,0,21,Gnathang-Machong,BL,1,8113,6959,85.8,6,L. M. Lepcha,SDF,4077,Chhopel Dzongpo Bhutia,SHRP,1677,Nima Wangchuk Bhutia,INC,994,2400,34.49,Lok Dhaba (ECI),official
+AC-SK-2009-022,sk,Sikkim,2009,5,0,22,Namcheybung,,1,10723,9274,86.5,7,Bek Bdr. Rai,SDF,5877,Em Prasad Sharma,INC,2954,Ashok Kr. Subba,NCP,132,2923,31.52,Lok Dhaba (ECI),official
+AC-SK-2009-023,sk,Sikkim,2009,5,0,23,Shyari,BL,1,9779,7971,81.5,4,Karma Tempo Namgyal Gyaltsen,SDF,5034,Kunga Nima Lepcha,INC,2753,Karma Tsh. Sherpa,SGPP,97,2281,28.62,Lok Dhaba (ECI),official
+AC-SK-2009-024,sk,Sikkim,2009,5,0,24,Martam-Rumtek,BL,1,11702,9981,85.3,6,Menlom Lepcha,SDF,6392,Rinzing Namgyal,INC,3027,Nima Lepcha,BJP,336,3365,33.71,Lok Dhaba (ECI),official
+AC-SK-2009-025,sk,Sikkim,2009,5,0,25,Upper Tadong,,1,7200,5621,78.1,6,Dil Bahadur Thapa,SDF,3148,Arun Kr Basnet,INC,2105,Depak Rai,IND,130,1043,18.56,Lok Dhaba (ECI),official
+AC-SK-2009-026,sk,Sikkim,2009,5,0,26,Arithang,,1,7396,5447,73.7,6,Narendra Kr. Pradhan,SDF,3320,Bharat Basnett,INC,1865,Ashok Kr Subba,NCP,141,1455,26.71,Lok Dhaba (ECI),official
+AC-SK-2009-027,sk,Sikkim,2009,5,0,27,Gangtok,BL,1,8143,5731,70.4,5,Dorjee Namgyal Bhutia,SDF,3506,Tshering Gyatso Kaleon,INC,1928,Delay Namgyal Barfungpa,IND,150,1578,27.53,Lok Dhaba (ECI),official
+AC-SK-2009-028,sk,Sikkim,2009,5,0,28,Upper Burtuk,,1,9110,7514,82.5,6,Prem Singh Tamang,SDF,5908,Arun Kumar Rai,INC,1345,Sumitra Rai,SHRP,86,4563,60.73,Lok Dhaba (ECI),official
+AC-SK-2009-029,sk,Sikkim,2009,5,0,29,Kabi Lungchuk,BL,1,8765,7482,85.4,2,Thenlay Tshering Bhutia,SDF,4823,Ugen Nedup Bhutia,INC,2659,,,,2164,28.92,Lok Dhaba (ECI),official
+AC-SK-2009-030,sk,Sikkim,2009,5,0,30,Djongu,BL,1,6623,5947,89.8,3,Sonam Gyatso Lepcha,SDF,4756,Norden Tshering Lepcha,INC,819,Tseten Dorjee Lepcha,IND,372,3937,66.2,Lok Dhaba (ECI),official
+AC-SK-2009-031,sk,Sikkim,2009,5,0,31,Lachen Mangan,BL,1,5701,5101,89.5,3,Tshering Wangdi Lepcha,SDF,2719,Anil Lachenpa,INC,1940,Chewang Jigme Lepcha,SHRP,442,779,15.27,Lok Dhaba (ECI),official
+AC-SK-2009-032,sk,Sikkim,2009,5,0,32,Sangha,,1,3058,1980,64.8,3,Phetook Tsh. Bhutia,SDF,980,Tshering Lama,INC,925,Samdup Dorjee Lama,BJP,75,55,2.78,Lok Dhaba (ECI),official
+AC-SK-2009-015,sk,Sikkim,2014,,1,15,Rangang-Yangang,,1,11762,9340,79.4,5,R. N. Chamling,IND,4788,Kumari Manger,SDF,4080,Bikash Basnet,BJP,352,708,7.58,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-SK-2009-001,sk,Sikkim,2014,5,0,1,Yoksam-Tashiding,BL,1,11530,9918,86.0,3,Sonam Dadul Bhutia,SDF,6777,Thutop Bhutia,SKM,2559,Pema Rinzing Bhutia,INC,363,4218,42.53,Lok Dhaba (ECI),official
+AC-SK-2009-002,sk,Sikkim,2014,5,0,2,Yangthang,,1,11015,9305,84.5,4,Chandra Maya Limboo (Subba),SDF,5211,Kharka Bdr. Subba,SKM,3572,Lall Man Subba,INC,223,1639,17.61,Lok Dhaba (ECI),official
+AC-SK-2009-003,sk,Sikkim,2014,5,0,3,Maneybung-Dentam,,1,12451,10682,85.8,4,Narendra Kumar Subba,SDF,7737,Birbal Tamling,SKM,2519,Keshar Man Gurung,BJP,140,5218,48.85,Lok Dhaba (ECI),official
+AC-SK-2009-004,sk,Sikkim,2014,5,0,4,Gyalshing-Barnyak,,1,10469,8905,85.1,5,Sher Bahadur Subedi,SDF,4529,Lok Nath Sharma,SKM,3890,Mandhoj Thapa,BJP,135,639,7.18,Lok Dhaba (ECI),official
+AC-SK-2009-005,sk,Sikkim,2014,5,0,5,Rinchenpong,BL,1,12515,10746,85.9,5,Karma Sonam Lepcha,SDF,7347,Pema Kinzang Bhutia,SKM,2891,Laten Tshering Sherpa,BJP,186,4456,41.47,Lok Dhaba (ECI),official
+AC-SK-2009-006,sk,Sikkim,2014,5,0,6,Daramdin,BL,1,13452,11387,84.7,3,Danorbu Sherpa,SDF,6250,Mingma Norbu Sherpa,SKM,4646,Laden Lepcha,INC,306,1604,14.09,Lok Dhaba (ECI),official
+AC-SK-2009-007,sk,Sikkim,2014,5,0,7,Soreong-Chakung,,1,13930,11906,85.5,4,Ram Bahadur Limboo (Subba),SDF,6596,Bharati Sharma,SKM,4667,Pushker Limbu,INC,212,1929,16.2,Lok Dhaba (ECI),official
+AC-SK-2009-008,sk,Sikkim,2014,5,0,8,Salghari-Zoo,Scheduled Castes,1,9649,8076,83.7,4,Arjun Kumar Ghatani,SDF,4250,Bhanu Pratap Rasaily,SKM,3471,Ranjit Kami,BJP,162,779,9.65,Lok Dhaba (ECI),official
+AC-SK-2009-009,sk,Sikkim,2014,5,0,9,Barfung,BL,1,12283,10408,84.7,3,Dorjee Dazom Bhutia,SDF,6639,Pema Wangyal Bhutia,SKM,3460,Dadul Lepcha,INC,112,3179,30.54,Lok Dhaba (ECI),official
+AC-SK-2009-010,sk,Sikkim,2014,5,0,10,Poklok-Kamrang,,1,13477,11614,86.2,3,Kedar Nath Rai,SDF,7996,Bhoj Raj Rai,SKM,3325,Ishwar Prasad Rai,INC,115,4671,40.22,Lok Dhaba (ECI),official
+AC-SK-2009-011,sk,Sikkim,2014,5,0,11,Namchi-Singhithang,,1,10852,8668,79.9,3,Pawan Chamling,SDF,4774,Milan Rai,SKM,3690,Khush Bdr. Rai,INC,92,1084,12.51,Lok Dhaba (ECI),official
+AC-SK-2009-012,sk,Sikkim,2014,5,0,12,Melli,,1,13445,11371,84.6,3,Tulshi Devi Rai,SDF,7655,Prem Bahadur Karki,SKM,3406,Man Bahadur Rai,INC,132,4249,37.37,Lok Dhaba (ECI),official
+AC-SK-2009-013,sk,Sikkim,2014,5,0,13,Namthang-Rateypani,,1,13224,11046,83.5,4,Tilu Gurung,SDF,5947,Prem Singh Tamang,SKM,4792,Dik Maya Basnet,INC,107,1155,10.46,Lok Dhaba (ECI),official
+AC-SK-2009-014,sk,Sikkim,2014,5,0,14,Temi-Namphing,,1,12197,10215,83.8,3,Garjaman Gurung,SDF,5657,Lalit Sharma,SKM,4268,Deepak Bhandari,INC,110,1389,13.6,Lok Dhaba (ECI),official
+AC-SK-2009-015,sk,Sikkim,2014,5,0,15,Rangang-Yangang,,1,11762,9936,84.5,3,Pawan Chamling,SDF,6343,Bikash Basnet,SKM,3201,Om Prakash Bista,INC,206,3142,31.62,Lok Dhaba (ECI),official
+AC-SK-2009-016,sk,Sikkim,2014,5,0,16,Tumen-Lingi,BL,1,13607,11550,84.9,4,Ugen T. Gyatso Bhutia,SDF,7191,Nidup Tshering Lepcha,SKM,3999,Pandup Lepcha,INC,151,3192,27.64,Lok Dhaba (ECI),official
+AC-SK-2009-017,sk,Sikkim,2014,5,0,17,Khamdong-Singtam,,1,11444,9604,83.9,4,Som Nath Poudyal,SDF,4718,Mani Kumar Sharma,SKM,4448,Madan Kumar Sharma,BJP,191,270,2.81,Lok Dhaba (ECI),official
+AC-SK-2009-018,sk,Sikkim,2014,5,0,18,West Penda,Scheduled Castes,1,12418,10261,82.6,5,Gopal Baraily,SKM,5382,K. K. Thatal,SDF,4462,Amar Lohar,BJP,157,920,8.97,Lok Dhaba (ECI),official
+AC-SK-2009-019,sk,Sikkim,2014,5,0,19,Rhenock,,1,15175,12818,84.5,6,Hemendra Adhikari,SKM,6415,Bhim Prasad Dhungel,SDF,5461,Tilak Kumar Pradhan,IND,474,954,7.44,Lok Dhaba (ECI),official
+AC-SK-2009-020,sk,Sikkim,2014,5,0,20,Chujachen,,1,15466,12850,83.1,4,Bikram Pradhan,SDF,7836,Kharga Bahadur Gurung,SKM,4425,Gajendra Rizal,BJP,248,3411,26.54,Lok Dhaba (ECI),official
+AC-SK-2009-021,sk,Sikkim,2014,5,0,21,Gnathang-Machong,BL,1,10080,8619,85.5,4,Dorjee Tsh. Lepcha,SDF,5017,Sonam Dorjee,SKM,3101,Pempa Tshering Bhutia,IND,325,1916,22.23,Lok Dhaba (ECI),official
+AC-SK-2009-022,sk,Sikkim,2014,5,0,22,Namcheybung,,1,12906,10995,85.2,4,Bek Bahadur Rai,SDF,5577,Dilip Rai,SKM,4955,Tashi Rai,BJP,167,622,5.66,Lok Dhaba (ECI),official
+AC-SK-2009-023,sk,Sikkim,2014,5,0,23,Shyari,BL,1,12623,10194,80.8,3,Kunga Nima Lepcha,SKM,5324,Karma Tempo Namgyal Gyaltsen,SDF,4588,Samdup Dorjee Lama,INC,142,736,7.22,Lok Dhaba (ECI),official
+AC-SK-2009-024,sk,Sikkim,2014,5,0,24,Martam-Rumtek,BL,1,14512,12053,83.1,3,Mechung Bhutia,SKM,6055,Menlom Lepcha,SDF,5576,Sonam Tshering Bhutia,INC,183,479,3.97,Lok Dhaba (ECI),official
+AC-SK-2009-025,sk,Sikkim,2014,5,0,25,Upper Tadong,,1,8952,6857,76.6,4,Timothy William Basnett,SKM,3333,Bhasker Basnett,SDF,3211,Eli Pal,BJP,155,122,1.78,Lok Dhaba (ECI),official
+AC-SK-2009-026,sk,Sikkim,2014,5,0,26,Arithang,,1,9493,6951,73.2,5,Shyam Pradhan,SKM,4026,Udai Lama,SDF,2420,Sherap Dorjee Bhutia,IND,253,1606,23.1,Lok Dhaba (ECI),official
+AC-SK-2009-027,sk,Sikkim,2014,5,0,27,Gangtok,BL,1,10073,6867,68.2,5,Pintso Chopel,SKM,4208,Hishey Lachungpa,SDF,2317,Norden Gyalpo Dorji,BJP,171,1891,27.54,Lok Dhaba (ECI),official
+AC-SK-2009-028,sk,Sikkim,2014,5,0,28,Upper Burtuk,,1,12764,10393,81.4,4,Prem Singh Tamang,SKM,5272,D. R. Thapa,SDF,4699,Ugen Tamang,BJP,159,573,5.51,Lok Dhaba (ECI),official
+AC-SK-2009-029,sk,Sikkim,2014,5,0,29,Kabi Lungchuk,BL,1,11061,9383,84.8,3,Ugen Nedup Bhutia,SKM,4615,Thenlay Tshering Bhutia,SDF,4489,Karma Tashi Bhutia,INC,127,126,1.34,Lok Dhaba (ECI),official
+AC-SK-2009-030,sk,Sikkim,2014,5,0,30,Djongu,BL,1,8167,7253,88.8,3,Sonam Gyatso Lepcha,SDF,4618,Dawa Tshering Lepcha,SKM,2443,Penzong Lepcha,INC,105,2175,29.99,Lok Dhaba (ECI),official
+AC-SK-2009-031,sk,Sikkim,2014,5,0,31,Lachen Mangan,BL,1,6874,5852,85.1,3,Tshering Wangdi Lepcha,SDF,3127,Samdup Lepcha,SKM,2570,Topden Lepcha,INC,76,557,9.52,Lok Dhaba (ECI),official
+AC-SK-2009-032,sk,Sikkim,2014,5,0,32,Sangha,,1,2904,2198,75.7,3,Sonam Lama,SKM,1096,Palden Lachungpa,SDF,971,Tshering Lama,INC,108,125,5.69,Lok Dhaba (ECI),official
+AC-SK-2009-028,sk,Sikkim,2017,,1,28,Upper Burtuk,,1,12764,9327,73.1,7,Dr. Thapa,SDF,8406,Suresh Khanal Sharma,BJP,374,Shekhar Chettri,INDEPENDENT,168,8032,86.12,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-SK-2009-010,sk,Sikkim,2019,,1,10,Poklok-Kamrang,,1,15695,12870,82.0,4,Prem Singh Tamang,SKM,10811,Moses Rai,Sikkim Democratic Front,1858,Yadhu Kumar Rai,Sikkim Republican Party,125,8953,69.56,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-SK-2009-024,sk,Sikkim,2019,,1,24,Martam-Rumtek,BL,1,16951,12531,73.9,7,Sonam Tsh Venchungpa,BJP,8204,Nuk Tshering Bhutia,Sikkim Democratic Front,2054,Nima Lepcha,Hamro Sikkim Party,1235,6150,49.08,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-SK-2009-027,sk,Sikkim,2019,,1,27,Gangtok,BL,1,11752,6135,52.2,7,Yong Tshering Lepcha,BJP,2508,Delay Namgyal Barfungpa,Sikkim National People’s Party,1498,Rinzing Ongmu Bhutia,Sikkim Democratic Front,874,1010,16.46,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-SK-2009-001,sk,Sikkim,2019,4,0,1,Yoksam-Tashiding,BL,1,13808,11720,84.9,4,Sangay Lepcha,SKM,5686,Dichen Wangchuk Bhutia,SDF,5607,Phurkit Lepcha,HMSKP,158,79,0.67,Lok Dhaba (ECI),official
+AC-SK-2009-002,sk,Sikkim,2019,4,0,2,Yangthang,,1,12952,10696,82.6,5,Bhim Hang Limboo,SKM,5184,Dal Bdr. Subba,SDF,5137,Dhan Singh Limboo,HMSKP,115,47,0.44,Lok Dhaba (ECI),official
+AC-SK-2009-003,sk,Sikkim,2019,4,0,3,Maneybung-Dentam,,1,15174,12936,85.2,2,Narendra Kumar Subba,SDF,7134,Purna Hang Subba,SKM,5630,,,,1504,11.63,Lok Dhaba (ECI),official
+AC-SK-2009-004,sk,Sikkim,2019,4,0,4,Gyalshing-Barnyak,,1,12406,10273,82.8,4,Lok Nath Sharma,SKM,5862,Laxuman Sharma,SDF,4048,Bhanu Bhakta Dahal,BJP,217,1814,17.66,Lok Dhaba (ECI),official
+AC-SK-2009-005,sk,Sikkim,2019,4,0,5,Rinchenpong,BL,1,14756,12599,85.4,4,Karma Sonam Lepcha,SDF,6582,Phurba Tsh. Bhutia,SKM,5513,Sancho Lepcha,BJP,303,1069,8.48,Lok Dhaba (ECI),official
+AC-SK-2009-006,sk,Sikkim,2019,4,0,6,Daramdin,BL,1,15269,12672,83.0,6,Mingma Norbu Sherpa,SKM,6219,Pem Norbu Sherpa,SDF,5883,Rozer Tasho Lepcha,BJP,317,336,2.65,Lok Dhaba (ECI),official
+AC-SK-2009-007,sk,Sikkim,2019,4,0,7,Soreong-Chakung,,1,15589,13140,84.3,2,Aditya Golay (Tamang),SKM,6580,Sancha Raj Subba,SDF,6372,,,,208,1.58,Lok Dhaba (ECI),official
+AC-SK-2009-008,sk,Sikkim,2019,4,0,8,Salghari-Zoo,Scheduled Castes,1,10942,8931,81.6,4,Sunita Gajmer,SKM,4400,Dhan Kumari Kami,SDF,4307,Ganga Maya Cintury,INC,119,93,1.04,Lok Dhaba (ECI),official
+AC-SK-2009-009,sk,Sikkim,2019,4,0,9,Barfung,BL,1,14875,12083,81.2,3,Tashi Thendup Bhutia,SDF,5936,Lobzang Bhutia,SKM,5839,Mingma Tshring Sherpa,SKPP,169,97,0.8,Lok Dhaba (ECI),official
+AC-SK-2009-010,sk,Sikkim,2019,4,0,10,Poklok-Kamrang,,1,15595,13083,83.9,5,Pawan Chamling,SDF,7731,Kharka Bahadur Rai,SKM,4832,Yadhu Kumar Rai,SRPP,197,2899,22.16,Lok Dhaba (ECI),official
+AC-SK-2009-011,sk,Sikkim,2019,4,0,11,Namchi-Singhithang,,1,12689,10046,79.2,5,Pawan Chamling,SDF,5054,Ganesh Rai,SKM,4677,Kamala Rai,INC,87,377,3.75,Lok Dhaba (ECI),official
+AC-SK-2009-012,sk,Sikkim,2019,4,0,12,Melli,,1,15479,12645,81.7,6,Farwanti Tamang,SDF,6354,Tilak Basnet,SKM,5489,Bhola Chawhan,BJP,382,865,6.84,Lok Dhaba (ECI),official
+AC-SK-2009-013,sk,Sikkim,2019,4,0,13,Namthang-Rateypani,,1,15451,12779,82.7,6,Sanjeet Kharel,SKM,6848,Birjan Tamang,SDF,5543,Sancha Man Chettri,INC,128,1305,10.21,Lok Dhaba (ECI),official
+AC-SK-2009-014,sk,Sikkim,2019,4,0,14,Temi-Namphing,,1,14225,11768,82.7,4,Bedu Singh Panth,SKM,6084,Garjaman Gurung,SDF,5314,Deepak Kumar Bhandari,INC,146,770,6.54,Lok Dhaba (ECI),official
+AC-SK-2009-015,sk,Sikkim,2019,4,0,15,Rangang-Yangang,,1,13919,11495,82.6,6,Raj Kumari Thapa,SDF,6146,Raj Kumar Basnet,SKM,4621,Rup Narayan Chamling,SRMP,443,1525,13.27,Lok Dhaba (ECI),official
+AC-SK-2009-016,sk,Sikkim,2019,4,0,16,Tumen-Lingi,BL,1,15888,13260,83.5,3,Ugen T. Gyatso Bhutia,SDF,6615,Samdup Tshering Bhutia,SKM,6295,Bhaichung Bhutia,HMSKP,234,320,2.41,Lok Dhaba (ECI),official
+AC-SK-2009-017,sk,Sikkim,2019,4,0,17,Khamdong-Singtam,,1,13067,10611,81.2,6,Mani Kumar Sharma,SKM,5347,Garjaman Gurung,SDF,4474,Sher Bahadur Karki,BJP,558,873,8.23,Lok Dhaba (ECI),official
+AC-SK-2009-018,sk,Sikkim,2019,4,0,18,West Penda,Scheduled Castes,1,14984,11683,78.0,8,L. B Das,SKM,5799,Gopal Baraily,SDF,4901,Birendra Pourali,BJP,597,898,7.69,Lok Dhaba (ECI),official
+AC-SK-2009-019,sk,Sikkim,2019,4,0,19,Rhenock,,1,17396,14244,81.9,7,Bishnu Kumar Sharma,SKM,8039,Hemendra Adhikari,SDF,4953,Bharat Kumar Sharma,BJP,649,3086,21.67,Lok Dhaba (ECI),official
+AC-SK-2009-020,sk,Sikkim,2019,4,0,20,Chujachen,,1,17776,14213,80.0,7,Krishna Bahadur Rai,SDF,7266,Damber Kumar Pradhan,SKM,5939,Mohan Gurung,BJP,514,1327,9.34,Lok Dhaba (ECI),official
+AC-SK-2009-021,sk,Sikkim,2019,4,0,21,Gnathang-Machong,BL,1,12048,10132,84.1,4,Dorjee Tshering Lepcha,SDF,6380,Tshering Bhutia,SKM,3460,Dorjee Ongden Bhutia,INC,127,2920,28.82,Lok Dhaba (ECI),official
+AC-SK-2009-022,sk,Sikkim,2019,4,0,22,Namcheybung,,1,15095,12400,82.2,6,Em Prasad Sharma,SDF,6141,Denis Rai,SKM,5170,Devi Basnett,BJP,574,971,7.83,Lok Dhaba (ECI),official
+AC-SK-2009-023,sk,Sikkim,2019,4,0,23,Shyari,BL,1,15732,12222,77.7,3,Kunga Nima Lepcha,SKM,6638,Karma Wangdi Bhutia,SDF,5282,Chewang Dorjee Bhutia,INC,170,1356,11.09,Lok Dhaba (ECI),official
+AC-SK-2009-024,sk,Sikkim,2019,4,0,24,Martam-Rumtek,BL,1,16975,13753,81.0,6,Dorjee Tshering Lepcha,SDF,6244,Sonam Tshering Venchungpa,SKM,6171,Jigdal Chewang Bhutia,BJP,804,73,0.53,Lok Dhaba (ECI),official
+AC-SK-2009-025,sk,Sikkim,2019,4,0,25,Upper Tadong,,1,10334,7536,72.9,5,Gay Tshering Dhungel,SDF,3844,Anand Lama,SKM,3428,Dr. Bina Basnett,HMSKP,123,416,5.52,Lok Dhaba (ECI),official
+AC-SK-2009-026,sk,Sikkim,2019,4,0,26,Arithang,,1,11408,7872,69.0,5,Arun Kumar Upreti,SKM,3150,Ashis Rai,IND,2676,Shyam Pradhan,SDF,1545,474,6.02,Lok Dhaba (ECI),official
+AC-SK-2009-027,sk,Sikkim,2019,4,0,27,Gangtok,BL,1,11649,7427,63.8,6,Kunga Nima Lepcha,SKM,3838,Pintso Chopel,SDF,2950,Yong Tshering Lepcha,BJP,392,888,11.96,Lok Dhaba (ECI),official
+AC-SK-2009-028,sk,Sikkim,2019,4,0,28,Upper Burtuk,,1,15231,11796,77.5,5,Dilli Ram Thapa,SDF,6107,Nagendra Bikram Gurung,SKM,5350,Aita Tamang,INC,128,757,6.42,Lok Dhaba (ECI),official
+AC-SK-2009-029,sk,Sikkim,2019,4,0,29,Kabi Lungchuk,BL,1,12661,10360,81.8,4,Karma Loday Bhutia,SKM,5705,Ugen Nedup Bhutia,SDF,4268,Phurden Tshering Lepcha,IND,152,1437,13.87,Lok Dhaba (ECI),official
+AC-SK-2009-030,sk,Sikkim,2019,4,0,30,Djongu,BL,1,9595,8483,88.4,4,Pintso Namgyal Lepcha,SDF,5613,Chungkipu Lepcha,SKM,2612,Penzong Lepcha,INC,119,3001,35.38,Lok Dhaba (ECI),official
+AC-SK-2009-031,sk,Sikkim,2019,4,0,31,Lachen Mangan,BL,1,7867,6719,85.4,2,Samdup Lepcha,SKM,3615,Tshering Wangdi Lepcha,SDF,3031,,,,584,8.69,Lok Dhaba (ECI),official
+AC-SK-2009-032,sk,Sikkim,2019,4,0,32,Sangha,,1,3293,2376,72.2,3,Sonam Lama,SKM,1488,Tshering Lama,SDF,858,Karma Tashi Bhutia,INC,17,630,26.52,Lok Dhaba (ECI),official
+AC-SK-2009-001,sk,Sikkim,2024,6,0,1,Yuksom-Tashiding,BL,1,15524,13604,87.6,7,Tshering Thendup Bhutia,SKM,8271,Meewang Gyatso Bhutia,SDF,3459,Jigmey Bhutia,CAPS,1024,4812,35.37,in-rolls (ECI),official
+AC-SK-2009-002,sk,Sikkim,2024,6,0,2,Yangthang,,1,14121,12124,85.9,6,Bhim Hang Limboo,SKM,6621,Kesham Limboo,SDF,4065,Phip Dhoj Limboo,CAPS,551,2556,21.08,in-rolls (ECI),official
+AC-SK-2009-003,sk,Sikkim,2024,6,0,3,Maneybung-Dentam,,1,16403,14216,86.7,6,Sudesh Kumar Subba,SKM,8553,Tika Ram Chettri,SDF,2514,Narendra Kumar Subba,BJP,1924,6039,42.48,in-rolls (ECI),official
+AC-SK-2009-004,sk,Sikkim,2024,6,0,4,Gyalshing-Barnyak,,1,13683,11667,85.3,5,Lok Nath Sharma,SKM,5612,Khusandra Prasad Sharma,IND,4649,Tika Prasad Sharma,SDF,829,963,8.25,in-rolls (ECI),official
+AC-SK-2009-005,sk,Sikkim,2024,6,0,5,Rinchenpong,BL,1,16024,13967,87.2,4,Erung Tenzing Lepcha,SKM,9624,Norden Bhutia,SDF,3224,Dawa Ongdi Lepcha,CAPS,552,6400,45.82,in-rolls (ECI),official
+AC-SK-2009-006,sk,Sikkim,2024,6,0,6,Daramdin,BL,1,16404,13880,84.6,4,Mingma Norbu Sherpa,SKM,9404,Pem Norbu Sherpa,SDF,3429,Pem Dorjee Sherpa,CAPS,472,5975,43.05,in-rolls (ECI),official
+AC-SK-2009-007,sk,Sikkim,2024,6,0,7,Soreng-Chakung,,1,16740,14520,86.7,4,P S Tamang,SKM,10480,Dr. A D Subba,SDF,3084,Pobin Hang Subba,CAPS,498,7396,50.94,in-rolls (ECI),official
+AC-SK-2009-008,sk,Sikkim,2024,6,0,8,Salghari-Zoom,Scheduled Castes,1,11694,9674,82.7,4,Madan Cintury,SKM,5678,Janga Bir Darnal,SDF,2966,Pahal Man Kami,BJP,555,2712,28.03,in-rolls (ECI),official
+AC-SK-2009-009,sk,Sikkim,2024,6,0,9,Barfung,BL,1,15980,13512,84.6,4,Rikshal Dorjee Bhutia,SKM,8358,Bhaichung Bhutia,SDF,4012,Dadul Lepcha,CAPS,656,4346,32.16,in-rolls (ECI),official
+AC-SK-2009-010,sk,Sikkim,2024,6,0,10,Poklok-Kamrang,,1,16870,14616,86.6,4,Bhoj Raj Rai,SKM,8037,Pawan Kumar Chamling,SDF,4974,Arjun Rai,BJP,739,3063,20.96,in-rolls (ECI),official
+AC-SK-2009-011,sk,Sikkim,2024,6,0,11,Namchi-Singhithang,,1,13251,11043,83.3,4,Krishna Kumari Rai,SKM,7907,Bimal Rai,SDF,2605,Mahesh Rai,CAPS,236,5302,48.01,in-rolls (ECI),official
+AC-SK-2009-012,sk,Sikkim,2024,6,0,12,Melli,,1,16029,13636,85.1,5,Nar Bahadur Pradhan,SKM,7904,Ganesh Kumar Rai,CAPS,3621,Nirmal Kumar Pradhan,SDF,1321,4283,31.41,in-rolls (ECI),official
+AC-SK-2009-013,sk,Sikkim,2024,6,0,13,Namthang-Rateypani,,1,16455,14101,85.7,4,Sanjeet Kharel,SKM,8949,Suman Pradhan,SDF,3344,Hari Chandra Chettri,CAPS,1300,5605,39.75,in-rolls (ECI),official
+AC-SK-2009-014,sk,Sikkim,2024,6,0,14,Temi-Namphing,,1,15465,13038,84.3,4,Bedu Singh Panth,SKM,6759,Suman Kumar Tewari,SDF,3201,Bikash Sharma,CAPS,2616,3558,27.29,in-rolls (ECI),official
+AC-SK-2009-015,sk,Sikkim,2024,6,0,15,Rangang-Yangang,,1,15261,12839,84.1,4,Raj Kumari Thapa,SKM,6514,Mani Kumar Subba,SDF,5313,Anil Kumar Nepal,CAPS,662,1201,9.35,in-rolls (ECI),official
+AC-SK-2009-016,sk,Sikkim,2024,6,0,16,Tumen-Lingi,BL,1,16767,14232,84.9,5,Samdup Tshering Bhutia,SKM,8265,Norzong Lepcha,SDF,4177,Pema Gyalpu Bhutia,CAPS,885,4088,28.72,in-rolls (ECI),official
+AC-SK-2009-017,sk,Sikkim,2024,6,0,17,Khamdong-Singtam,,1,14428,11126,77.1,5,Nar Bahadur Dahal,SKM,5882,Mani Kumar Sharma,SDF,4143,Chetan Sapkota,BJP,506,1739,15.63,in-rolls (ECI),official
+AC-SK-2009-018,sk,Sikkim,2024,6,0,18,West Pendam,Scheduled Castes,1,15880,12918,81.3,5,Lall Bahadur Das,SKM,6237,Anup Thatal,SDF,4285,Bhupal Baraily,BJP,959,1952,15.11,in-rolls (ECI),official
+AC-SK-2009-019,sk,Sikkim,2024,6,0,19,Rhenock,,1,18356,15640,85.2,6,P S Tamang,SKM,10094,Som Nath Poudyal,SDF,3050,Tika Ram Sharma,CAPS,1171,7044,45.04,in-rolls (ECI),official
+AC-SK-2009-020,sk,Sikkim,2024,6,0,20,Chujachen,,1,18749,14731,78.6,4,Puran Kr. Gurung,SKM,8199,Mani Kumar Gurung,SDF,4865,Ganesh Kumar Rai,CAPS,1077,3334,22.63,in-rolls (ECI),official
+AC-SK-2009-021,sk,Sikkim,2024,6,0,21,Gnathang-Machong,BL,1,12965,10841,83.6,5,Pamin Lepcha,SKM,6676,Tshering Wangdi Lepcha,SDF,2869,Sangay Gyatso Bhutia,BJP,602,3807,35.12,in-rolls (ECI),official
+AC-SK-2009-022,sk,Sikkim,2024,6,0,22,Namcheybung,,1,16397,13469,82.1,4,Raju Basnet,SKM,7195,Pawan Kumar Chamling,SDF,4939,Severine Rai,CAPS,814,2256,16.75,in-rolls (ECI),official
+AC-SK-2009-023,sk,Sikkim,2024,6,0,23,Shyari,BL,1,16196,12796,79.0,5,Tenzing Norbu Lamtha,SDF,6633,Kunga Nima Lepcha,SKM,5319,Pempo Dorjee Lepcha,BJP,403,1314,10.27,in-rolls (ECI),official
+AC-SK-2009-024,sk,Sikkim,2024,6,0,24,Martam-Rumtek,BL,1,17844,14941,83.7,5,Sonam Tsh. Venchungpa,SKM,8070,Mechung Bhutia,SDF,5308,Chewang Dadul Bhutia,BJP,705,2762,18.49,in-rolls (ECI),official
+AC-SK-2009-025,sk,Sikkim,2024,6,0,25,Upper Tadong,,1,12228,9069,74.2,5,G. T. Dhungel,SKM,6209,Dr. Chandra Bahadur Chettri,SDF,2120,Niren Bhandari,BJP,280,4089,45.09,in-rolls (ECI),official
+AC-SK-2009-026,sk,Sikkim,2024,6,0,26,Arithang,,1,12602,8712,69.1,5,Arun Kumar Upreti,SKM,5356,Ashis Rai,SDF,2627,Udai Gurung,BJP,541,2729,31.32,in-rolls (ECI),official
+AC-SK-2009-027,sk,Sikkim,2024,6,0,27,Gangtok,BL,1,11881,7730,65.1,5,Delay Namgyal Barfungpa,SKM,4440,Pintso Chopel Lepcha,SDF,1748,Pema Wangyal Rinzing,BJP,1230,2692,34.83,in-rolls (ECI),official
+AC-SK-2009-028,sk,Sikkim,2024,6,0,28,Upper Burtuk,,1,16236,12512,77.1,5,Kala Rai,SKM,6323,Dilli Ram Thapa,BJP,3755,Dil Bahadur Thapa,SDF,1623,2568,20.52,in-rolls (ECI),official
+AC-SK-2009-029,sk,Sikkim,2024,6,0,29,Kabi Lungchuk,BL,1,13209,10856,82.2,3,Thenlay Tshering Bhutia,SKM,5882,Gnawo Chopel Lepcha,SDF,4189,Ugen Nedup Bhutia,BJP,589,1693,15.6,in-rolls (ECI),official
+AC-SK-2009-030,sk,Sikkim,2024,6,0,30,Djongu,BL,1,10523,9203,87.5,4,Pintso Namgyal Lepcha,SKM,6402,Sonam Gyatso Lepcha,SDF,1395,Jorbu Tshering Lepcha,CAPS,1190,5007,54.41,in-rolls (ECI),official
+AC-SK-2009-031,sk,Sikkim,2024,6,0,31,Lachen Mangan,BL,1,8404,7096,84.4,2,Samdup Lepcha,SKM,3929,Hishey Lachungpa,SDF,3078,,,,851,11.99,in-rolls (ECI),official
+AC-SK-2009-032,sk,Sikkim,2024,6,0,32,Sangha,,1,4074,3198,78.5,4,Sonam Lama,SKM,1919,Tseten Tashi Bhutia,BJP,1054,Tshering Lama,SDF,114,865,27.05,in-rolls (ECI),official
+AC-SK-2009-007,sk,Sikkim,2024,11,1,7,Soreng-Chakung,,1,16905,,,1,Aditya Golay (Tamang),SKM,0,,,,,,,,,in-rolls (ECI),"official, a figure or the month is missing"
+AC-SK-2009-011,sk,Sikkim,2024,11,1,11,Namchi-Singhithang,,1,13387,,,1,Satish Chandra Rai,SKM,0,,,,,,,,,in-rolls (ECI),"official, a figure or the month is missing"

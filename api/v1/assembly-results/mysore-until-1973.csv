@@ -1,0 +1,913 @@
+seat_id,state_code,state,year,month,by_election,seat_no,seat_name,reserved_for,seats_in_constituency,registered_voters,valid_votes,turnout_pct,candidates,winner,winner_party,winner_votes,second,second_party,second_votes,third,third_party,third_votes,margin_votes,margin_pct,source,confidence
+AC-MY-1952-001,MY,Mysore,1952,,0,1,Malur,,1,42066,15531,36.9,5,H. C. Linga Reddy,INC,6560,C. H. Venkataramanappa,IND,4672,T. Venkatappa,IND,2543,1888,12.16,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-002,MY,Mysore,1952,,0,2,Bangarpet,,1,39152,16885,43.1,7,K. Chengalaraya Reddy,INC,10761,B. Nagabhushana Gowda,SP,1661,D. Muniswamy,IND,1349,9100,53.89,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-003,MY,Mysore,1952,,0,3,Kolar Gold Fields,,2,77446,88461,,12,P. M. Swamidorai,SCF,19911,K. S. Vasan,CPI,18029,K. V. Narayana Reddy,INC,17286,743,0.84,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-004,MY,Mysore,1952,,0,4,Malbagal Srinivaspur,,2,85676,40559,,4,G . Narayana Gowda,INC,21225,T . Channiah,INC,0,B . L . Narayana Swamy,IND,13789,-13789,-34.0,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-005,MY,Mysore,1952,,0,5,Bagepalli Gudibanda,,1,41672,24739,59.4,4,B . V . Narayana Reddy,SP,13446,H . Suryanarayana Joshi,INC,5538,Appasami Reddy,IND,3921,7908,31.97,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-006,MY,Mysore,1952,,0,6,Chintamani,,2,88111,69807,,6,M. C. Anjaneya Reddy,IND,17663,Narayanappa,IND,9412,Gangi Reddy,IND,16844,-7432,-10.65,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-007,MY,Mysore,1952,,0,7,Kolar,,1,39906,16286,40.8,3,K. Pattabhiraman,IND,7593,K. M. Hussain Sab,INC,4758,P. Venkatagiriyappa,IND,3935,2835,17.41,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-008,MY,Mysore,1952,,0,8,Sidlaghatta Chickballapur,,2,88459,85752,,5,G . Papanna,INC,22982,A . Muniyappa,INC,22666,C . V . Venkatarayappa,IND,19082,3584,4.18,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-009,MY,Mysore,1952,,0,9,Goribindnur,,1,44180,26617,60.2,3,N . C . Nagiah Reddy,INC,14087,Venkatasami Gowda,IND,11066,T . Chandraiah,IND,1464,3021,11.35,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-010,MY,Mysore,1952,,0,10,Pavagada,,2,75804,77209,,6,C . T . Hanumanthiah,INC,24332,Mali Mariyappa,INC,22883,B . Narayana Naika,KMPP,8490,14393,18.64,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-011,MY,Mysore,1952,,0,11,Koratagero Madhugiri,,2,82467,79657,,9,R . Chennigaramiah,INC,17590,Mudduramaiah,INC,16067,C . J . Mukkannappa,IND,10257,5810,7.29,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-012,MY,Mysore,1952,,0,12,Huliyurdurga,,1,42169,24256,57.5,3,N . Hutchmastigowda,INC,14863,Revanna Gowda,KMPP,5864,Timmegowda,SP,3529,8999,37.1,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-013,MY,Mysore,1952,,0,13,Kunigal,,1,41064,26608,64.8,4,T. N. Mudlagirigowda,INC,11598,B. Byrappa,KMPP,7081,Chenuveere Gowda,SP,5041,4517,16.98,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-014,MY,Mysore,1952,,0,14,Tumkur,,1,42636,25165,59.0,5,M. V. Rama Rao,INC,13434,T. N. Kempahonnaiah,KMPP,4972,K. Bheemaiah,BJS,3787,8462,33.63,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-015,MY,Mysore,1952,,0,15,Kora,,1,41973,21618,51.5,6,B . C . Nanjundaiah,INC,9553,Sette Gowda,IND,4138,R . S . Siddaramaiah,SP,3622,5415,25.05,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-016,MY,Mysore,1952,,0,16,Sira,,1,43417,27365,63.0,3,B. N. Ramegowda,IND,11387,T. Tharegowdaru,INC,10401,M. R. Rajappa,BJS,5577,986,3.6,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-017,MY,Mysore,1952,,0,17,Gubbi,,1,41657,24317,58.4,7,C. M. Annayyappa,INC,8171,N. Chennappa,SP,6578,G. S. Mahadevappa,IND,3325,1593,6.55,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-018,MY,Mysore,1952,,0,18,Thuruvekere,,1,39767,27771,69.8,3,B. Hutche Gowda,KMPP,10603,T. Subramanyam,INC,9823,T. Sivanna,SP,7345,780,2.81,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-019,MY,Mysore,1952,,0,19,Tiptur,,1,43157,25613,59.3,6,T. G. Thimme Gowda,INC,9980,D. M. Chandrasekhar,IND,6597,K. P. Revannasiddappa,SP,4760,3383,13.21,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-020,MY,Mysore,1952,,0,20,Chicknayakanahalli,,1,41741,25756,61.7,5,C. H. Lingadevaru,INC,11042,K. B. Mariappa,IND,8645,K. N. Shankaralingappa,SP,3856,2397,9.31,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-021,MY,Mysore,1952,,0,21,Malleswaram,,1,46049,23224,50.4,6,V. R. Naidu,INC,9441,T. Parthasarathy,SP,6554,K. S. Naidu,IND,5506,2887,12.43,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-022,MY,Mysore,1952,,0,22,Gandhinagar,,1,40165,21636,53.9,5,D. Venkatesh,INC,13045,Y. V. Sreenivasamurthy,KMPP,4467,Rangappa,IND,2121,8578,39.65,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-023,MY,Mysore,1952,,0,23,Chamarajapet,,1,43686,22203,50.8,8,R . Anantharaman,INC,14042,B . V . Lankappa,KMPP,3512,B . S . Krishnamurthy,SP,1241,10530,47.43,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-024,MY,Mysore,1952,,0,24,Basavangudi,,1,39440,18296,46.4,6,P. R. Ramaiya,INC,10003,K. R. Sreekanteswar,SP,3548,R. Dayanandasagar,KMPP,2460,6455,35.28,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-025,MY,Mysore,1952,,0,25,Cubboupet,,1,42213,22230,52.7,5,B . M . Seenappa,INC,8226,K . M . Naganna,KMPP,4334,P . D . Narayan,IND,4188,3892,17.51,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-026,MY,Mysore,1952,,0,26,Ulsoor,,1,41742,19805,47.4,7,M . Palaniappan,INC,7307,Thamarai Kannan Doraiswamy,IND,3720,Mohamed Ismail Tabish,IND,2640,3587,18.11,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-027,MY,Mysore,1952,,0,27,St Johns Hill,,1,40616,18465,45.5,6,V . M . Mascarenhas,INC,7870,Syed Abdur Rahman,IND,4745,M . A . Amalorpavam,IND,2383,3125,16.92,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-028,MY,Mysore,1952,,0,28,Bangalore North,,2,96085,56338,,11,K . V . Byregowda,INC,15189,R . Munisamaiah,INC,13203,K . Veeranna,IND,5186,8017,14.23,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-029,MY,Mysore,1952,,0,29,Dodballapur,,1,40531,28612,70.6,3,Totappa Siddalingiah,INC,20130,H. C. Subbanna,KMPP,7092,A. Ramakrishnaiah,IND,1390,13038,45.57,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-030,MY,Mysore,1952,,0,30,Nelamangala,,2,76356,56009,,9,D. M. Govindaraju,INC,14771,K. Prabhakar,INC,8394,A. B. Hanumantharaya,KMPP,10865,-2471,-4.41,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-031,MY,Mysore,1952,,0,31,Magadi,,1,40147,22330,55.6,3,S. Sidappa,INC,10999,B. Singri Gowda,KMPP,9803,C. Rangappa Gowda,IND,1528,1196,5.36,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-032,MY,Mysore,1952,,0,32,Bangalore South,,2,76420,45462,,10,A. V. Narasimha Reddy,INC,9637,B. T. Kempa Raj,INC,8586,S. A. Narayana Reddy,IND,6471,2115,4.65,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-033,MY,Mysore,1952,,0,33,Hoskote Anekal,,2,74885,64660,,9,Lakshmidevi Ramanna,INC,18081,H . T . Puttappa,INC,14423,B . Channabyregowda,KMPP,8582,5841,9.03,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-034,MY,Mysore,1952,,0,34,Ramanagaram,,1,37502,28113,75.0,4,K. Hanumanthiah,INC,16640,B. T. Ramaiah,KMPP,7937,M. B. Gurulingiah,IND,2401,8703,30.96,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-035,MY,Mysore,1952,,0,35,Kankanhalli,,1,50733,30666,60.4,2,K . G . Thimmegowda,INC,16888,M . Linge Gowda,KMPP,13778,,,,3110,10.14,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-036,MY,Mysore,1952,,0,36,Virupakshapura,,1,38865,22735,58.5,2,S . Kariappa,INC,12979,B . L . Channappa,KMPP,9756,,,,3223,14.18,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-037,MY,Mysore,1952,,0,37,Channapatna,,1,37891,28110,74.2,2,V. Venkatappa,INC,14741,B. K. Puttaramaiah,KMPP,13369,,,,1372,4.88,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-038,MY,Mysore,1952,,0,38,Malavalli,,2,76662,73131,,6,B. P. Nagaraja Murthy,KMPP,18314,M. C. Chikkalingaiah,SCF,13339,K. V. Veerappa,INC,18144,-4805,-6.57,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-039,MY,Mysore,1952,,0,39,Maddur,,1,37286,25109,67.3,2,H. K. Veeranna Gowda,INC,16724,S. C. Malliah,KMPP,8385,,,,8339,33.21,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-040,MY,Mysore,1952,,0,40,Mandya,,1,42645,25610,60.1,3,K. V. Shankare Gowda,INC,12980,K. Chikkalingiah,KMPP,6727,M. B. Bore Gowda,IND,5903,6253,24.42,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-041,MY,Mysore,1952,,0,41,Srirangapatna,,1,37147,20467,55.1,2,K. Puttaswamy,INC,12581,A. G. Chunche Gowda,IND,7886,,,,4695,22.94,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-042,MY,Mysore,1952,,0,42,Pandavapura,,1,37885,20410,53.9,4,B. Y. Neelegowda,INC,7116,B. Channaiah,KMPP,5407,N. A. Channegowda,IND,4264,1709,8.37,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-043,MY,Mysore,1952,,0,43,Nagamangla,,1,46656,26822,57.5,2,M. Shankaralinge Gowda,IND,14908,K. Singarigowda,INC,11914,,,,2994,11.16,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-044,MY,Mysore,1952,,0,44,Krishnarajpet,,1,50968,26076,51.2,4,S. M. Lingappa,INC,11258,B. Kempegowda,IND,7552,K. L. Nanjappa Nadig,KMPP,5433,3706,14.21,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-045,MY,Mysore,1952,,0,45,Mysore City North,,1,44265,24020,54.3,5,T . Mariappa,INC,12307,Mohammad Sheriff,IND,8466,E . P . Nanjappa,IND,1515,3841,15.99,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-046,MY,Mysore,1952,,0,46,Mysore City South,,1,45068,20889,46.3,9,B . Narayanaswamy,INC,6391,Raghavaraju,IND,3645,A . Venkatesiah,KMPP,2729,2746,13.15,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-047,MY,Mysore,1952,,0,47,Mysore Taluk,,1,40189,14853,37.0,6,Shivananje Gowda,INC,4883,M . C . Mahadeva Swamy,IND,2776,T . C . Honnappa,KMPP,2460,2107,14.19,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-048,MY,Mysore,1952,,0,48,Nanjangud,,2,77115,53108,,7,M. Linganna,IND,11122,M. Madaiah,INC,6930,B. N. S. Aradhya,IND,10778,-3848,-7.25,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-049,MY,Mysore,1952,,0,49,T Narasipur,,1,40628,26683,65.7,4,S. Srinivasa Iyengar,KMPP,10057,T. P. Boriah,INC,8607,S. Boregowda,IND,4899,1450,5.43,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-050,MY,Mysore,1952,,0,50,Yelandur,,2,86361,62963,,12,M . Rajasekhara Murthy,IND,9872,B . Rachaiah,KMPP,6726,R . Venkataranga Naika,IND,8932,-2206,-3.5,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-051,MY,Mysore,1952,,0,51,Chamarajanagar,,1,34054,17189,50.5,4,U. M. Madappa,KMPP,7509,M. C. Basappa,IND,5263,S. Puttananjappa,INC,3898,2246,13.07,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-052,MY,Mysore,1952,,0,52,Hunsur,,1,37719,16910,44.8,6,D. Devaraja Urs,INC,6216,B. L. Mari Gowda,IND,2726,H. T. Thammaiah,IND,2317,3490,20.64,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-053,MY,Mysore,1952,,0,53,Gundlupet Heggadadevankot E,,2,78454,79184,,6,H . K . Shivarudrappa,IND,18469,Siddiah Alias Kunniah,IND,12608,G . A . Adbul Gafoor Khan,IND,15360,-2752,-3.48,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-054,MY,Mysore,1952,,0,54,Krishnarajanagar,,1,38190,22376,58.6,5,S. H. Thammaiya Alias Hanumanthe Gowdara Thammaiya,IND,7820,M. L. Nanjaraja Urs,INC,6056,K. S. Gowdiah,SP,4073,1764,7.88,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-055,MY,Mysore,1952,,0,55,Periyapatna,,1,37845,24360,64.4,2,S. M. Mariyappa,IND,12447,H. M. Channabasappa,INC,11913,,,,534,2.19,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-056,MY,Mysore,1952,,0,56,Holenarsipur,,1,37193,20598,55.4,3,A. G. Ramachandra Rao,INC,12515,Y. Veerappa,SP,4643,J. P. Khanderaya Setty,IND,3440,7872,38.22,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-057,MY,Mysore,1952,,0,57,Arkalgud,,1,37583,21245,56.5,2,G. A. Thimmappa Gowda,INC,13087,K. Keshava Murthy,KMPP,8158,,,,4929,23.2,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-058,MY,Mysore,1952,,0,58,Channarayapatna,,1,37891,22888,60.4,3,K . Lakkappa,INC,10723,N . G . Narasimhe Gowda,KMPP,7828,S . B . Joganna Gowda,IND,4337,2895,12.65,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-059,MY,Mysore,1952,,0,59,Javagal,,1,39218,16814,42.9,2,B . Chikkanna,INC,12296,Range Gowda,IND,4518,,,,7778,46.26,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-060,MY,Mysore,1952,,0,60,Arsikere,,1,40884,18671,45.7,3,K. Panchaksharaiah,INC,8631,P. B. Bommanna,KMPP,8348,K. M. Basavaraj,IND,1692,283,1.52,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-061,MY,Mysore,1952,,0,61,Hassan,,1,41270,18550,44.9,3,D. R. Kari Gowda,INC,12878,C. P. Jagadeesh,SP,4827,B. M. Manjappa Gowda,IND,845,8051,43.4,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-062,MY,Mysore,1952,,0,62,Belur,,2,80974,80722,,4,H. K. Siddaiah,INC,28761,B. N. Boranna Gowda,INC,25516,Y. Dharmappa,KMPP,19754,5762,7.14,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-063,MY,Mysore,1952,,0,63,Chickmagalur Mudigere,,2,79007,47135,,6,B . L . Subbamma,INC,14167,G . Puttaswamy,INC,13561,Lakshmana Gowda,SP,6647,6914,14.67,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-064,MY,Mysore,1952,,0,64,Kadur,,1,34929,21874,62.6,5,Y. M. Chandrasekaraiah,INC,9799,K. H. Mudiyappa,IND,5144,G. Marulappa,KMPP,3029,4655,21.28,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-065,MY,Mysore,1952,,0,65,Bhadrava,,1,40674,20203,49.7,5,B. Madhavachar,INC,10241,K. S. Ramachandra Setty,SP,5119,Dr. Bhujanga Rao,KMPP,3501,5122,25.35,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-066,MY,Mysore,1952,,0,66,Thirthahalli Koppa,,1,39480,27827,70.5,3,Kadidal Manjappa,INC,16570,K . Ramakrishna Rao,BJS,7552,G . Sadasivs Rao,SP,3705,9018,32.41,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-067,MY,Mysore,1952,,0,67,Tarikere,,1,38619,25177,65.2,5,T. Nagappa,KMPP,8093,T. C. Basappa,INC,8059,Chandrashekharappa,IND,6239,34,0.14,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-068,MY,Mysore,1952,,0,68,Shimoga,,1,40541,21711,53.6,4,S. R. Nagappa Setty,INC,10069,M. C. Maheswarappa,SP,4203,K. N. Dathatri,BJS,3957,5866,27.02,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-069,MY,Mysore,1952,,0,69,Channagiri,,1,42991,33727,78.5,2,L. Siddappa,KMPP,17297,Kundur Rudrappa,INC,16430,,,,867,2.57,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-070,MY,Mysore,1952,,0,70,Honnali,,1,39175,29012,74.1,2,H. S. Rudrappa,INC,16848,Patnasetra Murigeppa,IND,12164,,,,4684,16.15,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-071,MY,Mysore,1952,,0,71,Sorab Shikaripur,,2,74314,97035,,8,H . Siddaiya,INC,20737,Ganganayak,INC,19519,H . Halanaik,SP,12938,6581,6.78,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-072,MY,Mysore,1952,,0,72,Sagar Hosanaga,,1,38527,25207,65.4,2,S . Gopala Gowda,SP,13722,A . R . Badri Narayan,INC,11485,,,,2237,8.87,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-073,MY,Mysore,1952,,0,73,Harihar,,1,38893,24799,63.8,4,H. Siddaveerappa,INC,12760,M. Ramappa,SP,9162,Nagosa,IND,2106,3598,14.51,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-074,MY,Mysore,1952,,0,74,Davangere,,1,42421,22953,54.1,6,Ballari Siddamma,INC,13802,Bondade Hanumantha Rao,IND,3508,K. Veerabhadrappa,SP,2834,10294,44.85,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-075,MY,Mysore,1952,,0,75,Hosadurga,,1,40126,23933,59.6,4,G. Basappa,INC,11552,Channaiah Odeyar,IND,7608,B. S. Shankarappa,SP,3365,3944,16.48,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-076,MY,Mysore,1952,,0,76,Molakalmuru,,1,40168,27647,68.8,2,A. Bhimappa Naik,INC,15444,S. H. Basanna,IND,12203,,,,3241,11.72,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-077,MY,Mysore,1952,,0,77,Hiriyur,,2,75806,84735,,7,V. Masiyappa,INC,23841,T. Hanumiah,INC,21100,K. Kenchappa,IND,15018,6082,7.18,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-078,MY,Mysore,1952,,0,78,Chitaldrug,,1,45666,26664,58.4,3,Mulka Govinda Reddy,SP,11498,S . Ranga Rao,INC,10836,O . Veerabasappa,KMPP,4330,662,2.48,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-079,MY,Mysore,1952,,0,79,Holakere,,2,81439,90853,,11,G. Duggappa,INC,24024,G. Sivappa,INC,20671,M. Hanumanthappa,IND,11425,9246,10.18,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1952-080,MY,Mysore,1952,,0,80,Jagalur,,1,37550,24864,66.2,2,Mushir-ul-mulk J. Mohamed Imamsab,KMPP,14123,J. S. Kallappa,INC,10741,,,,3382,13.6,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-001,MY,Mysore,1957,,0,1,Athni,,1,45480,23114,50.8,2,Pawar Jayawantrao Bhojrao,IND,14384,Dalvai Ningappa Bahadur,INC,8730,,,,5654,24.46,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-002,MY,Mysore,1957,,0,2,Raibag,,2,93325,113627,,5,Patil Vasantrao Lakhgouda,IND,37070,Talwalkar Sampatrao Pradhanji (SC),SCF,32553,Shah Balachandra Premchandra,INC,23152,9401,8.27,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-003,MY,Mysore,1957,,0,3,Sadalga,,1,47015,35243,75.0,2,Khot Balaji Govind,IND,17714,Gunjal Padmappa Hiriyappa,INC,17529,,,,185,0.52,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-004,MY,Mysore,1957,,0,4,Chikodi,,1,43609,28311,64.9,2,Kothavale Shankar Rao Dada Saheb Alias Dadoba,INC,14766,Shetti Mallappa Veerappa,IND,13545,,,,1221,4.31,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-005,MY,Mysore,1957,,0,5,Nipani,,1,46145,34236,74.2,3,Naik Balvant Dattoba,IND,26069,Patil Pandurang Parashram,INC,7737,Joshi Govind Sadashiv,IND,430,18332,53.55,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-006,MY,Mysore,1957,,0,6,Hukeri,,2,85751,88204,,5,Patil Malagouda Punagouda,INC,29716,Bhogale Champabai Piraji (SC),INC,26097,Patil Bapusaheb Nanasaheb,IND,16172,9925,11.25,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-007,MY,Mysore,1957,,0,7,Belgaum City,,1,53520,38094,71.2,2,Sunthankar Balakrishna Rangrao,IND,22179,Qazi Mohamed Husain Mohamed Saheb,INC,15915,,,,6264,16.44,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-008,MY,Mysore,1957,,0,8,Belgaum I,,1,42973,30079,70.0,2,Patil Vithal Shitaram,PWP,18016,Patil Vithalrao Kalajirao,INC,12063,,,,5953,19.79,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-009,MY,Mysore,1957,,0,9,Belgaum Ii,,1,47214,32995,69.9,2,Samaji Nagendra Omana,PWP,17446,Patil Shiyangoud Babagoud,INC,15549,,,,1897,5.75,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-010,MY,Mysore,1957,,0,10,Gokak I,,1,42940,25881,60.3,2,Karlingannavar Ningappa Appayya,INC,19384,Hidkal Gangadhar Ramappa,BJS,6497,,,,12887,49.79,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-011,MY,Mysore,1957,,0,11,Gokak Ii,,1,43254,19012,44.0,3,Panchagavi Appanna Ramappa,INC,14141,Nayak Nayakappa Rtayappa,IND,3141,Konnur Shantharayan S.,PSP,1730,11000,57.86,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-012,MY,Mysore,1957,,0,12,Ramdurg,,1,46715,29359,62.8,2,Pattan Mahadevappa Shivabasappa,IND,17212,Timmaraddi Venkaraddi Shiddaraddi,INC,12147,,,,5065,17.25,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-013,MY,Mysore,1957,,0,13,Parasagad,,1,48318,30884,63.9,2,Padaki Shankar Rao Bindoo Rao,IND,16274,Kamat Pramila Shrirang,INC,14610,,,,1664,5.39,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-014,MY,Mysore,1957,,0,14,Sampgaon I,,1,46798,29935,64.0,2,Joujalgi Hemappa Virabhadrappa,INC,21461,Hosur Madivalappa Lingappa,PSP,8474,,,,12987,43.38,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-015,MY,Mysore,1957,,0,15,Sampgaon Ii,,1,46910,,,1,Nagnur Mugatsab Nabisab,INC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-016,MY,Mysore,1957,,0,16,Khanapur,,1,63100,39223,62.2,2,Birje Laxman Balaji,IND,26401,Aragavi Basappa Shiddalingappa,INC,12822,,,,13579,34.62,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-017,MY,Mysore,1957,,0,17,Karwar,,1,52857,31324,59.3,4,Gaonkar Sakharam Dattatraya,INC,11832,Pawar Gopinath Vithoba,IND,11340,Kadam Balsu Purso,PSP,4758,492,1.57,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-018,MY,Mysore,1957,,0,18,Ankola,,1,57827,30906,53.4,3,Kamat Ramchandra Gopal,INC,16715,Gunaga Shiva Bommu,PSP,9657,Balgi Vasudev Venkatraman,IND,4534,7058,22.84,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-019,MY,Mysore,1957,,0,19,Kumta,,1,55060,30518,55.4,5,Mirjankar Vasantalata V.,INC,14034,Chittal Damodhar Vithoba,PSP,8938,Naik Devappa Ayyu,IND,3459,5096,16.7,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-020,MY,Mysore,1957,,0,20,Honawar,,1,52998,31283,59.0,3,Jukaku Shamsuddin Hussain Sab,INC,16172,Naik Devendra Kalinga,PSP,10287,Kamat Vasudeo Rama,IND,4824,5885,18.81,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-021,MY,Mysore,1957,,0,21,Sirsi,,1,46461,30250,65.1,3,Dodmane Hegde Ramakrishna Mahableshwar,INC,21974,Dhakappa Shriram Sheshgiri,PSP,7166,Nejjur Shanmukh Sadashiv,IND,1110,14808,48.95,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-022,MY,Mysore,1957,,0,22,Hirekerur,,1,48602,30262,62.3,3,Gubbi Shankarrao Basalingappa Gouda,INC,18137,Patil Basalingappagouda Dodgouda,IND,10060,Newsi Basavannappa Somappa,IND,2065,8077,26.69,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-023,MY,Mysore,1957,,0,23,Ranibennur,,2,83147,95353,,4,Patil Kallanagouda Fakiragouda,INC,33937,Sambrani Yallawwa,INC,28988,Madapurmath Panchazarayya Puttayya,IND,19804,9184,9.63,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-024,MY,Mysore,1957,,0,24,Hangal,,1,38104,25455,66.8,2,Patil Basangouda Rudragouda,IND,13152,Sindhur Siddappa Chandbasappa,INC,12303,,,,849,3.34,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-025,MY,Mysore,1957,,0,25,Shiggaon,,1,48572,26296,54.1,2,Patil Rudgragouda Chanbasangouda,INC,16412,Patil Gadigeppagouda Chanbasangouda,IND,9884,,,,6528,24.83,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-026,MY,Mysore,1957,,0,26,Haveri,,1,42195,19967,47.3,3,Mailar Shiddavva,INC,17286,Walasangad Panchaxarappa Revappa,IND,2067,Godi Basavaneppa Rudrappa,IND,614,15219,76.22,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-027,MY,Mysore,1957,,0,27,Shirhatti,,1,42868,27690,64.6,3,Magadi Leelavati,INC,16644,Kashimath Siddaya Veerayya,IND,8343,Ranade Hanumanta Chintamani,IND,2703,8301,29.98,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-028,MY,Mysore,1957,,0,28,Kundgol,,1,46912,29277,62.4,2,Kambali Timmanna Kenchappa,INC,15819,Nadger Kenchanagouda Ranganagouda,IND,13458,,,,2361,8.06,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-029,MY,Mysore,1957,,0,29,Hubli City,,1,48548,27108,55.8,4,Mohasin Fakaruddin Hussein Sab,INC,17609,Jaratarghar Mahadevasa Govindasa,BJS,4779,Kambali Shankarappa Shiddappa,IND,3067,12830,47.33,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-030,MY,Mysore,1957,,0,30,Hubli,,1,49809,30246,60.7,2,Patil Mudgouda Ramanagouda,INC,20858,Kabli Anddaneppa Shiddappa,IND,9388,,,,11470,37.92,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-031,MY,Mysore,1957,,0,31,Kalghatgi,,1,51242,19999,39.0,3,Tambakada Basavannappa Ramappa,INC,16928,Yavagal Virappa Murusavirappa,IND,1842,Kambar Siddappa Mallappa,IND,1229,15086,75.43,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-032,MY,Mysore,1957,,0,32,Dharwar,,1,45752,27836,60.8,4,Inamati Mallappa Basappa,INC,13317,Desai Basavaraj Ayyappa,IND,11590,Patil Yellappagouda Shankaragouda,BJS,2388,1727,6.2,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-033,MY,Mysore,1957,,0,33,Navalgund,,1,52038,31376,60.3,2,Patil Ramanagouda Marigouda,INC,21798,Koyppanvar Malleshappa Neelappa,IND,9578,,,,12220,38.95,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-034,MY,Mysore,1957,,0,34,Nargund,,1,52665,26783,50.9,2,Patil Adiveppa Shiddangouda,INC,18143,Patil Shiddangouda Hanmantgouda,IND,8640,,,,9503,35.48,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-035,MY,Mysore,1957,,0,35,Gadag,,1,44994,21877,48.6,4,Gadag Kuberappa Parappa,INC,16922,Jalihal Ramchandra Anantrao,BJS,2995,Honnagudi Ishwarappa Kachappa,IND,1160,13927,63.66,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-036,MY,Mysore,1957,,0,36,Mundargi,,1,44785,22452,50.1,2,Hulkoti Chanbasappa Sadashivappa,INC,18926,Mirgani Tirkappa Fakirappa,IND,3526,,,,15400,68.59,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-037,MY,Mysore,1957,,0,37,Ron,,1,45146,31952,70.8,2,Doddameti Andanappa Jnanappa,INC,17836,Patil Andanagouda Veeranagouda,IND,14116,,,,3720,11.64,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-038,MY,Mysore,1957,,0,38,Badami,,1,48468,30398,62.7,2,Patil Venkanagouda Hanmantgouda,INC,18460,Desai Shankarappagouda Basalingappagouda,IND,11938,,,,6522,21.46,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-039,MY,Mysore,1957,,0,39,Guledgud,,1,49658,32034,64.5,2,Pattanashetti Madivalappa Rudrappa,INC,19514,Shebina Katti Lummanna Keshappa,IND,12520,,,,6994,21.83,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-040,MY,Mysore,1957,,0,40,Hungund,,1,48508,28548,58.9,2,Kanthi Shivalingappa Rudrappa,INC,17467,Nanjayyanamath Gadigeyyaparayya,IND,11081,,,,6386,22.37,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-041,MY,Mysore,1957,,0,41,Bagalkot,,1,51024,30410,59.6,2,Muranal Basappa Tammanna,INC,21177,Saranaik Sharaschandra Alias Babasaheb Shivashiddappa,IND,9233,,,,11944,39.28,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-042,MY,Mysore,1957,,0,42,Mudhol,,1,49781,30940,62.2,2,Shah Hiralal Bandulal,INC,20036,Nadgouda Krishnappa Pandappa,IND,10904,,,,9132,29.52,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-043,MY,Mysore,1957,,0,43,Bilgi,,1,48301,31259,64.7,2,Desai Rachappa Mallappa,INC,24732,Bangi Pavadeppa Mallappa,IND,6527,,,,18205,58.24,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-044,MY,Mysore,1957,,0,44,Jamkhandi,,1,44357,28068,63.3,2,Jatti Basappa Danappa,INC,15481,Murgod Mahadevappa Shivappa,IND,12587,,,,2894,10.31,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-045,MY,Mysore,1957,,0,45,Bijapur,,1,43045,23252,54.0,5,Nagur Dr. Sardar Basavraj,IND,11827,Madhaldar Gous Mohiddin Bandagi Saheb,INC,7995,Balsing Nabisa Muktumsa,CPI,1969,3832,16.48,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-046,MY,Mysore,1957,,0,46,Tikota,,1,40080,21195,52.9,2,Ambli Chanbasappa Jagdevappa,INC,12933,Nagur Dr. Sardar Basavraj,IND,8262,,,,4671,22.04,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-047,MY,Mysore,1957,,0,47,Bagewadi,,1,46891,23923,51.0,4,Shah Sushilabai Hirachand,INC,12365,Kallur Ramanna Basappa,IND,4883,Patil Basangouda Shamraya,IND,4101,7482,31.28,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-048,MY,Mysore,1957,,0,48,Muddebihal,,1,44393,24545,55.3,2,Sidhanti Pranesh Gurubhatt,INC,12888,Viraktamath Shivabasavaswami Gurumurugaswami,IND,11657,,,,1231,5.02,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-049,MY,Mysore,1957,,0,49,Talikot,,1,46213,28004,60.6,2,Patil Kumargouda Adiveppagouda,IND,15200,Vastrad Sharnayya Basalingayya,INC,12804,,,,2396,8.56,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-050,MY,Mysore,1957,,0,50,Indi,,2,84910,69544,,5,Surpur Mallappa Karabasappa,INC,23033,Kabadi Jattappa Laxman (SC),INC,17402,Patil Yeshawanta Rao Annarao,IND,16390,1012,1.46,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-051,MY,Mysore,1957,,0,51,Sindgi,,1,47619,20879,43.8,3,Patil Shankaragouda Yeshawantgouda,INC,10149,Konnur Gavadappa Shivarayappa,IND,7739,Kulkarni Madhav Vithal,IND,2991,2410,11.54,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-052,MY,Mysore,1957,,0,52,Bhalki,,2,79367,71317,,6,Balwantrao,IND,16087,B. Sham Sunder (sc),IND,15718,Bheemanna,PSP,14493,1225,1.72,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-053,MY,Mysore,1957,,0,53,Bidar,,1,47709,12432,26.1,3,Maqsood Ali Khan,INC,6314,Rangnath Rao,IND,3758,Veerapakshappa,PSP,2360,2556,20.56,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-054,MY,Mysore,1957,,0,54,Hulsur,,1,43435,20692,47.6,2,Mahadeo Rao,PSP,12114,Bhim Rao,INC,8578,,,,3536,17.09,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-055,MY,Mysore,1957,,0,55,Kalyani,,1,31523,22361,70.9,3,Annapurna Bai,INC,13133,Zampa Bai,IND,5659,Bhim Rao,PSP,3569,7474,33.42,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-056,MY,Mysore,1957,,0,56,Humnabad,,1,40504,17405,43.0,3,Murlidhar Rao,INC,7923,Vishwanathappa,IND,5229,Bidap R. V.,PSP,4253,2694,15.48,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-057,MY,Mysore,1957,,0,57,Chincholi,,1,49473,15830,32.0,2,Veerendra Patil Bassappa,INC,9539,Saibanna Narsappa,IND,6291,,,,3248,20.52,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-058,MY,Mysore,1957,,0,58,Aland,,2,84528,64843,,5,Ramchandra Veerappa (SC),INC,18920,Chandrashekhar Sangshettappa,INC,16393,Shivaram Sambhu (SC),PSP,11911,4482,6.91,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-059,MY,Mysore,1957,,0,59,Gulbarga,,1,46860,19772,42.2,4,Mohamed Ali Mehtab Ali,INC,8864,Gangadhar Basappa Namoshi,CPI,5075,Mohamed Abdur Raheem Saheb Maqdoom Saheb,IND,3563,3789,19.16,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-060,MY,Mysore,1957,,0,60,Afzalpur,,1,47696,,,1,Annarao Basappa,INC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-061,MY,Mysore,1957,,0,61,Kalgi,,1,46611,14366,30.8,3,Shankarshetti Rachappa,INC,9044,Gulam Nabi Azad Shaik Dawood,CPI,4030,Iranna Chabnmallappa,IND,1292,5014,34.9,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-062,MY,Mysore,1957,,0,62,Chittapur,,1,49610,17692,35.7,3,Vijaya Raghvender,INC,7018,Shantappa Sangapa Herur,IND,5629,Sharnappa Fakirappa,CPI,5045,1389,7.85,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-063,MY,Mysore,1957,,0,63,Serum,,2,103685,38988,,3,Mallappa Lingappa,INC,20220,Jamadanda Sarvesh (sc),IND,0,Vishwanath Reddy Rachangouda,IND,18768,-18768,-48.14,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-064,MY,Mysore,1957,,0,64,Jewargi,,1,47373,17563,37.1,3,Sharangouda Sidramayya,IND,7326,Rudrappa Nagappa,INC,7226,Srinivas Rao,CPI,3011,100,0.57,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-065,MY,Mysore,1957,,0,65,Yadgir,,1,53481,24195,45.2,2,Baswantaraya,IND,12600,Jagannath Rao Venkat Rao,INC,11595,,,,1005,4.15,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-066,MY,Mysore,1957,,0,66,Shahpur,,1,53710,,,1,Virupakshappa,INC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-067,MY,Mysore,1957,,0,67,Shorapur,,1,50463,26211,51.9,2,Kumar Naik Venkatappa Naik,INC,15561,Mahant Swami,IND,10650,,,,4911,18.74,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-068,MY,Mysore,1957,,0,68,Raichur,,2,97258,51422,,5,Bhimanna (SC),INC,15044,Syed Easa,INC,13744,M. Nagappa,IND,8254,5490,10.68,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-069,MY,Mysore,1957,,0,69,Deodurg,,1,52836,16535,31.3,2,Sivanna,INC,9595,Sidramappa,IND,6940,,,,2655,16.06,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-070,MY,Mysore,1957,,0,70,Manvi,,1,54337,19169,35.3,4,Baswarajeshwari,INC,9023,Abdul Basit,IND,4964,Narayan Nair,IND,2839,4059,21.17,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-071,MY,Mysore,1957,,0,71,Lingsugur,,1,43593,19325,44.3,3,Basangouda,INC,12672,Shivshankar Rao Venkat Rao,IND,5151,Bassanna,IND,1502,7521,38.92,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-072,MY,Mysore,1957,,0,72,Sindhanur,,1,55399,24433,44.1,4,Baswantrao Bassangouda,INC,11752,Amaregouda,IND,8129,Bassappa,IND,3503,3623,14.83,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-073,MY,Mysore,1957,,0,73,Kushtagi,,1,54753,26066,47.6,2,Pundlikappa Eswarappa,INC,18226,Basatappa Karbasappa,IND,7840,,,,10386,39.85,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-074,MY,Mysore,1957,,0,74,Yelburga,,1,56328,35048,62.2,2,Alwandi Shankargouda,INC,20548,Sirur Veerabhadrappa,IND,14500,,,,6048,17.26,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-075,MY,Mysore,1957,,0,75,Koppal,,1,39242,21044,53.6,4,Patil Mallikarjun,INC,10222,Huchappayyanmathad Pattadayya,IND,7161,Virupaxappa,IND,2783,3061,14.55,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-076,MY,Mysore,1957,,0,76,Gangavatti,,1,48964,21336,43.6,4,Desai Bhimsain Rao,INC,12862,Achappa Ishwarappa,IND,5243,Amaregouda Ramareddy,IND,1986,7619,35.71,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-077,MY,Mysore,1957,,0,77,Hadagalli,,1,57581,40344,70.1,2,M. P. Mariswamiah,INC,20673,Angadi Chennabasappa,PSP,19671,,,,1002,2.48,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-078,MY,Mysore,1957,,0,78,Hospet,,1,42199,29161,69.1,2,R. N. Nagan Gouda,INC,15656,Murarai Venkataswamy,IND,13505,,,,2151,7.38,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-079,MY,Mysore,1957,,0,79,Siruguppa,,1,54500,30627,56.2,3,B. E. Ramiah,INC,18361,C. M. Revanasiddiah,PSP,10416,S. Maharudra Gouda,BJS,1850,7945,25.94,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-080,MY,Mysore,1957,,0,80,Kurugodu,,1,45112,31278,69.3,2,Allam Sumangalamma,INC,18332,Kavithalada Doddabasappa,IND,12946,,,,5386,17.22,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-081,MY,Mysore,1957,,0,81,Bellary,,1,56776,34537,60.8,3,Mundlur Gangappa,IND,18551,Abdur Razack Sab,INC,14984,A. C. J. Dasen Solomon,IND,1002,3567,10.33,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-082,MY,Mysore,1957,,0,82,Sandur,,1,54292,27592,50.8,3,H. Rayana Gouda,INC,13955,K. R. Shadakshari Goud,IND,10101,K. Husain Peera Sab,IND,3536,3854,13.97,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-083,MY,Mysore,1957,,0,83,Harpanahalli,,2,106777,141560,,4,M. M. J. Sadyojathapaiah,PSP,38550,M. Danappa (sc),PSP,36162,Ijari Sirasappa,INC,33988,2174,1.54,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-084,MY,Mysore,1957,,0,84,Molakalmuru,,1,50565,32925,65.1,2,S. Nijalingappa,INC,19167,G. V. Anjanappa,PSP,13758,,,,5409,16.43,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-085,MY,Mysore,1957,,0,85,Challakere,,2,113172,129488,,4,A. Bheemappa Naik,INC,35883,T. Hanumaiah (SC),INC,33283,Mulka Govinda Reddy,IND,31170,2113,1.63,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-086,MY,Mysore,1957,,0,86,Davangere,,1,53922,33307,61.8,3,K. T. Jambanna,PSP,19568,Ganji Veerappa,INC,13157,Gadaginamatada Annadanaish,IND,582,6411,19.25,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-087,MY,Mysore,1957,,0,87,Harihar,,1,52905,41859,79.1,2,M. Ramappa,PSP,22212,H. Siddaveerappa,INC,19647,,,,2565,6.13,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-088,MY,Mysore,1957,,0,88,Chitaldrug,,2,102300,94195,,5,G. Sivappa,INC,30638,G. Duggappa (sc),INC,24640,"C. , Maleshiddappa",IND,21394,3246,3.45,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-089,MY,Mysore,1957,,0,89,Hiriyur,,1,60421,42247,69.9,2,K. Kenchappa,PSP,21249,V. Masiyappa,INC,20998,,,,251,0.59,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-090,MY,Mysore,1957,,0,90,Hosdurga,,1,46411,26539,57.2,4,B. S. Shankarappa,IND,12727,Gangamma,INC,8175,A. V. Bhadran,PSP,3360,4552,17.15,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-091,MY,Mysore,1957,,0,91,Chennagiri,,1,49062,,,1,Kundur Rudrappa,INC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-092,MY,Mysore,1957,,0,92,Bhadravati,,1,53817,29523,54.9,4,D. T. Seetarama Rao,INC,15002,M. P. Eswarappa,PSP,9056,N. Basavappa,IND,4553,5946,20.14,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-093,MY,Mysore,1957,,0,93,Shimoga,,1,50755,24667,48.6,3,Rathnamma,INC,13223,C. L. Ramanna,BJS,5849,Y. R. Parameshwarappa,IND,5595,7374,29.89,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-094,MY,Mysore,1957,,0,94,Honnali,,2,101101,114896,,8,H. S. Rudrappa,INC,38042,A. S. Dudhya Naik (SC),INC,32014,D. Paraemeshwarappa,PSP,16704,15310,13.33,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-095,MY,Mysore,1957,,0,95,Sagar,,1,55909,30242,54.1,3,D. Mookappa,INC,16473,Mariyappa,IND,10911,D. P. Wodayar,PSP,2858,5562,18.39,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-096,MY,Mysore,1957,,0,96,Thirthahalli,,1,51034,37688,73.8,2,A. R. Badri Narayan,INC,23131,J. S. Gopala Gouda,IND,14557,,,,8574,22.75,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-097,MY,Mysore,1957,,0,97,Sringeri,,1,45179,,,1,Kadidal Manjappa,INC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-098,MY,Mysore,1957,,0,98,Tarikere,,1,56701,33264,58.7,2,T. R. Parameshwaraiah,INC,18328,C. M. Chandrashekarappa,IND,14936,,,,3392,10.2,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-099,MY,Mysore,1957,,0,99,Chikamagalur,,2,87154,75163,,7,A. M. Basava Gowda,IND,18851,L. H. Thimma Bovi (SC),INC,17495,M. Huche Gowda,INC,17041,454,0.6,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-100,MY,Mysore,1957,,0,100,Kadur,,1,50367,29641,58.9,3,D. H. Rudrappa,INC,10986,G. Marulappa,PSP,9448,K. M. Tammaiah,IND,9207,1538,5.19,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-101,MY,Mysore,1957,,0,101,Arsikere,,1,45101,26646,59.1,3,A. R. Karisiddappa,INC,14834,Y. Dharmappa,IND,10469,K. M. Basavaraj,PSP,1343,4365,16.38,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-102,MY,Mysore,1957,,0,102,Belur,,2,92605,108952,,5,Borannagouda B. N.,INC,33144,H. K. Siddiah (SC),INC,28618,Gurappa B. G.,IND,32755,-4137,-3.8,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-103,MY,Mysore,1957,,0,103,Arkalgud,,1,44336,24910,56.2,2,Puttegowda Alias Puttaswamyy Gowda,IND,13831,G. A. Thimmappagowda,INC,11079,,,,2752,11.05,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-104,MY,Mysore,1957,,0,104,Hassan,,1,45186,30076,66.6,3,K. T. Dasappa,IND,16244,L. T. Karle,INC,13070,Dyavegowda,IND,762,3174,10.55,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-105,MY,Mysore,1957,,0,105,Gandasi,,1,52955,24399,46.1,4,Dyavamma,INC,8388,H. R. Keshavamurthy,IND,6746,Chickegowda,IND,6097,1642,6.73,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-106,MY,Mysore,1957,,0,106,Sravanabelagola,,1,43269,29526,68.2,4,N. G. Narasimhegowda,PSP,16923,K. Lakkappa,INC,7086,S. Shivappa,IND,4980,9837,33.32,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-107,MY,Mysore,1957,,0,107,Holenarsipur,,1,43799,29090,66.4,2,Y. Veerappa,PSP,17233,A. G. Ramachandra Rao,INC,11857,,,,5376,18.48,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-108,MY,Mysore,1957,,0,108,Krishnaarajpet,,1,47625,29239,61.4,3,M. K. Bomme Gowda,INC,17419,N. Nanje Gouda,IND,7323,K. L. Nanjappa Nadig,PSP,4497,10096,34.53,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-109,MY,Mysore,1957,,0,109,Pandavapura,,1,47789,28853,60.4,3,B. Chamaiah,PSP,12677,Damayanthiyamma,INC,8837,Doddathimmegowda,IND,7339,3840,13.31,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-110,MY,Mysore,1957,,0,110,Srirangapatna,,1,50395,29570,58.7,2,A. G. Chunche Gowda,IND,18280,A. G. Bandi Gowda,INC,11290,,,,6990,23.64,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-111,MY,Mysore,1957,,0,111,Mandya,,1,60107,38254,63.6,3,G. S. Bomme Gowda,IND,17910,S. Channaiah,INC,16035,N. L. Nagappa,IND,4309,1875,4.9,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-112,MY,Mysore,1957,,0,112,Malavalli,,2,83528,82724,,6,H. V. Veeregowda,INC,28454,M. Mallikarjunaswamy (SC),INC,27102,B. P. Nagaraja Murthy,PSP,12449,14653,17.71,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-113,MY,Mysore,1957,,0,113,Maddur,,1,52209,32087,61.5,2,H. K. Veeranna Gowdh,INC,19187,S. K. Chikkanna,PSP,12900,,,,6287,19.59,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-114,MY,Mysore,1957,,0,114,Nagamangala,,1,45612,30592,67.1,2,T. Mariappa,INC,15985,K. Mariappa,PSP,14607,,,,1378,4.5,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-115,MY,Mysore,1957,,0,115,Turuvekere,,1,44593,31323,70.2,2,T. Subramanya,INC,19313,D. Shivannagowda,PSP,12010,,,,7303,23.32,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-116,MY,Mysore,1957,,0,116,Tiptur,,1,48638,28089,57.8,2,K. P. Revannasiddappa,PSP,16063,T. G. Thimmegowda,INC,12026,,,,4037,14.37,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-117,MY,Mysore,1957,,0,117,Chicnayakanahalli,,1,48802,29167,59.8,3,C. K. Rajaiasetty,PSP,14856,C. H. Lingadevaru,INC,12010,K. S Ramchandra Rao,IND,2301,2846,9.76,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-118,MY,Mysore,1957,,0,118,Sira,,2,111390,87060,,7,T. Taregowda,INC,33195,P. Anjanappa (SC),INC,24926,Davanam V. Satyanarayan,IND,7022,17904,20.57,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-119,MY,Mysore,1957,,0,119,Gubbi,,1,50639,26499,52.3,6,C. J. Mukkannappa,IND,8521,Gatti Revanna,INC,6972,N. Channappa,IND,6373,1549,5.85,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-120,MY,Mysore,1957,,0,120,Chandrasekharapura,,1,46943,24948,53.1,4,N. Huchamasthygowda,INC,9478,G. Thammanna,IND,5940,B. G. Bhagavan,PSP,5474,3538,14.18,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-121,MY,Mysore,1957,,0,121,Kunigal,,1,47291,24628,52.1,5,T. N. Mudlagirigowda,INC,8371,Andaniah,IND,6991,B. Thimmegowda,IND,5596,1380,5.6,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-122,MY,Mysore,1957,,0,122,Tumkur,,1,48276,28143,58.3,3,G. N. Puttanna,PSP,14055,M. V. Rama Rao,INC,12486,T. L. Thimmappa,CPI,1602,1569,5.58,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-123,MY,Mysore,1957,,0,123,Hebbur,,1,51484,28291,55.0,2,K. L. Narasimhaiah,INC,17882,K. Lakkappa,PSP,10409,,,,7473,26.41,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-124,MY,Mysore,1957,,0,124,Madhugiri,,2,100506,95085,,4,Mali Mariyappa,INC,26807,R. Channigaramaiah (SC),INC,25095,T. S. Shivanna,PSP,22501,2594,2.73,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-125,MY,Mysore,1957,,0,125,Gauribidanur,,1,54166,37793,69.8,3,K. H. Venkata Reddy,IND,25203,N. C. Nagaiah Reddy,INC,11476,Hanumantharayappa,IND,1114,13727,36.32,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-126,MY,Mysore,1957,,0,126,Chikballapur,,2,105055,107184,,4,S. Muni Raju,INC,29149,A. Muniyappa (SC),INC,25652,C. V. Venkatarayappa,IND,27947,-2295,-2.14,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-127,MY,Mysore,1957,,0,127,Sidlaghatta,,1,48721,29720,61.0,2,J. Venkatappa,IND,17490,S. Avala Reddy,INC,12230,,,,5260,17.7,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-128,MY,Mysore,1957,,0,128,Chintamani,,1,47894,31789,66.4,4,T. K. Gangi Reddy,IND,16411,M. C. Anjaneya Reddy,INC,12595,R. Narayanaswamy,PSP,2074,3816,12.0,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-129,MY,Mysore,1957,,0,129,Mulbagal,,2,106665,92322,,6,B. L. Narayanaswamy,IND,32662,Narayanappa (SC),INC,18870,G. Narayana Gowda,INC,19327,-457,-0.5,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-130,MY,Mysore,1957,,0,130,Kolar,,1,51706,23585,45.6,4,D. Abdul Rasheed,INC,10539,P. Venkatagiriappa,IND,7825,N. Gopala Rao,IND,4163,2714,11.51,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-131,MY,Mysore,1957,,0,131,Kolar Gold Fields,,2,72200,73002,,7,M. C. Narasiman,CPI,19973,C. M. Arumugham (SC),SCF,19548,S. O. Bhagyanathan,INC,13608,5940,8.14,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-132,MY,Mysore,1957,,0,132,Bangarpet,,1,50178,24030,47.9,2,E. Narayana Gowda,IND,13467,D. Venkataramaiah,INC,10563,,,,2904,12.08,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-133,MY,Mysore,1957,,0,133,Malur,,1,44396,18924,42.6,2,H. C. Linga Reddy,INC,10490,M. A. Krishnappa,IND,8434,,,,2056,10.86,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-134,MY,Mysore,1957,,0,134,Malleswaram,,1,57258,24654,43.1,5,Parthasarathy T.,IND,10552,Kumaran K. S.,INC,8866,Nagesh Rao A.,CPI,3006,1686,6.84,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-135,MY,Mysore,1957,,0,135,Gandhinagar,,1,48020,20187,42.0,3,Nagarathnamma,INC,12679,J. Lingaiah,IND,4581,Suryanarayana Rao,CPI,2927,8098,40.11,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-136,MY,Mysore,1957,,0,136,Chickpet,,1,43171,20362,47.2,2,G. E. Hoover,IND,10537,R. Anantharaman,INC,9825,,,,712,3.5,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-137,MY,Mysore,1957,,0,137,Cham Rajapet,,1,43576,15031,34.5,4,Lakshmidevi Ramanna,INC,7433,M. Rangaiah Naidu,IND,5296,B. T. Kempanna,IND,1722,2137,14.22,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-138,MY,Mysore,1957,,0,138,Basavangudi,,1,42200,18465,43.8,5,L. S. Venkaji Rao,INC,10804,Lakshninarayana Gupta C. S.,IND,4587,Vimala,IND,1580,6217,33.67,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-139,MY,Mysore,1957,,0,139,Cubbonpet,,1,39665,18473,46.6,2,V. P. Deenadayalu Naidu,INC,9596,B. Nanjappa,IND,8877,,,,719,3.89,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-140,MY,Mysore,1957,,0,140,Ulsoor,,1,39470,18448,46.7,3,Grace Tucker,INC,8977,K. Kannan,IND,5047,D. Bhaskaran (sc),IND,4424,3930,21.3,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-141,MY,Mysore,1957,,0,141,Broadway,,1,41589,17853,42.9,3,Mohammad Shariff,INC,9159,Hameed Shah,IND,7019,M. Nagaraj,IND,1675,2140,11.99,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-142,MY,Mysore,1957,,0,142,Bangalore North,,2,75461,55023,,7,K. V. Byregowda,INC,13462,Y. Ramakrishna (sc),INC,10199,B. M. Anjanappa,IND,11128,-929,-1.69,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-143,MY,Mysore,1957,,0,143,Hoskote,,2,91559,96573,,4,S. R. Ramaiah (SC),INC,29100,Rukmaniamma (SC),INC,24149,H. V. Nanjiah (SC),PSP,23143,1006,1.04,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-144,MY,Mysore,1957,,0,144,Dod Ballapur,,1,51232,27152,53.0,3,T. Siddalingaiya,INC,17527,T. C. Gangadharappa,BJS,6084,A. Ramakrishnaiah,IND,3541,11443,42.14,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-145,MY,Mysore,1957,,0,145,Nelamangala,,2,83219,68526,,7,Alur Hanumanthappa,INC,29458,Lokesvaniratha M. Hanumanthaiah (SC),INC,20897,Nanjappa,IND,5399,15498,22.62,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-146,MY,Mysore,1957,,0,146,Magadi,,1,44819,29008,64.7,2,B. Singri Gowda,PSP,16165,T. D. Maranna,INC,12843,,,,3322,11.45,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-147,MY,Mysore,1957,,0,147,Ramanagaram,,1,46135,32778,71.0,2,K. Hanumathaiya,INC,20865,B. T. Ramaiah,IND,11913,,,,8952,27.31,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-148,MY,Mysore,1957,,0,148,Channapatna,,1,45313,31924,70.5,3,B. K. Puttaramaiah,PSP,16343,B. J. Linge Gowda,INC,12651,Choode Gowda Alias Puttaswamy Gowda,IND,2930,3692,11.56,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-149,MY,Mysore,1957,,0,149,Virupakshipur,,1,44088,26511,60.1,2,S. Kariappa,INC,15484,B. L. Channe Gowda,PSP,11027,,,,4457,16.81,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-150,MY,Mysore,1957,,0,150,Kanakapura,,1,47104,30768,65.3,4,M. Linge Gowda,PSP,15624,K. G. Thimme Gowda,INC,11459,C. M. Mahadevaiah,BJS,2065,4165,13.54,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-151,MY,Mysore,1957,,0,151,Bangalore South,,2,83089,57649,,8,A. V. Narasimha Reddy,INC,13702,B. Basavalingappa (SC),INC,12365,R. Rangappa Reddy,IND,13452,-1087,-1.89,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-152,MY,Mysore,1957,,0,152,Anekal,,1,45845,25801,56.3,3,J. C. Ramaswami Reddy,INC,11686,S. Sharabhanna,IND,9706,K. Appa Reddy,IND,4409,1980,7.67,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-153,MY,Mysore,1957,,0,153,Palaiyam,,1,53782,28110,52.3,2,G. Venkate Gowda,IND,17773,S. C. Viruprakshaiah,INC,10337,,,,7436,26.45,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-154,MY,Mysore,1957,,0,154,Kollegal,,2,97848,85572,,5,T. P. Boriah,INC,27147,Kempamma (SC),INC,20286,K. P. Shantha Murthy,PSP,15577,4709,5.5,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-155,MY,Mysore,1957,,0,155,T Narsipur,,1,45234,25476,56.3,2,M. Rajasekhara Murthy,INC,14028,S. Sreenivasa Iyenger,PSP,11448,,,,2580,10.13,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-156,MY,Mysore,1957,,0,156,Mysore City,,1,39818,20225,50.8,6,K. S. Suryanarayana Rao,INC,7366,L. Srikanthiah,IND,5626,M. C. Mahadevaswamy,IND,2532,1740,8.6,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-157,MY,Mysore,1957,,0,157,Mysore City North,,1,38185,20461,53.6,5,A. Mohamad Sait,IND,7400,Ahmad Ali Khan,INC,7174,B. K. Puttaiah,PSP,3860,226,1.1,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-158,MY,Mysore,1957,,0,158,Mysore,,1,48377,21668,44.8,3,K. Puttaswamy,INC,11753,V. Srikantappa,PSP,5755,T. C. Honnappa,IND,4160,5998,27.68,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-159,MY,Mysore,1957,,0,159,Nanjangud,,1,43650,24346,55.8,2,P. Mahadevaiah,INC,15391,B. N. S. Aradhya,PSP,8955,,,,6436,26.44,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-160,MY,Mysore,1957,,0,160,Biligere,,1,44168,19586,44.3,4,G. M. Chinnaswamy,IND,6476,J. B. Mallaradhya,PSP,5857,H. Madappa,INC,3885,619,3.16,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-161,MY,Mysore,1957,,0,161,Chamarajanagar,,2,87811,82042,,6,U. M. Madappa,PSP,21648,B Rachiah (SC),INC,18874,B. Basavaiah (SC),PSP,18832,42,0.05,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-162,MY,Mysore,1957,,0,162,Gundlupet,,1,52255,38008,72.7,2,K. S. Nagarathnamma,IND,24955,H. K. Shivarudrapa,INC,13053,,,,11902,31.31,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-163,MY,Mysore,1957,,0,163,Hunsur,,2,97608,88052,,6,D. Devaraj Urs,INC,21259,N. Rachiah (SC),INC,20583,K. Lingappa,IND,19874,709,0.81,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-164,MY,Mysore,1957,,0,164,Krishnarajnagar,,1,49366,33881,68.6,4,H. M. Channabasappa,INC,18615,K. S. Gowdaiah,IND,12659,H. B. Kenche Gowda,IND,1436,5956,17.58,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-165,MY,Mysore,1957,,0,165,Periyapatna,,1,49915,28958,58.0,2,N. R. Somanna,INC,19714,T. Venkataram,IND,9244,,,,10470,36.16,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-166,MY,Mysore,1957,,0,166,Virajpet,,1,46602,33225,71.3,2,C. M. Poonacha,INC,18223,Kolera Karumbayya,PSP,15002,,,,3221,9.69,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-167,MY,Mysore,1957,,0,167,Mercara,,1,57178,38758,67.8,3,K. Mallapa,INC,20039,Aiyappa Y. T.,CPI,14947,D. S. Devashetty,IND,3772,5092,13.14,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-168,MY,Mysore,1957,,0,168,Puttur,,2,101044,89778,,5,Naik Subbaya (ST),INC,29763,Gowda Venkataramana K.,INC,28691,Bhat Rama K.,BJS,11684,17007,18.94,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-169,MY,Mysore,1957,,0,169,Belthangady,,1,56721,29483,52.0,2,Heggade Ratnavarma,INC,20563,Shenoy Ramanath,IND,8920,,,,11643,39.49,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-170,MY,Mysore,1957,,0,170,Panemangalore,,1,54150,33315,61.5,2,Dr. Alva Nagappa K.,INC,19533,Krishnappa M. H.,CPI,13782,,,,5751,17.26,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-171,MY,Mysore,1957,,0,171,Mangalore I,,1,60842,33440,55.0,4,Vaikunta Baliga,INC,16365,Shantharama Pai,CPI,10364,Laura Pais,IND,4766,6001,17.95,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-172,MY,Mysore,1957,,0,172,Mangalore Ii,,1,59113,34858,59.0,2,Gajanan Pandit,INC,20332,Kakkilaya B. V.,CPI,14526,,,,5806,16.66,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-173,MY,Mysore,1957,,0,173,Surathkal,,1,52903,27418,51.8,2,B. R. Karkera,INC,15629,Sanjeevanath Aikal,PSP,11789,,,,3840,14.01,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-174,MY,Mysore,1957,,0,174,Kaup,,1,49701,29881,60.1,3,Pinto Denis F. X.,INC,18761,Navinchandra M.,PSP,7170,Ramachandra Rao Kunjoor,IND,3950,11591,38.79,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-175,MY,Mysore,1957,,0,175,Udipi,,1,44585,30889,69.3,2,Nayak Upendra,PSP,17598,Achar P. V.,INC,13291,,,,4307,13.94,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-176,MY,Mysore,1957,,0,176,Brahmawar,,1,50882,27393,53.8,2,Shetty Jagajjeevandas,INC,16964,Shetty Sheenappa,PSP,10429,,,,6535,23.86,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-177,MY,Mysore,1957,,0,177,Coondapur,,1,55761,32959,59.1,2,Shetty Srinivasa V.,PSP,16693,Adiga Suryanarayana K.,INC,16266,,,,427,1.3,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-178,MY,Mysore,1957,,0,178,Baindur,,1,65128,,,1,Shetty Manjayya Y.,INC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1957-179,MY,Mysore,1957,,0,179,Karkal,,2,93788,42497,,3,Hegde Kanthappa Khedinji,INC,26696,Manjappa Ullal (SC),INC,0,Sheonoy Devaraya Ranga R.,PSP,15801,-15801,-37.18,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1962-001,MY,Mysore,1962,2,0,1,Santpur,Scheduled Castes,1,57685,19025,33.0,3,Prabhoo Rao Dhondiba,INC,9098,G. Vithal Rao Kamble,REP,7893,B. Shamsunder,PSP,2034,1205,6.33,TCPD 1951-62,official
+AC-MY-1962-002,MY,Mysore,1962,2,0,2,Bhalki,,1,49610,25060,50.5,3,Bhimanna Shivlingappa,PSP,12114,Yeshwant Rao Keshav Rao,IND,6577,Neelkanthayya Mahadayya,INC,6369,5537,22.09,TCPD 1951-62,official
+AC-MY-1962-003,MY,Mysore,1962,2,0,3,Bidar,,1,52145,21043,40.4,3,Maqsood Alikhan,INC,14277,R. V. Bidap,PSP,6161,Shivram Marothi,REP,605,8116,38.57,TCPD 1951-62,official
+AC-MY-1962-004,MY,Mysore,1962,2,0,4,Hulsur,,1,55127,31154,56.5,3,Bapu Rao,IND,13424,Subhadra Bai,INC,13386,Manikappa,PSP,4344,38,0.12,TCPD 1951-62,official
+AC-MY-1962-005,MY,Mysore,1962,2,0,5,Kalyani,,1,54512,24692,45.3,3,Annapurna Bai,INC,12868,Krishnaji Shastry,IND,6481,Bhimrao Patwardhan,PSP,5343,6387,25.87,TCPD 1951-62,official
+AC-MY-1962-006,MY,Mysore,1962,2,0,6,Humnabad,,1,47670,22677,47.6,2,Gopal Rao Mudbi,INC,11476,Vishwanath,CPI,11201,,,,275,1.21,TCPD 1951-62,official
+AC-MY-1962-007,MY,Mysore,1962,2,0,7,Chincholi,,1,52980,23744,44.8,2,Veerendra Patil,INC,13391,Sharangowda Sidramayya,SWA,10353,,,,3038,12.79,TCPD 1951-62,official
+AC-MY-1962-008,MY,Mysore,1962,2,0,8,Kamalapur,,1,50318,20810,41.4,3,Lalithabai Chandrashekhar,INC,14484,Hanmantha Rao Sharnappa,PSP,3949,Laxman Rao Lakkappa,REP,2377,10535,50.62,TCPD 1951-62,official
+AC-MY-1962-009,MY,Mysore,1962,2,0,9,Aland,Scheduled Castes,1,49554,17864,36.0,3,Devappa Shamanna,INC,11631,B. Shamsunder,PSP,4141,Shivaram Sambu,REP,2092,7490,41.93,TCPD 1951-62,official
+AC-MY-1962-010,MY,Mysore,1962,2,0,10,Gulbarga,,1,52823,26449,50.1,4,Gangadhar Namoshi,CPI,14208,Mohamad Ali,INC,10920,Malleshayya Swamy Shivalingayya,PSP,1003,3288,12.43,TCPD 1951-62,official
+AC-MY-1962-011,MY,Mysore,1962,2,0,11,Afzalpur,,1,49525,16271,32.9,3,Anna Rao Basappa Ganamukhi,INC,14078,Sharnappa Rukkappa,REP,1411,Neelkanth Laxman Rao Kulkarni,PSP,782,12667,77.85,TCPD 1951-62,official
+AC-MY-1962-012,MY,Mysore,1962,2,0,12,Kalgi,,1,49184,17538,35.7,4,S. Rudrappa,INC,10608,Sharangowda Siddaramayya,SWA,3779,Abdul Kareem,CPI,2285,6829,38.94,TCPD 1951-62,official
+AC-MY-1962-013,MY,Mysore,1962,2,0,13,Chittapur,,1,52431,21310,40.6,3,Vijaya Devi Raghavender Rao,INC,11296,Shantmallappa Anna Rao Bhankur,SWA,6167,Srinivas Rao Gudi,CPI,3847,5129,24.07,TCPD 1951-62,official
+AC-MY-1962-014,MY,Mysore,1962,2,0,14,Serum,Scheduled Castes,1,44993,16993,37.8,2,Jamadanda Sarwesh,INC,10012,Devendra Kumar,SWA,6981,,,,3031,17.84,TCPD 1951-62,official
+AC-MY-1962-015,MY,Mysore,1962,2,0,15,Gurmitkal,,1,60019,28847,48.1,2,Vidyadhar Guruji Sayanna,SWA,19378,Mallappa Lingappa Kollur,INC,9469,,,,9909,34.35,TCPD 1951-62,official
+AC-MY-1962-016,MY,Mysore,1962,2,0,16,Jewargi,,1,51084,23846,46.7,2,Nilkanthappa Sharnappa,INC,12251,K. Channabasappa Dandappa,SWA,11595,,,,656,2.75,TCPD 1951-62,official
+AC-MY-1962-017,MY,Mysore,1962,2,0,17,Yadgir,,1,58250,29660,50.9,2,Bhoj Raj,LSS,15872,Konappa Rudrappa Nadagouda,INC,13788,,,,2084,7.03,TCPD 1951-62,official
+AC-MY-1962-018,MY,Mysore,1962,2,0,18,Shahpur,,1,56540,20009,35.4,2,Mahantswami Verupakshaya,SWA,11915,Virupakshappa,INC,8094,,,,3821,19.1,TCPD 1951-62,official
+AC-MY-1962-019,MY,Mysore,1962,2,0,19,Shorapur,,1,56121,26671,47.5,2,Raja Pidnaik Raja Krishtappa Naik,SWA,18841,Dharmrao Sharnappa,INC,7830,,,,11011,41.28,TCPD 1951-62,official
+AC-MY-1962-020,MY,Mysore,1962,2,0,20,Badami,,1,51878,29821,57.5,3,Venkanagouda Hanumantagouda Patil,INC,17573,Shankarappa Shankarappa Pattanshetti,SWA,11585,Mrutyunjaya Neelkanthayya Hiremath,JS,663,5988,20.08,TCPD 1951-62,official
+AC-MY-1962-021,MY,Mysore,1962,2,0,21,Guledgud,,1,53535,29656,55.4,2,Madivalappa Rudrappa Pattanshetti,INC,18160,Shrinivas Ramjivan Kasta,JS,11496,,,,6664,22.47,TCPD 1951-62,official
+AC-MY-1962-022,MY,Mysore,1962,2,0,22,Hugund,,1,51733,29997,58.0,4,Shivalingappa Rudrappa Kanthi,INC,20010,Gaigayya Padadappayya Nanjayanmath Alias,IND,8427,Sardar Basavaraj Karbasappa Nagur,LSS,1024,11583,38.61,TCPD 1951-62,official
+AC-MY-1962-023,MY,Mysore,1962,2,0,23,Bagalkot,,1,57441,29651,51.6,2,Basappa Tammanna Murnal,INC,23212,Ganapat Dattatray Kamble,JS,6439,,,,16773,56.57,TCPD 1951-62,official
+AC-MY-1962-024,MY,Mysore,1962,2,0,24,Mudhol,,1,57458,37090,64.5,3,Ningappa Kallappa Naik,INC,19575,Krishtappa Pandappa Nadagouda,SWA,17105,Irappa Basappa Gangannavar,JS,410,2470,6.66,TCPD 1951-62,official
+AC-MY-1962-025,MY,Mysore,1962,2,0,25,Bilgi,,1,55413,31161,56.2,4,Rachappa Mallappa Desai,INC,23158,Gurupadayya Guruachayya Advimath,SWA,4359,Kalyan Krishnaji Kerur,JS,2891,18799,60.33,TCPD 1951-62,official
+AC-MY-1962-026,MY,Mysore,1962,2,0,26,Jamkhandi,,1,54586,35747,65.5,3,Basappa Danappa Jatti,INC,22776,Mahadevappa Shivappa Muragod,LSS,11844,Gurusangappa Chandramappa Malagar,JS,1127,10932,30.58,TCPD 1951-62,official
+AC-MY-1962-027,MY,Mysore,1962,2,0,27,Tikota,,1,49249,23981,48.7,2,Basangouda Mallangouda Patil,INC,19957,Bhimangouda Gurupadappa Biradar,SWA,4024,,,,15933,66.44,TCPD 1951-62,official
+AC-MY-1962-028,MY,Mysore,1962,2,0,28,Bijapur,,1,50357,27820,55.2,9,Revansiddapa Sharanappa Navadagi,INC,13828,Nabisab Maktumsab Balasing,IND,4846,Sardar Basavaraj Karabasappa Nagur,LSS,3654,8982,32.29,TCPD 1951-62,official
+AC-MY-1962-029,MY,Mysore,1962,2,0,29,Bagewadi,,1,49030,23157,47.2,6,Sushilabai Hirachand Shah,INC,11941,Ramangouda Gurappa Patil,IND,6113,Maktumsa Aminsa Pinjar,IND,2133,5828,25.17,TCPD 1951-62,official
+AC-MY-1962-030,MY,Mysore,1962,2,0,30,Muddebihal,,1,47500,24649,51.9,2,Sivashankarappa Mallappa Guraddi,INC,13969,Shrishailappa Channappa Masali,SWA,10680,,,,3289,13.34,TCPD 1951-62,official
+AC-MY-1962-031,MY,Mysore,1962,2,0,31,Talikot,,1,48825,,,1,Gadigeppagouda Ningangouda Patil,INC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1962-032,MY,Mysore,1962,2,0,32,Indi,,1,50120,28610,57.1,3,Gurulingappa Devappa Patil,SWA,14624,Mallappa Karabasappa Surpur,INC,13673,Lachappa Kallappa Sandimani,REP,313,951,3.32,TCPD 1951-62,official
+AC-MY-1962-033,MY,Mysore,1962,2,0,33,Baradol,Scheduled Castes,1,48229,14925,30.9,4,Jatteppa Laxman Kabadi,INC,9792,Shivappa Dhareppa Kamble,REP,2623,Shivayogi Bhimanna Talakeri,SWA,2113,7169,48.03,TCPD 1951-62,official
+AC-MY-1962-034,MY,Mysore,1962,2,0,34,Sindgi,,1,49936,24402,48.9,5,Channappa Madiwalappa Desai,INC,14012,Shidappa Nijalingappa Raddewadgi,SWA,7432,Shankargouda Yashawantgouda Patil,IND,2146,6580,26.97,TCPD 1951-62,official
+AC-MY-1962-035,MY,Mysore,1962,2,0,35,Athani,,1,50559,30046,59.4,4,Dhairyashil Bhojraj Pawar,INC,20119,Narasagauda Yalagauda Patil,IND,9307,Balappa Ranu Waghe,IND,458,10812,35.98,TCPD 1951-62,official
+AC-MY-1962-036,MY,Mysore,1962,2,0,36,Kagawad,,1,50782,29099,57.3,4,Shankaragaud Veeranagoud Patil,INC,19302,Jinadatta Gundappa Desai,SWA,7371,Sampatrao Pradhanji Talawalkar,REP,2249,11931,41.0,TCPD 1951-62,official
+AC-MY-1962-037,MY,Mysore,1962,2,0,37,Raibag,Scheduled Castes,1,50493,29174,57.8,2,Balu Shidraya Soudagar,INC,26049,Vasant Gurupad Pattan,REP,3125,,,,22924,78.58,TCPD 1951-62,official
+AC-MY-1962-038,MY,Mysore,1962,2,0,38,Chikodi,,1,50022,31281,62.5,2,Mallappa Virappa Shetti,IND,17994,Shankarrao Dadasaheb Kothaval Alias Dadoba,INC,13287,,,,4707,15.05,TCPD 1951-62,official
+AC-MY-1962-039,MY,Mysore,1962,2,0,39,Sadalga,,1,52725,37060,70.3,3,Shidagouda Shivagouda Patil,INC,23092,Krishna Balappa Telavekar,IND,10195,Shanker Laxman Benadikar,PSP,3773,12897,34.8,TCPD 1951-62,official
+AC-MY-1962-040,MY,Mysore,1962,2,0,40,Nipani,,1,51894,36554,70.4,2,Govind Krishna Manavi,MES,27280,Balarishna Keshav Patwardhan,INC,9274,,,,18006,49.26,TCPD 1951-62,official
+AC-MY-1962-041,MY,Mysore,1962,2,0,41,Sankeshwar,Scheduled Castes,1,44178,23751,53.8,2,Champabai Piraji Bhogale,INC,14273,B. Shankaranand,REP,9478,,,,4795,20.19,TCPD 1951-62,official
+AC-MY-1962-042,MY,Mysore,1962,2,0,42,Hukeri,,1,46068,23300,50.6,2,Satigouda Satagouda Patil,INC,16161,Virupaxappa Chanabasappa Heddurshetti,PSP,7139,,,,9022,38.72,TCPD 1951-62,official
+AC-MY-1962-043,MY,Mysore,1962,2,0,43,Belgaum City,,1,57351,41257,71.9,2,Balkrishna Rangarao Sunthankar,MES,27643,Sidaram Basappa Kanabargi,INC,13614,,,,14029,34.0,TCPD 1951-62,official
+AC-MY-1962-044,MY,Mysore,1962,2,0,44,Belgaum I,,1,50824,31090,61.2,2,Vithal Seetaram Patil,MES,17778,Vithal Kallojirao Patil,INC,13312,,,,4466,14.36,TCPD 1951-62,official
+AC-MY-1962-045,MY,Mysore,1962,2,0,45,Belgaum I I,,1,53297,36097,67.7,2,Nagendra Omanna Samaji,MES,18505,Chandrappa Lingapa Pattanshetti,INC,17592,,,,913,2.53,TCPD 1951-62,official
+AC-MY-1962-046,MY,Mysore,1962,2,0,46,Gokak I,,1,51786,27611,53.3,2,Ningappa Appayya Karlingan Navar,INC,19245,Shivangouda Mallangouda Patil,IND,8366,,,,10879,39.4,TCPD 1951-62,official
+AC-MY-1962-047,MY,Mysore,1962,2,0,47,Gokak I I,,1,49259,22356,45.4,3,Appanna Rayappa Panchgavir,INC,18420,Kamappa Bhimappa Hosamani,IND,2754,Nayakapa Rayappa Nayaki,LSS,1182,15666,70.08,TCPD 1951-62,official
+AC-MY-1962-048,MY,Mysore,1962,2,0,48,Ramadurg,,1,54636,37136,68.0,2,Ramanagouda Shivashiddappagouda Patil,INC,19287,Mahadevappa Shivabasappa Pattan,LSS,17849,,,,1438,3.87,TCPD 1951-62,official
+AC-MY-1962-049,MY,Mysore,1962,2,0,49,Parasgad,,1,53010,33053,62.4,2,Venkaraddi Shidaraddi Timmaraddi,INC,17811,Shankarrao Bindurao Padaki,IND,15242,,,,2569,7.77,TCPD 1951-62,official
+AC-MY-1962-050,MY,Mysore,1962,2,0,50,Sampagaon I,,1,50869,29035,57.1,2,Kallur Alias Wali Chanappa Shankarappa,INC,19370,Basavaraj Gurunaik Naik,PSP,9665,,,,9705,33.43,TCPD 1951-62,official
+AC-MY-1962-051,MY,Mysore,1962,2,0,51,Sampagaon I I,,1,49924,37821,75.8,5,Mugutsab Nabisab Naganur,INC,21856,Parwatgouda Basangouda Patil,IND,14592,Devengouda Kallangouda Patil,IND,764,7264,19.21,TCPD 1951-62,official
+AC-MY-1962-052,MY,Mysore,1962,2,0,52,Khanapur,,1,60208,39776,66.1,2,Laxman Balaji Birje,MES,25162,Rohinibai Pandurang Wagale,INC,14614,,,,10548,26.52,TCPD 1951-62,official
+AC-MY-1962-053,MY,Mysore,1962,2,0,53,Karwar,,1,59930,33262,55.5,2,Balsu Pursu Kadam,MES,20510,Anant Gundu Bale,INC,12752,,,,7758,23.32,TCPD 1951-62,official
+AC-MY-1962-054,MY,Mysore,1962,2,0,54,Ankola,,1,65856,31184,47.4,4,Shakar Pundlik Shet Phayde,INC,19235,Narashimha Tammayya Hebbar,PSP,8502,Gopinath Vithoba Pawar,CPI,2997,10733,34.42,TCPD 1951-62,official
+AC-MY-1962-055,MY,Mysore,1962,2,0,55,Kumta,,1,58767,28180,48.0,5,Vasantlata V. Mirjankar,INC,14225,Narayan Keshav Pai,PSP,11197,Narasinh Govind Shanbhag,JS,1530,3028,10.75,TCPD 1951-62,official
+AC-MY-1962-056,MY,Mysore,1962,2,0,56,Honawar,,1,58598,31652,54.0,4,Shamsuddin Bin Hussain Saheb Jukaku,INC,18506,Honna Goydappa Naik,PSP,10986,Deepanna Manjayya Shetti,CPI,1676,7520,23.76,TCPD 1951-62,official
+AC-MY-1962-057,MY,Mysore,1962,2,0,57,Sirsi,,1,55823,37159,66.6,4,Ramakrishna Mahabaleshwar Domane,INC,19817,H. Ganapatiyappa,PSP,9421,Anant Manjappa Hegde Hoodlamane,SWA,7117,10396,27.98,TCPD 1951-62,official
+AC-MY-1962-058,MY,Mysore,1962,2,0,58,Hirekerur,,1,54628,36230,66.3,2,Shankararao Basalingappagouda Gubbi,INC,23284,Shiddanagouda Shivabasanagouda Karegoudar,SWA,12946,,,,10338,28.53,TCPD 1951-62,official
+AC-MY-1962-059,MY,Mysore,1962,2,0,59,Ranibennur,Scheduled Castes,1,50932,31961,62.8,3,Yallawa Dharmappa Sambrani,INC,18715,Yallappa Venkapa Jogannowar,PSP,12596,Basavannappa Mallappa Chalawadi,SWA,650,6119,19.15,TCPD 1951-62,official
+AC-MY-1962-060,MY,Mysore,1962,2,0,60,Byadgi,,1,52885,35050,66.3,2,Shiddamma Mahadevappa Mailar,INC,21092,Mahadeva Gadigeppa Banakar,PSP,13958,,,,7134,20.35,TCPD 1951-62,official
+AC-MY-1962-061,MY,Mysore,1962,2,0,61,Hangal,,1,52569,38733,73.7,2,Gururao Narasingarao Desai,INC,19843,Basanagouda Rudragouda Patil,PSP,18890,,,,953,2.46,TCPD 1951-62,official
+AC-MY-1962-062,MY,Mysore,1962,2,0,62,Shiggaon,,1,53934,27444,50.9,2,Fakkirappa Shiddappa Taware,INC,20838,Fakkiragouda Tirakanagouda Patil,PSP,6606,,,,14232,51.86,TCPD 1951-62,official
+AC-MY-1962-063,MY,Mysore,1962,2,0,63,Haveri,,1,51471,32789,63.7,3,Basavaraj Veerappa Magavi,INC,18945,Shivaraj Rachappa Nelavigi,SWA,9790,Panchaksharapa Revappa Valasang,CPI,4054,9155,27.92,TCPD 1951-62,official
+AC-MY-1962-064,MY,Mysore,1962,2,0,64,Shirahatti,,1,50869,34179,67.2,2,Kashimath Shiddaiah Veeraiah,SWA,17347,Magadi Leelavati Venkatesh,INC,16832,,,,515,1.51,TCPD 1951-62,official
+AC-MY-1962-065,MY,Mysore,1962,2,0,65,Kundgol,,1,51904,30045,57.9,3,Timmanna Kenchappa Kamble,INC,13265,Somanna Rayappa Bommai,IND,11465,Chanaveerappa Shankarappa Shiggaon,SWA,5315,1800,5.99,TCPD 1951-62,official
+AC-MY-1962-066,MY,Mysore,1962,2,0,66,Hubli City,,1,58501,36954,63.2,4,Koppal Rajesab Abdulsab,INC,21169,Shettar Sadashiva Shankarappa,JS,11900,Shambhurao Vishwanath Joshi,IND,3187,9269,25.08,TCPD 1951-62,official
+AC-MY-1962-067,MY,Mysore,1962,2,0,67,Hubli,,1,56006,31216,55.7,3,Mudigouda Ramanagouda Patil,INC,23356,Tadasadmath Shivalingayya Madevayya,IND,4489,Talawai Kallappa Fakirappa,JS,3371,18867,60.44,TCPD 1951-62,official
+AC-MY-1962-068,MY,Mysore,1962,2,0,68,Kalghatgi,,1,56060,30123,53.7,4,Fakirappa Muddappa Hasbi,INC,13842,Basavraj Appayya Desai,LSS,12047,N. B. Pujar,SOC,3431,1795,5.96,TCPD 1951-62,official
+AC-MY-1962-069,MY,Mysore,1962,2,0,69,Dharwar,,1,47714,24897,52.2,4,Hasansab Maktumsab Dasankop,INC,17092,Yellappagouda Shankergouda Patil,JS,5185,Chandrashekhar Marigouda Shivangouder,IND,2208,11907,47.83,TCPD 1951-62,official
+AC-MY-1962-070,MY,Mysore,1962,2,0,70,Navalgund,,1,55196,35408,64.2,3,R. M. Patil,INC,20618,Mallappa Kariveerappa Kulkarni,IND,13183,Ramdas Annabhat Joshi,JS,1607,7435,21.0,TCPD 1951-62,official
+AC-MY-1962-071,MY,Mysore,1962,2,0,71,Nargund,,1,59186,33515,56.6,4,Adiveppagouda Siddanagouda Patil,INC,24601,Shiddangouda Hanamantgouda Patil,IND,7951,Mahantappa Gurubasappa Kallur,JS,590,16650,49.68,TCPD 1951-62,official
+AC-MY-1962-072,MY,Mysore,1962,2,0,72,Gadag,,1,51001,37691,73.9,3,Kuberappa Parappa Gadad,INC,18539,Kristagouda Hanamantgouda Patil,IND,17234,Ramchandra Anantarao Jalihal,JS,1918,1305,3.46,TCPD 1951-62,official
+AC-MY-1962-073,MY,Mysore,1962,2,0,73,Mundargi,,1,54383,27540,50.6,3,Chanabasappa Sadashivappa Hulkoti,INC,18303,Tamminagouda Yallappagouda Patil,IND,7574,Venkatesh Basudev Joshi,JS,1663,10729,38.96,TCPD 1951-62,official
+AC-MY-1962-074,MY,Mysore,1962,2,0,74,Ron,,1,48203,29161,60.5,3,Andaneppa Jnanappa Doddameti,INC,18640,Sivamurtayya Madiwalayya Math,IND,8543,Dattajirao Sadasivarao Kulkarni,JS,1978,10097,34.63,TCPD 1951-62,official
+AC-MY-1962-075,MY,Mysore,1962,2,0,75,Raichur,,1,55958,18016,32.2,2,M. Mohiuddin Ghouse,INC,9699,Narayanappa Gandhal,LSS,8317,,,,1382,7.67,TCPD 1951-62,official
+AC-MY-1962-076,MY,Mysore,1962,2,0,76,Kalmala,Scheduled Castes,1,50584,10821,21.4,3,Nagamma,INC,7396,B. Bheemayya,LSS,3035,Guddayana Tippaga,IND,390,4361,40.3,TCPD 1951-62,official
+AC-MY-1962-077,MY,Mysore,1962,2,0,77,Deodurg,,1,56309,22726,40.4,2,Sharanappa,INC,16143,C. M. Devindra Naik,LSS,6583,,,,9560,42.07,TCPD 1951-62,official
+AC-MY-1962-078,MY,Mysore,1962,2,0,78,Manvi,,1,56729,21913,38.6,3,Baswarajeshwari,INC,15139,Ramachandrarao Vinayak Rao,SWA,3856,Somangouda Veerangouda Patil,LSS,2918,11283,51.49,TCPD 1951-62,official
+AC-MY-1962-079,MY,Mysore,1962,2,0,79,Lingsugur,,1,48044,23581,49.1,3,Linganna,LSS,13289,Raja Kilcha Naik,INC,7551,Ramjinaik,SWA,2741,5738,24.33,TCPD 1951-62,official
+AC-MY-1962-080,MY,Mysore,1962,2,0,80,Sindhanoor,,1,62651,29285,46.7,2,Baswantarao,INC,15073,Amaregouda,LSS,14212,,,,861,2.94,TCPD 1951-62,official
+AC-MY-1962-081,MY,Mysore,1962,2,0,81,Kushtagi,,1,57425,29427,51.2,2,Kata Rao,LSS,15233,Pundalikappa,INC,14194,,,,1039,3.53,TCPD 1951-62,official
+AC-MY-1962-082,MY,Mysore,1962,2,0,82,Yelburga,,1,63708,30414,47.7,2,Veerabhadrappa Irappa,LSS,16104,Shankargouda Basangouda,INC,14310,,,,1794,5.9,TCPD 1951-62,official
+AC-MY-1962-083,MY,Mysore,1962,2,0,83,Koppal,,1,44452,21056,47.4,2,Malikarjungouda Sanganagouda,INC,10701,Patreppa Kenchappa Madnur,LSS,10355,,,,346,1.64,TCPD 1951-62,official
+AC-MY-1962-084,MY,Mysore,1962,2,0,84,Gangavati,,1,58337,21850,37.5,2,Tirumaladeva Rayalu Rangadevarayalu,INC,15823,Shanamukhappa Bhimappa,LSS,6027,,,,9796,44.83,TCPD 1951-62,official
+AC-MY-1962-085,MY,Mysore,1962,2,0,85,Hadagalli,,1,64622,39163,60.6,2,Angadi Channabasappa,PSP,22694,Bhavi Lingappa,INC,16469,,,,6225,15.9,TCPD 1951-62,official
+AC-MY-1962-086,MY,Mysore,1962,2,0,86,Hospet,,1,50001,33740,67.5,3,Murari Kamala M. Sreeramulu,PSP,21913,R. Naganagowd,INC,11153,Korisety Jambanna,IND,674,10760,31.89,TCPD 1951-62,official
+AC-MY-1962-087,MY,Mysore,1962,2,0,87,Shiruguppa,,1,58566,36315,62.0,3,C. M. Revana Siddhaiah,SWA,22517,H. Linga Reddy,INC,12940,Basavana Goud,IND,858,9577,26.37,TCPD 1951-62,official
+AC-MY-1962-088,MY,Mysore,1962,2,0,88,Kurugodu,,1,50167,30575,61.0,2,Allam Karibasappa,INC,18995,Hampa Reddy,IND,11580,,,,7415,24.25,TCPD 1951-62,official
+AC-MY-1962-089,MY,Mysore,1962,2,0,89,Bellary,,1,66161,33377,50.5,3,T. G. Satyanarayan,INC,17250,R. A. Subhan,SWA,15560,T. Sreenivasa Murthy,IND,567,1690,5.06,TCPD 1951-62,official
+AC-MY-1962-090,MY,Mysore,1962,2,0,90,Sandur,,1,62687,29354,46.8,3,Murar Rao Yeshwant Rao Ghorpade,INC,23893,Hanumanthappa,SWA,4118,Thimmapa,PSP,1343,19775,67.37,TCPD 1951-62,official
+AC-MY-1962-091,MY,Mysore,1962,2,0,91,Harapanahalli,,1,66160,50060,75.7,2,Sirasappa Ijari,INC,28440,Sanganna Mudenur,PSP,21620,,,,6820,13.62,TCPD 1951-62,official
+AC-MY-1962-092,MY,Mysore,1962,2,0,92,Kudligi,Scheduled Castes,1,55280,28934,52.3,5,V. Nagappa,IND,15687,Basavva,INC,8704,M. Danapa,PSP,3651,6983,24.13,TCPD 1951-62,official
+AC-MY-1962-093,MY,Mysore,1962,2,0,93,Molakalmuru,,1,58104,38574,66.4,3,S. H. Basanna,INC,20845,G. Veeranna,PSP,15041,Basavanaika,IND,2688,5804,15.05,TCPD 1951-62,official
+AC-MY-1962-094,MY,Mysore,1962,2,0,94,Challakere,,1,65477,39566,60.4,4,B. L. Gowda,PSP,17067,Ratnagiri Venkatarangan,INC,14075,T. Marappa,JS,6507,2992,7.56,TCPD 1951-62,official
+AC-MY-1962-095,MY,Mysore,1962,2,0,95,Jagalur,Scheduled Castes,1,57899,28010,48.4,6,M. N. Krishna Singh,INC,12390,K. V. Venkatappa,PSP,7938,A. D. Krishnappa,IND,3513,4452,15.89,TCPD 1951-62,official
+AC-MY-1962-096,MY,Mysore,1962,2,0,96,Davangere,,1,67956,42942,63.2,4,Kondajji Basappa,INC,23739,C. Keshava Murthy,PSP,17977,K. T. Jambanna,JS,854,5762,13.42,TCPD 1951-62,official
+AC-MY-1962-097,MY,Mysore,1962,2,0,97,Harihar,,1,63401,43946,69.3,3,Ganji Veerappa,INC,22528,Y. Neelappa,PSP,20127,S. R. Nandavarik,JS,1291,2401,5.46,TCPD 1951-62,official
+AC-MY-1962-098,MY,Mysore,1962,2,0,98,Chitradurga,,1,59453,35112,59.1,2,H. C. Boraiah,INC,19897,M. Gangadharaiah,PSP,15215,,,,4682,13.33,TCPD 1951-62,official
+AC-MY-1962-099,MY,Mysore,1962,2,0,99,Holalkere,Scheduled Castes,1,54292,27281,50.2,4,G. Duggappa,INC,16752,B. Rangappa,IND,8926,D. N. Mallappa,IND,837,7826,28.69,TCPD 1951-62,official
+AC-MY-1962-100,MY,Mysore,1962,2,0,100,Hiriyur,,1,72361,51063,70.6,5,V. Masiyappa,INC,29018,P. T. Eswarappa,PSP,11655,B. Pathappa,IND,8545,17363,34.0,TCPD 1951-62,official
+AC-MY-1962-101,MY,Mysore,1962,2,0,101,Hosadurga,,1,54048,38339,70.9,2,G. T. Rangappa,PSP,22024,S. Nijalingappa,INC,16315,,,,5709,14.89,TCPD 1951-62,official
+AC-MY-1962-102,MY,Mysore,1962,2,0,102,Channagiri,,1,59935,36605,61.1,3,Kundur Rudrappa,INC,21368,J. H. Patel,SOC,14041,S. P. Seetharamaiah,JS,1196,7327,20.02,TCPD 1951-62,official
+AC-MY-1962-103,MY,Mysore,1962,2,0,103,Bhadravathi,,1,70714,38015,53.8,4,T. D. Devendrappa,INC,19604,B. Krishna Bhatt,PSP,15256,K. R. Kenchappa,JS,2051,4348,11.44,TCPD 1951-62,official
+AC-MY-1962-104,MY,Mysore,1962,2,0,104,Shimoga,,1,62931,31700,50.4,3,Ratnamma Madhava Rao,INC,14087,G. M. Channappa,PSP,9011,C. L. Ramanna,JS,8602,5076,16.01,TCPD 1951-62,official
+AC-MY-1962-105,MY,Mysore,1962,2,0,105,Honnali,,1,55123,36848,66.8,3,D. Parameswarappa,PSP,20192,H. S. Rudrappa,INC,14475,Parameshwaraiah,JS,2181,5717,15.52,TCPD 1951-62,official
+AC-MY-1962-106,MY,Mysore,1962,2,0,106,Shikaripur,Scheduled Castes,1,66518,31533,47.4,4,Veerappa,INC,17313,G. Basavannappa,PSP,12385,Mangala Naik,IND,1077,4928,15.63,TCPD 1951-62,official
+AC-MY-1962-107,MY,Mysore,1962,2,0,107,Sagar,,1,79194,40233,50.8,3,V. S. Laxmikanthappa,INC,20854,K. Thimmappa,SOC,17555,H. S. Hasan,PSP,1824,3299,8.2,TCPD 1951-62,official
+AC-MY-1962-108,MY,Mysore,1962,2,0,108,Thirthahalli,,1,59133,33153,56.1,6,S. Gopala Gowda,SOC,18649,K. T. Danamma,INC,6085,Swamy Rao,IND,3685,12564,37.9,TCPD 1951-62,official
+AC-MY-1962-109,MY,Mysore,1962,2,0,109,Sullia,Scheduled Tribes,1,51231,25897,50.5,4,Subbaya Naika,INC,12787,Venkappa Naika,SWA,9991,Venkappa,CPI,1871,2796,10.8,TCPD 1951-62,official
+AC-MY-1962-110,MY,Mysore,1962,2,0,110,Puttur,,1,55730,29429,52.8,4,K. Venkatramana Gowda,INC,14259,K. Uggappa Shetty,SWA,8163,K. Rama Bhatta,JS,4383,6096,20.71,TCPD 1951-62,official
+AC-MY-1962-111,MY,Mysore,1962,2,0,111,Belthangady,,1,59594,34625,58.1,4,Vaikunta Baliga,INC,15991,K. B. Jinaraja Hegde,SWA,12486,Rama Naik,IND,4730,3505,10.12,TCPD 1951-62,official
+AC-MY-1962-112,MY,Mysore,1962,2,0,112,Panemangalore,,1,57395,33908,59.1,5,K. Nagappa Alva,INC,16170,M. H. Krishnappa,CPI,10805,M. Sadashiva Hegde,SWA,5323,5365,15.82,TCPD 1951-62,official
+AC-MY-1962-113,MY,Mysore,1962,2,0,113,Mangalore I,,1,51476,40574,78.8,4,M. Shrinivasa Nayak,INC,16785,A. Shantharam Pai,CPI,11059,Laura Pais,SWA,9588,5726,14.11,TCPD 1951-62,official
+AC-MY-1962-114,MY,Mysore,1962,2,0,114,Mangalore I I,,1,57302,41838,73.0,5,A. Krishna Shetty,CPI,17725,B. M. Iddinabba,INC,16912,H. Nagappa,SWA,4230,813,1.94,TCPD 1951-62,official
+AC-MY-1962-115,MY,Mysore,1962,2,0,115,Surathkal,,1,53328,26888,50.4,4,Sanjeevanath Aikala,PSP,13148,K. Doomappa,INC,9981,Marian Pais,IND,3230,3167,11.78,TCPD 1951-62,official
+AC-MY-1962-116,MY,Mysore,1962,2,0,116,Kaup,,1,50322,27935,55.5,3,B. Bhaskar Shetty,PSP,13624,F. X. D. Pinto,INC,13441,Mathais Charles Fernandes,IND,870,183,0.66,TCPD 1951-62,official
+AC-MY-1962-117,MY,Mysore,1962,2,0,117,Udipi,,1,46841,32683,69.8,4,M. Madhvaraja,INC,17511,Upendra Nayak,PSP,8003,K. Dasa Serigara,CPI,5395,9508,29.09,TCPD 1951-62,official
+AC-MY-1962-118,MY,Mysore,1962,2,0,118,Brahmavar,,1,50972,27306,53.6,3,S. D. Samrajya,INC,14601,Sheenappa Shetty,PSP,6915,K. Mahabaleshwara Adiga,JS,5790,7686,28.15,TCPD 1951-62,official
+AC-MY-1962-119,MY,Mysore,1962,2,0,119,Coondapur,,1,56249,32293,57.4,3,S. S. Kolkebail,INC,16975,V. Srinivasa Shetty,PSP,14858,K. H. Suryanarayana Hande,IND,460,2117,6.56,TCPD 1951-62,official
+AC-MY-1962-120,MY,Mysore,1962,2,0,120,Baindur,,1,70291,33851,48.2,3,Y. Manjayya Shetty,INC,16591,H. Subba Rao,PSP,14752,Vishweshwaraya,IND,2508,1839,5.43,TCPD 1951-62,official
+AC-MY-1962-121,MY,Mysore,1962,2,0,121,Karkal,,1,46527,29184,62.7,3,Dayanand R. Kalle,PSP,17234,K. K. Hegde,INC,11372,R. Devaraya Shenoy,IND,578,5862,20.09,TCPD 1951-62,official
+AC-MY-1962-122,MY,Mysore,1962,2,0,122,Mudabidri,Scheduled Castes,1,48770,20604,42.2,2,Gopal Salenna,SWA,10431,Manjappa Ullal,INC,10173,,,,258,1.25,TCPD 1951-62,official
+AC-MY-1962-123,MY,Mysore,1962,2,0,123,Sringeri,,1,59304,35216,59.4,3,Kadidal Manjappa,INC,24824,N. P. Govinda Gowda,IND,9587,H. P. Ganapathi Prabhu,IND,805,15237,43.27,TCPD 1951-62,official
+AC-MY-1962-124,MY,Mysore,1962,2,0,124,Tarikere,,1,63458,38949,61.4,4,T. R. Parameshwaraiah,INC,18357,Hanji Shivanna,PSP,17990,Virupakshappa,IND,1352,367,0.94,TCPD 1951-62,official
+AC-MY-1962-125,MY,Mysore,1962,2,0,125,Kadur,,1,58796,32065,54.5,2,G. Marulappa,IND,21736,D. H. Rudrappa,INC,10329,,,,11407,35.57,TCPD 1951-62,official
+AC-MY-1962-126,MY,Mysore,1962,2,0,126,Chikmagalur,,1,52779,21751,41.2,3,B. L. Subbamma,INC,9717,C. M. S. Shastry,PSP,6378,Sannegowda,IND,5656,3339,15.35,TCPD 1951-62,official
+AC-MY-1962-127,MY,Mysore,1962,2,0,127,Mudigere,Scheduled Castes,1,55372,22086,39.9,3,K. H. Ranganath,PSP,10423,L. H. Thimmabhovi,INC,10373,D. Doddaiah,IND,1290,50,0.23,TCPD 1951-62,official
+AC-MY-1962-128,MY,Mysore,1962,2,0,128,Arsikere,,1,52573,28046,53.4,4,P. B. Bommanna,PSP,14639,A. R. Karisiddappa,INC,11655,T. Mohamed Ismail,IND,928,2984,10.64,TCPD 1951-62,official
+AC-MY-1962-129,MY,Mysore,1962,2,0,129,Belur,Scheduled Castes,1,57037,17796,31.2,5,B. H. Lakshmanaiah,INC,10801,Ranga Boyi,JS,2734,Kalasaiah,PSP,2415,8067,45.33,TCPD 1951-62,official
+AC-MY-1962-130,MY,Mysore,1962,2,0,130,Sakleshpur,,1,57659,29418,51.0,3,S. A. Vasanna Setty,INC,18623,N. B. Shetty,JS,8437,S. M. John Taylor,CPI,2358,10186,34.63,TCPD 1951-62,official
+AC-MY-1962-131,MY,Mysore,1962,2,0,131,Arkalgud,,1,51843,32985,63.6,5,G. A. Thimmappa Gowda,INC,18967,H. N. Nanje Gowda,PSP,11870,D. H. Jawaraiah,IND,1069,7097,21.52,TCPD 1951-62,official
+AC-MY-1962-132,MY,Mysore,1962,2,0,132,Hassan,,1,52721,27727,52.6,5,Yashodharamma,INC,11498,H. B. Jwalanaiah,IND,9265,M. R. Puttaswamiah,PSP,6166,2233,8.05,TCPD 1951-62,official
+AC-MY-1962-133,MY,Mysore,1962,2,0,133,Gandasi,,1,60978,23978,39.3,3,H. R. Keshava Murthy,PSP,8637,Chikkegowda,SWA,8267,Dyavamma Manjappa,INC,7074,370,1.54,TCPD 1951-62,official
+AC-MY-1962-134,MY,Mysore,1962,2,0,134,Sravanabelagola,,1,50444,33619,66.7,2,S. Shivappa,PSP,21136,K. Lakkappa,INC,12483,,,,8653,25.74,TCPD 1951-62,official
+AC-MY-1962-135,MY,Mysore,1962,2,0,135,Holenarsipur,,1,50232,29703,59.1,5,H. D. Devegowda,IND,12622,H. D. Doddegowda,INC,7338,Y. Veerappa,PSP,6052,5284,17.79,TCPD 1951-62,official
+AC-MY-1962-136,MY,Mysore,1962,2,0,136,Turuvekere,,1,49618,34310,69.2,2,B. Hutchegowda,PSP,18695,T. Subramanya,INC,15615,,,,3080,8.98,TCPD 1951-62,official
+AC-MY-1962-137,MY,Mysore,1962,2,0,137,Tiptur,,1,55951,31238,55.8,2,K. P. Revannasiddappa,PSP,17754,M. S. Neelakantaswamy,INC,13484,,,,4270,13.67,TCPD 1951-62,official
+AC-MY-1962-138,MY,Mysore,1962,2,0,138,Chiknayakanahalli,,1,56088,30797,54.9,3,C. H. Lingadevaru,INC,16473,C. S. Ananthaiah,PSP,9371,S. K. Channaveerappa,IND,4953,7102,23.06,TCPD 1951-62,official
+AC-MY-1962-139,MY,Mysore,1962,2,0,139,Sira,,1,67939,40836,60.1,3,C. J. Muckkannappa,IND,21746,Mali Mariappa,INC,18002,S. V. Satyanarayana Setty,JS,1088,3744,9.17,TCPD 1951-62,official
+AC-MY-1962-140,MY,Mysore,1962,2,0,140,Pavagada,Scheduled Castes,1,58317,23458,40.2,4,R. Kenchappa,INC,12976,N. B. Hanumantha Rayappa,PSP,7478,Hanumanthappa,JS,2066,5498,23.44,TCPD 1951-62,official
+AC-MY-1962-141,MY,Mysore,1962,2,0,141,Gubbi,,1,55760,29587,53.1,4,V. M. Deo,IND,10420,R. S. Aradhya,INC,9896,Doddahalappa,IND,6046,524,1.77,TCPD 1951-62,official
+AC-MY-1962-142,MY,Mysore,1962,2,0,142,Chandrasekharapura,,1,55633,37590,67.6,3,N. Huchamasthy Gowda,INC,14012,G. Thammanna,IND,13138,B. G. Bhagavan,PSP,10440,874,2.33,TCPD 1951-62,official
+AC-MY-1962-143,MY,Mysore,1962,2,0,143,Kunigal,,1,52161,33548,64.3,3,Andanaiah,IND,17410,T. N. Mudalagiri Gowda,INC,9165,B. Thimmegowda,PSP,6973,8245,24.58,TCPD 1951-62,official
+AC-MY-1962-144,MY,Mysore,1962,2,0,144,Hebbur,,1,57851,39962,69.1,2,K. Lakkappa,PSP,21822,K. L. Narasimhaiah,INC,18140,,,,3682,9.21,TCPD 1951-62,official
+AC-MY-1962-145,MY,Mysore,1962,2,0,145,Tumkur,,1,57001,31209,54.8,5,G. C. Bhageerathamma,INC,15178,T. S. Mallikarjunaiah,IND,10919,G. N. Puttanna,PSP,2769,4259,13.65,TCPD 1951-62,official
+AC-MY-1962-146,MY,Mysore,1962,2,0,146,Koratagere,Scheduled Castes,1,52828,19389,36.7,4,R. Channigaramaiah,INC,9053,S. Anjaiah,PSP,8885,M. C. Mariyappa,IND,853,168,0.87,TCPD 1951-62,official
+AC-MY-1962-147,MY,Mysore,1962,2,0,147,Madhugiri,,1,60110,36960,61.5,3,T. S. Shivanna,PSP,19083,G. T. Govinda Reddy,INC,15492,T. S. Gundu Rao,JS,2385,3591,9.72,TCPD 1951-62,official
+AC-MY-1962-148,MY,Mysore,1962,2,0,148,Gowribidanur,,1,60148,41109,68.3,2,R. N. Lakshmipathy,IND,24391,K. H. Venkata Reddy,INC,16718,,,,7673,18.67,TCPD 1951-62,official
+AC-MY-1962-149,MY,Mysore,1962,2,0,149,Chikballapur,,1,60601,36735,60.6,2,C. V. Venkatarayappa,IND,23362,T. S. Venkataramanaiah,INC,13373,,,,9989,27.19,TCPD 1951-62,official
+AC-MY-1962-150,MY,Mysore,1962,2,0,150,Bagepalli,Scheduled Castes,1,60634,25505,42.1,2,B. Subbarayappa,INC,12949,K. M. Muniyappa,IND,12556,,,,393,1.54,TCPD 1951-62,official
+AC-MY-1962-151,MY,Mysore,1962,2,0,151,Sidlaghatta,,1,55772,37685,67.6,2,S. Avala Reddy,INC,21696,J. Venkatappa,IND,15989,,,,5707,15.14,TCPD 1951-62,official
+AC-MY-1962-152,MY,Mysore,1962,2,0,152,Chintamani,,1,57642,38595,67.0,2,M. C. Anjaneya Reddy,IND,21664,V. Seethapa,INC,16931,,,,4733,12.26,TCPD 1951-62,official
+AC-MY-1962-153,MY,Mysore,1962,2,0,153,Srinivasapur,,1,60090,35393,58.9,2,G. Narayana Gowda,INC,20311,B. L. Narayanaswamy,IND,15082,,,,5229,14.77,TCPD 1951-62,official
+AC-MY-1962-154,MY,Mysore,1962,2,0,154,Mulbagal,Scheduled Castes,1,58672,18659,31.8,5,J. Narayanapp A,INC,12070,P. Muniyappa,IND,4021,Gurappa,IND,1750,8049,43.14,TCPD 1951-62,official
+AC-MY-1962-155,MY,Mysore,1962,2,0,155,Kolar,,1,61684,36170,58.6,2,P. Venkatagiriyapa,IND,20898,D. Abdul Rasheed,INC,15272,,,,5626,15.55,TCPD 1951-62,official
+AC-MY-1962-156,MY,Mysore,1962,2,0,156,Robertsonpet,,1,36518,20846,57.1,4,D. Venkata Ramiah,INC,14536,V. M. Govindan,CPI,2935,Syed Nazeer Ahmed,REP,2534,11601,55.65,TCPD 1951-62,official
+AC-MY-1962-157,MY,Mysore,1962,2,0,157,Kolar Gold Fields,Scheduled Castes,1,35397,25785,72.8,6,S. Rajagopal,CPI,6886,C. M. Armugam,REP,6758,P. Dorai Raj,INC,5725,128,0.5,TCPD 1951-62,official
+AC-MY-1962-158,MY,Mysore,1962,2,0,158,Bangarpet,,1,59362,30475,51.3,3,E. Narayana Gowda,IND,19626,K. V. Narayana Reddy,INC,9513,Chamundi,REP,1336,10113,33.18,TCPD 1951-62,official
+AC-MY-1962-159,MY,Mysore,1962,2,0,159,Malur,,1,52444,33497,63.9,3,S. V. Rame Gowda,IND,17135,H. C. Linga Reddy,INC,15723,R. Vinodha Doss,REP,639,1412,4.22,TCPD 1951-62,official
+AC-MY-1962-160,MY,Mysore,1962,2,0,160,Malleswaram,,1,68758,36137,52.6,9,K. Devaya,IND,8097,K. Sriramulu,INC,7832,B. Venkatasubba Rao,SWA,5438,265,0.73,TCPD 1951-62,official
+AC-MY-1962-161,MY,Mysore,1962,2,0,161,Ghandhi Nagar,,1,53844,26624,49.5,7,Nagarathnamma Hiremath,INC,12958,H. L. Nanjappa,IND,7041,Nateshan,DMK,2774,5917,22.22,TCPD 1951-62,official
+AC-MY-1962-162,MY,Mysore,1962,2,0,162,Chikpet,,1,43067,24226,56.2,5,Y. Ramachandra,INC,10777,K. M. Naganna,IND,6430,G. E. Hoover,IND,3775,4347,17.94,TCPD 1951-62,official
+AC-MY-1962-163,MY,Mysore,1962,2,0,163,Chamarajapet,,1,49016,22340,45.6,4,R. Dayananda Sagar,INC,11897,M. Rangaiah Naidu,SWA,7882,M. S. Rama Rao,CPI,1561,4015,17.97,TCPD 1951-62,official
+AC-MY-1962-164,MY,Mysore,1962,2,0,164,Basavangudi,,1,50692,26162,51.6,4,M. Krishnappa,INC,12676,V. T. Sreenivasan,SWA,6053,Thimmesh Prabhu,IND,4752,6623,25.32,TCPD 1951-62,official
+AC-MY-1962-165,MY,Mysore,1962,2,0,165,Cubbonpet,,1,43217,28398,65.7,6,B. Nanjappa,IND,18750,V. P. Deenadayala Naidu,INC,6874,G. Mathias,SWA,1942,11876,41.82,TCPD 1951-62,official
+AC-MY-1962-166,MY,Mysore,1962,2,0,166,Ulsoor,,1,43048,24921,57.9,7,Grace Tucker,INC,6753,D. Bashkaran,IND,6177,K. Kannan,PSP,6078,576,2.31,TCPD 1951-62,official
+AC-MY-1962-167,MY,Mysore,1962,2,0,167,Broadway,,1,41111,22406,54.5,7,H. R. Abdul Gaffar,INC,6243,H. Syed Ahamed,IND,4718,N. Neelaveni,SWA,3489,1525,6.81,TCPD 1951-62,official
+AC-MY-1962-168,MY,Mysore,1962,2,0,168,Yeshwantapura,,1,57873,31880,55.1,4,K. V. Byre Gowda,INC,14215,B. Narayanaswamappa,IND,13570,K. Vajravelu,CPI,2890,645,2.02,TCPD 1951-62,official
+AC-MY-1962-169,MY,Mysore,1962,2,0,169,Yelahanka,Scheduled Castes,1,48057,27419,57.1,7,Y. Ramakrishna,INC,17217,C. Balasundaram,REP,5403,T. Hanumaiah,IND,2661,11814,43.09,TCPD 1951-62,official
+AC-MY-1962-170,MY,Mysore,1962,2,0,170,Hoskote,,1,54116,36655,67.7,2,B. Chanabyre Gowda,SWA,20643,N. Chikke Gowda,INC,16012,,,,4631,12.63,TCPD 1951-62,official
+AC-MY-1962-171,MY,Mysore,1962,2,0,171,Devanahalli,Scheduled Castes,1,53672,19218,35.8,2,R. Muniswamiah,INC,12103,H. V. Nanjaiah,SWA,7115,,,,4988,25.95,TCPD 1951-62,official
+AC-MY-1962-172,MY,Mysore,1962,2,0,172,Dodaballapur,,1,56972,39913,70.1,5,G. Rame Gowda,IND,25288,A. Neelakantiah,INC,9450,H. Muguvalappa,CPI,3804,15838,39.68,TCPD 1951-62,official
+AC-MY-1962-173,MY,Mysore,1962,2,0,173,Solur,,1,46050,29184,63.4,4,Alur Hanumanthappa,INC,12858,K. V. Nanjappa,PSP,8346,T. V. Hanumantharaju,IND,4856,4512,15.46,TCPD 1951-62,official
+AC-MY-1962-174,MY,Mysore,1962,2,0,174,Nelamangala,Scheduled Castes,1,42078,19356,46.0,3,K. Prabhakar,INC,10352,M. Lokasevaniratha Hanumanthaiah,IND,6591,M. Muniappa,IND,2413,3761,19.43,TCPD 1951-62,official
+AC-MY-1962-175,MY,Mysore,1962,2,0,175,Magadi,,1,50518,29541,58.5,2,C. R. Rangegowda,PSP,20441,T. D. Marana,INC,9100,,,,11341,38.39,TCPD 1951-62,official
+AC-MY-1962-176,MY,Mysore,1962,2,0,176,Ramanagaram,,1,54883,28704,52.3,4,T. Madaiah Gowda,INC,15517,C. Ramaiah,IND,9870,S. Chikkanna,IND,1924,5647,19.67,TCPD 1951-62,official
+AC-MY-1962-177,MY,Mysore,1962,2,0,177,Channapatna,,1,50064,38259,76.4,2,B. J. Linge Gowda,INC,22256,B. K. Puttaramaiah,PSP,16003,,,,6253,16.34,TCPD 1951-62,official
+AC-MY-1962-178,MY,Mysore,1962,2,0,178,Virupakshipura,,1,48720,35526,72.9,2,K. L. Shivalinge Gowda,INC,19666,B. Sidde Gowda,IND,15860,,,,3806,10.71,TCPD 1951-62,official
+AC-MY-1962-179,MY,Mysore,1962,2,0,179,Kanakapura,,1,54041,40577,75.1,2,S. Kariyappa,IND,21085,K. G. Thimme Gowda,INC,19492,,,,1593,3.93,TCPD 1951-62,official
+AC-MY-1962-180,MY,Mysore,1962,2,0,180,Uttarahalli,,1,55639,32020,57.5,2,J. Srinivasa Reddy,IND,17139,A. V. Narasimha Reddy,INC,14881,,,,2258,7.05,TCPD 1951-62,official
+AC-MY-1962-181,MY,Mysore,1962,2,0,181,Bangalore South,,1,57473,33036,57.5,4,D. Munichinnappa,IND,17441,B. Basavalingappa,INC,11540,K. Chikkanna,SWA,2561,5901,17.86,TCPD 1951-62,official
+AC-MY-1962-182,MY,Mysore,1962,2,0,182,Anekal,,1,53655,36314,67.7,2,R. K. Prasad,INC,18755,B. N. Venkataramana Reddy,IND,17559,,,,1196,3.29,TCPD 1951-62,official
+AC-MY-1962-183,MY,Mysore,1962,2,0,183,Krishnarajapet,,1,55663,34276,61.6,2,N. Nanje Gowda,IND,18236,M. K. Bomme Gowda,INC,16040,,,,2196,6.41,TCPD 1951-62,official
+AC-MY-1962-184,MY,Mysore,1962,2,0,184,Pandavapura,,1,54928,31087,56.6,3,B. Y. Neelegowda,INC,14089,N. A. Channegowda,IND,11084,D. Halagegowda,PSP,5914,3005,9.67,TCPD 1951-62,official
+AC-MY-1962-185,MY,Mysore,1962,2,0,185,Srirangapatna,,1,61358,33625,54.8,3,A. G. Bandigowda,INC,23809,A. G. Chunchegowda,IND,9389,B. M. Bettegowda,IND,427,14420,42.88,TCPD 1951-62,official
+AC-MY-1962-186,MY,Mysore,1962,2,0,186,Mandya,,1,69709,49242,70.6,3,J. Devaiah,IND,23299,K. V. Shankara Gowda,INC,22639,N. L. Nagappa,IND,3304,660,1.34,TCPD 1951-62,official
+AC-MY-1962-187,MY,Mysore,1962,2,0,187,Malavalli,,1,48502,33023,68.1,3,G. Madegowda,INC,21167,M. C. Doddaiah,PSP,11149,M. C. Kempaiah,IND,707,10018,30.34,TCPD 1951-62,official
+AC-MY-1962-188,MY,Mysore,1962,2,0,188,Kirugavalu,Scheduled Castes,1,48103,24940,51.9,2,M. Mallikarjunaswamy,INC,15039,M. Chikkalingaiah,PSP,9901,,,,5138,20.6,TCPD 1951-62,official
+AC-MY-1962-189,MY,Mysore,1962,2,0,189,Maddur,,1,62500,48466,77.5,3,S. M. Krishna,IND,24269,H. K. Veeranna Gowda,INC,22313,Mallaiah,SOC,1884,1956,4.04,TCPD 1951-62,official
+AC-MY-1962-190,MY,Mysore,1962,2,0,190,Nagamangala,,1,50643,34325,67.8,2,T. N. Madappa Gowda,IND,19275,K. Singari Gowda,INC,15050,,,,4225,12.31,TCPD 1951-62,official
+AC-MY-1962-191,MY,Mysore,1962,2,0,191,Palya,,1,57745,38197,66.2,2,G. Venkatai Gowda,IND,19132,H. Nagappa,INC,19065,,,,67,0.18,TCPD 1951-62,official
+AC-MY-1962-192,MY,Mysore,1962,2,0,192,Bannur,,1,50431,27117,53.8,2,S. Siddaiah,PSP,13849,T. P. Boraiah,INC,13268,,,,581,2.14,TCPD 1951-62,official
+AC-MY-1962-193,MY,Mysore,1962,2,0,193,Kollegal,Scheduled Castes,1,49715,21188,42.6,6,B. Basaviah,INC,12721,M. Puttaswamy,PSP,4729,C. Ranganathiah,CPI,1554,7992,37.72,TCPD 1951-62,official
+AC-MY-1962-194,MY,Mysore,1962,2,0,194,T Narasipur,,1,51104,32540,63.7,4,M. Rajasekharamurthy,INC,15469,J. B. Mallaradhya,PSP,12300,Y. Ramabai,JS,2936,3169,9.74,TCPD 1951-62,official
+AC-MY-1962-195,MY,Mysore,1962,2,0,195,Mysore City,,1,47493,24023,50.6,9,K. S. Suryanarayana Rao,INC,7571,Sreekantasharma,SOC,4007,B. A. Belliapa,CPI,3723,3564,14.84,TCPD 1951-62,official
+AC-MY-1962-196,MY,Mysore,1962,2,0,196,Mysore City North,,1,43889,23353,53.2,9,B. K. Puttiah,PSP,8546,M. J. Mohamad Yakub,INC,5018,A. Mohammad Sait,IND,3668,3528,15.11,TCPD 1951-62,official
+AC-MY-1962-197,MY,Mysore,1962,2,0,197,Mysore,,1,58116,31973,55.0,4,K. Puttaswamy,INC,17946,T. V. Srinivasa Rao,PSP,7191,H. D. Shivalinge Gowda,IND,3433,10755,33.64,TCPD 1951-62,official
+AC-MY-1962-198,MY,Mysore,1962,2,0,198,Nanjangud,,1,50782,28921,57.0,3,N. Rachaiah,INC,14855,L. Srikantaiah,IND,12070,N. S. Raja Iyengar,IND,1996,2785,9.63,TCPD 1951-62,official
+AC-MY-1962-199,MY,Mysore,1962,2,0,199,Biligere,,1,46746,18973,40.6,4,D. M. Siddaiah,INC,15417,C. Devaiah,IND,2053,G. Puttanna,IND,956,13364,70.44,TCPD 1951-62,official
+AC-MY-1962-200,MY,Mysore,1962,2,0,200,Santhemarahalli,Scheduled Castes,1,49164,31500,64.1,3,B. Rachaiah,INC,16796,B. Basaviah,PSP,14240,T. N. Rachaiah,IND,464,2556,8.11,TCPD 1951-62,official
+AC-MY-1962-201,MY,Mysore,1962,2,0,201,Chamarajanagar,,1,51252,34038,66.4,2,M. C. Basappa,INC,18783,U. M. Madappa,PSP,15255,,,,3528,10.36,TCPD 1951-62,official
+AC-MY-1962-202,MY,Mysore,1962,2,0,202,Gundlupet,,1,59147,42775,72.3,2,K. S. Nagarathnamma,IND,22765,H. K. Shivarudrappa,INC,20010,,,,2755,6.44,TCPD 1951-62,official
+AC-MY-1962-203,MY,Mysore,1962,2,0,203,Heggadadevanakote,Scheduled Castes,1,56738,31303,55.2,3,R. Peeranna,SWA,14788,N. Rachaiah,INC,9942,B. Rachappa,IND,6573,4846,15.48,TCPD 1951-62,official
+AC-MY-1962-204,MY,Mysore,1962,2,0,204,Hunsur,,1,58440,,,1,D. Devaraj Urs,INC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-MY-1962-205,MY,Mysore,1962,2,0,205,Krishnarajanagar,,1,59051,39533,67.0,2,K. S. Gowdaiah,IND,20976,H. M. Channabasappa,INC,18557,,,,2419,6.12,TCPD 1951-62,official
+AC-MY-1962-206,MY,Mysore,1962,2,0,206,Periyapatna,,1,58291,30302,52.0,2,K. M. Devayya,INC,16359,T. Venkataram,SWA,13943,,,,2416,7.97,TCPD 1951-62,official
+AC-MY-1962-207,MY,Mysore,1962,2,0,207,Virajpet,,1,53859,30251,56.2,5,A. P. Appanna,INC,15292,Checkera B. Muthanna,IND,6973,I. R. Asranna,CPI,3658,8319,27.5,TCPD 1951-62,official
+AC-MY-1962-208,MY,Mysore,1962,2,0,208,Mercara,,1,62567,40517,64.8,5,K. Mallappa,INC,19914,B. D. Appaiah,SWA,9969,B. N. Kuttappa,CPI,8062,9945,24.55,TCPD 1951-62,official
+AC-MY-1962-028,MY,Mysore,1963,,1,28,Bijapur,,1,50357,26323,52.3,3,S. B. Vastrad,INC,15185,S. B. K. Nagur,IND,9025,N. M. Balasing,IND,2113,6160,23.4,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MY-1962-069,MY,Mysore,1963,,1,69,Dharwar,,1,47714,24836,52.0,4,S. V. P. Agnihotri,INC,12859,S. S. Shettar,IND,6742,A. A. Mangalgatti,IND,3480,6117,24.63,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MY-1962-136,MY,Mysore,1963,,1,136,Turuvekere,,1,49618,33527,67.6,2,B. Bhybappaji,PSP,20289,B. H. Padmavathi,INC,13238,,,,7051,21.03,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MY-1962-056,MY,Mysore,1964,,1,56,Honawar,,1,58598,21564,36.8,2,R. Hegde,IND,12940,S. V. Naik,PSP,8624,,,,4316,20.01,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MY-1967-018,MY,Mysore,1967,,1,18,Shahpur,,1,64077,38257,59.7,2,B. R. Gouda,INC,23184,A. G. V. Pati,SWA,15073,,,,8111,21.2,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MY-1967-053,MY,Mysore,1967,,1,53,Tiptur,,1,62812,46665,74.3,2,V. L. Sivappa,PSP,26742,T. M. Manjanath,INC,19923,,,,6819,14.61,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MY-1967-001,MY,Mysore,1967,2,0,1,Aurad,,1,67742,45264,66.8,2,M. R. S. Rao,INC,25965,P. G. R. Patil,IND,19299,,,,6666,14.73,Lok Dhaba (ECI),official
+AC-MY-1967-002,MY,Mysore,1967,2,0,2,Bhalki,,1,59103,35309,59.7,2,B. Shivalingappa,INC,23210,B. R. L. Rao,IND,12099,,,,11111,31.47,Lok Dhaba (ECI),official
+AC-MY-1967-003,MY,Mysore,1967,2,0,3,Hulsur,Scheduled Castes,1,57802,24739,42.8,3,P. R. Dhondibha,INC,13220,B. D. Tipkurle,RPI,10785,N. R. N. Rao,IND,734,2435,9.84,Lok Dhaba (ECI),official
+AC-MY-1967-004,MY,Mysore,1967,2,0,4,Bidar,,1,60186,37394,62.1,2,C. Gurupadappa,BJS,21514,M. A. Khan,INC,15880,,,,5634,15.07,Lok Dhaba (ECI),official
+AC-MY-1967-005,MY,Mysore,1967,2,0,5,Humnabad,,1,61970,34877,56.3,4,V. N. Patil,CPI,16019,G. M. Kheny,INC,14488,K. R. G. Rao,PSP,3345,1531,4.39,Lok Dhaba (ECI),official
+AC-MY-1967-006,MY,Mysore,1967,2,0,6,Basavakalyan,,1,59403,36127,60.8,4,S. Sanganbasappa,IND,16115,B. Anandrao,IND,10233,A. Vaijnath,INC,7887,5882,16.28,Lok Dhaba (ECI),official
+AC-MY-1967-007,MY,Mysore,1967,2,0,7,Chincholi,,1,62199,35268,56.7,3,V. P. Basappa,INC,31030,R. R. J. Rao,SWA,3617,S. Sharnappa,IND,621,27413,77.73,Lok Dhaba (ECI),official
+AC-MY-1967-008,MY,Mysore,1967,2,0,8,Kamalapur,,1,53819,27362,50.8,3,L. Chandrashekhar,INC,12682,S. Shankershetty,IND,8801,H. Sharnappa,SSP,5879,3881,14.18,Lok Dhaba (ECI),official
+AC-MY-1967-009,MY,Mysore,1967,2,0,9,Aland,,1,54916,31452,57.3,2,D. R. B. Rao,PSP,15916,A. R. B. Rao,INC,15536,,,,380,1.21,Lok Dhaba (ECI),official
+AC-MY-1967-010,MY,Mysore,1967,2,0,10,Gulbarga,,1,66698,32793,49.2,3,M. A. M. Ali,INC,17694,G. Namoshi,CPM,13075,M. Shivalingayya,BJS,2024,4619,14.09,Lok Dhaba (ECI),official
+AC-MY-1967-011,MY,Mysore,1967,2,0,11,Afzalpur,,1,58492,27381,46.8,2,N. S. Patil,INC,19761,G. A. R. Basappa,IND,7620,,,,12141,44.34,Lok Dhaba (ECI),official
+AC-MY-1967-012,MY,Mysore,1967,2,0,12,Kalgi,,1,61972,21622,34.9,3,K. R. Mallappa,INC,16533,A. Rao,SWA,4223,V. Channamallappa,SSP,866,12310,56.93,Lok Dhaba (ECI),official
+AC-MY-1967-013,MY,Mysore,1967,2,0,13,Chitapur,,1,58690,28592,48.7,4,R. Nagappa,INC,17088,P. Ramreddy,SWA,8867,S. Fakirappa,CPI,2433,8221,28.75,Lok Dhaba (ECI),official
+AC-MY-1967-014,MY,Mysore,1967,2,0,14,Serum,Scheduled Castes,1,50529,26161,51.8,3,J. S. Papaiah,SWA,13173,G. Tippanna,INC,11943,L. R. Lakkappa,RPI,1045,1230,4.7,Lok Dhaba (ECI),official
+AC-MY-1967-015,MY,Mysore,1967,2,0,15,Jevargi,,1,60962,29854,49.0,3,S. Siddramgouda,SWA,16340,N. Sharnappa,INC,10881,D. Anantrao,CPI,2633,5459,18.29,Lok Dhaba (ECI),official
+AC-MY-1967-016,MY,Mysore,1967,2,0,16,Gurumitkal,Scheduled Castes,1,69649,27327,39.2,2,N. Yenkappa,INC,14127,S. Bhimappa,SWA,13200,,,,927,3.39,Lok Dhaba (ECI),official
+AC-MY-1967-017,MY,Mysore,1967,2,0,17,Yadgir,,1,67833,42368,62.5,2,V. R. Rachangouda,IND,23318,K. R. Nadgouda,INC,19050,,,,4268,10.07,Lok Dhaba (ECI),official
+AC-MY-1967-018,MY,Mysore,1967,2,0,18,Shahpur,,1,64077,35228,55.0,2,R. V. N. R. K. Naik,SWA,17864,B. Rayappagouda,INC,17364,,,,500,1.42,Lok Dhaba (ECI),official
+AC-MY-1967-019,MY,Mysore,1967,2,0,19,Shorapur,,1,62110,24622,39.6,2,R. P. N. R. K. Naik,INC,20117,A. Wahed,IND,4505,,,,15612,63.41,Lok Dhaba (ECI),official
+AC-MY-1967-020,MY,Mysore,1967,2,0,20,Deodurg,,1,61678,29931,48.5,2,S. P. B. Patil,SWA,19074,Sharnappa,INC,10857,,,,8217,27.45,Lok Dhaba (ECI),official
+AC-MY-1967-021,MY,Mysore,1967,2,0,21,Raichur,,1,65308,23145,35.4,5,M. N. Basappa,SSP,14637,M. G. Mohiuddin,INC,5463,R. Rao,BJS,2034,9174,39.64,Lok Dhaba (ECI),official
+AC-MY-1967-022,MY,Mysore,1967,2,0,22,Kalmala,Scheduled Castes,1,52482,9793,18.7,3,N. Seshappa,INC,6001,B. Kristappa,IND,2690,N. Narasappa,IND,1102,3311,33.81,Lok Dhaba (ECI),official
+AC-MY-1967-023,MY,Mysore,1967,2,0,23,Manvi,,1,60111,24792,41.2,2,B. Sharanabasawaraj,INC,15032,C. B. Bettadur,IND,9760,,,,5272,21.26,Lok Dhaba (ECI),official
+AC-MY-1967-024,MY,Mysore,1967,2,0,24,Lingsugur,,1,60769,29597,48.7,2,K. S. Paranagouda,INC,20024,R. K. N. V. Naik,SWA,9573,,,,10451,35.31,Lok Dhaba (ECI),official
+AC-MY-1967-025,MY,Mysore,1967,2,0,25,Sindhnoor,,1,55807,36325,65.1,2,A. Channanagowda,IND,23389,B. R. Basangouda,INC,12936,,,,10453,28.78,Lok Dhaba (ECI),official
+AC-MY-1967-026,MY,Mysore,1967,2,0,26,Kushtagi,,1,63359,33635,53.1,2,P. Eshwarappa,INC,17485,V. Rajappayya,IND,16150,,,,1335,3.97,Lok Dhaba (ECI),official
+AC-MY-1967-027,MY,Mysore,1967,2,0,27,Yelburga,,1,67607,39174,57.9,3,C. Gouda,INC,24256,Veerabahadrappa,IND,14126,A. Khaji,IND,792,10130,25.86,Lok Dhaba (ECI),official
+AC-MY-1967-028,MY,Mysore,1967,2,0,28,Gangavathi,,1,71117,36235,51.0,2,T. D. Raya,INC,22014,H. R. Rao,IND,14221,,,,7793,21.51,Lok Dhaba (ECI),official
+AC-MY-1967-029,MY,Mysore,1967,2,0,29,Koppal,,1,65715,36768,56.0,2,Virupaxgouda,INC,18770,Shankragoudaru,IND,17998,,,,772,2.1,Lok Dhaba (ECI),official
+AC-MY-1967-030,MY,Mysore,1967,2,0,30,Siruguppa,,1,58968,41052,69.6,2,M. D. Gowd,INC,22563,B. E. Ramaiah,SWA,18489,,,,4074,9.92,Lok Dhaba (ECI),official
+AC-MY-1967-031,MY,Mysore,1967,2,0,31,Kurugodu,,1,57372,39345,68.6,2,A. Karibasappa,INC,24892,C. M. Revanasiddaiah,SWA,14453,,,,10439,26.53,Lok Dhaba (ECI),official
+AC-MY-1967-032,MY,Mysore,1967,2,0,32,Bellary,,1,69539,43219,62.1,4,V. Nagappa,SWA,27052,T. G. Sathyanarayan,INC,11963,A. Maebennur,PFR,2822,15089,34.91,Lok Dhaba (ECI),official
+AC-MY-1967-033,MY,Mysore,1967,2,0,33,Hospet,,1,67576,33964,50.3,3,R. N. Gouda,INC,19718,P. Naglingaiah,IND,12736,K. J. Ambanna,IND,1510,6982,20.56,Lok Dhaba (ECI),official
+AC-MY-1967-034,MY,Mysore,1967,2,0,34,Sandur,,1,56684,,,1,M. Y. Ghorpade,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MY-1967-035,MY,Mysore,1967,2,0,35,Kudligi,,1,64309,42342,65.8,3,M. M. J. Sadyojatha,INC,24488,T. S. Goud,IND,16840,S. Virupakshappa,PSP,1014,7648,18.06,Lok Dhaba (ECI),official
+AC-MY-1967-036,MY,Mysore,1967,2,0,36,Hadagalli,,1,66557,45025,67.7,2,N. M. K. Sogi,INC,27462,C. Andanappa,PSP,17563,,,,9899,21.99,Lok Dhaba (ECI),official
+AC-MY-1967-037,MY,Mysore,1967,2,0,37,Harpanahalli,Scheduled Castes,1,69971,36917,52.8,2,Y. Nayak,INC,22201,V. Shivanna,IND,14716,,,,7485,20.28,Lok Dhaba (ECI),official
+AC-MY-1967-038,MY,Mysore,1967,2,0,38,Harihar,,1,59595,44698,75.0,2,H. Siddaveerappa,IND,22601,G. Veerappa,INC,22097,,,,504,1.13,Lok Dhaba (ECI),official
+AC-MY-1967-039,MY,Mysore,1967,2,0,39,Davangere,,1,67578,41760,61.8,7,K. Basappa,INC,17809,C. K. Murthy,PSP,14351,M. C. Narasimhan,IND,8218,3458,8.28,Lok Dhaba (ECI),official
+AC-MY-1967-040,MY,Mysore,1967,2,0,40,Bharmasagara,Scheduled Castes,1,58107,33864,58.3,2,G. Duggappa,IND,18617,M. N. K. Singh,INC,15247,,,,3370,9.95,Lok Dhaba (ECI),official
+AC-MY-1967-041,MY,Mysore,1967,2,0,41,Chitradurga,,1,61380,41906,68.3,3,H. C. Boraiah,INC,23906,V. T. R. Reddy,PSP,16970,T. A. Reddy,IND,1030,6936,16.55,Lok Dhaba (ECI),official
+AC-MY-1967-042,MY,Mysore,1967,2,0,42,Jagalur,,1,65825,47255,71.8,2,J. R. Halsaswamy,INC,27787,T. Thoriyappa,PSP,19468,,,,8319,17.6,Lok Dhaba (ECI),official
+AC-MY-1967-043,MY,Mysore,1967,2,0,43,Molakalmuru,,1,62382,38849,62.3,3,S. H. Basanna,INC,20801,K. B. Obaiah,PSP,17388,C. L. Reddy,IND,660,3413,8.79,Lok Dhaba (ECI),official
+AC-MY-1967-044,MY,Mysore,1967,2,0,44,Challakere,,1,60649,43653,72.0,4,B. L. Gowda,INC,22194,G. V. Anjanappa,PSP,18609,K. S. Eswaraiah,IND,2498,3585,8.21,Lok Dhaba (ECI),official
+AC-MY-1967-045,MY,Mysore,1967,2,0,45,Hiriyur,Scheduled Castes,1,64406,32968,51.2,3,D. Manjunath,INC,17034,Yellabovi,IND,14882,H. C. Keshavan,RPI,1052,2152,6.53,Lok Dhaba (ECI),official
+AC-MY-1967-046,MY,Mysore,1967,2,0,46,Holalkere,,1,60517,41071,67.9,5,B. Parameswarappa,SWA,18261,G. Sivappa,INC,10701,C. Malesiddappa,IND,6936,7560,18.41,Lok Dhaba (ECI),official
+AC-MY-1967-047,MY,Mysore,1967,2,0,47,Hosadurga,,1,62486,39938,63.9,2,M. Ramappa,INC,22157,M. V. Rudrappa,PSP,17781,,,,4376,10.96,Lok Dhaba (ECI),official
+AC-MY-1967-048,MY,Mysore,1967,2,0,48,Pavagada,Scheduled Castes,1,67150,36126,53.8,3,P. Anjinappa,INC,19321,Ramappa,IND,15889,S. Anjaiah,IND,916,3432,9.5,Lok Dhaba (ECI),official
+AC-MY-1967-049,MY,Mysore,1967,2,0,49,Sira,,1,59850,36631,61.2,5,B. N. Ramegowda,INC,16356,B. Puttakamaiah,IND,7242,C. J. Muckannappa,IND,5464,9114,24.88,Lok Dhaba (ECI),official
+AC-MY-1967-050,MY,Mysore,1967,2,0,50,Kallamballa,,1,56763,32553,57.4,4,B. Ganganna,INC,16176,G. Marulappa,IND,8095,H. P. Mruthunjaya Aradhya,IND,4721,8081,24.82,Lok Dhaba (ECI),official
+AC-MY-1967-051,MY,Mysore,1967,2,0,51,Gubbi,,1,58803,33891,57.6,4,Chikkegowda,INC,11962,B. G. Bhagavan,PSP,11311,R. Narasimhiah,SWA,5778,651,1.92,Lok Dhaba (ECI),official
+AC-MY-1967-052,MY,Mysore,1967,2,0,52,Chiknayakanahalli,,1,56066,36517,65.1,3,C. K. R. Setty,PSP,17220,C. H. Lingadevaru,INC,16852,C. S. A. Mitra,IND,2445,368,1.01,Lok Dhaba (ECI),official
+AC-MY-1967-053,MY,Mysore,1967,2,0,53,Tiptur,,1,62812,41165,65.5,4,M. S. Neelakantaswamy,INC,19056,V. L. Shivappa,IND,11699,K. P. Revannasiddappa,PSP,6991,7357,17.87,Lok Dhaba (ECI),official
+AC-MY-1967-054,MY,Mysore,1967,2,0,54,Turavekere,,1,56889,38917,68.4,3,M. N. Ramanna,INC,18022,B. Byrappaji,PSP,17065,D. Shivanagowda,IND,3830,957,2.46,Lok Dhaba (ECI),official
+AC-MY-1967-055,MY,Mysore,1967,2,0,55,Kunigal,,1,48925,31205,63.8,3,G. Thammanna,INC,16930,Andanaiah,PSP,11238,T. N. Mudalagirigowda,IND,3037,5692,18.24,Lok Dhaba (ECI),official
+AC-MY-1967-056,MY,Mysore,1967,2,0,56,Huliyurdurga,,1,52107,33555,64.4,3,N. Huchamastigowda,IND,15126,D. T. Mayanna,INC,15050,Y. K. Ramaiah,IND,3379,76,0.23,Lok Dhaba (ECI),official
+AC-MY-1967-057,MY,Mysore,1967,2,0,57,Gulur,Scheduled Castes,1,57308,25793,45.0,6,G. Bovi,PSP,11903,S. Chikkasiddaiah,INC,7531,L. Lingaiah,IND,3582,4372,16.95,Lok Dhaba (ECI),official
+AC-MY-1967-058,MY,Mysore,1967,2,0,58,Tumkur,,1,53702,23306,43.4,3,B. P. Gangadhar,PSP,10509,G. C. Bhageerathamma,INC,7936,K. Mallanna,IND,4861,2573,11.04,Lok Dhaba (ECI),official
+AC-MY-1967-059,MY,Mysore,1967,2,0,59,Koratagere,,1,66962,31280,46.7,3,T. S. Sivanna,INC,15938,V. A. Reddy,IND,7938,T. R. Channappa,PSP,7404,8000,25.58,Lok Dhaba (ECI),official
+AC-MY-1967-060,MY,Mysore,1967,2,0,60,Madhugiri,,1,59067,29327,49.6,3,G. T. G. Reddy,INC,17183,T. H. Hanumantharayappa,IND,7083,B. Rangaiah,IND,5061,10100,34.44,Lok Dhaba (ECI),official
+AC-MY-1967-061,MY,Mysore,1967,2,0,61,Gowribidanur,,1,61799,44557,72.1,2,R. N. Lakshmipathi,IND,23598,K. H. V. Reddi,INC,20959,,,,2639,5.92,Lok Dhaba (ECI),official
+AC-MY-1967-062,MY,Mysore,1967,2,0,62,Chikballapur,,1,63282,38030,60.1,4,K. M. Puttaswamy,INC,16302,K. Venkatakrishnappa,IND,12984,A. B. Krishnappa,IND,7001,3318,8.72,Lok Dhaba (ECI),official
+AC-MY-1967-063,MY,Mysore,1967,2,0,63,Sidlaghatta,,1,58110,40330,69.4,2,B. Venkatarayappa,INC,21908,G. Papanna,IND,18422,,,,3486,8.64,Lok Dhaba (ECI),official
+AC-MY-1967-064,MY,Mysore,1967,2,0,64,Bagepalli,Scheduled Castes,1,70561,31995,45.3,4,A. Muniyappa,INC,16517,N. Adinarayana,CPM,9408,T. Thirumalaiah,IND,4987,7109,22.22,Lok Dhaba (ECI),official
+AC-MY-1967-065,MY,Mysore,1967,2,0,65,Chintamani,,1,67024,49680,74.1,2,T. K. G. Reddy,IND,29975,M. C. A. Reddy,INC,19705,,,,10270,20.67,Lok Dhaba (ECI),official
+AC-MY-1967-066,MY,Mysore,1967,2,0,66,Srinivasapur,,1,62015,34895,56.3,2,B. L. Narayanswamy,IND,18801,S. B. Reddy,INC,16094,,,,2707,7.76,Lok Dhaba (ECI),official
+AC-MY-1967-067,MY,Mysore,1967,2,0,67,Mulbagal,Scheduled Castes,1,66023,26155,39.6,3,T. Channaiah,INC,13917,P. Muniyappa,IND,11581,M. Venkatappa,IND,657,2336,8.93,Lok Dhaba (ECI),official
+AC-MY-1967-068,MY,Mysore,1967,2,0,68,Kolar Gold Fields,Scheduled Castes,1,49840,35285,70.8,2,S. R. Gopal,INC,20024,C. M. Armugam,RPI,15261,,,,4763,13.5,Lok Dhaba (ECI),official
+AC-MY-1967-069,MY,Mysore,1967,2,0,69,Bethamangala,,1,51711,29902,57.8,2,E. N. Gowda,INC,18059,B. M. S. Gowda,IND,11843,,,,6216,20.79,Lok Dhaba (ECI),official
+AC-MY-1967-070,MY,Mysore,1967,2,0,70,Kolar,,1,54684,29660,54.2,6,P. Venkatagiriyappa,IND,13216,D. A. Rashid,INC,9042,K. S. Gowda,IND,3868,4174,14.07,Lok Dhaba (ECI),official
+AC-MY-1967-071,MY,Mysore,1967,2,0,71,Vemagal,,1,52121,31651,60.7,3,G. N. Gowda,INC,17014,C. B. Gowda,IND,12410,S. R. R. Gowda,IND,2227,4604,14.55,Lok Dhaba (ECI),official
+AC-MY-1967-072,MY,Mysore,1967,2,0,72,Malur,,1,55928,36889,66.0,4,H. C. L. Reddy,INC,26284,M. R. Ramanna,IND,8340,B. Ramappa,IND,1854,17944,48.64,Lok Dhaba (ECI),official
+AC-MY-1967-073,MY,Mysore,1967,2,0,73,Malleswaram,,1,86499,42891,49.6,7,M. S. Krishnan,CPM,12977,T. K. T. Gowda,INC,11641,P. Ramdev,IND,9774,1336,3.11,Lok Dhaba (ECI),official
+AC-MY-1967-074,MY,Mysore,1967,2,0,74,Gandhinagar,,1,68305,33524,49.1,12,N. Hiremath,INC,11638,S. V. Pathi,IND,9238,S. V. K. Rajan,IND,3838,2400,7.16,Lok Dhaba (ECI),official
+AC-MY-1967-075,MY,Mysore,1967,2,0,75,Chickpet,,1,59259,34724,58.6,6,V. Nagaraj,IND,13884,K. M. Naganna,IND,8835,Y. Ramachandra,INC,8390,5049,14.54,Lok Dhaba (ECI),official
+AC-MY-1967-076,MY,Mysore,1967,2,0,76,Chamarajpet,,1,81067,38660,47.7,7,R. D. Sagar,INC,14241,B. K. Krishniah,IND,10590,Krishnamurthy,IND,4969,3651,9.44,Lok Dhaba (ECI),official
+AC-MY-1967-077,MY,Mysore,1967,2,0,77,Fort,,1,67069,34164,50.9,4,T. R. Shamanna,IND,18116,P. N. S. Murthy,INC,7327,M. K. T. Prabhu,IND,5529,10789,31.58,Lok Dhaba (ECI),official
+AC-MY-1967-078,MY,Mysore,1967,2,0,78,Basavanagudi,,1,69099,29646,42.9,8,P. Thimmaiah,IND,10495,M. Krishnappa,INC,9653,B. R. Ramaiah,SWA,3028,842,2.84,Lok Dhaba (ECI),official
+AC-MY-1967-079,MY,Mysore,1967,2,0,79,Shivajinagar,,1,63789,30336,47.6,8,H. R. A. Gaffar,INC,10148,V. Ahmed,SWA,5646,V. Rao,IND,5465,4502,14.84,Lok Dhaba (ECI),official
+AC-MY-1967-080,MY,Mysore,1967,2,0,80,Bharathynagar,,1,64993,32606,50.2,6,M. A. Amalorpavam,INC,10808,D. Poosalingam,IND,10560,D. Bashkaran,IND,4379,248,0.76,Lok Dhaba (ECI),official
+AC-MY-1967-081,MY,Mysore,1967,2,0,81,Shanthinagar,,1,67633,34505,51.0,5,A. Nanjappa,INC,11345,B. Nanjappa,IND,10898,P. K. Ranganathan,IND,6806,447,1.3,Lok Dhaba (ECI),official
+AC-MY-1967-082,MY,Mysore,1967,2,0,82,Yelahanka,,1,54384,32732,60.2,4,B. Narayanaswamappa,IND,16307,K. V. B. Gowda,INC,15046,B. Ramappa,IND,864,1261,3.85,Lok Dhaba (ECI),official
+AC-MY-1967-083,MY,Mysore,1967,2,0,83,Uttarahalli,Scheduled Castes,1,55082,17659,32.1,7,Y. Ramakrishna,INC,11886,C. V. Shamabhovi,IND,1550,H. K. Murthy,IND,1286,10336,58.53,Lok Dhaba (ECI),official
+AC-MY-1967-084,MY,Mysore,1967,2,0,84,Varthur,Scheduled Castes,1,60745,27182,44.8,6,K. Prabhakar,INC,10061,D. Munichinnappa,IND,7282,K. Chickanna,IND,5939,2779,10.22,Lok Dhaba (ECI),official
+AC-MY-1967-085,MY,Mysore,1967,2,0,85,Kanakapura,,1,49756,36654,73.7,2,K. G. Thimmegowda,INC,20115,S. Kariappa,IND,16539,,,,3576,9.76,Lok Dhaba (ECI),official
+AC-MY-1967-086,MY,Mysore,1967,2,0,86,Sathanur,Scheduled Castes,1,50324,29873,59.4,4,H. Puttadasa,IND,13199,S. Honnaiah,INC,12700,K. M. Madiah,IND,2910,499,1.67,Lok Dhaba (ECI),official
+AC-MY-1967-087,MY,Mysore,1967,2,0,87,Channapatna,,1,67164,48868,72.8,3,T. V. Krishnappa,IND,24875,B. J. Lingegowda,INC,22991,B. V. Venkatagirigowda,IND,1002,1884,3.86,Lok Dhaba (ECI),official
+AC-MY-1967-088,MY,Mysore,1967,2,0,88,Ramanagaram,,1,67967,35052,51.6,4,B. R. Dhananjiah,IND,22893,T. V. Ramanna,INC,10151,S. Mahadevappa,IND,1174,12742,36.35,Lok Dhaba (ECI),official
+AC-MY-1967-089,MY,Mysore,1967,2,0,89,Magadi,,1,52599,31204,59.3,4,C. R. R. Gowda,PSP,16738,H. G. Channappa,INC,10562,C. R. Venkatappa,IND,3530,6176,19.79,Lok Dhaba (ECI),official
+AC-MY-1967-090,MY,Mysore,1967,2,0,90,Kudur,,1,51582,28342,55.0,5,S. Siddappa,INC,8892,Thimmappa,PSP,8272,T. D. Maranna,IND,8133,620,2.19,Lok Dhaba (ECI),official
+AC-MY-1967-091,MY,Mysore,1967,2,0,91,Nelamangala,,1,53458,31149,58.3,5,A. Hanumanthappa,INC,17508,H. Maregowda,IND,9911,M. Channappa,IND,2538,7597,24.39,Lok Dhaba (ECI),official
+AC-MY-1967-092,MY,Mysore,1967,2,0,92,Doddaballapura,,1,63838,47267,74.0,3,G. R. Gowda,IND,23376,A. Neelakantaiah,INC,21822,P. Gowda,BJS,2069,1554,3.29,Lok Dhaba (ECI),official
+AC-MY-1967-093,MY,Mysore,1967,2,0,93,Devanahalli,,1,65100,39746,61.0,3,D. S. Gowdh,INC,19439,B. Venkatarayappa,IND,18845,B. Ramappa,IND,1462,594,1.49,Lok Dhaba (ECI),official
+AC-MY-1967-094,MY,Mysore,1967,2,0,94,Hosakote,,1,61614,45821,74.4,5,N. C. Gowda,INC,30530,B. C. Gowda,SWA,13337,B. Ramappa,IND,1146,17193,37.52,Lok Dhaba (ECI),official
+AC-MY-1967-095,MY,Mysore,1967,2,0,95,Anekal,Scheduled Castes,1,61494,22309,36.3,4,R. Muniswamiah,INC,12651,B. Munivenkatappa,IND,6529,Kaverappa,IND,1856,6122,27.44,Lok Dhaba (ECI),official
+AC-MY-1967-096,MY,Mysore,1967,2,0,96,Nagamangala,,1,63041,42418,67.3,3,K. S Gowda,INC,24428,T. N. Madappagowda,IND,16219,Challapeddamalakondaiah,IND,1771,8209,19.35,Lok Dhaba (ECI),official
+AC-MY-1967-097,MY,Mysore,1967,2,0,97,Maddur,,1,65338,52051,79.7,3,M. M. Gowda,INC,27148,S. M. Krishna,PSP,22714,Challavenkateshu,IND,2189,4434,8.52,Lok Dhaba (ECI),official
+AC-MY-1967-098,MY,Mysore,1967,2,0,98,Kirugavalu,,1,54891,39416,71.8,2,G. Madegowda,INC,27377,H. K. V. Gowdh,IND,12039,,,,15338,38.91,Lok Dhaba (ECI),official
+AC-MY-1967-099,MY,Mysore,1967,2,0,99,Malavalli,Scheduled Castes,1,59845,32122,53.7,6,M. Mallikarjunaswamy,INC,21077,M. Mahadevaswamy,PSP,7316,N. M. Kempaiah,RPI,1273,13761,42.84,Lok Dhaba (ECI),official
+AC-MY-1967-100,MY,Mysore,1967,2,0,100,Mandya,,1,68840,47561,69.1,2,Nagappa,INC,25462,K. Chikkalingaiah,IND,22099,,,,3363,7.07,Lok Dhaba (ECI),official
+AC-MY-1967-101,MY,Mysore,1967,2,0,101,Srirangapatna,,1,69646,41660,59.8,4,B. Doddaboregowda,IND,13883,A. C. Srikantaiah,INC,13794,A. S. Bandisiddegowda,IND,9651,89,0.21,Lok Dhaba (ECI),official
+AC-MY-1967-102,MY,Mysore,1967,2,0,102,Pandavapura,,1,61709,37293,60.4,3,N. A. Channegowda,IND,19460,D. Halagegowda,INC,15599,Challakondiah,IND,2234,3861,10.35,Lok Dhaba (ECI),official
+AC-MY-1967-103,MY,Mysore,1967,2,0,103,Krishnarajapet,,1,60205,40336,67.0,3,M. K. Bommegowda,IND,28512,S. M. Lingappa,INC,11048,C. Kondaiah,IND,776,17464,43.3,Lok Dhaba (ECI),official
+AC-MY-1967-104,MY,Mysore,1967,2,0,104,Hanur,,1,53240,44052,82.7,2,H. Nagappa,INC,22939,G. Venkategowda,IND,21113,,,,1826,4.15,Lok Dhaba (ECI),official
+AC-MY-1967-105,MY,Mysore,1967,2,0,105,Kollegal,Scheduled Castes,1,66232,33108,50.0,4,B. Basavaiah,INC,16893,M. Siddamadiah,IND,14097,M. R. Rajarathnam,IND,1104,2796,8.45,Lok Dhaba (ECI),official
+AC-MY-1967-106,MY,Mysore,1967,2,0,106,Bannur,,1,55076,39051,70.9,4,T. P. Boraiah,IND,16360,S. Siddiah,INC,11950,K. M. C. Naika,SWA,8573,4410,11.29,Lok Dhaba (ECI),official
+AC-MY-1967-107,MY,Mysore,1967,2,0,107,T Narasipur,,1,58831,37292,63.4,3,R. Murthy,INC,21455,K. K. Gowda,IND,13339,Y. Ramabai,BJS,2498,8116,21.76,Lok Dhaba (ECI),official
+AC-MY-1967-108,MY,Mysore,1967,2,0,108,Krishnaraja,,1,62896,27149,43.2,6,S. Channaiah,IND,9041,B. N. Swamy,INC,6940,S. Sharma,SSP,5649,2101,7.74,Lok Dhaba (ECI),official
+AC-MY-1967-109,MY,Mysore,1967,2,0,109,Narasimharaja,,1,58514,29331,50.1,6,A. Sait,SSP,13166,B. K. Puttaiah,PSP,10123,M. J. M. Yakoob,INC,3373,3043,10.37,Lok Dhaba (ECI),official
+AC-MY-1967-110,MY,Mysore,1967,2,0,110,Chamundeshwari,,1,57644,27049,46.9,3,K. Puttaswamy,INC,15721,M. N. Thimmaiah,PSP,9540,Dr. J. M. Raman,BJS,1788,6181,22.85,Lok Dhaba (ECI),official
+AC-MY-1967-111,MY,Mysore,1967,2,0,111,Nanjangud,,1,53797,30683,57.0,6,L. Srikantaiah,IND,12787,N. Rachiah,INC,8695,B. N. S. Aradhya,SWA,6513,4092,13.34,Lok Dhaba (ECI),official
+AC-MY-1967-112,MY,Mysore,1967,2,0,112,Biligere,,1,56256,32544,57.9,3,D. M. Siddiah,INC,14793,N. S. Gurusiddappa,IND,11975,M. Krishnaiah,IND,5776,2818,8.66,Lok Dhaba (ECI),official
+AC-MY-1967-113,MY,Mysore,1967,2,0,113,Santhemarahalli,Scheduled Castes,1,51099,32851,64.3,5,B. Rachaiah,INC,24082,L. H. Siddaiah,IND,4861,M. Madiah,IND,1472,19221,58.51,Lok Dhaba (ECI),official
+AC-MY-1967-114,MY,Mysore,1967,2,0,114,Chamarajanagar,,1,54974,37871,68.9,4,S. Puttaswamy,IND,17948,M. C. Basappa,INC,16686,M. Mahadevaiah,BJS,2300,1262,3.33,Lok Dhaba (ECI),official
+AC-MY-1967-115,MY,Mysore,1967,2,0,115,Gundlupet,,1,63773,40133,62.9,2,K. S. Nagarathnamma,INC,30778,K. B. Jayadevappa,IND,9355,,,,21423,53.38,Lok Dhaba (ECI),official
+AC-MY-1967-116,MY,Mysore,1967,2,0,116,Heggadadevankote,Scheduled Castes,1,53175,30437,57.2,3,R. Peeranna,INC,20689,H. B. Chaluviah,IND,6732,M. Shivanna,SSP,3016,13957,45.86,Lok Dhaba (ECI),official
+AC-MY-1967-117,MY,Mysore,1967,2,0,117,Hunsur,,1,62409,39911,64.0,3,D. V. Devaraj,INC,23420,Thimmappa,IND,15583,H. R. S. Setty,BJS,908,7837,19.64,Lok Dhaba (ECI),official
+AC-MY-1967-118,MY,Mysore,1967,2,0,118,Krishnarajanagar,,1,55327,35123,63.5,6,M. Basavaraju,IND,10418,S. H. R. Gowda,IND,6983,K. S. Gowdaiah,INC,6471,3435,9.78,Lok Dhaba (ECI),official
+AC-MY-1967-119,MY,Mysore,1967,2,0,119,Periyapatna,,1,57413,40382,70.3,2,H. M. Channabasappa,IND,31287,K. P. Kariyappa,INC,9095,,,,22192,54.96,Lok Dhaba (ECI),official
+AC-MY-1967-120,MY,Mysore,1967,2,0,120,Virajpet,Scheduled Tribes,1,48366,27572,57.0,2,N. L. Naik,BJS,14444,A. N. Belli,INC,13128,,,,1316,4.77,Lok Dhaba (ECI),official
+AC-MY-1967-121,MY,Mysore,1967,2,0,121,Mercara,,1,53212,32543,61.2,6,A. P. Appanna,INC,12977,M. C. Nanayya,IND,6766,Y. T. Aiyappa,CPI,6072,6211,19.09,Lok Dhaba (ECI),official
+AC-MY-1967-122,MY,Mysore,1967,2,0,122,Somwarpet,,1,51512,35580,69.1,2,G. M. Manjanathaya,SWA,19379,C. K. Kalappa,INC,16201,,,,3178,8.93,Lok Dhaba (ECI),official
+AC-MY-1967-123,MY,Mysore,1967,2,0,123,Belur,Scheduled Castes,1,49410,21164,42.8,3,S. H. Puttarangnath,SWA,13478,B. H. Lakshmanaiah,INC,6887,Kalasaiah,BJS,799,6591,31.14,Lok Dhaba (ECI),official
+AC-MY-1967-124,MY,Mysore,1967,2,0,124,Arsikere,,1,62060,40871,65.9,3,G. Channabasappa,INC,22847,H. S. Siddappa,SWA,15942,K. N. D. Setty,BJS,2082,6905,16.89,Lok Dhaba (ECI),official
+AC-MY-1967-125,MY,Mysore,1967,2,0,125,Gandasi,,1,57253,30092,52.6,3,B. Nanjappa,INC,12971,H. R. K. Murthy,PSP,11505,S. K. S. S. Gowda,IND,5616,1466,4.87,Lok Dhaba (ECI),official
+AC-MY-1967-126,MY,Mysore,1967,2,0,126,Sravanabelagola,,1,67562,47435,70.2,2,S. Shivappa,PSP,30637,H. C. Srikantaiah,INC,16798,,,,13839,29.17,Lok Dhaba (ECI),official
+AC-MY-1967-127,MY,Mysore,1967,2,0,127,Holenarsipur,,1,59116,34834,58.9,3,H. D. Devegowda,IND,20594,H. D. Doddegowda,INC,12191,K. J. Kalegowda,IND,2049,8403,24.12,Lok Dhaba (ECI),official
+AC-MY-1967-128,MY,Mysore,1967,2,0,128,Arkalgud,,1,53780,35465,65.9,2,H. N. Nanjegowda,SWA,22876,G. A. T. Gowda,INC,12589,,,,10287,29.01,Lok Dhaba (ECI),official
+AC-MY-1967-129,MY,Mysore,1967,2,0,129,Hassan,,1,61208,36902,60.3,3,H. B. Jwalaniah,SWA,18212,L. T. Karle,INC,17933,S. S. Ram,BJS,757,279,0.76,Lok Dhaba (ECI),official
+AC-MY-1967-130,MY,Mysore,1967,2,0,130,Sakleshpur,,1,58449,42943,73.5,2,K. P. Chikkegowda,SWA,22650,B. G. Gurappa,INC,20293,,,,2357,5.49,Lok Dhaba (ECI),official
+AC-MY-1967-131,MY,Mysore,1967,2,0,131,Sullia,Scheduled Castes,1,55952,33356,59.6,3,A. Ramachandra,SWA,15487,K. B. Naika,INC,15247,K. B. Mohandas,IND,2622,240,0.72,Lok Dhaba (ECI),official
+AC-MY-1967-132,MY,Mysore,1967,2,0,132,Puttur,,1,66844,44545,66.6,4,V. Shetty,INC,21534,R. Bhat,BJS,14102,K. D. Shetty,IND,6463,7432,16.68,Lok Dhaba (ECI),official
+AC-MY-1967-133,MY,Mysore,1967,2,0,133,Belthangady,,1,53223,33237,62.5,4,B. V. Baliga,INC,15476,J. B. Pereira,SWA,7213,K. R. Naika,IND,5345,8263,24.86,Lok Dhaba (ECI),official
+AC-MY-1967-134,MY,Mysore,1967,2,0,134,Buntwal,,1,61546,43107,70.0,4,K. L. Rai,INC,20347,A. Somayaji,IND,10993,M. H. Krishnappa,CPM,9666,9354,21.7,Lok Dhaba (ECI),official
+AC-MY-1967-135,MY,Mysore,1967,2,0,135,Mangalore I,,1,57002,41028,72.0,8,M. S. Nayak,INC,15105,A. R. Ahmed,IND,9099,C. G. Kamath,BJS,7214,6006,14.64,Lok Dhaba (ECI),official
+AC-MY-1967-136,MY,Mysore,1967,2,0,136,Mangalore I I,,1,61519,42355,68.8,4,B. M. Iddinabba,INC,21365,A. K. Shetmy,CPM,14051,H. M. Rai,IND,5647,7314,17.27,Lok Dhaba (ECI),official
+AC-MY-1967-137,MY,Mysore,1967,2,0,137,Surathkal,,1,55502,40676,73.3,2,P. V. Aithala,PSP,25090,K. N. Alva,INC,15586,,,,9504,23.37,Lok Dhaba (ECI),official
+AC-MY-1967-138,MY,Mysore,1967,2,0,138,Kaup,,1,52088,36655,70.4,3,B. B. Shetty,PSP,20956,D. R. Heggade,INC,13771,J. M. L. Prabhu,SWA,1928,7185,19.6,Lok Dhaba (ECI),official
+AC-MY-1967-139,MY,Mysore,1967,2,0,139,Udipi,,1,50976,35192,69.0,6,S. K. Amin,INC,11737,U. S. Nayak,PSP,10611,K. M. Suvarna,IND,8418,1126,3.2,Lok Dhaba (ECI),official
+AC-MY-1967-140,MY,Mysore,1967,2,0,140,Brahmavar,,1,55342,35857,64.8,4,S. J. Shetty,IND,22551,F. X. D. Pinto,INC,9909,B. S. Lewis,PSP,2180,12642,35.26,Lok Dhaba (ECI),official
+AC-MY-1967-141,MY,Mysore,1967,2,0,141,Coondapur,,1,56115,36475,65.0,3,W. F. Fernandes,PSP,18881,M. M. Hegde,INC,16360,S. Adiga,IND,1234,2521,6.91,Lok Dhaba (ECI),official
+AC-MY-1967-142,MY,Mysore,1967,2,0,142,Baindur,,1,73464,38965,53.0,5,S. R. Halsnad,PSP,18700,A. G. Kodgi,INC,14791,J. K. Hegde,SWA,3468,3909,10.03,Lok Dhaba (ECI),official
+AC-MY-1967-143,MY,Mysore,1967,2,0,143,Karkal,,1,54182,35260,65.1,3,B. R. Shetty,BJS,20112,N. Hegde,INC,14548,H. V. Kini,IND,600,5564,15.78,Lok Dhaba (ECI),official
+AC-MY-1967-144,MY,Mysore,1967,2,0,144,Mudabidri,,1,49012,32103,65.5,3,K. R. Shetty,SWA,13940,B. G. Das,INC,12126,S. Aikal,PSP,6037,1814,5.65,Lok Dhaba (ECI),official
+AC-MY-1967-145,MY,Mysore,1967,2,0,145,Sringeri,,1,51763,28347,54.8,3,K. N. V. Gowda,INC,12509,H. V. S. Bhatta,BJS,11062,N. M. Bhide,IND,4776,1447,5.1,Lok Dhaba (ECI),official
+AC-MY-1967-146,MY,Mysore,1967,2,0,146,Mudigere,Scheduled Castes,1,43888,23620,53.8,2,K. H. Ranganath,PSP,12213,G. Puttaswamy,INC,11407,,,,806,3.41,Lok Dhaba (ECI),official
+AC-MY-1967-147,MY,Mysore,1967,2,0,147,Chikmagalur,,1,50869,22408,44.0,2,C. M. S. Sasthri,PSP,12397,B. L. Subbamma,INC,10011,,,,2386,10.65,Lok Dhaba (ECI),official
+AC-MY-1967-148,MY,Mysore,1967,2,0,148,Birur,,1,48882,29266,59.9,3,M. Mallappa,IND,13866,D. H. Rudrappa,INC,11737,K. C. Sannegowda,PSP,3663,2129,7.27,Lok Dhaba (ECI),official
+AC-MY-1967-149,MY,Mysore,1967,2,0,149,Kadur,,1,51181,31486,61.5,2,K. M. Thammaiah,PSP,18663,Y. M. Gangadharappa,INC,12823,,,,5840,18.55,Lok Dhaba (ECI),official
+AC-MY-1967-150,MY,Mysore,1967,2,0,150,Tarikere,,1,53775,36310,67.5,3,H. Shivanna,PSP,22107,T. R. Parameshwaraiah,INC,12261,K. Siddachar,IND,1942,9846,27.12,Lok Dhaba (ECI),official
+AC-MY-1967-151,MY,Mysore,1967,2,0,151,Channagiri,,1,65400,43199,66.0,2,N. G. Halappa,SSP,27077,K. Rudrappa,INC,16122,,,,10955,25.36,Lok Dhaba (ECI),official
+AC-MY-1967-152,MY,Mysore,1967,2,0,152,Bhadravathi,,1,67245,39708,59.0,5,A. K. Anvar,PSP,15862,D. R. Gurushantappa,INC,15380,T. D. Devendrappa,IND,5450,482,1.21,Lok Dhaba (ECI),official
+AC-MY-1967-153,MY,Mysore,1967,2,0,153,Honnali,,1,62457,39245,62.8,3,D. Parameshwarappa,INC,19045,H. B. Kadasiddappa,IND,14960,S. G. Halappa,SSP,5240,4085,10.41,Lok Dhaba (ECI),official
+AC-MY-1967-154,MY,Mysore,1967,2,0,154,Shimoga,,1,72172,39321,54.5,4,A. R. Badrinarayan,INC,18695,Y. R. Parameshwarappa,SSP,11598,B. R. K. Murthy,BJS,7753,7097,18.05,Lok Dhaba (ECI),official
+AC-MY-1967-155,MY,Mysore,1967,2,0,155,Thirthahalli,,1,53686,38225,71.2,2,G. G. Shanthaveri,SSP,21963,B. S. Viswanath,INC,16262,,,,5701,14.91,Lok Dhaba (ECI),official
+AC-MY-1967-156,MY,Mysore,1967,2,0,156,Hosannagar,,1,50613,31317,61.9,7,I. Somasekharappa,INC,14535,B. S. Rao,SSP,12400,Veerabasappa,IND,2613,2135,6.82,Lok Dhaba (ECI),official
+AC-MY-1967-157,MY,Mysore,1967,2,0,157,Sagar,,1,39647,24768,62.5,3,K. H. Sreenivasa,INC,11860,K. Thimmappa,SSP,11111,M. Ganapathi,BJS,1797,749,3.02,Lok Dhaba (ECI),official
+AC-MY-1967-158,MY,Mysore,1967,2,0,158,Sorab,,1,55798,41283,74.0,3,S. Banagarappa,SSP,25724,M. P. Eswarappa,INC,14990,B. Gowda,IND,569,10734,26.0,Lok Dhaba (ECI),official
+AC-MY-1967-159,MY,Mysore,1967,2,0,159,Shikaripur,Scheduled Castes,1,52730,30468,57.8,2,G. Basavannappa,SSP,21241,Veerappa,INC,9227,,,,12014,39.43,Lok Dhaba (ECI),official
+AC-MY-1967-160,MY,Mysore,1967,2,0,160,Sirsi,Scheduled Castes,1,52778,28817,54.6,3,M. H. Jayaprakashanarayan,PSP,11282,R. S. Purushottam,INC,10516,B. U. Buddu,BJS,7019,766,2.66,Lok Dhaba (ECI),official
+AC-MY-1967-161,MY,Mysore,1967,2,0,161,Bhatkal,,1,62501,29755,47.6,3,J. M. Manjanath,PSP,16655,H. R. Suraya,INC,9224,H. A. H. A. Saheb,SWA,3876,7431,24.97,Lok Dhaba (ECI),official
+AC-MY-1967-162,MY,Mysore,1967,2,0,162,Kumta,,1,56610,35407,62.5,3,H. R. Manjanath,IND,25049,M. V. Vimalanand,INC,8957,N. V. Timmappa,IND,1401,16092,45.45,Lok Dhaba (ECI),official
+AC-MY-1967-163,MY,Mysore,1967,2,0,163,Ankola,,1,55307,30936,55.9,4,N. D. Sarveshwar,PSP,14352,A. G. Venkatesh,INC,8418,N. R. Gopala,IND,6323,5934,19.18,Lok Dhaba (ECI),official
+AC-MY-1967-164,MY,Mysore,1967,2,0,164,Karwar,,1,57518,36838,64.0,2,K. B. Purso,IND,23079,G. S. Dattatraya,INC,13759,,,,9320,25.3,Lok Dhaba (ECI),official
+AC-MY-1967-165,MY,Mysore,1967,2,0,165,Haliyal,,1,57793,34512,59.7,4,H. R. Mableshwar,INC,17410,P. V. R. Bheemaraya,IND,8664,N. P. Santappa,SWA,7064,8746,25.34,Lok Dhaba (ECI),official
+AC-MY-1967-166,MY,Mysore,1967,2,0,166,Dharwar Rural,,1,54213,31424,58.0,2,A. S. Vishwanathaprasad,INC,22267,S. V. Veerabasayyaswami,SWA,9157,,,,13110,41.72,Lok Dhaba (ECI),official
+AC-MY-1967-167,MY,Mysore,1967,2,0,167,Dharwar,,1,48117,28388,59.0,3,D. K. Mahaboobsab,INC,15325,S. B. Y. Laxman,BJS,11786,V. K. Javali,IND,1277,3539,12.47,Lok Dhaba (ECI),official
+AC-MY-1967-168,MY,Mysore,1967,2,0,168,Hubli,,1,57321,34170,59.6,7,S. S. Shankarappa,BJS,14898,H. M. Mirasaheb,INC,9830,M. A. Janglisab,CPI,8012,5068,14.83,Lok Dhaba (ECI),official
+AC-MY-1967-169,MY,Mysore,1967,2,0,169,Hubli Rural,,1,60840,35071,57.6,6,P. M. Ramangouda,INC,22540,K. C. Shiddappa,BJS,8713,D. M. Irappa,IND,1291,13827,39.43,Lok Dhaba (ECI),official
+AC-MY-1967-170,MY,Mysore,1967,2,0,170,Kalghatgi,,1,48900,32358,66.2,2,P. P. Shivanagouda,IND,20188,P. A. Shiddanagouda,INC,12170,,,,8018,24.78,Lok Dhaba (ECI),official
+AC-MY-1967-171,MY,Mysore,1967,2,0,171,Kundgol,,1,49906,32101,64.3,3,B. S. Rayappa,IND,20291,K. T. Kenchappa,INC,9371,P. C. Hanamantagouda,IND,2439,10920,34.02,Lok Dhaba (ECI),official
+AC-MY-1967-172,MY,Mysore,1967,2,0,172,Shiggaon,,1,60889,,,1,S. Nijalingapppa,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MY-1967-173,MY,Mysore,1967,2,0,173,Hangal,,1,58703,37382,63.7,3,P. B. Rudragouda,IND,18742,S. S. Chanabasappa,INC,16781,I. S. Shivaramashastry,BJS,1859,1961,5.25,Lok Dhaba (ECI),official
+AC-MY-1967-174,MY,Mysore,1967,2,0,174,Hirekerup,,1,62562,45494,72.7,2,G. S. Basalingappagouda,INC,30368,B. B. Gadlappa,PSP,15126,,,,15242,33.5,Lok Dhaba (ECI),official
+AC-MY-1967-175,MY,Mysore,1967,2,0,175,Ranebennur,,1,60290,41405,68.7,3,B. N. Lingappa,PSP,25550,M. B. Uliweppa,INC,15262,T. K. Santavva,IND,593,10288,24.85,Lok Dhaba (ECI),official
+AC-MY-1967-176,MY,Mysore,1967,2,0,176,Byadgi,,1,53354,37545,70.4,3,B. M. Gadigeppa,PSP,23055,M. S. Mahadevappa,INC,13928,H. B. Doodaveerayya,IND,562,9127,24.31,Lok Dhaba (ECI),official
+AC-MY-1967-177,MY,Mysore,1967,2,0,177,Haveri,,1,63616,34517,54.3,5,M. B. Veerappa,INC,20494,V. P. Revappa,CPM,11905,M. R. Fakirappa,IND,1471,8589,24.88,Lok Dhaba (ECI),official
+AC-MY-1967-178,MY,Mysore,1967,2,0,178,Shirhatti,,1,62053,46307,74.6,2,K. S. Veeraiah,SWA,23646,M. L. Venkatesh,INC,22661,,,,985,2.13,Lok Dhaba (ECI),official
+AC-MY-1967-179,MY,Mysore,1967,2,0,179,Mundargi,,1,61955,43772,70.7,2,C. C. Mahantayya,INC,26220,P. M. Martandagouda,IND,17552,,,,8668,19.8,Lok Dhaba (ECI),official
+AC-MY-1967-180,MY,Mysore,1967,2,0,180,Gadag,,1,64342,50368,78.3,2,P. K. Hanamantagouda,IND,27759,M. V. Rudrappagouda,INC,22609,,,,5150,10.22,Lok Dhaba (ECI),official
+AC-MY-1967-181,MY,Mysore,1967,2,0,181,Ron,,1,52685,34858,66.2,2,D. A. Jnanappa,INC,21573,P. M. Sanganagouda,IND,13285,,,,8288,23.78,Lok Dhaba (ECI),official
+AC-MY-1967-182,MY,Mysore,1967,2,0,182,Nargund,Scheduled Castes,1,51782,19589,37.8,3,D. R. Veerappa,INC,14402,M. M. Mudakappa,SSP,4714,H. S. Deviningaiah,RPI,473,9688,49.46,Lok Dhaba (ECI),official
+AC-MY-1967-183,MY,Mysore,1967,2,0,183,Navalgund,,1,48471,34800,71.8,3,P. R. Marigouda,INC,25973,B. B. Mallaoppa,IND,7791,K. M. Gurubasappa,BJS,1036,18182,52.25,Lok Dhaba (ECI),official
+AC-MY-1967-184,MY,Mysore,1967,2,0,184,Ramdurg,,1,60411,39675,65.7,4,P. S. Madevappa,INC,26386,H. B. Basappa,IND,11768,R. Narayan,BJS,908,14618,36.84,Lok Dhaba (ECI),official
+AC-MY-1967-185,MY,Mysore,1967,2,0,185,Parasgad,,1,64232,42312,65.9,2,K. H. Veerabhadrappa,INC,21916,P. S. Bindurao,IND,20396,,,,1520,3.59,Lok Dhaba (ECI),official
+AC-MY-1967-186,MY,Mysore,1967,2,0,186,Bailhongal,,1,57174,34270,59.9,2,B. B. Annappa,INC,27656,C. S. Irasangappa,IND,6614,,,,21042,61.4,Lok Dhaba (ECI),official
+AC-MY-1967-187,MY,Mysore,1967,2,0,187,Kittur,,1,59421,35984,60.6,3,S. B. Mallappa,INC,31281,Y. B. Shantalingappa,IND,4357,P. S. Veerangouda,IND,346,26924,74.82,Lok Dhaba (ECI),official
+AC-MY-1967-188,MY,Mysore,1967,2,0,188,Khanapur,,1,61640,44084,71.5,3,S. N. Bhagwantrao,IND,21281,T. K. Ningappa,INC,14490,M. S. Martandrao,IND,8313,6791,15.4,Lok Dhaba (ECI),official
+AC-MY-1967-189,MY,Mysore,1967,2,0,189,Belgaum,,1,64808,52843,81.5,5,S. B. Bhimarao,IND,27818,P. B. Bharmagauda,INC,24224,M. K. Parasharam,IND,582,3594,6.8,Lok Dhaba (ECI),official
+AC-MY-1967-190,MY,Mysore,1967,2,0,190,Uchagaon,,1,55362,38609,69.7,2,N. P. Bharaman,IND,28066,B. B. Peter,INC,10543,,,,17523,45.39,Lok Dhaba (ECI),official
+AC-MY-1967-191,MY,Mysore,1967,2,0,191,Bagewadi,,1,56792,41807,73.6,4,P. C. Lingappa,INC,26092,K. M. Basawani,IND,15005,K. G. Mareppa,IND,481,11087,26.52,Lok Dhaba (ECI),official
+AC-MY-1967-192,MY,Mysore,1967,2,0,192,Gokak,Scheduled Tribes,1,58236,31276,53.7,4,L. S. Naik,INC,17522,P. H. Karaning,IND,7144,P. S. Mallgoud,IND,5990,10378,33.18,Lok Dhaba (ECI),official
+AC-MY-1967-193,MY,Mysore,1967,2,0,193,Arbhavi,,1,59882,29339,49.0,3,A. R. Panchaganvi,INC,18584,A. Y. Siddappa,IND,5708,A. A. Gurlingappa,BJS,5047,12876,43.89,Lok Dhaba (ECI),official
+AC-MY-1967-194,MY,Mysore,1967,2,0,194,Hukeri,,1,53768,30747,57.2,3,Appanngouda,INC,15933,M. S. Shivalingappa,IND,13345,G. B. Ghulappa,IND,1469,2588,8.42,Lok Dhaba (ECI),official
+AC-MY-1967-195,MY,Mysore,1967,2,0,195,Sankehwar,,1,52774,33000,62.5,4,S. D. Kothawale,INC,19828,S. Y. Patil,IND,6063,C. A. Shirkoli,SWA,3915,13765,41.71,Lok Dhaba (ECI),official
+AC-MY-1967-196,MY,Mysore,1967,2,0,196,Nipani,,1,57949,47090,81.3,3,M. G. Krishna,IND,29041,M. S. Yeshwantapa,INC,17575,P. K. Patil,IND,474,11466,24.35,Lok Dhaba (ECI),official
+AC-MY-1967-197,MY,Mysore,1967,2,0,197,Sadalga,,1,58241,42398,72.8,3,P. S. Shiwagauda,INC,25518,U. C. Balapa,IND,14713,C. S. Iarapa,SWA,2167,10805,25.48,Lok Dhaba (ECI),official
+AC-MY-1967-198,MY,Mysore,1967,2,0,198,Chikodi,Scheduled Tribes,1,53675,27317,50.9,3,S. B. Sidray,INC,21455,M. A. Devaray,RPI,4273,H. P. Padmanna,IND,1589,17182,62.9,Lok Dhaba (ECI),official
+AC-MY-1967-199,MY,Mysore,1967,2,0,199,Raibag,,1,63633,38713,60.8,2,P. V. Lakhgaud,INC,31732,N. B. Kamappa,IND,6981,,,,24751,63.93,Lok Dhaba (ECI),official
+AC-MY-1967-200,MY,Mysore,1967,2,0,200,Kagwad,Scheduled Castes,1,57860,23273,40.2,4,B. C. Peeraji,INC,18544,T. S. Pradhani,RPI,3451,H. B. Rama,IND,1018,15093,64.85,Lok Dhaba (ECI),official
+AC-MY-1967-201,MY,Mysore,1967,2,0,201,Athani,,1,63844,36809,57.6,3,P. D. D. Bhojaraj,INC,26018,P. A. Babagouda,IND,7908,N. S. Tammanna,PSP,2883,18110,49.2,Lok Dhaba (ECI),official
+AC-MY-1967-202,MY,Mysore,1967,2,0,202,Jamkhandi,,1,61843,45839,74.1,2,J. B. Danappa,INC,24578,M. M. Shivappa,IND,21261,,,,3317,7.24,Lok Dhaba (ECI),official
+AC-MY-1967-203,MY,Mysore,1967,2,0,203,Bilgi,,1,62702,35913,57.3,4,D. R. Mallappa,INC,26016,T. B. Venkappa,PSP,7844,B. G. Ramappa,BJS,1476,18172,50.6,Lok Dhaba (ECI),official
+AC-MY-1967-204,MY,Mysore,1967,2,0,204,Mudhol,,1,59571,38935,65.4,3,N. K. Pandappa,SWA,20186,N. N. Kallappa,INC,17922,G. H. Gangappa,IND,827,2264,5.81,Lok Dhaba (ECI),official
+AC-MY-1967-205,MY,Mysore,1967,2,0,205,Bagalkot,,1,64117,34282,53.5,6,M. B. Tammanna,INC,19903,M. T. Karabasappa,IND,11537,M. M. Hanamantachrya,IND,1013,8366,24.4,Lok Dhaba (ECI),official
+AC-MY-1967-206,MY,Mysore,1967,2,0,206,Badami,,1,59060,40746,69.0,2,P. K. Mahagundappa,IND,25849,P. V. Hanamantagouda,INC,14897,,,,10952,26.88,Lok Dhaba (ECI),official
+AC-MY-1967-207,MY,Mysore,1967,2,0,207,Guledgud,,1,54124,31897,58.9,2,P. M. Rudrappa,INC,16778,K. S. Ramjeevan,BJS,15119,,,,1659,5.2,Lok Dhaba (ECI),official
+AC-MY-1967-208,MY,Mysore,1967,2,0,208,Hungund,,1,58036,33739,58.1,3,K. S. Rudrappa,INC,23364,N. G. Parayya,IND,9732,B. T. Govindappa,IND,643,13632,40.4,Lok Dhaba (ECI),official
+AC-MY-1967-209,MY,Mysore,1967,2,0,209,Muddebihal,,1,61448,34795,56.6,3,G. S. Mallappa,INC,19452,M. S. Channappa,SWA,14740,M. B. Hanifsab,IND,603,4712,13.54,Lok Dhaba (ECI),official
+AC-MY-1967-210,MY,Mysore,1967,2,0,210,Huvinhippargi,,1,44353,22239,50.1,2,P. G. Ninganagounda,INC,15189,H. K. Martandappa,SWA,7050,,,,8139,36.6,Lok Dhaba (ECI),official
+AC-MY-1967-211,MY,Mysore,1967,2,0,211,Bagewadi,,1,57230,27932,48.8,2,P. B. Somanagouda,INC,25173,G. B. Irayya,IND,2759,,,,22414,80.24,Lok Dhaba (ECI),official
+AC-MY-1967-212,MY,Mysore,1967,2,0,212,Tikota,,1,58446,23474,40.2,4,V. S. Basalingayya,INC,16329,N. K. Upadhayaya,CPM,3353,L. L. Poti,IND,1998,12976,55.28,Lok Dhaba (ECI),official
+AC-MY-1967-213,MY,Mysore,1967,2,0,213,Bijapur,,1,54645,27748,50.8,3,P. B. Mallanagauda,INC,18818,N. D. S. B. Karabasappa,IND,5396,B. M. Hasansab,IND,3534,13422,48.37,Lok Dhaba (ECI),official
+AC-MY-1967-214,MY,Mysore,1967,2,0,214,Ballolli,Scheduled Castes,1,55426,25391,45.8,2,S. S. Arakeri,RPI,14653,K. J. Laxman,INC,10738,,,,3915,15.42,Lok Dhaba (ECI),official
+AC-MY-1967-215,MY,Mysore,1967,2,0,215,Indi,,1,55562,32461,58.4,3,S. M. Karabasappa,SWA,15769,K. R. Ramagondappa,INC,11703,K. B. Aminoddin,IND,4989,4066,12.53,Lok Dhaba (ECI),official
+AC-MY-1967-216,MY,Mysore,1967,2,0,216,Sindgi,,1,60664,29966,49.4,2,C. M. Desai,INC,16668,S. Y. Patil,IND,13298,,,,3370,11.25,Lok Dhaba (ECI),official
+AC-MY-1967-173,MY,Mysore,1968,,1,173,Hangal,,1,58703,39855,67.9,4,D. G. Narasingrao,INC,20759,S. P. Chandrashekharappa,PSP,13762,A. M. I. Moulasahab,SSP,4328,6997,17.56,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MY-1967-033,MY,Mysore,1970,,1,33,Hospet,,1,67576,45724,67.7,2,S. Singh. B,NCJ,28218,B. Setty. P,NCN,17506,,,,10712,23.43,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MY-1967-079,MY,Mysore,1970,,1,79,Shivajinagar,,1,63789,16561,26.0,7,H. Sah. S,NCJ,8115,M. Ahmed. S. R.,IND,3977,V. Ahmed. M,NCN,2737,4138,24.99,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MY-1967-208,MY,Mysore,1970,,1,208,Hungund,,1,58036,39542,68.1,2,N. G. Parayya,NCJ,22622,K. S. Sugirappa,NCN,16920,,,,5702,14.42,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MY-1967-096,MY,Mysore,1972,,1,96,Nagamangala,,1,70870,51244,72.3,2,H. T. Krishnappa,NCO,28896,C. Gowda,INC,22348,,,,6548,12.78,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MY-1967-117,MY,Mysore,1972,,1,117,Hunsur,,1,78166,43583,55.8,5,D. Devaraj Urs,INC,37877,G. Rangaswamy,IND,2778,G. K. Mallaiah,IND,1968,35099,80.53,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MY-1967-202,MY,Mysore,1972,,1,202,Jamkhandi,,1,71718,44905,62.6,3,A. S. Malappa,NCO,22393,B. P. Mallappa,INC,20895,T. B. Venkareddi,SSP,1617,1498,3.34,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-MY-1967-001,MY,Mysore,1972,2,0,1,Aurad,,1,84712,54377,64.2,3,Bapu Rao Patil,IND,22431,Manik Rao Patil,NCO,18570,Ganpat Rao Khoba,INC,13376,3861,7.1,Lok Dhaba (ECI),official
+AC-MY-1967-002,MY,Mysore,1972,2,0,2,Bhalki,,1,70746,30858,43.6,3,Subhash Asture,INC,22561,Heerachand Waghmare,SOP,7628,Shivsharanappa Wali,BJS,669,14933,48.39,Lok Dhaba (ECI),official
+AC-MY-1967-003,MY,Mysore,1972,2,0,3,Hulsur,Scheduled Castes,1,66656,19785,29.7,6,Mahendra Kumar Kallappa,INC,13282,Maruthi Devendra,SOP,4159,Shivram Mogha,IND,954,9123,46.11,Lok Dhaba (ECI),official
+AC-MY-1967-004,MY,Mysore,1972,2,0,4,Bidar,,1,75596,40319,53.3,7,Manikrao R. Phuleker,INC,16562,G. Madivalappa Kheny,IND,14253,Sa Nabi Syed Sameb,NCO,6862,2309,5.73,Lok Dhaba (ECI),official
+AC-MY-1967-005,MY,Mysore,1972,2,0,5,Humnabad,,1,76097,42346,55.6,4,V. N. Patil Neelappa,CPI,14376,Manik Rao Ramanna,NCO,13935,Baswaraj Havgeppa Patel,IND,13175,441,1.04,Lok Dhaba (ECI),official
+AC-MY-1967-006,MY,Mysore,1972,2,0,6,Basava Kalyan,,1,76767,45362,59.1,2,Bapurao Anand Rao,INC,24995,Sidramappa Sanganbasappa,IND,20367,,,,4628,10.2,Lok Dhaba (ECI),official
+AC-MY-1967-007,MY,Mysore,1972,2,0,7,Chincholi,,1,75584,40933,54.2,3,Devendrappa Ghalappa,INC,24364,C. P. Baswantrao Patil,NCO,15322,V. Bassappa Imdapur,IND,1247,9042,22.09,Lok Dhaba (ECI),official
+AC-MY-1967-008,MY,Mysore,1972,2,0,8,Kamalapur,,1,66481,31571,47.5,2,Subhash Shankershetty,INC,22196,Hanmanth Rao Sharnappa,SOP,9375,,,,12821,40.61,Lok Dhaba (ECI),official
+AC-MY-1967-009,MY,Mysore,1972,2,0,9,Aland,,1,66779,43619,65.3,3,Anna Rao Veerbhadrappa,INC,32181,Anna Rao Bhim Rao,NCO,10721,Shankar Rao Sidgeerappa,BJS,717,21460,49.2,Lok Dhaba (ECI),official
+AC-MY-1967-010,MY,Mysore,1972,2,0,10,Gulbarga,,1,79184,47228,59.6,7,Mohammed Ali Mehtab Ali,INC,22657,A. Sharma Jaitirthachary,BJS,11663,Gangadhar Namoshi,CPM,8892,10994,23.28,Lok Dhaba (ECI),official
+AC-MY-1967-011,MY,Mysore,1972,2,0,11,Afzalpur,,1,70815,37062,52.3,2,Digambar Rao Balwantrao,INC,19729,Anna Rao Madiwalappa,NCO,17333,,,,2396,6.46,Lok Dhaba (ECI),official
+AC-MY-1967-012,MY,Mysore,1972,2,0,12,Kalgi,,1,72961,29253,40.1,3,Prabhaker Telker,INC,14707,Shivalingappa,NCO,12485,Shyamsunder Rao,SWA,2061,2222,7.6,Lok Dhaba (ECI),official
+AC-MY-1967-013,MY,Mysore,1972,2,0,13,Chitapur,,1,77077,35024,45.4,3,Vijay Desai,INC,18392,B. Revansidappa Kanta,NCO,14119,Budanna Mahadev,BJS,2513,4273,12.2,Lok Dhaba (ECI),official
+AC-MY-1967-014,MY,Mysore,1972,2,0,14,Serum,Scheduled Castes,1,61026,31490,51.6,3,Jamadanda Papiah Sarwesh,INC,15682,Bhojappa Mogalappa,NCO,14713,Mahadevappa Shivalingappa,BJS,1095,969,3.08,Lok Dhaba (ECI),official
+AC-MY-1967-015,MY,Mysore,1972,2,0,15,Jewargi,,1,72191,35349,49.0,3,O. S. Narayan Singh,INC,20500,Mahadevappa Yeshwantrao,NCO,13896,R. R. Kulkarni Baba Rao,BJS,953,6604,18.68,Lok Dhaba (ECI),official
+AC-MY-1967-016,MY,Mysore,1972,2,0,16,Gurmitkal,Scheduled Castes,1,74170,26797,36.1,4,Mallikarjun,INC,16796,Murtheppa,IND,7356,Narsappa,IND,1622,9440,35.23,Lok Dhaba (ECI),official
+AC-MY-1967-017,MY,Mysore,1972,2,0,17,Yadgir,,1,75954,42610,56.1,3,Vishwanath Reddy,IND,21068,Shivanna,INC,20423,B. Jayacharya,BJS,1119,645,1.51,Lok Dhaba (ECI),official
+AC-MY-1967-018,MY,Mysore,1972,2,0,18,Shahpur,,1,72097,36394,50.5,2,Bapuguda Rayappa,NCO,19575,H. G. Ramayyagouda,INC,16819,,,,2756,7.57,Lok Dhaba (ECI),official
+AC-MY-1967-019,MY,Mysore,1972,2,0,19,Shorapur,,1,69847,30530,43.7,3,Raja Pid Naik,IND,16541,Abbas Ali,INC,8648,Mahant Swamy,SWA,5341,7893,25.85,Lok Dhaba (ECI),official
+AC-MY-1967-020,MY,Mysore,1972,2,0,20,Deodurg,,1,68465,30457,44.5,4,Sharanappa,NCO,12795,Ambanna,INC,10579,Sadashivappa Patil,IND,6838,2216,7.28,Lok Dhaba (ECI),official
+AC-MY-1967-021,MY,Mysore,1972,2,0,21,Raichur,,1,72080,30666,42.5,4,Nazeer Ahmed Siddirui,INC,13953,Sangame Shwar Sardar,NCO,10575,M. Nagappa,SOP,5044,3378,11.02,Lok Dhaba (ECI),official
+AC-MY-1967-022,MY,Mysore,1972,2,0,22,Kalmala,Scheduled Castes,1,60037,18496,30.8,4,Shivanna Bheemappa,INC,11167,B. Nagamma Seshappa,NCO,6307,Omdas Laxmayya Aged,IND,659,4860,26.28,Lok Dhaba (ECI),official
+AC-MY-1967-023,MY,Mysore,1972,2,0,23,Manvi,,1,72339,36459,50.4,3,Bhimanna Narsappa,INC,22434,A. B. Patel,NCO,13142,Vinayak Ramchandra,SWA,883,9292,25.49,Lok Dhaba (ECI),official
+AC-MY-1967-024,MY,Mysore,1972,2,0,24,Lingsugur,,1,73506,35296,48.0,3,Chandrasekar N. Patil,INC,22223,Mallangouda Sangangouda,NCO,12348,Ramji Naik Ghanak Naik,IND,725,9875,27.98,Lok Dhaba (ECI),official
+AC-MY-1967-025,MY,Mysore,1972,2,0,25,Sindhanoor,,1,73415,43729,59.6,2,Basavantha Rao Basangouda,INC,25599,Amaregowda Channanagowda,CPM,18130,,,,7469,17.08,Lok Dhaba (ECI),official
+AC-MY-1967-026,MY,Mysore,1972,2,0,26,Kushtagi,,1,73962,41416,56.0,3,Kantha Rao Bhim Rao Desai,INC,23144,B. Sharanabasvaraj,NCO,16201,P. Chandalingappa,SWA,2071,6943,16.76,Lok Dhaba (ECI),official
+AC-MY-1967-027,MY,Mysore,1972,2,0,27,Yelaburga,,1,75837,34825,45.9,4,Prabhuraj L. Patil,INC,24430,A. G. Virupakshagouda Patil,NCO,9005,Ajjayyaswamy Rudrayya,IND,970,15425,44.29,Lok Dhaba (ECI),official
+AC-MY-1967-028,MY,Mysore,1972,2,0,28,Gangavati,,1,94684,59176,62.5,2,H. R. Sriramulu,INC,38967,Pampanagouda Basanagouda,NCO,20209,,,,18758,31.7,Lok Dhaba (ECI),official
+AC-MY-1967-029,MY,Mysore,1972,2,0,29,Koppal,,1,77918,42123,54.1,3,M. Virupakshappa Shivappa,INC,32218,B. Mudieppa Ballolli,NCO,8379,S. G. Lingangouda,BJS,1526,23839,56.59,Lok Dhaba (ECI),official
+AC-MY-1967-030,MY,Mysore,1972,2,0,30,Siruguppa,,1,70374,47259,67.2,2,B. E. Ramaiah,INC,27600,M. Doudangowd,NCO,19659,,,,7941,16.8,Lok Dhaba (ECI),official
+AC-MY-1967-031,MY,Mysore,1972,2,0,31,Kurugodu,,1,70409,48445,68.8,2,H Linga Reddy,INC,26914,Allum Karibasappa,NCO,21531,,,,5383,11.11,Lok Dhaba (ECI),official
+AC-MY-1967-032,MY,Mysore,1972,2,0,32,Bellary,,1,85230,52037,61.0,6,V Nagappa,NCO,25866,K Bhasker Naidu,INC,23024,S Rajagopal Chetty,BJS,1713,2842,5.46,Lok Dhaba (ECI),official
+AC-MY-1967-033,MY,Mysore,1972,2,0,33,Hospet,,1,85324,45432,53.2,4,B Satyanarayana Singh,INC,26717,G Shankara Goud,NCO,17305,A C Dasan Solomon,SOP,725,9412,20.72,Lok Dhaba (ECI),official
+AC-MY-1967-034,MY,Mysore,1972,2,0,34,Sandur,,1,67707,43074,63.6,3,M. Y. Ghorpade,INC,26030,Yali Thimmappa,NCO,16608,Maleppa,IND,436,9422,21.87,Lok Dhaba (ECI),official
+AC-MY-1967-035,MY,Mysore,1972,2,0,35,Kudligi,,1,74595,49166,65.9,2,B. S. Veerabhadrappa,NCO,34110,P. J. Krishnavarma Raju,INC,15056,,,,19054,38.75,Lok Dhaba (ECI),official
+AC-MY-1967-036,MY,Mysore,1972,2,0,36,Hadagalli,,1,74672,52815,70.7,2,Andaneppa C,INC,31859,N. M. Kotrabasavaiah Sogi,NCO,20956,,,,10903,20.64,Lok Dhaba (ECI),official
+AC-MY-1967-037,MY,Mysore,1972,2,0,37,Harpanahalli,Scheduled Castes,1,80893,46468,57.4,3,Dinarayanada,INC,28033,B. Y. Nemanaik,NCO,16939,T. Naliappa,IND,1496,11094,23.87,Lok Dhaba (ECI),official
+AC-MY-1967-038,MY,Mysore,1972,2,0,38,Harihar,,1,91580,64117,70.0,3,H. Siddaveerappa,INC,35620,Ganjiveerappa,NCO,26704,B. Gurulingappa,IND,1793,8916,13.91,Lok Dhaba (ECI),official
+AC-MY-1967-039,MY,Mysore,1972,2,0,39,Davangere,,1,84085,46906,55.8,5,C. Nagamma Keshavamurthy,INC,33163,K. G. Maheshwarappa,SOP,10113,Hanumantappa,BJS,2988,23050,49.14,Lok Dhaba (ECI),official
+AC-MY-1967-040,MY,Mysore,1972,2,0,40,Bharmasagara,Scheduled Castes,1,74220,36961,49.8,5,H. B. Lakshmana,IND,11871,T. Chowdaiah,INC,11637,M. Hanumanthappa,NCO,10993,234,0.63,Lok Dhaba (ECI),official
+AC-MY-1967-041,MY,Mysore,1972,2,0,41,Chitradurga,,1,71291,39682,55.7,3,C. R. Mohammad Saifuddin,INC,23057,T. M. K. Peer Sab,NCO,9665,H. K. Vasudeva Reddy,BJS,6960,13392,33.75,Lok Dhaba (ECI),official
+AC-MY-1967-042,MY,Mysore,1972,2,0,42,Jagalur,,1,75553,47244,62.5,3,G. H. Aswatha Reddy,INC,26132,B. H. Sreenivasa Naik,NCO,18010,D. B. Raju,BJS,3102,8122,17.19,Lok Dhaba (ECI),official
+AC-MY-1967-043,MY,Mysore,1972,2,0,43,Molakalmuru,,1,71709,47221,65.8,2,Patel Papanaik,INC,28038,H. C. Boraiah,NCO,19183,,,,8855,18.75,Lok Dhaba (ECI),official
+AC-MY-1967-044,MY,Mysore,1972,2,0,44,Challakere,,1,73132,42251,57.8,3,V. Masiyappa,INC,23643,H. C. Shivashankararappa,NCO,16798,D. Hanumanthappa,IND,1810,6845,16.2,Lok Dhaba (ECI),official
+AC-MY-1967-045,MY,Mysore,1972,2,0,45,Hiriyur,Scheduled Castes,1,73756,39247,53.2,2,K. H. Ranganath,INC,33314,P. Rangappa,NCO,5933,,,,27381,69.77,Lok Dhaba (ECI),official
+AC-MY-1967-046,MY,Mysore,1972,2,0,46,Holalkere,,1,72966,51153,70.1,2,B. Paramesharappa,INC,29587,M. B. Thipperudrappa,NCO,21566,,,,8021,15.68,Lok Dhaba (ECI),official
+AC-MY-1967-047,MY,Mysore,1972,2,0,47,Hosadurga,,1,76242,49516,65.0,2,M. V. Rudrappa,INC,31375,G. Basappa,NCO,18141,,,,13234,26.73,Lok Dhaba (ECI),official
+AC-MY-1967-048,MY,Mysore,1972,2,0,48,Pavagada,Scheduled Castes,1,81480,34156,41.9,5,K. R. Thimmarayappa,INC,26245,P. Anajanappa,IND,4853,S. Anjaiah,NCO,1308,21392,62.63,Lok Dhaba (ECI),official
+AC-MY-1967-049,MY,Mysore,1972,2,0,49,Sira,,1,69750,41827,60.0,3,B. Puttakamaiah,INC,22669,P. Mudle Gowda,IND,16796,A. Linganna,IND,2362,5873,14.04,Lok Dhaba (ECI),official
+AC-MY-1967-050,MY,Mysore,1972,2,0,50,Kallamballa,,1,64980,40832,62.8,5,T. Taregowda,INC,17862,B. Ganganna,IND,7929,S. Doddananjappa,IND,7151,9933,24.33,Lok Dhaba (ECI),official
+AC-MY-1967-051,MY,Mysore,1972,2,0,51,Gubbi,,1,70145,41401,59.0,2,Gatti Chandra Shekar,INC,24214,S. Revanna,NCO,17187,,,,7027,16.97,Lok Dhaba (ECI),official
+AC-MY-1967-052,MY,Mysore,1972,2,0,52,Chiknayakanahalli,,1,66516,41914,63.0,3,N. Basavaiah,NCO,21335,A. B. Mariappa,INC,19445,K. L. Nananjaiah,IND,1134,1890,4.51,Lok Dhaba (ECI),official
+AC-MY-1967-053,MY,Mysore,1972,2,0,53,Tiptur,,1,78578,54262,69.0,6,T. M. Manjunath,NCO,33192,V. L. Sivappa,INC,15287,Chowdri Shankar,IND,3295,17905,33.0,Lok Dhaba (ECI),official
+AC-MY-1967-054,MY,Mysore,1972,2,0,54,Turuvekere,,1,67584,48288,71.5,3,B. Bhyrappaji,INC,30990,T. Sivanna,NCO,16157,B. Seetharamaiah,SWA,1141,14833,30.72,Lok Dhaba (ECI),official
+AC-MY-1967-055,MY,Mysore,1972,2,0,55,Kunigal,,1,56669,34699,61.2,2,Andanaiah,INC,23499,Mohammad Gaiban Khan,NCO,11200,,,,12299,35.44,Lok Dhaba (ECI),official
+AC-MY-1967-056,MY,Mysore,1972,2,0,56,Huliyurdurga,,1,60596,39419,65.0,2,N. Huchamasthy Gowda,INC,27591,D. T. Ayanna,NCO,11828,,,,15763,39.99,Lok Dhaba (ECI),official
+AC-MY-1967-057,MY,Mysore,1972,2,0,57,Gulur,Scheduled Castes,1,64514,34811,54.0,3,Doddathimmaiah,INC,18307,Gangabovi,NCO,15448,Chikkamariyappa,BJS,1056,2859,8.21,Lok Dhaba (ECI),official
+AC-MY-1967-058,MY,Mysore,1972,2,0,58,Tumkur,,1,64542,33421,51.8,7,K. Abdul Subhan,INC,11547,S. Mallikarjunaiah,BJS,9464,S. H. Krishne Gowda,IND,6531,2083,6.23,Lok Dhaba (ECI),official
+AC-MY-1967-059,MY,Mysore,1972,2,0,59,Koratagere,,1,75813,40931,54.0,5,Muddaramaiah,INC,20998,T. H. Hanumantharayappa,IND,7564,T. R. Channappa,SOP,6309,13434,32.82,Lok Dhaba (ECI),official
+AC-MY-1967-060,MY,Mysore,1972,2,0,60,Madhugiri,,1,67050,43496,64.9,2,Chikkaiah R.,INC,24071,M. N. Nagabhushana,NCO,19425,,,,4646,10.68,Lok Dhaba (ECI),official
+AC-MY-1967-061,MY,Mysore,1972,2,0,61,Gowribidanur,,1,74856,50867,68.0,4,V. Krishna Rao,INC,30469,R. N. Lakshmipathi,NCO,19556,T. M. Anjaiah Setty,IND,477,10913,21.45,Lok Dhaba (ECI),official
+AC-MY-1967-062,MY,Mysore,1972,2,0,62,Chikballapur,,1,75048,49798,66.3,3,C. V. Venkatarayappa,INC,27804,R. B. Pillappa,IND,20733,T. M. Ramarao,BJS,1261,7071,14.2,Lok Dhaba (ECI),official
+AC-MY-1967-063,MY,Mysore,1972,2,0,63,Sidlaghatta,,1,67618,51481,76.1,3,J. Venkatappa,INC,31308,B. Venkatarayappa,IND,16874,G. Papanna,CPM,3299,14434,28.04,Lok Dhaba (ECI),official
+AC-MY-1967-064,MY,Mysore,1972,2,0,64,Bagepalli,Scheduled Castes,1,81279,35381,43.5,5,Renuka Rajendran,INC,19461,A. Muniyappa,IND,6890,G. Narayanaswamy,IND,5317,12571,35.53,Lok Dhaba (ECI),official
+AC-MY-1967-065,MY,Mysore,1972,2,0,65,Chintamani,,1,80202,56354,70.3,4,Chowda Reddy,IND,30277,V. Seethappa,INC,22402,C. V. A. Narayana Reddy,CPM,2099,7875,13.97,Lok Dhaba (ECI),official
+AC-MY-1967-066,MY,Mysore,1972,2,0,66,Srinivasapur,,1,70516,41344,58.6,2,S. Bachi Reddy,NCO,29616,H Syed Abdul Aleem,INC,11728,,,,17888,43.27,Lok Dhaba (ECI),official
+AC-MY-1967-067,MY,Mysore,1972,2,0,67,Mulbagal,Scheduled Castes,1,74328,36271,48.8,3,P. Muniyappa,IND,17112,Buchappa,NCO,11097,V Venkatamuni,INC,8062,6015,16.58,Lok Dhaba (ECI),official
+AC-MY-1967-068,MY,Mysore,1972,2,0,68,Kolar Gold Fields,Scheduled Castes,1,54458,37335,68.6,7,C. M. Arumugam,IND,16077,A. K. Selvaraj,INC,14317,A. Muniswamy,CPM,3453,1760,4.71,Lok Dhaba (ECI),official
+AC-MY-1967-069,MY,Mysore,1972,2,0,69,Bethamangala,,1,57860,35806,61.9,4,K. M. Doreswamy Naidu,IND,20380,K. C. Venkatesh,INC,14490,C. Padamanabhan,IND,550,5890,16.45,Lok Dhaba (ECI),official
+AC-MY-1967-070,MY,Mysore,1972,2,0,70,Kolar,,1,63562,30799,48.5,4,D. Venkataramiah,INC,14639,P. Venkatagiriyappa,IND,13147,Md. Fazalulla Sherieff,IND,2490,1492,4.84,Lok Dhaba (ECI),official
+AC-MY-1967-071,MY,Mysore,1972,2,0,71,Vemagal,,1,60598,41289,68.1,2,C. Byre Gowda,IND,21258,S. Govinda Gowda,INC,20031,,,,1227,2.97,Lok Dhaba (ECI),official
+AC-MY-1967-072,MY,Mysore,1972,2,0,72,Malur,,1,64202,40451,63.0,4,A. V. Munisami,INC,23581,H. C. Linga Reddy,IND,15605,B. A. Narayana Swamy,NCO,1039,7976,19.72,Lok Dhaba (ECI),official
+AC-MY-1967-073,MY,Mysore,1972,2,0,73,Malleswaram,,1,120653,59609,49.4,7,M. S. Krishnan,CPI,31925,P. Ramdev,IND,13506,B. M. Rama Krishnappa,BJS,7256,18419,30.9,Lok Dhaba (ECI),official
+AC-MY-1967-074,MY,Mysore,1972,2,0,74,Gandhinagar,,1,72489,37401,51.6,6,K. Sreeramulu,INC,12812,S. E. Venugopal,IND,11535,N. Ramu,NCO,4972,1277,3.41,Lok Dhaba (ECI),official
+AC-MY-1967-075,MY,Mysore,1972,2,0,75,Chikpet,,1,54620,25149,46.0,13,K. M. Naganna,JPP,8936,Kalapanda Thimmaiah,INC,7714,Vatal Nagaraj,IND,5549,1222,4.86,Lok Dhaba (ECI),official
+AC-MY-1967-076,MY,Mysore,1972,2,0,76,Chamarajpet,,1,97379,52720,54.1,10,Yatal Nagaraj,IND,15456,R. Dayananda Sagarar,INC,14412,S. N. Narayan,IND,7662,1044,1.98,Lok Dhaba (ECI),official
+AC-MY-1967-077,MY,Mysore,1972,2,0,77,Fort,,1,79602,41120,51.7,6,T. R. Shamanna,IND,13625,D. S. Narasinga Rao,INC,11209,T. K. Thimmarayi Gowda,IND,9262,2416,5.88,Lok Dhaba (ECI),official
+AC-MY-1967-078,MY,Mysore,1972,2,0,78,Basavanguni,,1,93065,45322,48.7,8,Amir Rahamathulla Khan,INC,15320,S. P. Rajanna,NCO,11126,S. Krishnaiah,BJS,8120,4194,9.25,Lok Dhaba (ECI),official
+AC-MY-1967-079,MY,Mysore,1972,2,0,79,Shivajinagar,,1,69653,29129,41.8,5,S. Hamed Sha,INC,12989,A. Azeez Menon,IND,7267,S. J. Hussain,IND,4429,5722,19.64,Lok Dhaba (ECI),official
+AC-MY-1967-080,MY,Mysore,1972,2,0,80,Bharathynagar,,1,74756,38604,51.6,9,D. Poosalingam,IND,15810,C. Sharada,INC,13450,D. Bhashkaran,IND,3769,2360,6.11,Lok Dhaba (ECI),official
+AC-MY-1967-081,MY,Mysore,1972,2,0,81,Shantinagar,,1,72699,34540,47.5,6,K. R. Sreenivasulu Nayudu,INC,14346,V. Shivashankara,IND,10342,P. K. Ranganathan,IND,4892,4004,11.59,Lok Dhaba (ECI),official
+AC-MY-1967-082,MY,Mysore,1972,2,0,82,Yelahanka,,1,66603,32264,48.4,5,A. M. Suryanarayana Gowda,INC,18751,B. V. Ramachandra Reddy,NCO,8793,C. Balasundaram,IND,3086,9958,30.86,Lok Dhaba (ECI),official
+AC-MY-1967-083,MY,Mysore,1972,2,0,83,Uttarahalli,Scheduled Castes,1,73050,34607,47.4,2,B. Basavalingappa,INC,21903,Y. Ramakrishna,NCO,12704,,,,9199,26.58,Lok Dhaba (ECI),official
+AC-MY-1967-084,MY,Mysore,1972,2,0,84,Varthur,Scheduled Castes,1,83667,32758,39.1,3,K. Prabhakar,INC,19774,D. Munichinnappa,NCO,11500,Munishamy,IND,1484,8274,25.26,Lok Dhaba (ECI),official
+AC-MY-1967-085,MY,Mysore,1972,2,0,85,Kanakapura,,1,60299,37638,62.4,2,S. Kariyappa,INC,25121,K. G. Srinivasmurthy,NCO,12517,,,,12604,33.49,Lok Dhaba (ECI),official
+AC-MY-1967-086,MY,Mysore,1972,2,0,86,Sathanur,Scheduled Castes,1,58632,33618,57.3,2,H. Puttadasa,INC,23740,G. C. Chandrasekhar,NCO,9878,,,,13862,41.23,Lok Dhaba (ECI),official
+AC-MY-1967-087,MY,Mysore,1972,2,0,87,Channapatna,,1,84839,53295,62.8,5,T. V. Krishnappa,INC,29120,Sivvaramaiah,NCO,20656,M. Shivalingaiah,IND,1708,8464,15.88,Lok Dhaba (ECI),official
+AC-MY-1967-088,MY,Mysore,1972,2,0,88,Ramanagaram,,1,73849,47753,64.7,2,B. Puttaswamaiah,NCO,26775,A. K. Abdul Samed,INC,20978,,,,5797,12.14,Lok Dhaba (ECI),official
+AC-MY-1967-089,MY,Mysore,1972,2,0,89,Magadi,,1,63779,39315,61.6,3,H. G. Channappa,IND,19948,C. R. Range Gowda,NCO,9738,R. V. Susheelamma,INC,9629,10210,25.97,Lok Dhaba (ECI),official
+AC-MY-1967-090,MY,Mysore,1972,2,0,90,Kudur,,1,62141,42563,68.5,2,Bettaswamy Gowda,IND,24848,T. D. Maranna,INC,17715,,,,7133,16.76,Lok Dhaba (ECI),official
+AC-MY-1967-091,MY,Mysore,1972,2,0,91,Nelamangala,,1,66822,38848,58.1,2,M. Mare Gowda,IND,21977,T. V. Manumantharaju,INC,16871,,,,5106,13.14,Lok Dhaba (ECI),official
+AC-MY-1967-092,MY,Mysore,1972,2,0,92,Doddaballapura,,1,76993,48045,62.4,3,G. Ramegowda,INC,36196,D. Pillegowda,BJS,10086,N. G. R. Naidu,NCO,1763,26110,54.34,Lok Dhaba (ECI),official
+AC-MY-1967-093,MY,Mysore,1972,2,0,93,Devanahalli,,1,82972,52868,63.7,2,M. R. Jayaram,INC,28211,B. M. Krishnapppagowda,IND,24657,,,,3554,6.72,Lok Dhaba (ECI),official
+AC-MY-1967-094,MY,Mysore,1972,2,0,94,Hoskote,,1,74612,50146,67.2,5,N. Chikkegowda,INC,40227,T. Kembarai,NCO,6937,S. N. Thabasappa,SOP,2351,33290,66.39,Lok Dhaba (ECI),official
+AC-MY-1967-095,MY,Mysore,1972,2,0,95,Anekal,Scheduled Castes,1,69424,37636,54.2,5,M. B. Ramaswamy,INC,19891,M. Muniswamaiah,NCO,7986,A. M. Gopal,BJS,7750,11905,31.63,Lok Dhaba (ECI),official
+AC-MY-1967-096,MY,Mysore,1972,2,0,96,Nagamangala,,1,70870,42827,60.4,3,T. N. Madappagowda,INC,24729,H. T. Krishnappa,NCO,15365,T. Nataraj,IND,2733,9364,21.86,Lok Dhaba (ECI),official
+AC-MY-1967-097,MY,Mysore,1972,2,0,97,Maddur,,1,80038,56755,70.9,4,A. D. Bili Gowda,INC,27550,M. Manchegowda,IND,23458,K. Raju,NCO,4940,4092,7.21,Lok Dhaba (ECI),official
+AC-MY-1967-098,MY,Mysore,1972,2,0,98,Kirugavalu,,1,68720,50592,73.6,4,G. Madegowda,NCO,25829,K. N. Nagegowda,INC,23819,Devaish,IND,493,2010,3.97,Lok Dhaba (ECI),official
+AC-MY-1967-099,MY,Mysore,1972,2,0,99,Malavalli,Scheduled Castes,1,69733,40948,58.7,2,M. Mallikarjunaswamy,INC,26231,D. Rudraiah,NCO,14717,,,,11514,28.12,Lok Dhaba (ECI),official
+AC-MY-1967-100,MY,Mysore,1972,2,0,100,Mandya,,1,91979,57910,63.0,3,M. H. Borauiah,INC,28552,K. V. Shankaragowda,NCO,28405,S. K. Gundu Rao,BJS,953,147,0.25,Lok Dhaba (ECI),official
+AC-MY-1967-101,MY,Mysore,1972,2,0,101,Srirangapatna,,1,88598,55592,62.8,3,Damayanthi Bore Gowda,INC,25965,A. C. Srikantaiah,NCO,18826,B. Bouda Bors Gowda,IND,10801,7139,12.84,Lok Dhaba (ECI),official
+AC-MY-1967-102,MY,Mysore,1972,2,0,102,Pandavapura,,1,70846,52056,73.5,2,D. Halage Gowda,INC,36900,K. M. Kenge Gowda,NCO,15156,,,,21744,41.77,Lok Dhaba (ECI),official
+AC-MY-1967-103,MY,Mysore,1972,2,0,103,Krishnarajapet,,1,69338,44834,64.7,2,S. M. Lnigappa,INC,29424,M. K. Bommognoa,IND,15410,,,,14014,31.26,Lok Dhaba (ECI),official
+AC-MY-1967-104,MY,Mysore,1972,2,0,104,Hanur,,1,65785,47817,72.7,2,R. Rache Gowda,INC,25887,H. Na Appa,NCO,21930,,,,3957,8.28,Lok Dhaba (ECI),official
+AC-MY-1967-105,MY,Mysore,1972,2,0,105,Kollegal,Scheduled Castes,1,72535,37886,52.2,3,M. Siddamadaiah,INC,21455,R. Bharanaiah,NCO,13667,Shivashankar N. Madaiah,BJS,2764,7788,20.56,Lok Dhaba (ECI),official
+AC-MY-1967-106,MY,Mysore,1972,2,0,106,Bannur,,1,66404,44352,66.8,3,K. Made Gowda,NCO,21880,T. P. Horiah,INC,20809,M. Kempaiah,IND,1663,1071,2.41,Lok Dhaba (ECI),official
+AC-MY-1967-107,MY,Mysore,1972,2,0,107,Narsipur,,1,66898,44912,67.1,3,M. Rajashekhara Murthy,NCO,24002,K. Kempeere Gowda,INC,20178,K. Venkateshan,BJS,732,3824,8.51,Lok Dhaba (ECI),official
+AC-MY-1967-108,MY,Mysore,1972,2,0,108,Krishnaraja,,1,65955,32130,48.7,9,D. Suryanarayana,INC,14150,H. Gangadharan,BJS,5994,M. Venkatalingaiah,IND,3502,8156,25.38,Lok Dhaba (ECI),official
+AC-MY-1967-109,MY,Mysore,1972,2,0,109,Narasimharaja,,1,64154,27707,43.2,6,Azeez Sait,INC,17784,A. Ramanna,JPP,5454,Rasheed Ahmed Khan,IND,3355,12330,44.5,Lok Dhaba (ECI),official
+AC-MY-1967-110,MY,Mysore,1972,2,0,110,Chamundeshwari,,1,68976,37638,54.6,4,K. Puttaswamy,INC,20981,K. Javare Gowda,IND,10849,M. B. Beeraapa,BJS,3620,10132,26.92,Lok Dhaba (ECI),official
+AC-MY-1967-111,MY,Mysore,1972,2,0,111,Nanjangud,,1,60475,33918,56.1,4,K. B. Shiviah,INC,16334,Slrikantaiah,IND,9212,Javakariah Sosale,NCO,6484,7122,21.0,Lok Dhaba (ECI),official
+AC-MY-1967-112,MY,Mysore,1972,2,0,112,Biligere,,1,62611,36133,57.7,4,N. S. Gurusiddappa,IND,17105,M. Krishnaiah,INC,16540,N. S. Veerasbhadraiah,IND,1789,565,1.56,Lok Dhaba (ECI),official
+AC-MY-1967-113,MY,Mysore,1972,2,0,113,Santhemarahalli,Scheduled Castes,1,59522,25912,43.5,4,K. Siddiah,INC,14769,B. Ba Avanna,NCO,8112,N. Basavaraju,IND,1912,6657,25.69,Lok Dhaba (ECI),official
+AC-MY-1967-114,MY,Mysore,1972,2,0,114,Chamarajanagar,,1,66688,48021,72.0,3,S. Puttaswamy,INC,24218,M. C. Basappa,NCO,22764,M Srikantiah,BJS,1039,1454,3.03,Lok Dhaba (ECI),official
+AC-MY-1967-115,MY,Mysore,1972,2,0,115,Gundlupet,,1,73868,50310,68.1,2,K. S. Nagarathanamma,INC,30055,B. Basappa,NCO,20255,,,,9800,19.48,Lok Dhaba (ECI),official
+AC-MY-1967-116,MY,Mysore,1972,2,0,116,Heggadadevanakote,Scheduled Castes,1,70741,42487,60.1,2,R. Peeranna,NCO,21859,H. B. Chaluvaiah,INC,20628,,,,1231,2.9,Lok Dhaba (ECI),official
+AC-MY-1967-117,MY,Mysore,1972,2,0,117,Hunsur,,1,78166,49896,63.8,6,U. Kariyappa Gowda,INC,25711,H. Hombe Gowda,NCO,11960,S. Sanjeevaiah,IND,8093,13751,27.56,Lok Dhaba (ECI),official
+AC-MY-1967-118,MY,Mysore,1972,2,0,118,Krishnarajanagar,,1,64568,41202,63.8,8,H. B. Kenchegowda,INC,15604,H. L. Thimmegowda,NCO,10526,M. Basavaraju,IND,9395,5078,12.32,Lok Dhaba (ECI),official
+AC-MY-1967-119,MY,Mysore,1972,2,0,119,Periyapatna,,1,68740,46638,67.8,2,H. M. Channabasappa,INC,26027,K. P. Kariyappa,NCO,20611,,,,5416,11.61,Lok Dhaba (ECI),official
+AC-MY-1967-120,MY,Mysore,1972,2,0,120,Virajpet,Scheduled Tribes,1,64202,31426,49.0,3,G. K. Subbaiah,INC,20023,N. Lokayya Naik,BJS,10866,M. K. Narayana,IND,537,9157,29.14,Lok Dhaba (ECI),official
+AC-MY-1967-121,MY,Mysore,1972,2,0,121,Mercara,,1,76674,40548,52.9,5,A. M. Bellaippa,INC,24442,D. A. Chinnappa,NCO,8109,Pokkulanda Appaji,BJS,6689,16333,40.28,Lok Dhaba (ECI),official
+AC-MY-1967-122,MY,Mysore,1972,2,0,122,Somwarpet,,1,72105,41692,57.8,4,R. Gundu Rao,INC,23448,C. K. Kalappa,NCO,13489,B. N. Venkataramana,CPM,3225,9959,23.89,Lok Dhaba (ECI),official
+AC-MY-1967-123,MY,Mysore,1972,2,0,123,Belur,Scheduled Castes,1,60482,30718,50.8,3,S. H. Puttaranganath,INC,18283,B. H. Lakshmanaiah,NCO,11068,Channakeshavaiah,SWA,1367,7215,23.49,Lok Dhaba (ECI),official
+AC-MY-1967-124,MY,Mysore,1972,2,0,124,Arsikere,,1,73120,48201,65.9,5,H. S. Siddappa,NCO,23026,Gangadharappa,INC,21925,N. M. Basavaraj,BJS,1668,1101,2.28,Lok Dhaba (ECI),official
+AC-MY-1967-125,MY,Mysore,1972,2,0,125,Gandasi,,1,65468,37394,57.1,5,M. Nanjegowda,INC,14502,B. Nanjappa,IND,8781,D. T. Basavaraju,BJS,8441,5721,15.3,Lok Dhaba (ECI),official
+AC-MY-1967-126,MY,Mysore,1972,2,0,126,Sravanabelagola,,1,76767,49934,65.0,4,H. C. Srikantaiah,IND,30308,Sakuntalamma,INC,18174,G. S. Thyagaraju,IND,994,12134,24.3,Lok Dhaba (ECI),official
+AC-MY-1967-127,MY,Mysore,1972,2,0,127,Holenarasipur,,1,66289,49511,74.7,4,H. D. Devegowda,NCO,26639,K. Kuharaswamy,INC,20475,D. S Mahadevappa,SWA,1295,6164,12.45,Lok Dhaba (ECI),official
+AC-MY-1967-128,MY,Mysore,1972,2,0,128,Arkalgud,,1,66864,42734,63.9,6,H. N. Nanjegowda,INC,24441,K. B. Mallappa,NCO,8251,Ramaiah,SWA,4547,16190,37.89,Lok Dhaba (ECI),official
+AC-MY-1967-129,MY,Mysore,1972,2,0,129,Hassan,,1,75032,41020,54.7,3,K. H. Hanumegowda,NCO,20464,G. A. Thimmappagowda,INC,18083,B. L. Krishna Murthy,BJS,2473,2381,5.8,Lok Dhaba (ECI),official
+AC-MY-1967-130,MY,Mysore,1972,2,0,130,Sakleshpur,,1,73488,43111,58.7,4,K. M. Rudrappa,INC,27233,M. N. Venkataramana,NCO,10046,D. S. Lokesha,BJS,4025,17187,39.87,Lok Dhaba (ECI),official
+AC-MY-1967-131,MY,Mysore,1972,2,0,131,Sullia,Scheduled Castes,1,65348,36636,56.1,4,P. D. Bangera,INC,23089,Mundara,BJS,11802,K. Subbayya Naika,IND,1246,11287,30.81,Lok Dhaba (ECI),official
+AC-MY-1967-132,MY,Mysore,1972,2,0,132,Puttur,,1,77745,52513,67.5,5,A. Shankara Alva,INC,29630,K. Ra A. Bhat,BJS,15695,Parameshwara,NCO,4353,13935,26.54,Lok Dhaba (ECI),official
+AC-MY-1967-133,MY,Mysore,1972,2,0,133,Belthangady,,1,61764,41616,67.4,5,K. Subramanya Gowda,INC,24126,K. Chidananda,NCO,8004,Nemiraja Shetty,BJS,6714,16122,38.74,Lok Dhaba (ECI),official
+AC-MY-1967-134,MY,Mysore,1972,2,0,134,Bantwal,,1,71717,48042,67.0,5,B. V. Kakkilaya,CPI,30031,A. Rukmaya Poojari,BJS,11762,Sheik Ibrahim Saheb,IND,3843,18269,38.03,Lok Dhaba (ECI),official
+AC-MY-1967-135,MY,Mysore,1972,2,0,135,Mangalore I,,1,63845,44214,69.2,5,Addy Saldanha,INC,21994,C. G. Kamath,BJS,8476,P. Ramachandra Rao,CPM,6652,13518,30.57,Lok Dhaba (ECI),official
+AC-MY-1967-136,MY,Mysore,1972,2,0,136,Mangalore Ii,,1,79818,55861,70.0,6,Fareed U. T.,INC,30048,A. Krishna Shetty,CPM,14383,K. Narayana Shetty,BJS,6227,15665,28.04,Lok Dhaba (ECI),official
+AC-MY-1967-137,MY,Mysore,1972,2,0,137,Surathkal,,1,66425,43111,64.9,5,B. Subbayya Shetty,INC,27720,Rathankumar Kattemar,SWA,6148,Raghunath Kotenkar,BJS,5254,21572,50.04,Lok Dhaba (ECI),official
+AC-MY-1967-138,MY,Mysore,1972,2,0,138,Kaup,,1,59116,40729,68.9,5,B. Bhasker Shetty,INC,25358,K. Muddu Suvarna,IND,13504,Perody Vittal Shetty,IND,1183,11854,29.1,Lok Dhaba (ECI),official
+AC-MY-1967-139,MY,Mysore,1972,2,0,139,Udipi,,1,59733,44485,74.5,6,Manorama Madhvarai,INC,26020,V. S. Acharya,BJS,11076,Surendranath Malpe,IND,3536,14944,33.59,Lok Dhaba (ECI),official
+AC-MY-1967-140,MY,Mysore,1972,2,0,140,Brahamavar,,1,61063,38472,63.0,4,Jayaprakash S Kolkebail,INC,22421,M. M. Hegde,NCO,7846,K. Mahabaleshwara Adiga,BJS,6360,14575,37.88,Lok Dhaba (ECI),official
+AC-MY-1967-141,MY,Mysore,1972,2,0,141,Coondapur,,1,61658,39080,63.4,3,Winnifged E. Fernandes,INC,18776,Sanjeeva Shetty,NCO,16954,Abraham Karkada,CPM,3350,1822,4.66,Lok Dhaba (ECI),official
+AC-MY-1967-142,MY,Mysore,1972,2,0,142,Baindur,,1,80244,41089,51.2,3,A. G. Kodgi,INC,29496,D. Ganapayya,IND,6104,S. V. Pai,BJS,5489,23392,56.93,Lok Dhaba (ECI),official
+AC-MY-1967-143,MY,Mysore,1972,2,0,143,Karkal,,1,60356,37441,62.0,5,M. Veerappa Moily,INC,25360,Sunder Hegde,NCO,5224,Bola Raghurama Shetty,BJS,4303,20136,53.78,Lok Dhaba (ECI),official
+AC-MY-1967-144,MY,Mysore,1972,2,0,144,Mudabidri,,1,55393,38684,69.8,3,Damodar Moolki,INC,25121,Amarnath Shetty,NCO,12727,Perody Vittal Shetty,IND,836,12394,32.04,Lok Dhaba (ECI),official
+AC-MY-1967-145,MY,Mysore,1972,2,0,145,Sringeri,,1,65883,45294,68.8,3,K. N. Veerappa Gowda,INC,25807,H. V. Srikanta Bhatta,BJS,10226,Dyananda Ramappa Kalle,SOP,9261,15581,34.4,Lok Dhaba (ECI),official
+AC-MY-1967-146,MY,Mysore,1972,2,0,146,Mudigere,Scheduled Castes,1,55998,28101,50.2,2,G. Puttuswamy,INC,24425,B. M. Shamanaika,NCO,3676,,,,20749,73.84,Lok Dhaba (ECI),official
+AC-MY-1967-147,MY,Mysore,1972,2,0,147,Chikmagalur,,1,64791,32674,50.4,6,E. E. Vaz,INC,21288,C. R. Shivananda,NCO,7528,B. Govinda Raju,IND,1834,13760,42.11,Lok Dhaba (ECI),official
+AC-MY-1967-148,MY,Mysore,1972,2,0,148,Birur,,1,61251,38062,62.1,2,M. Mallappa,INC,20333,N. K. Muchappa,NCO,17729,,,,2604,6.84,Lok Dhaba (ECI),official
+AC-MY-1967-149,MY,Mysore,1972,2,0,149,Kadur,,1,61035,35900,58.8,5,K. R. Honnappa,INC,15558,K. M. Thammaiah,IND,10131,K. C. Sreekantappa,NCO,7994,5427,15.12,Lok Dhaba (ECI),official
+AC-MY-1967-150,MY,Mysore,1972,2,0,150,Tarikere,,1,72269,46247,64.0,5,Hanji Shivanna,INC,16628,H. R. Basavanj,NCO,10890,H. M. Mallikarjunappa,IND,9460,5738,12.41,Lok Dhaba (ECI),official
+AC-MY-1967-151,MY,Mysore,1972,2,0,151,Channagiri,,1,82916,49753,60.0,3,N. G. Malappa,INC,27097,D. M. Raghavappa,IND,18677,K. Thippanna,NCO,3979,8420,16.92,Lok Dhaba (ECI),official
+AC-MY-1967-152,MY,Mysore,1972,2,0,152,Bhadravathi,,1,84355,54986,65.2,4,Abdul Khuddus Anwar,INC,23527,K. M. Jawaraiah,NCO,21987,H. M. Siddappa,BJS,6487,1540,2.8,Lok Dhaba (ECI),official
+AC-MY-1967-153,MY,Mysore,1972,2,0,153,Honnali,,1,78890,50226,63.7,2,H. B. Kadasiddappa,INC,34803,D. Parameshwarappa,NCO,15423,,,,19380,38.59,Lok Dhaba (ECI),official
+AC-MY-1967-154,MY,Mysore,1972,2,0,154,Shimoga,,1,88906,52511,59.1,4,A. B. B. Narayanaiyengar,INC,30889,Y. R. Parameshwarappa,SOP,12630,D. H. Shankaramurthy,BJS,6930,18259,34.77,Lok Dhaba (ECI),official
+AC-MY-1967-155,MY,Mysore,1972,2,0,155,Thirthahalli,,1,63606,42010,66.0,4,Konandurlingappa,SOP,15425,K. T. Danamma,INC,12859,B. N. Appanna Hegde,CPM,12243,2566,6.11,Lok Dhaba (ECI),official
+AC-MY-1967-156,MY,Mysore,1972,2,0,156,Hosanagar,,1,61525,41153,66.9,3,Sheernaly Chandrashekar,INC,17158,B. Swamy Rao,SOP,15043,D. P. Wodayar,NCO,8952,2115,5.14,Lok Dhaba (ECI),official
+AC-MY-1967-157,MY,Mysore,1972,2,0,157,Sagar,,1,42279,28910,68.4,4,Kagodu Thimmappa,SOP,16694,Lt. Toimmappa Hegade,INC,11477,H. Ganapathiappa,IND,472,5217,18.05,Lok Dhaba (ECI),official
+AC-MY-1967-158,MY,Mysore,1972,2,0,158,Sorab,,1,64628,48913,75.7,3,S. Bangarappa,SOP,22537,R. C. Patil,INC,15243,H. K. Rudrappa Naik,NCO,11133,7294,14.91,Lok Dhaba (ECI),official
+AC-MY-1967-159,MY,Mysore,1972,2,0,159,Shikaripur,Scheduled Castes,1,65608,37744,57.5,4,K. Yenkatappa,INC,26156,E. P. Chandya Naik,NCO,8092,S. Sundara Naik,BJS,2004,18064,47.86,Lok Dhaba (ECI),official
+AC-MY-1967-160,MY,Mysore,1972,2,0,160,Sirsi,Scheduled Castes,1,63649,36817,57.8,2,M. H. Jayaprakash Narayan,INC,24373,Borkar Umakant Buddu,BJS,12444,,,,11929,32.4,Lok Dhaba (ECI),official
+AC-MY-1967-161,MY,Mysore,1972,2,0,161,Bhatkal,,1,67927,40673,59.9,4,S. M. Yahya Siddika Umar,INC,22751,Madev Bin Rama Naik,NCO,14074,Lakkumane Rama Shivappa,IND,2686,8677,21.33,Lok Dhaba (ECI),official
+AC-MY-1967-162,MY,Mysore,1972,2,0,162,Kunta,,1,61973,38762,62.5,3,Sitaram Vasudev Naik,INC,21698,Ramachandra S. Bhagwat,NCO,14088,Hegde Ganapatishankar,BJS,2976,7610,19.63,Lok Dhaba (ECI),official
+AC-MY-1967-163,MY,Mysore,1972,2,0,163,Ankola,,1,61460,34067,55.4,5,R. K. Mahabaleshwar,INC,14241,V. K. Ramakant Narvekar,NCO,8667,S. V. Jathar,BJS,5843,5574,16.36,Lok Dhaba (ECI),official
+AC-MY-1967-164,MY,Mysore,1972,2,0,164,Karwar,,1,64309,37435,58.2,5,Kadam B. P.,INC,19195,Krishnapur Charu Demu,BJS,8084,Desai Vishwanath Bomma,IND,5552,11111,29.68,Lok Dhaba (ECI),official
+AC-MY-1967-165,MY,Mysore,1972,2,0,165,Haliyal,,1,72907,42354,58.1,6,Ghadi Virupaksha Mallappa,INC,26086,Patil Maruti Jakkappa,NCO,9122,Sthalekar Amesh Ganapati,CPM,3536,16964,40.05,Lok Dhaba (ECI),official
+AC-MY-1967-166,MY,Mysore,1972,2,0,166,Dharwar Rural,,1,59257,32272,54.5,3,M. Sumatibalachandra,INC,22710,V. L. Patil,NCO,7392,B. I. Doddayallappa,SOP,2170,15318,47.47,Lok Dhaba (ECI),official
+AC-MY-1967-167,MY,Mysore,1972,2,0,167,Dharwar,,1,56674,36132,63.8,4,Naikar Dyamappa Kallappa,INC,18653,P. Y. Shankaragouda,BJS,10117,M. H. Channappa,NCO,6685,8536,23.62,Lok Dhaba (ECI),official
+AC-MY-1967-168,MY,Mysore,1972,2,0,168,Hubli,,1,63852,43021,67.4,3,Sanadi Imam Goususaheb,INC,24741,S. S. Shivamurteppa,BJS,16432,U. G. Shivalingappa,NCO,1848,8309,19.31,Lok Dhaba (ECI),official
+AC-MY-1967-169,MY,Mysore,1972,2,0,169,Hubli Rural,,1,69221,46206,66.8,3,G. Rangaswamy Sandra,INC,27745,Walirachapa Gangappa,NCO,10515,K . B. Gadigeppa,BJS,7946,17230,37.29,Lok Dhaba (ECI),official
+AC-MY-1967-170,MY,Mysore,1972,2,0,170,Kalghatgi,,1,55295,36021,65.1,3,P. G. Channappagouda,INC,18708,P. F. Shivangouda,NCO,16259,M. A. Mallappa,IND,1054,2449,6.8,Lok Dhaba (ECI),official
+AC-MY-1967-171,MY,Mysore,1972,2,0,171,Kundgol,,1,55798,42353,75.9,2,R. V. Rangangowda,INC,25694,B. S. Rayappa,NCO,16659,,,,9035,21.33,Lok Dhaba (ECI),official
+AC-MY-1967-172,MY,Mysore,1972,2,0,172,Shiggaon,,1,67904,40576,59.8,6,N. N. Mardansab,INC,19799,P. B. Hanmantgouda,IND,16270,P. A. Nekamahammadkha,IND,2781,3529,8.7,Lok Dhaba (ECI),official
+AC-MY-1967-173,MY,Mysore,1972,2,0,173,Hangal,,1,67015,47792,71.3,4,S. P. Chandrashekharappa,INC,31348,S. M. Shivalingappa,NCO,15002,C. B. Yallappa,IND,806,16346,34.2,Lok Dhaba (ECI),official
+AC-MY-1967-174,MY,Mysore,1972,2,0,174,Hirekerur,,1,69858,53067,76.0,3,B. B. Gadlappa,INC,28205,G. S. R. Basalingappagouda,NCO,24529,H. S. Banashappa,BJS,333,3676,6.93,Lok Dhaba (ECI),official
+AC-MY-1967-175,MY,Mysore,1972,2,0,175,Ranibennur,,1,65990,46789,70.9,4,K. R. Bheemappa,INC,28540,B. C. Patil,NCO,17043,J. M. Channabasappa,IND,703,11497,24.57,Lok Dhaba (ECI),official
+AC-MY-1967-176,MY,Mysore,1972,2,0,176,Byadgi,,1,58445,41526,71.0,5,K. F. Patil,INC,19792,H. R. Kalineerappa,NCO,12419,B. M. Gadigeppa,IND,8766,7373,17.76,Lok Dhaba (ECI),official
+AC-MY-1967-177,MY,Mysore,1972,2,0,177,Haveri,,1,68422,43843,64.1,3,T. F. Siddappa,INC,25061,S. M. Danappa,NCO,15650,V. P. Revappa,CPM,3132,9411,21.47,Lok Dhaba (ECI),official
+AC-MY-1967-178,MY,Mysore,1972,2,0,178,Shirhatti,,1,68107,47068,69.1,7,W. V. Vadirajcharya,INC,21314,K. S. Veeraiah,SWA,9797,U. G. Fakirappa,IND,8711,11517,24.47,Lok Dhaba (ECI),official
+AC-MY-1967-179,MY,Mysore,1972,2,0,179,Mundargi,,1,68536,46402,67.7,3,K. K. Hanamantappa,INC,28054,R. G. Gulappa,NCO,16993,Neelanagouda Fakiragouda,BJS,1355,11061,23.84,Lok Dhaba (ECI),official
+AC-MY-1967-180,MY,Mysore,1972,2,0,180,Gadag,,1,71709,54697,76.3,3,P. K. Hanamantappa,INC,29638,M. V. Rudrappa,NCO,22709,H. S. Padmanabhacarya,BJS,2350,6929,12.67,Lok Dhaba (ECI),official
+AC-MY-1967-181,MY,Mysore,1972,2,0,181,Ron,,1,58450,35101,60.0,3,A. V. Patil,INC,20567,N. Basayya Pujal,IND,13121,Balappa Irappa Hiremani,BJS,1413,7446,21.21,Lok Dhaba (ECI),official
+AC-MY-1967-182,MY,Mysore,1972,2,0,182,Nargund,Scheduled Castes,1,58675,33420,57.0,2,J. Y. Venkappa,INC,20070,Bhaskar Mudiyappa Pujar,NCO,13350,,,,6720,20.11,Lok Dhaba (ECI),official
+AC-MY-1967-183,MY,Mysore,1972,2,0,183,Navalgund,,1,56138,42323,75.4,3,K. M. Karaveerappa,NCO,21716,R. M. Patil,INC,19594,K. K. Basapa,BJS,1013,2122,5.01,Lok Dhaba (ECI),official
+AC-MY-1967-184,MY,Mysore,1972,2,0,184,Ramdurg,,1,68760,41373,60.2,6,R. S. Patil,INC,23968,Sharadaua,NCO,14409,S. S. Channappa,IND,1139,9559,23.1,Lok Dhaba (ECI),official
+AC-MY-1967-185,MY,Mysore,1972,2,0,185,Parasgad,,1,72043,49308,68.4,3,P. S. Bindurao,INC,31810,T. R. Patil,NCO,17001,Y. B. Shantalingappa,IND,497,14809,30.03,Lok Dhaba (ECI),official
+AC-MY-1967-186,MY,Mysore,1972,2,0,186,Bailhongal,,1,63670,45430,71.3,2,P. B. Arvbali Patil,NCO,23655,B. R. Chanabasappa,INC,21775,,,,1880,4.14,Lok Dhaba (ECI),official
+AC-MY-1967-187,MY,Mysore,1972,2,0,187,Kittur,,1,65248,49924,76.5,2,I. B. A. Danappagouda,NCO,27299,S. S. Basappa,INC,22625,,,,4674,9.36,Lok Dhaba (ECI),official
+AC-MY-1967-188,MY,Mysore,1972,2,0,188,Khanapur,,1,67293,41584,61.8,3,S. N. Bhagvantrao,IND,23081,B. B. Veerabhadrappa,NCO,10674,P. Sulochanan,INC,7829,12407,29.84,Lok Dhaba (ECI),official
+AC-MY-1967-189,MY,Mysore,1972,2,0,189,Belgaum,,1,72495,55003,75.9,6,Sw. B. Annappa,IND,24814,P. R. Bhimarao,NCO,13783,M. K. Rarashuram,CPI,12646,11031,20.06,Lok Dhaba (ECI),official
+AC-MY-1967-190,MY,Mysore,1972,2,0,190,Uchagdan,,1,68333,36538,53.5,4,P. P. Annappa,IND,13916,K. M. Basavaneppa,IND,10727,Lokur J Buddharaya,INC,8628,3189,8.73,Lok Dhaba (ECI),official
+AC-MY-1967-191,MY,Mysore,1972,2,0,191,Bagewadi,,1,65513,35566,54.3,4,S. A. Patil,INC,15621,M. B. Patil,NCO,10362,Kutre Gurunath M. Aryappa,IND,8693,5259,14.79,Lok Dhaba (ECI),official
+AC-MY-1967-192,MY,Mysore,1972,2,0,192,Gokak,Scheduled Tribes,1,66597,42268,63.5,4,G. C. Tammanna,INC,28005,B. M. Patil,NCO,11144,A. V. Basavanneppa,BJS,1647,16861,39.89,Lok Dhaba (ECI),official
+AC-MY-1967-193,MY,Mysore,1972,2,0,193,Arbhavi,,1,69285,34536,49.9,5,K. V. Shivalingappa,INC,21362,Pujeri Ningayya Sangayya,NCO,8934,A. Yemanapa Siddappa,IND,2360,12428,35.99,Lok Dhaba (ECI),official
+AC-MY-1967-194,MY,Mysore,1972,2,0,194,Hukeri,,1,63903,39569,61.9,5,Nooli Virupazappa Basappa,NCO,19079,S. H. Utubuddi Peepzade,INC,17629,B. G. Getannavar,SWA,1243,1450,3.66,Lok Dhaba (ECI),official
+AC-MY-1967-195,MY,Mysore,1972,2,0,195,Sankeshwar,,1,60694,43009,70.9,2,Lalagouda Balagouda Patil,INC,23756,S. Satagouda Patil,NCO,19253,,,,4503,10.47,Lok Dhaba (ECI),official
+AC-MY-1967-196,MY,Mysore,1972,2,0,196,Nipani,,1,64957,48658,74.9,3,K. R. Vithalrao,INC,28494,Chavan Balavant Gopal,IND,18950,P. Parasharam Patil,NCO,1214,9544,19.61,Lok Dhaba (ECI),official
+AC-MY-1967-197,MY,Mysore,1972,2,0,197,Sadalga,,1,67525,43531,64.5,3,A. J. Sripal,INC,35857,V. B. Bashetteppa,BJS,6842,Adagouda Balagouda Patil,IND,832,29015,66.65,Lok Dhaba (ECI),official
+AC-MY-1967-198,MY,Mysore,1972,2,0,198,Chikkodi,Scheduled Castes,1,61994,34028,54.9,4,P. Padmanna Hegre,INC,22005,Pandit Seetaram Bagewadi,NCO,9530,Sakharam Bhagoji Shinde,BJS,1409,12475,36.66,Lok Dhaba (ECI),official
+AC-MY-1967-199,MY,Mysore,1972,2,0,199,Raibag,,1,75463,51898,68.8,2,V. Lakhagouda Patil,INC,36372,Sidling Rama Bane,NCO,15526,,,,20846,40.17,Lok Dhaba (ECI),official
+AC-MY-1967-200,MY,Mysore,1972,2,0,200,Kagwad,Scheduled Castes,1,63729,29406,46.1,4,Kittur Ragunath Dhulappa,INC,19643,Karale Laxman Bhimappa,NCO,8718,Tukaram Dadoba Kamble,IND,756,10925,37.15,Lok Dhaba (ECI),official
+AC-MY-1967-201,MY,Mysore,1972,2,0,201,Athani,,1,70947,41907,59.1,3,Anandrao Appasaheb Desai,INC,25532,S. Virangoud Patil,NCO,15556,Vijaya Satteppa Karoli,IND,819,9976,23.81,Lok Dhaba (ECI),official
+AC-MY-1967-202,MY,Mysore,1972,2,0,202,Jamkhandi,,1,71718,46568,64.9,3,Bangi Pavadeppa Mallappa,INC,26029,A. G. Desai,NCO,19411,Y. C. Shindlingappa,BJS,1128,6618,14.21,Lok Dhaba (ECI),official
+AC-MY-1967-203,MY,Mysore,1972,2,0,203,Bilgi,,1,70094,42181,60.2,4,G. K. Maritammappa,INC,25216,S. S. Shivasiddappa,NCO,15867,T. B. Venkareddy,SOP,558,9349,22.16,Lok Dhaba (ECI),official
+AC-MY-1967-204,MY,Mysore,1972,2,0,204,Mudhol,,1,72093,48353,67.1,3,N. K. Pandappa,INC,26851,Hiralal Bandulal Shah,NCO,21040,Kulloli Madevirappa,BJS,462,5811,12.02,Lok Dhaba (ECI),official
+AC-MY-1967-205,MY,Mysore,1972,2,0,205,Bagalkot,,1,74880,50033,66.8,5,Muranal Basappa Tammanna,INC,23900,N. P. Mallanagouda,NCO,23688,S. B. Virupaxappa,BJS,1434,212,0.42,Lok Dhaba (ECI),official
+AC-MY-1967-206,MY,Mysore,1972,2,0,206,Badami,,1,67754,47701,70.4,3,Raosaheb Desai,INC,29832,P. K. Mahagundappa,NCO,17086,K. Digambar Hanamant,BJS,783,12746,26.72,Lok Dhaba (ECI),official
+AC-MY-1967-207,MY,Mysore,1972,2,0,207,Guledguu,,1,59353,35326,59.5,4,G. P. Nanjayyanamath,INC,24362,Hatagar Bajirao Yamanappa,NCO,6314,Kasat Shrin Iwas Ramajiwan,BJS,3319,18048,51.09,Lok Dhaba (ECI),official
+AC-MY-1967-208,MY,Mysore,1972,2,0,208,Hungund,,1,64725,39397,60.9,3,Nagaral Sangappa Balappa,INC,25128,N. T. Basaraddeppa,NCO,12966,A. S. Shankarappa Shivappa,BJS,1303,12162,30.87,Lok Dhaba (ECI),official
+AC-MY-1967-209,MY,Mysore,1972,2,0,209,Muddebihal,,1,71489,44096,61.7,4,S. M. Murigeppa,INC,17778,G. S. Mallappa,NCO,17021,N. M. Angappa,BJS,8415,757,1.72,Lok Dhaba (ECI),official
+AC-MY-1967-210,MY,Mysore,1972,2,0,210,Huvinahipparagi,,1,50201,31619,63.0,3,K. D. Patil,NCO,18331,L. R. Naik,INC,12855,Ganakumar Basayyaeerayya,BJS,433,5476,17.32,Lok Dhaba (ECI),official
+AC-MY-1967-211,MY,Mysore,1972,2,0,211,Bagewadi,,1,66289,40504,61.1,3,B. S. Patil,NCO,23061,G. V. Patil,INC,16250,Bidari Gopal Ramappa,BJS,1193,6811,16.82,Lok Dhaba (ECI),official
+AC-MY-1967-212,MY,Mysore,1972,2,0,212,Tikota,,1,68741,36859,53.6,3,G. N. Patil,NCO,22119,Shivaram Adiveppa Jiddi,INC,14156,M. G. Chandramappa,BJS,584,7963,21.6,Lok Dhaba (ECI),official
+AC-MY-1967-213,MY,Mysore,1972,2,0,213,Bijapur,,1,68747,39639,57.7,6,K. T. Rathod,INC,23205,Pantdit Vishnu Keshava,NCO,13970,B. Karibasappa Nagur,IND,1469,9235,23.3,Lok Dhaba (ECI),official
+AC-MY-1967-214,MY,Mysore,1972,2,0,214,Ballolli,Scheduled Castes,1,64780,29790,46.0,5,Kabade Jatteppa Laxman,NCO,15537,Hujure Baburao Rama,INC,11204,Kale Revappa Somappa,IND,2120,4333,14.55,Lok Dhaba (ECI),official
+AC-MY-1967-215,MY,Mysore,1972,2,0,215,Inhi,,1,64685,35289,54.6,5,S. Mallappa Karbasappa,INC,17517,K. R. Ramagondappa,NCO,14490,J. B. Ramacharya,IND,1372,3027,8.58,Lok Dhaba (ECI),official
+AC-MY-1967-216,MY,Mysore,1972,2,0,216,Sindgi,,1,67892,34054,50.2,2,S. Y. Patil,NCO,17516,M. H. Bekinalkar,INC,16538,,,,978,2.87,Lok Dhaba (ECI),official

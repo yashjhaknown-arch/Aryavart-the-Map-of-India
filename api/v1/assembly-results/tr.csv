@@ -1,0 +1,718 @@
+seat_id,state_code,state,year,month,by_election,seat_no,seat_name,reserved_for,seats_in_constituency,registered_voters,valid_votes,turnout_pct,candidates,winner,winner_party,winner_votes,second,second_party,second_votes,third,third_party,third_votes,margin_votes,margin_pct,source,confidence
+AC-TR-1967-001,tr,Tripura,1967,2,0,1,Mohanpur,,1,21739,15679,72.1,3,P. R. D. Gupta,INC,8666,N. Chakravorty,CPM,6882,B. R. D. Barwa,BJS,131,1784,11.38,Lok Dhaba (ECI),official
+AC-TR-1967-002,tr,Tripura,1967,2,0,2,Agartalasadar I,Scheduled Castes,1,18374,13443,73.2,3,B . B . Das,INC,8117,M . K . Roy,CPM,3468,G . R . Choudhury,IND,1858,4649,34.58,Lok Dhaba (ECI),official
+AC-TR-1967-003,tr,Tripura,1967,2,0,3,Agartalasadar Ii,,1,24976,17767,71.1,4,S . Singh,INC,11445,S . R . Chanda,CPM,5837,M . R . R . Choudhury,IND,280,5608,31.56,Lok Dhaba (ECI),official
+AC-TR-1967-004,tr,Tripura,1967,2,0,4,Agartala Sadar Iii,,1,21446,15516,72.3,4,T . M . D . Gupta,INC,8872,S . S . Gupta,IND,5283,D . Dey,IND,1215,3589,23.13,Lok Dhaba (ECI),official
+AC-TR-1967-005,tr,Tripura,1967,2,0,5,Agartala Town,,1,18132,12631,69.7,4,K . Bhattacharjee,INC,6853,A . Islam,CPI,4250,M . K . K . P . Debi,IND,1119,2603,20.61,Lok Dhaba (ECI),official
+AC-TR-1967-006,tr,Tripura,1967,2,0,6,Old Agartala,,1,20377,15883,78.0,2,J . K . Majumder,INC,8672,S . C . Shome,IND,7211,,,,1461,9.2,Lok Dhaba (ECI),official
+AC-TR-1967-007,tr,Tripura,1967,2,0,7,Uttar Debendranagar,Scheduled Tribes,1,20045,14647,73.1,2,A . D . Barma,CPM,10559,B . P . D . Barma,INC,4088,,,,6471,44.18,Lok Dhaba (ECI),official
+AC-TR-1967-008,tr,Tripura,1967,2,0,8,Takarjala,Scheduled Tribes,1,19377,12665,65.4,2,M. D. Barma,INC,6945,B. D. Barma,IND,5720,,,,1225,9.67,Lok Dhaba (ECI),official
+AC-TR-1967-009,tr,Tripura,1967,2,0,9,Bishalgarh,,1,20640,14520,70.3,5,U. L. Singh,INC,8072,B. M. Saha,IND,6136,A. K. Deb,BJS,174,1936,13.33,Lok Dhaba (ECI),official
+AC-TR-1967-010,tr,Tripura,1967,2,0,10,Charilam,Scheduled Tribes,1,20222,14267,70.5,2,A. D. Barma,CPI,7230,K. C. D. Barma,INC,7037,,,,193,1.35,Lok Dhaba (ECI),official
+AC-TR-1967-011,tr,Tripura,1967,2,0,11,Sonamura North,,1,15206,11901,78.3,3,D . K . Chaudhuri,INC,8807,D . C . S . Gupta,IND,2439,G . C . Das,IND,655,6368,53.51,Lok Dhaba (ECI),official
+AC-TR-1967-012,tr,Tripura,1967,2,0,12,Sonamura South,,1,14924,12028,80.6,2,B . Ali,INC,7888,B . R . Pal,IND,4140,,,,3748,31.16,Lok Dhaba (ECI),official
+AC-TR-1967-013,tr,Tripura,1967,2,0,13,Salgarh,,1,16329,11850,72.6,3,E . A . Choudhury,INC,8424,N . C . Ghose,CPM,2335,N . R . Chanda,IND,1091,6089,51.38,Lok Dhaba (ECI),official
+AC-TR-1967-014,tr,Tripura,1967,2,0,14,Radhakishorepur,,1,23035,16028,69.6,3,N. K. Sarkar,INC,10878,S. K. Das,CPI,3117,B. Das,IND,2033,7761,48.42,Lok Dhaba (ECI),official
+AC-TR-1967-015,tr,Tripura,1967,2,0,15,Belonia,,1,23364,17490,74.9,3,U. K. Roy,INC,10502,J. L. Das,CPI,6691,J. C. D. Mahajan,IND,297,3811,21.79,Lok Dhaba (ECI),official
+AC-TR-1967-016,tr,Tripura,1967,2,0,16,Muhuripur,,1,21480,15184,70.7,3,S . C . Choudhury,INC,11584,H . A . Mag,CPI,2875,N . G . Sarkar,IND,725,8709,57.36,Lok Dhaba (ECI),official
+AC-TR-1967-017,tr,Tripura,1967,2,0,17,Sabroom,Scheduled Tribes,1,22618,16642,73.6,4,A. Mag,INC,11638,A. Mag,CPI,4642,U. M. Choudhuri,IND,277,6996,42.04,Lok Dhaba (ECI),official
+AC-TR-1967-018,tr,Tripura,1967,2,0,18,Birganj,Scheduled Tribes,1,18068,11087,61.4,3,B. B. Riyan,INC,6152,R. K. D. Barma,CPM,4348,R. L. D. Barma,BJS,587,1804,16.27,Lok Dhaba (ECI),official
+AC-TR-1967-019,tr,Tripura,1967,2,0,19,Dumburnagar,Scheduled Tribes,1,15720,9205,58.6,2,R . C . D . Rankhal,INC,5221,S . D . Barma,CPM,3984,,,,1237,13.44,Lok Dhaba (ECI),official
+AC-TR-1967-020,tr,Tripura,1967,2,0,20,Teliamura,Scheduled Castes,1,25242,17892,70.9,3,P. K. Das,INC,11558,A. C. Sarker,CPM,5435,K. C. Das,IND,899,6123,34.22,Lok Dhaba (ECI),official
+AC-TR-1967-021,tr,Tripura,1967,2,0,21,Kalyanpur,Scheduled Tribes,1,26161,22902,87.5,2,B. C. D. Barma,CPM,14330,N. K. D. Barma,INC,8572,,,,5758,25.14,Lok Dhaba (ECI),official
+AC-TR-1967-022,tr,Tripura,1967,2,0,22,Khowai,,1,21788,17956,82.4,4,S. C. Datta,INC,10964,J. Bhattacharjee,IND,6650,N. C. D. Barma,IND,257,4314,24.03,Lok Dhaba (ECI),official
+AC-TR-1967-023,tr,Tripura,1967,2,0,23,Kamalpur,Scheduled Castes,1,21038,16080,76.4,2,K. C. Das,INC,10141,N. K. Namadas,CPM,5939,,,,4202,26.13,Lok Dhaba (ECI),official
+AC-TR-1967-024,tr,Tripura,1967,2,0,24,Kulaihour,Scheduled Tribes,1,26097,14735,56.5,2,G . Dewan,INC,8406,D . D . Barma,CPM,6329,,,,2077,14.1,Lok Dhaba (ECI),official
+AC-TR-1967-025,tr,Tripura,1967,2,0,25,Fatikroy,,1,20680,13864,67.0,3,R. R. Gupta,INC,7750,R. R. Kumar,CPI,5757,S. C. Biswas,IND,357,1993,14.38,Lok Dhaba (ECI),official
+AC-TR-1967-026,tr,Tripura,1967,2,0,26,Kailashahar,,1,20045,16031,80.0,2,M. L. Bhowmik,INC,8190,B. Majumder,CPM,7841,,,,349,2.18,Lok Dhaba (ECI),official
+AC-TR-1967-027,tr,Tripura,1967,2,0,27,Dharmanagar South,,1,18006,13028,72.3,2,M . Nath,INC,8354,R . K . Nath,CPM,4674,,,,3680,28.25,Lok Dhaba (ECI),official
+AC-TR-1967-028,tr,Tripura,1967,2,0,28,Kanchanpur,Scheduled Tribes,1,14615,8034,55.0,3,R. P. Choudhury,INC,5192,M. Reang,CPM,2485,B. B. Chakma,IND,357,2707,33.69,Lok Dhaba (ECI),official
+AC-TR-1967-029,tr,Tripura,1967,2,0,29,Dharmanagar North,,1,17343,12298,70.9,4,B . B . Banerjee,INC,6467,D . Chakraborty,CPM,3437,F . Ahammed,IND,2252,3030,24.64,Lok Dhaba (ECI),official
+AC-TR-1967-030,tr,Tripura,1967,2,0,30,Kadamtala,,1,18847,12439,66.0,3,A. Wazid,INC,5890,S. D. Nath,CPM,5856,K. R. Nath,IND,693,34,0.27,Lok Dhaba (ECI),official
+AC-TR-1972-001,tr,Tripura,1972,3,0,1,Simna,Scheduled Tribes,1,11701,8664,74.0,3,Bhadramani Debbarma,CPM,4594,S. B. Kishore Debbarman,INC,3656,Bimal Chandra Debbarma,CPI,414,938,10.83,Lok Dhaba (ECI),official
+AC-TR-1972-002,tr,Tripura,1972,3,0,2,Modanpur,,1,12711,8292,65.2,6,Radharaman Debnath,CPM,4277,Pram D. Ranjan Dasgupta,INC,3592,Subodh Debbarma,TUS,205,685,8.26,Lok Dhaba (ECI),official
+AC-TR-1972-003,tr,Tripura,1972,3,0,3,Bamutia,Scheduled Castes,1,11208,7877,70.3,2,Prafulla Kumar Das,INC,4862,Brajendra Biswas,CPM,3015,,,,1847,23.45,Lok Dhaba (ECI),official
+AC-TR-1972-004,tr,Tripura,1972,3,0,4,Barjala,,1,10066,6706,66.6,6,Basana Chakrabarty,INC,3733,Gouri Bhattacharjee,CPM,2307,Chitta Bin,IND,234,1426,21.26,Lok Dhaba (ECI),official
+AC-TR-1972-005,tr,Tripura,1972,3,0,5,Kunjaban,,1,20929,13427,64.2,3,Ashok Kumar Bhatacharyya,INC,7033,Kanu Ghosh,CPM,5633,Nepal Dey,IND,761,1400,10.43,Lok Dhaba (ECI),official
+AC-TR-1972-006,tr,Tripura,1972,3,0,6,Pratapgarh,Scheduled Castes,1,12852,7881,61.3,3,Madhu Sudhan Das,INC,3862,Jadab Chandra Majumder,CPM,3593,Amal Chandra Das,IND,426,269,3.41,Lok Dhaba (ECI),official
+AC-TR-1972-007,tr,Tripura,1972,3,0,7,Agartala Town I I I,,1,15188,8930,58.8,5,Sukhamoy Sen Gupta,INC,4415,Supriyo Bhowmik,CPM,2963,Dwijen Dey,FBL,1048,1452,16.26,Lok Dhaba (ECI),official
+AC-TR-1972-008,tr,Tripura,1972,3,0,8,Anandanagar,,1,14463,9632,66.6,3,Tarit Mohan Dasgupta,INC,4341,Khagen Das,CPM,4159,Dilip Kumar Sarkar,IND,1132,182,1.89,Lok Dhaba (ECI),official
+AC-TR-1972-009,tr,Tripura,1972,3,0,9,Agartala Town I,,1,11963,7577,63.3,6,Ajoy Biswas,IND,3810,Renuka Chakraborty,INC,2742,Saroj Ranjan Chanda,CPI,819,1068,14.1,Lok Dhaba (ECI),official
+AC-TR-1972-010,tr,Tripura,1972,3,0,10,Agartala Town I I,,1,9794,6267,64.0,6,Krishnadas Bhattacharjee,INC,3009,Ashoke Chakraborty,CPM,2322,Niren Kumar Bhattacharyya,IND,448,687,10.96,Lok Dhaba (ECI),official
+AC-TR-1972-011,tr,Tripura,1972,3,0,11,Old Agartala,,1,13067,8981,68.7,5,Sailesh Chandra Some,INC,5098,Jagadish Chandra Dey,CPM,2217,Kartik K. Bhattacharjee,IND,1070,2881,32.08,Lok Dhaba (ECI),official
+AC-TR-1972-012,tr,Tripura,1972,3,0,12,Maulishpur,,1,9852,6797,69.0,2,Jatindra Kumar Majumder,INC,3724,Bhanu Gosh,CPM,3073,,,,651,9.58,Lok Dhaba (ECI),official
+AC-TR-1972-013,tr,Tripura,1972,3,0,13,Mandiabazar,Scheduled Tribes,1,10989,7117,64.8,3,Kalidas Deb Barma,CPM,4717,Bagala Prasad Deb Barma,INC,1664,Kshirod Deb Barma,TUS,736,3053,42.9,Lok Dhaba (ECI),official
+AC-TR-1972-014,tr,Tripura,1972,3,0,14,Uttar Debendra Nagar,Scheduled Tribes,1,11173,7446,66.6,4,Sabhiram Deb Barma,CPM,4208,Rabindra K. Deb Barma,INC,1949,Chitta Ranjan Deb Barma,CPI,1043,2259,30.34,Lok Dhaba (ECI),official
+AC-TR-1972-015,tr,Tripura,1972,3,0,15,Isuanchandranagar,,1,10682,7183,67.2,4,Naresh Chandra Roy,INC,3349,Mati Lal Sarkar,CPM,3328,Dhirendra Kumar Sarkar,IND,406,21,0.29,Lok Dhaba (ECI),official
+AC-TR-1972-016,tr,Tripura,1972,3,0,16,Takarjala,Scheduled Tribes,1,13190,8365,63.4,4,Gunapada Jamatia,CPM,3461,Mahendra Deb Barma,INC,3049,Siddi Kumar Jamatia,IND,934,412,4.93,Lok Dhaba (ECI),official
+AC-TR-1972-017,tr,Tripura,1972,3,0,17,Kamalasagar,,1,10230,7488,73.2,4,Bichitra Mohan Saha,INC,3936,Nagendra Deb,CPM,2316,Sajal Kanti Laskar,IND,1020,1620,21.63,Lok Dhaba (ECI),official
+AC-TR-1972-018,tr,Tripura,1972,3,0,18,Bishalgarh,,1,11922,8593,72.1,7,Samir Ranjan Barman,INC,2777,Babul Sengupta,CPM,2638,Tuku Mian,IND,1515,139,1.62,Lok Dhaba (ECI),official
+AC-TR-1972-019,tr,Tripura,1972,3,0,19,Charilam,Scheduled Tribes,1,11761,7626,64.8,5,Niranjan Deb,CPM,2805,Monmohan Deb Barma,INC,2474,Barada Kanta Deb Barma,TUS,1201,331,4.34,Lok Dhaba (ECI),official
+AC-TR-1972-020,tr,Tripura,1972,3,0,20,Bishramgonj,Scheduled Tribes,1,11574,7815,67.5,5,Sudhanwa Deb Barma,CPM,2745,Deuan Chandra Tripura,INC,2479,Aghore Deb Barma,CPI,1068,266,3.4,Lok Dhaba (ECI),official
+AC-TR-1972-021,tr,Tripura,1972,3,0,21,Boxanagar,,1,9721,6924,71.2,3,Munsur Ali,INC,3787,Phani Bhushan Bhakta,CPM,2097,Amrita Kumar Roy,IND,1040,1690,24.41,Lok Dhaba (ECI),official
+AC-TR-1972-022,tr,Tripura,1972,3,0,22,Nalchhar,Scheduled Castes,1,13017,8362,64.2,3,Benode Behari Das,INC,4078,Hari Madhab Bhowmik,CPM,3199,Harendra Chandra Das,IND,1085,879,10.51,Lok Dhaba (ECI),official
+AC-TR-1972-023,tr,Tripura,1972,3,0,23,Sonamura,,1,9420,6024,64.0,3,Debendra K. Choudhury,INC,3340,Sultan Miah,IND,1504,Abdul Jabbar Bhuiya,CPM,1180,1836,30.48,Lok Dhaba (ECI),official
+AC-TR-1972-024,tr,Tripura,1972,3,0,24,Dhanpur,,1,11096,7258,65.4,3,Samar Choudhury,CPM,3530,Dhirendra Kumar Sengupta,INC,2757,Birendra Ghosh,IND,971,773,10.65,Lok Dhaba (ECI),official
+AC-TR-1972-025,tr,Tripura,1972,3,0,25,Salgarh,,1,12197,8149,66.8,3,Tapash Dey,INC,3966,Abani Mohan Bhowmik,CPM,2907,Biswambar Debnath,IND,1276,1059,13.0,Lok Dhaba (ECI),official
+AC-TR-1972-026,tr,Tripura,1972,3,0,26,Kakraban,,1,11722,7842,66.9,4,Ajit Ranjan Ghosh,INC,3387,Keshab Chandra Mazumdar,CPM,2849,Kamini Kumar Das,IND,861,538,6.86,Lok Dhaba (ECI),official
+AC-TR-1972-027,tr,Tripura,1972,3,0,27,Radhakishorepur,,1,14352,10105,70.4,3,Usa Ranjan Sen,INC,4888,Sushil Mukerjee,CPM,3509,Sunil Krishna Das,CPI,1708,1379,13.65,Lok Dhaba (ECI),official
+AC-TR-1972-028,tr,Tripura,1972,3,0,28,Matakbari,,1,13003,8426,64.8,3,Nishi Kanta Sarkar,INC,3851,Naresh Chandra Ghosh,CPM,3215,Raj Kumar Kar Gupta,IND,1360,636,7.55,Lok Dhaba (ECI),official
+AC-TR-1972-029,tr,Tripura,1972,3,0,29,Rajnagar,,1,15280,9427,61.7,7,Lakshmi Nag,INC,3265,Badal Choudhury,CPM,2908,Shiba Prasad Baidya,IND,1200,357,3.79,Lok Dhaba (ECI),official
+AC-TR-1972-030,tr,Tripura,1972,3,0,30,Belonia,,1,16152,9162,56.7,3,Jitendra Lal Das,CPI,3992,Suresh Chandra Choudhury,INC,3627,Sudhangsu Bimal Dutta,CPM,1543,365,3.98,Lok Dhaba (ECI),official
+AC-TR-1972-031,tr,Tripura,1972,3,0,31,Hrishyamukh,,1,14536,8937,61.5,3,Chandra Sekhar Dutta,INC,5911,Amalendu Chakraborty,CPM,2613,Dwarikanath Bhowmik,IND,413,3298,36.9,Lok Dhaba (ECI),official
+AC-TR-1972-032,tr,Tripura,1972,3,0,32,Muhuripur,Scheduled Tribes,1,13917,7856,56.5,3,Achaichhi Mog,INC,4394,Brajmohan Jamatia,CPM,2583,Hiura Aung Mog,CPI,879,1811,23.05,Lok Dhaba (ECI),official
+AC-TR-1972-033,tr,Tripura,1972,3,0,33,Manu,Scheduled Tribes,1,13382,8782,65.6,4,Hari Chanran Choudhrury,INC,4764,Thaingya Mog,CPM,3157,Suibai Choudhury,IND,447,1607,18.3,Lok Dhaba (ECI),official
+AC-TR-1972-034,tr,Tripura,1972,3,0,34,Sabroom,,1,13175,9320,70.7,2,Kalipada Banerji,INC,6180,Sunil Kumar Choudhury,CPM,3140,,,,3040,32.62,Lok Dhaba (ECI),official
+AC-TR-1972-035,tr,Tripura,1972,3,0,35,Chellagong,Scheduled Tribes,1,12967,7350,56.7,4,Baju Ban Riyan,CPM,3032,Panjiham Reingh,INC,2989,Padma Mohan Reang,CPI,1104,43,0.59,Lok Dhaba (ECI),official
+AC-TR-1972-036,tr,Tripura,1972,3,0,36,Birgonj,,1,12212,7821,64.0,4,Sushil Ranjan Saha,INC,3645,Syamal Kantisaha,CPM,3142,Anil Chandra Dhar Roy,IND,943,503,6.43,Lok Dhaba (ECI),official
+AC-TR-1972-037,tr,Tripura,1972,3,0,37,Dumburnagar,Scheduled Tribes,1,10551,5440,51.6,4,Pakhi Tripura,CPM,3272,Rajprasad Choudhury,INC,1664,Babrubahan Chakma,IND,444,1608,29.56,Lok Dhaba (ECI),official
+AC-TR-1972-038,tr,Tripura,1972,3,0,38,Ampinagar,Scheduled Tribes,1,10975,6333,57.7,3,Bullu Kuki,CPM,3663,Gopinath Jamatia,IND,2140,Sachindra Kumar Jamatia,TUS,530,1523,24.05,Lok Dhaba (ECI),official
+AC-TR-1972-039,tr,Tripura,1972,3,0,39,Teliamura,,1,14984,10663,71.2,4,Anil Sarkar,CPM,5458,Bir Chandra Barman,INC,3847,Sukhamoy Das,IND,1146,1611,15.11,Lok Dhaba (ECI),official
+AC-TR-1972-040,tr,Tripura,1972,3,0,40,Mohar Chhera,Scheduled Tribes,1,14727,10419,70.8,3,Ananta Harijamatia,INC,5351,Joy Mohan Deb Barma,CPM,3691,Bhrigumani Jamatia,IND,1377,1660,15.93,Lok Dhaba (ECI),official
+AC-TR-1972-041,tr,Tripura,1972,3,0,41,Kalyanpur,Scheduled Tribes,1,16025,13279,82.9,2,Bidya Ch Deb Barma,CPM,10273,Krishna Kumar Debbarma,INC,3006,,,,7267,54.73,Lok Dhaba (ECI),official
+AC-TR-1972-042,tr,Tripura,1972,3,0,42,Pramodnagar,Scheduled Tribes,1,15742,12146,77.2,2,Manindra Debbarma,CPM,7439,Nanda Kumar Debbarma,INC,4707,,,,2732,22.49,Lok Dhaba (ECI),official
+AC-TR-1972-043,tr,Tripura,1972,3,0,43,Khowai,,1,12020,8995,74.8,4,J Prasanna Bhattacharjee,INC,5069,Kaminisingh,CPM,3162,Kali Kishore Chakrabarty,IND,465,1907,21.2,Lok Dhaba (ECI),official
+AC-TR-1972-044,tr,Tripura,1972,3,0,44,Asharambari,,1,13361,10676,79.9,3,Nripendra Chakraborty,CPM,6290,Arun Kar,INC,4137,Daya Nanda Debbarma,IND,249,2153,20.17,Lok Dhaba (ECI),official
+AC-TR-1972-045,tr,Tripura,1972,3,0,45,Kamalpur,,1,12210,8942,73.2,3,Sunil Chandra Datta,INC,4422,Makhan Datta,CPM,3768,Bimal Paul,IND,752,654,7.31,Lok Dhaba (ECI),official
+AC-TR-1972-046,tr,Tripura,1972,3,0,46,Sudma,Scheduled Castes,1,12991,9721,74.8,3,Kshitish Chandra Das,INC,4737,Rudreshwer Das,CPM,4202,Atindra Das,IND,782,535,5.5,Lok Dhaba (ECI),official
+AC-TR-1972-047,tr,Tripura,1972,3,0,47,Kulaihower,Scheduled Tribes,1,17645,11432,64.8,3,Mongchabai Mog,INC,6380,Dinesh Debbarma,CPM,4662,Ashadhan Kalai,TUS,390,1718,15.03,Lok Dhaba (ECI),official
+AC-TR-1972-048,tr,Tripura,1972,3,0,48,Chhawmanu,Scheduled Tribes,1,13606,6587,48.4,3,Purna Mohan Tirpura,CPM,3164,Ghanshyam Dewan,INC,2189,Bindulal Karbari,IND,1234,975,14.8,Lok Dhaba (ECI),official
+AC-TR-1972-049,tr,Tripura,1972,3,0,49,Fatikroy,,1,15890,10426,65.6,6,Radhika Nandan Gupta,INC,4019,Tarani Mohan Sinha,CPM,2966,Rakhal Raj Kumar,CPI,2634,1053,10.1,Lok Dhaba (ECI),official
+AC-TR-1972-050,tr,Tripura,1972,3,0,50,Pabiachherra,Scheduled Tribes,1,13544,7932,58.6,3,Gopi Nath Tripura,INC,3973,K. Mohan Deb Barma,CPM,3279,Nabin Reang,IND,680,694,8.75,Lok Dhaba (ECI),official
+AC-TR-1972-051,tr,Tripura,1972,3,0,51,Chandipur,,1,9168,6984,76.2,3,Manindra Lal Bhowmik,INC,3418,Baidya Nath Majumder,CPM,3138,Surendrra Baidya,IND,428,280,4.01,Lok Dhaba (ECI),official
+AC-TR-1972-052,tr,Tripura,1972,3,0,52,Kailashahar,,1,11259,7756,68.9,4,Moulana Abdul Ratif,INC,4299,Bonode Dey,IND,1720,Ajoy Chakraborty,IND,1448,2579,33.25,Lok Dhaba (ECI),official
+AC-TR-1972-053,tr,Tripura,1972,3,0,53,Bilaspur,Scheduled Castes,1,10957,7441,67.9,3,Subal Ch Biswas,INC,4228,Barindra Malaker,CPM,2230,Baikuntha Malaker,IND,983,1998,26.85,Lok Dhaba (ECI),official
+AC-TR-1972-054,tr,Tripura,1972,3,0,54,Jubaraj Nagar,,1,11762,7352,62.5,5,Monoranjan Nath,INC,3777,Ram Kumar Nath,CPM,2180,Dharani Ranjan Das,IND,990,1597,21.72,Lok Dhaba (ECI),official
+AC-TR-1972-055,tr,Tripura,1972,3,0,55,Longai,Scheduled Tribes,1,14443,7951,55.0,3,Hangshadhwaz Dewan,INC,3690,Indu Madhav Chakma,CPM,2156,Dhani Ram Talukdhar,FBL,2105,1534,19.29,Lok Dhaba (ECI),official
+AC-TR-1972-056,tr,Tripura,1972,3,0,56,Kanchanpur,Scheduled Tribes,1,14041,6699,47.7,4,Raimuni Riang Choudhury,INC,3126,Len Prasad Riang,CPM,2138,Drao Kumar Riang,TUS,856,988,14.75,Lok Dhaba (ECI),official
+AC-TR-1972-057,tr,Tripura,1972,3,0,57,Deochhera,,1,12463,7559,60.6,8,Abdul Wazid,INC,3399,Karunamoy Nath Choudhury,IND,1870,Sayed Abdul Rasid,CPM,1019,1529,20.23,Lok Dhaba (ECI),official
+AC-TR-1972-058,tr,Tripura,1972,3,0,58,Dharmanagar,,1,12127,7896,65.1,4,Amarendra Sarma,IND,3728,Debi Prasad Pur Kayastha,INC,3489,K. Ranjan Deb Kanungo,IND,571,239,3.03,Lok Dhaba (ECI),official
+AC-TR-1972-059,tr,Tripura,1972,3,0,59,Kadamtala,,1,10940,6588,60.2,5,Benoy Bhushan Banerjee,INC,2684,Abdul Rup,IND,1717,Umesh Chandra Nath,CPM,1304,967,14.68,Lok Dhaba (ECI),official
+AC-TR-1972-060,tr,Tripura,1972,3,0,60,Sonichera,,1,13198,7847,59.5,8,Radha Raman Nath,INC,2637,Abdu Motin Choudhury,IND,1551,Mukta Chand Singha,IND,1334,1086,13.84,Lok Dhaba (ECI),official
+AC-TR-1977-001,tr,Tripura,1977,12,0,1,Simna,Scheduled Tribes,1,15303,12562,82.1,5,Abhiram Deb Barma,CPM,6800,Maharajkumar Sahadev Bikram Kishore Dev,JNP,2739,Mahendra Deb Barma,TCD,1493,4061,32.33,Lok Dhaba (ECI),official
+AC-TR-1977-002,tr,Tripura,1977,12,0,2,Mohanpur,,1,15764,12595,79.9,6,Radharaman Deb Nath,CPM,4599,Ambika Deb,TCD,2797,Ratan Lal Deb Nath,JNP,2481,1802,14.31,Lok Dhaba (ECI),official
+AC-TR-1977-003,tr,Tripura,1977,12,0,3,Bamutia,Scheduled Castes,1,15194,12465,82.0,4,Hari Charan Sarkar,CPM,6195,Parfulla Kumar Das,TCD,5276,Jayram Kanda,INC,578,919,7.37,Lok Dhaba (ECI),official
+AC-TR-1977-004,tr,Tripura,1977,12,0,4,Barjala,,1,17239,13911,80.7,4,Gouri Bhattacharjee,CPM,8178,Reserwar Datta,TCD,3317,Sachindra Dewanjee,INC,1867,4861,34.94,Lok Dhaba (ECI),official
+AC-TR-1977-005,tr,Tripura,1977,12,0,5,Khayerpur,,1,16693,12848,77.0,6,Akhil Debnath,CPM,5833,Amar Ranjan Gupta,INC,2168,Sachindra Lal Singha,TCD,2161,3665,28.53,Lok Dhaba (ECI),official
+AC-TR-1977-006,tr,Tripura,1977,12,0,6,Agartala,,1,20375,15662,76.9,5,Ajoy Biswas,IND,10682,Kamal Kumar Singha,TCD,2021,Brajesh Chakrabarty,JNP,1501,8661,55.3,Lok Dhaba (ECI),official
+AC-TR-1977-007,tr,Tripura,1977,12,0,7,Ramnagar,,1,17132,13278,77.5,5,Biren Datta,CPM,8420,Apanshu Mohan Lodh,INC,2553,Naripendra Mohan Paul,JNP,1240,5867,44.19,Lok Dhaba (ECI),official
+AC-TR-1977-008,tr,Tripura,1977,12,0,8,Town Bordowali,,1,16201,12428,76.7,5,Braja Gopal Roy,FBL,7800,Dwijen Dey,JNP,2034,Dilip Kumar Sarkar,TCD,1343,5766,46.4,Lok Dhaba (ECI),official
+AC-TR-1977-009,tr,Tripura,1977,12,0,9,Banamalipur,,1,13380,10451,78.1,4,Bibekanand Bhowmik,IND,6734,Priya Lal Paul,TCD,1745,Tarit Mohan Dasgupta,INC,1511,4989,47.74,Lok Dhaba (ECI),official
+AC-TR-1977-010,tr,Tripura,1977,12,0,10,Majlishpur,,1,14385,11968,83.2,9,Khagen Das,CPM,4437,Jatindra Kr. Majumdar,TCD,2425,Braja Gopal Nath,JNP,2150,2012,16.81,Lok Dhaba (ECI),official
+AC-TR-1977-011,tr,Tripura,1977,12,0,11,Mandaibazar,Scheduled Tribes,1,17735,13633,76.9,5,Rashiram Deb Barma,CPM,6915,Kshirode Deb Barma,TUS,3606,Bagala Deb Barma,TCD,1644,3309,24.27,Lok Dhaba (ECI),official
+AC-TR-1977-012,tr,Tripura,1977,12,0,12,Takarjala,Scheduled Tribes,1,17309,12911,74.6,6,Sudhanwa Deb Barma,CPM,5358,Biswa Kumar Deb Barma,TUS,4075,Mano Mohan Deb Barma,INC,2051,1283,9.94,Lok Dhaba (ECI),official
+AC-TR-1977-013,tr,Tripura,1977,12,0,13,Pratapgarh,Scheduled Castes,1,20292,16360,80.6,4,Anil Sarkar,CPM,10869,Madhusudan Das,INC,3397,Monomohan Das,JNP,1758,7472,45.67,Lok Dhaba (ECI),official
+AC-TR-1977-014,tr,Tripura,1977,12,0,14,Badharghat,,1,18391,14454,78.6,4,Jadab Majumdar,CPM,10816,Sachindra Lal Singha,TCD,1844,Manik Chandra Chakraborty,INC,1266,8972,62.07,Lok Dhaba (ECI),official
+AC-TR-1977-015,tr,Tripura,1977,12,0,15,Kamalasagar,,1,15416,12114,78.6,4,Matilal Sarkar,CPM,7041,Manoranjan Laskar,JNP,2451,Bichitra Mohan Saha,INC,1722,4590,37.89,Lok Dhaba (ECI),official
+AC-TR-1977-016,tr,Tripura,1977,12,0,16,Bishalgarh,,1,14663,11841,80.8,8,Gautam Prasad Dutta,CPM,5384,Samir Ranjan Barman,JNP,3546,Tuka Miah,TCD,2510,1838,15.52,Lok Dhaba (ECI),official
+AC-TR-1977-017,tr,Tripura,1977,12,0,17,Golaghati,Scheduled Tribes,1,16852,13355,79.2,7,Naranjan Debbarma,CPM,4254,Budha Debbarma,TUS,3171,Ashok Kumar Debbarma,INC,2146,1083,8.11,Lok Dhaba (ECI),official
+AC-TR-1977-018,tr,Tripura,1977,12,0,18,Charilam,,1,16436,12830,78.1,8,Hari Nath Debbarma,TUS,4259,Durga Prasad Sikdar,CPM,3231,Swapan Kumar Dutta,INC,1802,1028,8.01,Lok Dhaba (ECI),official
+AC-TR-1977-019,tr,Tripura,1977,12,0,19,Boxanagar,,1,13434,11156,83.0,4,Arabar Rahaman,CPM,5255,Munsar Ali,INC,4114,Sultan Mia,TCD,1206,1141,10.23,Lok Dhaba (ECI),official
+AC-TR-1977-020,tr,Tripura,1977,12,0,20,Nalchar,Scheduled Castes,1,14977,12210,81.5,4,Sumanta Kumar Das,CPM,6433,Bir Chandra Barman,INC,2945,Harendra Chandra Das,JNP,2493,3488,28.57,Lok Dhaba (ECI),official
+AC-TR-1977-021,tr,Tripura,1977,12,0,21,Sonamura,,1,14584,12007,82.3,4,Subal Rudra,CPM,6469,Debendra Kishore Choudhury,INC,4389,Abdul Kader Choudhury,JNP,774,2080,17.32,Lok Dhaba (ECI),official
+AC-TR-1977-022,tr,Tripura,1977,12,0,22,Dhanpur,,1,15713,12798,81.5,5,Samar Choudhury,CPM,6244,Brojendra Ghosh,JNP,3100,Dhirendra Kumar Sen Gupta,INC,3035,3144,24.57,Lok Dhaba (ECI),official
+AC-TR-1977-023,tr,Tripura,1977,12,0,23,Ramchandraghat,Scheduled Tribes,1,13303,11750,88.3,5,Dasaratha Deb,CPM,9585,Nand Kumar Deb Barma,JNP,1166,Chitta Deb Barma,TUS,672,8419,71.65,Lok Dhaba (ECI),official
+AC-TR-1977-024,tr,Tripura,1977,12,0,24,Khowai,,1,13363,11151,83.5,6,Swaraijam Kamini Thakur Singha,CPM,5715,Arun Kar,TCD,3215,Jaduprasana Bhattacharya,JNP,985,2500,22.42,Lok Dhaba (ECI),official
+AC-TR-1977-025,tr,Tripura,1977,12,0,25,Asharambari,Scheduled Tribes,1,14989,12235,81.6,5,Bidya Chandra Deb Barma,CPM,9506,Dayanand Deb Barma,INC,1125,Jogendra Deb Barma,JNP,711,8381,68.5,Lok Dhaba (ECI),official
+AC-TR-1977-026,tr,Tripura,1977,12,0,26,Pramodnagar,Scheduled Tribes,1,18874,15273,80.9,6,Nripen Chakrabarty,CPM,8786,Upendra Chandra Debnath,INC,2565,Dakhai Tanti,TCD,1468,6221,40.73,Lok Dhaba (ECI),official
+AC-TR-1977-027,tr,Tripura,1977,12,0,27,Kalyanpur,,1,15247,12626,82.8,9,Makhan Lal Chakrabarty,CPM,5211,Ashoke Kumar Bhattacharya,INC,2842,Dhananjoy Singha,TCD,1355,2369,18.76,Lok Dhaba (ECI),official
+AC-TR-1977-028,tr,Tripura,1977,12,0,28,Krishnapur,Scheduled Tribes,1,16234,10674,65.8,6,Manindra Deb Barma,CPM,6116,Maharajkumar Nakshatra Bikram,INC,1703,Ananta Hari Jamatia,JNP,1062,4413,41.34,Lok Dhaba (ECI),official
+AC-TR-1977-029,tr,Tripura,1977,12,0,29,Teliamura,,1,17521,13635,77.8,6,Jitendra Sarkar,CPM,5769,Ratan Chakraborty,INC,3387,Akhay Kumar Jamatia,TUS,1975,2382,17.47,Lok Dhaba (ECI),official
+AC-TR-1977-030,tr,Tripura,1977,12,0,30,Bagma,Scheduled Tribes,1,16017,12488,78.0,5,Ratimohan Jamatia,TUS,5652,Ganapada Jamatia,CPM,5194,Dewan Chandra Tripura,JNP,959,458,3.67,Lok Dhaba (ECI),official
+AC-TR-1977-031,tr,Tripura,1977,12,0,31,Salgarh,Scheduled Castes,1,14288,11552,80.8,6,Gopal Chandra Das,RSP,6968,Jitendra Chandra Das,INC,1620,Kamini Kumar Das,TCD,1478,5348,46.3,Lok Dhaba (ECI),official
+AC-TR-1977-032,tr,Tripura,1977,12,0,32,Radhakishorepur,,1,12622,10030,79.5,8,Jogesh Chakraborty,RSP,5478,Usha Ranjan Sen,INC,1755,Brajaraman Sarkar,TCD,877,3723,37.12,Lok Dhaba (ECI),official
+AC-TR-1977-033,tr,Tripura,1977,12,0,33,Matarbari,,1,15487,12515,80.8,5,Naresh Chandra Ghosh,CPM,6372,Anil Sarkar,INC,2418,Sachindra Kumar Choudhury,TUS,2157,3954,31.59,Lok Dhaba (ECI),official
+AC-TR-1977-034,tr,Tripura,1977,12,0,34,Kakraban,,1,15646,12628,80.7,5,Kashab Ch. Majumder,CPM,6781,Ajit Ranjan Ghosh,INC,3006,Tapan Kumar Sarkar,TCD,1087,3775,29.89,Lok Dhaba (ECI),official
+AC-TR-1977-035,tr,Tripura,1977,12,0,35,Rajnagar,Scheduled Castes,1,18336,14107,76.9,4,Nakul Das,CPM,7828,Upendra Kumar Das,INC,5100,Makhan Chandra Das,JNP,1011,2728,19.34,Lok Dhaba (ECI),official
+AC-TR-1977-036,tr,Tripura,1977,12,0,36,Belonia,,1,16346,13110,80.2,5,Jyotirmoy Das,CPM,5460,Manoranjan Majumder,INC,5341,Manik Lal Choudhury,JNP,1176,119,0.91,Lok Dhaba (ECI),official
+AC-TR-1977-037,tr,Tripura,1977,12,0,37,Santirbazar,Scheduled Tribes,1,19042,14619,76.8,7,Drao Kumar Riang,TUS,4397,Subodh Chandra Nath,CPM,3902,Pijush Biswas,INC,2947,495,3.39,Lok Dhaba (ECI),official
+AC-TR-1977-038,tr,Tripura,1977,12,0,38,Hrishyamukh,,1,16518,13484,81.6,4,Badal Choudhury,CPM,7552,Arun Chandra Bhowmik,INC,5209,Shiba Prasad Choudhury,TCD,543,2343,17.38,Lok Dhaba (ECI),official
+AC-TR-1977-039,tr,Tripura,1977,12,0,39,Jolaibari,Scheduled Tribes,1,13125,9851,75.1,6,Braja Mahan Jamatia,CPM,3603,Kashiram Reang,INC,3071,Achaichhi Mog,JNP,1335,532,5.4,Lok Dhaba (ECI),official
+AC-TR-1977-040,tr,Tripura,1977,12,0,40,Manu,Scheduled Tribes,1,19159,14751,77.0,5,Matahari Choudhury,CPM,6292,Angju Mog (Choudhury),INC,5098,Madhu Sudan Mog,TUS,1549,1194,8.09,Lok Dhaba (ECI),official
+AC-TR-1977-041,tr,Tripura,1977,12,0,41,Sabroom,,1,16909,13926,82.4,5,Sunil Kumar Choudhury,CPM,6537,Rabindra Kumar Patari,INC,3712,Kalipada Banerji,JNP,2760,2825,20.29,Lok Dhaba (ECI),official
+AC-TR-1977-042,tr,Tripura,1977,12,0,42,Ampinagar,Scheduled Tribes,1,17696,12715,71.8,5,Nagendra Jamatia,TUS,5744,Madhu Sudan Kalai,CPM,4814,Sravan Kalai,INC,1583,930,7.31,Lok Dhaba (ECI),official
+AC-TR-1977-043,tr,Tripura,1977,12,0,43,Birganj,,1,19093,14546,76.2,6,Syamal Saha,CPM,5745,Kanai Lal Sarkar,INC,4212,Dusmanta Riang,TUS,3300,1533,10.54,Lok Dhaba (ECI),official
+AC-TR-1977-044,tr,Tripura,1977,12,0,44,Raima Valley,Scheduled Tribes,1,16085,10545,65.6,5,Baju Ban Riyan,CPM,7661,Monojay Roaja,TUS,1588,Dinesh Chandra Deb Barma,INC,890,6073,57.59,Lok Dhaba (ECI),official
+AC-TR-1977-045,tr,Tripura,1977,12,0,45,Kamalpur,,1,13209,10896,82.5,5,Bimal Singha,CPM,7634,Brajakishore Singha,INC,1156,Kanailal Majumdar,JNP,1038,6478,59.45,Lok Dhaba (ECI),official
+AC-TR-1977-046,tr,Tripura,1977,12,0,46,Surma,Scheduled Castes,1,15581,12802,82.2,5,Rudrewar Das,CPM,7403,Jogendra Das,INC,2096,Nepal Chandra Das,TCD,1950,5307,41.45,Lok Dhaba (ECI),official
+AC-TR-1977-047,tr,Tripura,1977,12,0,47,Salema,Scheduled Tribes,1,16297,12941,79.4,6,Dinesh Deb Barma,CPM,6890,Madan Mohan Deb Barma,INC,3302,Binanda Kishore Deb Barma,TCD,1567,3588,27.73,Lok Dhaba (ECI),official
+AC-TR-1977-048,tr,Tripura,1977,12,0,48,Kulai,Scheduled Tribes,1,17375,13055,75.1,5,Kamini Deb Barma,CPM,6050,Prafulla Roaja,INC,2664,Bijoy Kumar Hrangkhal,TUS,2336,3386,25.94,Lok Dhaba (ECI),official
+AC-TR-1977-049,tr,Tripura,1977,12,0,49,Chhawmanu,Scheduled Tribes,1,13824,9244,66.9,5,Purna Mohan Tripura,CPM,4613,Shyama Charan Tripura,TUS,1587,Bindulal Karbari,TCD,1231,3026,32.73,Lok Dhaba (ECI),official
+AC-TR-1977-050,tr,Tripura,1977,12,0,50,Pabiachhara,Scheduled Castes,1,15750,11646,73.9,5,Bindu Bhushan Malakat,CPM,6270,Brajendra Das,INC,2778,Subal Chandra Biswas,JNP,1915,3492,29.98,Lok Dhaba (ECI),official
+AC-TR-1977-051,tr,Tripura,1977,12,0,51,Fatikroy,,1,16799,13700,81.5,5,Tarani Mohan Sinha,CPM,6057,Gopesh Ranjan Deb,INC,3365,Radhika Ranjan Gupta,JNP,2958,2692,19.65,Lok Dhaba (ECI),official
+AC-TR-1977-052,tr,Tripura,1977,12,0,52,Chandipur,,1,17577,14285,81.3,6,Baidyanath Majumder,CPM,9197,Manindralal Bhowmik,INC,3260,Jatish Chandra Bhattacharji,JNP,857,5937,41.56,Lok Dhaba (ECI),official
+AC-TR-1977-053,tr,Tripura,1977,12,0,53,Kailasahar,,1,17191,13326,77.5,4,Tapan Kumar Chakraborty,CPM,7111,Abdul Shahid,INC,3954,Maulana Abdul Latif,JNP,2074,3157,23.69,Lok Dhaba (ECI),official
+AC-TR-1977-054,tr,Tripura,1977,12,0,54,Kurti,,1,15214,11391,74.9,8,Faizur Rahaman,CPM,5500,Gopendra Kumar Das,JNP,1233,Lonath Tantubay,IND,1169,4267,37.46,Lok Dhaba (ECI),official
+AC-TR-1977-055,tr,Tripura,1977,12,0,55,Kadamtala,,1,13925,9945,71.4,5,Umesh Chandra Nath,CPM,5575,Luthfur Rahaman Choudhury,JNP,1731,Abdul Wazid,TCD,1325,3844,38.65,Lok Dhaba (ECI),official
+AC-TR-1977-056,tr,Tripura,1977,12,0,56,Dharmanagar,,1,15783,12309,78.0,4,Amarendra Sarma,CPM,6640,Debiprasad Purkayastha,INC,2963,Amulya Chandra Deb,JNP,1818,3677,29.87,Lok Dhaba (ECI),official
+AC-TR-1977-057,tr,Tripura,1977,12,0,57,Jubarajnagar,,1,14342,11349,79.1,4,Ram Kumar Nath,CPM,6379,Manoranjan Nath,TCD,2255,Dilip Roy,JNP,2112,4124,36.34,Lok Dhaba (ECI),official
+AC-TR-1977-058,tr,Tripura,1977,12,0,58,Pencharthal,Scheduled Tribes,1,17026,11718,68.8,5,Mohan Lal Chakma,CPM,4977,Sushil Kr. Chakma,INC,2966,Baiksanga Darlong,TUS,1592,2011,17.16,Lok Dhaba (ECI),official
+AC-TR-1977-059,tr,Tripura,1977,12,0,59,Panisagar,,1,12999,9568,73.6,11,Subodh Chandra Das,CPM,5588,Debendra Chandra Nath,IND,781,Fakharuddin Ahmed,TCD,731,4807,50.24,Lok Dhaba (ECI),official
+AC-TR-1977-060,tr,Tripura,1977,12,0,60,Kanchanpur,Scheduled Tribes,1,15738,10048,63.9,5,Mandida Reang,CPM,5608,Sukadayal Jamatia,TUS,2012,Suriya Kumar Reang,JNP,1437,3596,35.79,Lok Dhaba (ECI),official
+AC-TR-1977-006,tr,Tripura,1981,,1,6,Agartala,,1,20375,16422,80.6,4,M. Sarkar,CPM,9328,N. C. Bhattacharjee,INC(I),6338,A. Debnath,IND,615,2990,18.21,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-TR-1977-016,tr,Tripura,1981,,1,16,Bishalgarh,,1,14663,12998,88.6,3,B. L. Saha,CPM,7428,T. Ali,INC(I),5303,S. C. Bhowmik,IND,267,2125,16.35,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-TR-1977-044,tr,Tripura,1981,,1,44,Raima Valley,Scheduled Tribes,1,16085,12645,78.6,4,R. K. D. Barma,CPM,6162,S. C. Tripura,TUS,5312,C. Mog,INC(I),1132,850,6.72,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-TR-1977-001,tr,Tripura,1983,5,0,1,Simna,Scheduled Tribes,1,17195,14114,82.1,3,Abhiram Deb Barma,CPM,9206,Kripa Rani Debbarma,TUS,4828,Pabitra Mohan Laskar,IND,80,4378,31.02,Lok Dhaba (ECI),official
+AC-TR-1977-002,tr,Tripura,1983,5,0,2,Mohanpur,,1,18337,14574,79.5,3,Dhirendra Debnath,INC,6568,Radharaman Debnath,CPM,5953,Bhuban Bejoy Mazumder,IND,2053,615,4.22,Lok Dhaba (ECI),official
+AC-TR-1977-003,tr,Tripura,1983,5,0,3,Bamutia,Scheduled Castes,1,17351,14604,84.2,3,Haricharan Sarkar,CPM,7417,Prafulla Kumar Das,INC,7023,Subodh Chandra Das,IND,164,394,2.7,Lok Dhaba (ECI),official
+AC-TR-1977-004,tr,Tripura,1983,5,0,4,Barjala,,1,20130,16551,82.2,5,Gouri Bhattachajee,CPM,8160,Basana Chakraborty,IND,4904,Bholanath Deb,INC,3292,3256,19.67,Lok Dhaba (ECI),official
+AC-TR-1977-005,tr,Tripura,1983,5,0,5,Khayerpur,,1,19673,16116,81.9,4,Sudhir Ranjan Mazumder,INC,8539,Akhil Debnath,CPM,7321,Haripada Bhowmik,IND,133,1218,7.56,Lok Dhaba (ECI),official
+AC-TR-1977-006,tr,Tripura,1983,5,0,6,Agartala,,1,25659,20360,79.3,4,Manik Sarkar,CPM,10623,Promode Ranjandas Gupta,INC,9485,Bhupesh Chandra Debnath,IND,132,1138,5.59,Lok Dhaba (ECI),official
+AC-TR-1977-007,tr,Tripura,1983,5,0,7,Ramnagar,,1,20063,15800,78.8,3,Biren Dutta,CPM,8026,Amar Ranjan Gupta,INC,7640,Jyotimoy Ghosh,IND,134,386,2.44,Lok Dhaba (ECI),official
+AC-TR-1977-008,tr,Tripura,1983,5,0,8,Town Bordowali,,1,18610,14522,78.0,6,Ashok Kumar Bhattachya,INC,7689,Braja Gopal Ray,FBL,6549,Dulal Das Gupta,JNP,92,1140,7.85,Lok Dhaba (ECI),official
+AC-TR-1977-009,tr,Tripura,1983,5,0,9,Banamalipur,,1,16008,13127,82.0,4,Sukhamoy Sengupta,INC,6883,Bibekananda Bhowmik,CPM,5913,Subrata Bhowmik,IND,224,970,7.39,Lok Dhaba (ECI),official
+AC-TR-1977-010,tr,Tripura,1983,5,0,10,Majlishpur,,1,17649,14469,82.0,5,Khagen Das,CPM,6397,Ranjit Saha,INC,4901,Dipak Nag,IND,2993,1496,10.34,Lok Dhaba (ECI),official
+AC-TR-1977-011,tr,Tripura,1983,5,0,11,Mandaibazar,Scheduled Tribes,1,22107,17595,79.6,3,Rashiram Debbarma,CPM,9861,Amiya Kumar Deb Barma,TUS,7594,Sudhangshu Sen,IND,140,2267,12.88,Lok Dhaba (ECI),official
+AC-TR-1977-012,tr,Tripura,1983,5,0,12,Takarjala,Scheduled Tribes,1,19406,15092,77.8,3,Sudhanwa Deb Barma,CPM,9029,Suriya Kumar Deb Barma,TUS,5930,Promode Behari Majumder,IND,133,3099,20.53,Lok Dhaba (ECI),official
+AC-TR-1977-013,tr,Tripura,1983,5,0,13,Pratapgarh,Scheduled Castes,1,25944,21810,84.1,4,Anil Sarkar,CPM,12736,Monomohan Das,INC,8758,Barinda Das,IND,164,3978,18.24,Lok Dhaba (ECI),official
+AC-TR-1977-014,tr,Tripura,1983,5,0,14,Badharghat,,1,24547,19948,81.3,4,Jadab Majumder,CPM,11244,Niranjan Paul,INC,8551,Gourisankar Saha,IND,91,2693,13.5,Lok Dhaba (ECI),official
+AC-TR-1977-015,tr,Tripura,1983,5,0,15,Kamalasagar,,1,17907,14948,83.5,3,Matilal Sarkar,CPM,7601,Monoranjan Laskar,INC,7170,Harendra Das,IND,177,431,2.88,Lok Dhaba (ECI),official
+AC-TR-1977-016,tr,Tripura,1983,5,0,16,Bishalgarh,,1,17059,14240,83.5,2,Bhanu Lal Saha,CPM,7340,Samar Ranjan Barman,INC,6900,,,,440,3.09,Lok Dhaba (ECI),official
+AC-TR-1977-017,tr,Tripura,1983,5,0,17,Golaghati,Scheduled Tribes,1,19810,15963,80.6,3,Buddhya Deb Barma,TUS,8011,Niranjan Deb Barma,CPM,7198,Promode Behari Majumder,IND,754,813,5.09,Lok Dhaba (ECI),official
+AC-TR-1977-018,tr,Tripura,1983,5,0,18,Charilam,Scheduled Tribes,1,19744,16183,82.0,4,Parimal Chandra Saha,INC,8528,Braja Gopal Bhowmik,CPM,7302,Braja Lal Saha,IND,300,1226,7.58,Lok Dhaba (ECI),official
+AC-TR-1977-019,tr,Tripura,1983,5,0,19,Boxanagar,,1,15679,13711,87.5,3,Araber Rahaman,CPM,7022,Munsar Ali,INC,6648,Haridas Nama,IND,41,374,2.73,Lok Dhaba (ECI),official
+AC-TR-1977-020,tr,Tripura,1983,5,0,20,Nalchar,Scheduled Castes,1,17021,14857,87.3,4,Narayan Das,INC,7420,Sumanta Kumar Das,CPM,7210,Mani Gopal Das,IND,123,210,1.41,Lok Dhaba (ECI),official
+AC-TR-1977-021,tr,Tripura,1983,5,0,21,Sonamura,,1,16291,14091,86.5,3,Rashik Lal Roy,INC,7264,Subal Rudra,CPM,6623,Sukumar Das,IND,204,641,4.55,Lok Dhaba (ECI),official
+AC-TR-1977-022,tr,Tripura,1983,5,0,22,Dhanpur,,1,18550,16282,87.8,2,Samar Chowdhury,CPM,8795,Brajendra Kumar Ghosh,INC,7487,,,,1308,8.03,Lok Dhaba (ECI),official
+AC-TR-1977-023,tr,Tripura,1983,5,0,23,Ramchandraghat,Scheduled Tribes,1,15283,13179,86.2,2,Dasaratha Deb,CPM,11451,Bathsailyamani Jamatia,TUS,1728,,,,9723,73.78,Lok Dhaba (ECI),official
+AC-TR-1977-024,tr,Tripura,1983,5,0,24,Khowai,,1,14687,12788,87.1,3,Samir Deb Sarkar,CPM,5777,Sukhamay Kar,INC,3587,Ratan Ghosh,IND,3424,2190,17.13,Lok Dhaba (ECI),official
+AC-TR-1977-025,tr,Tripura,1983,5,0,25,Asharambari,Scheduled Tribes,1,16874,14259,84.5,3,Bidya Chandra Deb Barma,CPM,11360,Kishalaya Kanti Deb Barma,INC,1591,Sudhangshu Sen,IND,1308,9769,68.51,Lok Dhaba (ECI),official
+AC-TR-1977-026,tr,Tripura,1983,5,0,26,Pramodnagar,Scheduled Tribes,1,20634,17818,86.3,4,Nripen Chakravorti,CPM,10845,Siromani Roy,IND,5212,Lalit Mohan Goswami,INC,1618,5633,31.61,Lok Dhaba (ECI),official
+AC-TR-1977-027,tr,Tripura,1983,5,0,27,Kalyanpur,,1,17201,14417,83.8,3,Makhan Lal Chakraborty,CPM,7064,Debabrata Datta,IND,4566,Suni Kishore Roy,INC,2787,2498,17.33,Lok Dhaba (ECI),official
+AC-TR-1977-028,tr,Tripura,1983,5,0,28,Krishnapur,Scheduled Tribes,1,18970,13385,70.6,3,Kali Kumar Deb Barma,CPM,7267,Maharaja Kumar Sahadeb Bikaram Kishore Deb Barma,INC,5059,Sudhangshu Sen,IND,1059,2208,16.5,Lok Dhaba (ECI),official
+AC-TR-1977-029,tr,Tripura,1983,5,0,29,Teliamura,,1,19668,16090,81.8,3,Gita Chowdhury,INC,6835,Jitendra Sarkar,CPM,5984,Gourendra Rudra Paul,IND,3271,851,5.29,Lok Dhaba (ECI),official
+AC-TR-1977-030,tr,Tripura,1983,5,0,30,Bagma,Scheduled Tribes,1,20151,16141,80.1,3,Rati Mohan Jamatia,TUS,10157,Gunapada Jamatia,CPM,5506,Pabitra Mohan Laskar,IND,478,4651,28.81,Lok Dhaba (ECI),official
+AC-TR-1977-031,tr,Tripura,1983,5,0,31,Salgarh,Scheduled Castes,1,17846,15312,85.8,4,Gopal Chandra Das,RSP,8148,Kamini Kumar Das,INC,7032,Gopal Das,IND,70,1116,7.29,Lok Dhaba (ECI),official
+AC-TR-1977-032,tr,Tripura,1983,5,0,32,Radhakishorepur,,1,16579,13743,82.9,4,Jogesh Chakraborty,RSP,7070,Bhanu Gopal Baisnab,INC,6590,Shiba Shanker Dey,JNP,44,480,3.49,Lok Dhaba (ECI),official
+AC-TR-1977-033,tr,Tripura,1983,5,0,33,Matarbari,,1,18854,16016,85.0,4,Maharani Bibhu Kumari Devi,INC,9195,Madhab Saha,CPM,6625,Maran Chandra Das,JNP,154,2570,16.05,Lok Dhaba (ECI),official
+AC-TR-1977-034,tr,Tripura,1983,5,0,34,Kakraban,,1,18460,15876,86.0,3,Keshab Chandra Majumder,CPM,8256,Nanik Chandra Das,INC,7521,Shibu Chandra Debnath,IND,99,735,4.63,Lok Dhaba (ECI),official
+AC-TR-1977-035,tr,Tripura,1983,5,0,35,Rajnagar,Scheduled Castes,1,21476,18500,86.1,3,Nakul Das,CPM,10144,Bhuban Mohan Das,INC,7951,Paresh Sarkar,IND,405,2193,11.85,Lok Dhaba (ECI),official
+AC-TR-1977-036,tr,Tripura,1983,5,0,36,Belonia,,1,18486,15924,86.1,4,Manoranjan Majumder,IND,8081,Jitendra Lal Das,CPI,7657,Madan Mohan Baidya,IND,153,424,2.66,Lok Dhaba (ECI),official
+AC-TR-1977-037,tr,Tripura,1983,5,0,37,Santirbazar,Scheduled Tribes,1,22790,18835,82.7,3,Shyam Charan Tripura,TUS,10478,Narayan Chandra Kar,CPM,7759,Manindra Kr. Das,IND,598,2719,14.44,Lok Dhaba (ECI),official
+AC-TR-1977-038,tr,Tripura,1983,5,0,38,Hrishyamukh,,1,19140,17087,89.3,3,Badal Chowdhary,CPM,9204,Amal Mallik,INC,7703,Niranjan Chakraborty,IND,180,1501,8.78,Lok Dhaba (ECI),official
+AC-TR-1977-039,tr,Tripura,1983,5,0,39,Jolaibari,Scheduled Tribes,1,15776,12945,82.1,2,Kashi Ram Reang,INC,6718,Braja Mohan Jamatia,CPM,6227,,,,491,3.79,Lok Dhaba (ECI),official
+AC-TR-1977-040,tr,Tripura,1983,5,0,40,Manu,Scheduled Tribes,1,22733,18666,82.1,2,Angju Mog,INC,10304,Jitendra Kumar Chowdhury,CPM,8362,,,,1942,10.4,Lok Dhaba (ECI),official
+AC-TR-1977-041,tr,Tripura,1983,5,0,41,Sabroom,,1,20068,17351,86.5,3,Sunil Kumar Chowdhury,CPM,9118,Adhir Chandra Bhaumik,INC,7981,Nitai Charan Mazumder,IND,252,1137,6.55,Lok Dhaba (ECI),official
+AC-TR-1977-042,tr,Tripura,1983,5,0,42,Ampinagar,Scheduled Tribes,1,21653,16019,74.0,3,Nagendra Jamatia,TUS,9449,Madhu Sudan Kalai,CPM,4941,Pabitra Mohan Laskar,IND,1629,4508,28.14,Lok Dhaba (ECI),official
+AC-TR-1977-043,tr,Tripura,1983,5,0,43,Birganj,,1,22927,18019,78.6,4,Jawhar Saha,IND,8747,Syjmal Kanti Saha,CPM,6352,Anil Devnath,IND,2523,2395,13.29,Lok Dhaba (ECI),official
+AC-TR-1977-044,tr,Tripura,1983,5,0,44,Raima Valley,Scheduled Tribes,1,21358,14997,70.2,2,Rabindra Debbarma,TUS,7772,Anand Mohan Reaja,CPM,7225,,,,547,3.65,Lok Dhaba (ECI),official
+AC-TR-1977-045,tr,Tripura,1983,5,0,45,Kamalpur,,1,14658,12901,88.0,3,Bimal Singha,CPM,7674,Kanak Ranjan Ghosh,INC,5161,Ranjit Malakar,IND,66,2513,19.48,Lok Dhaba (ECI),official
+AC-TR-1977-046,tr,Tripura,1983,5,0,46,Surma,Scheduled Castes,1,17600,15087,85.7,3,Rudreswar Das,CPM,7763,Harendra Chandra Das,INC,6215,Sushil Malakar,IND,1109,1548,10.26,Lok Dhaba (ECI),official
+AC-TR-1977-047,tr,Tripura,1983,5,0,47,Salema,Scheduled Tribes,1,18659,15551,83.3,3,Dinesh Deb Barma,CPM,8032,Bijoy Kumar Jamatia,TUS,6761,Ratna Prava Das,IND,758,1271,8.17,Lok Dhaba (ECI),official
+AC-TR-1977-048,tr,Tripura,1983,5,0,48,Kulai,Scheduled Tribes,1,21349,16579,77.7,3,Diba Chandra Harangkhal,TUS,8419,Kamini Deb Barma,CPM,7480,Ratna Prava Das,IND,680,939,5.66,Lok Dhaba (ECI),official
+AC-TR-1977-049,tr,Tripura,1983,5,0,49,Chhawmanu,Scheduled Tribes,1,17820,13260,74.4,2,Purna Mohan Tripura,CPM,6662,Jadumohan Tripura,TUS,6598,,,,64,0.48,Lok Dhaba (ECI),official
+AC-TR-1977-050,tr,Tripura,1983,5,0,50,Pabiachhara,Scheduled Castes,1,18738,14908,79.6,4,Bidhu Bhusan Malakar,CPM,7544,Subal Chandra Biswas,INC,6413,Sailendra Das,IND,658,1131,7.59,Lok Dhaba (ECI),official
+AC-TR-1977-051,tr,Tripura,1983,5,0,51,Fatikroy,,1,17266,14675,85.0,4,Tarani Mohan Singha,CPM,7580,Radhika Ranjan Gupta,INC,5898,Birendra Kumar Das,IND,790,1682,11.46,Lok Dhaba (ECI),official
+AC-TR-1977-052,tr,Tripura,1983,5,0,52,Chandipur,,1,18972,16591,87.5,3,Baidyanath Mazumder,CPM,9066,Birajit Sinha,INC,7398,Harekrishna Das,IND,127,1668,10.05,Lok Dhaba (ECI),official
+AC-TR-1977-053,tr,Tripura,1983,5,0,53,Kailasahar,,1,19313,15970,82.7,5,Syed Basit Ali,INC,8116,Tapan Chakraborty,CPM,7487,Rabindra Kumar Das,IND,196,629,3.94,Lok Dhaba (ECI),official
+AC-TR-1977-054,tr,Tripura,1983,5,0,54,Kurti,,1,17137,13393,78.2,5,Fayzur Rahaman,CPM,7738,Abdul Razak Bisharad,INC,4794,Abdul Wazid,IND,641,2944,21.98,Lok Dhaba (ECI),official
+AC-TR-1977-055,tr,Tripura,1983,5,0,55,Kadamtala,,1,16497,12402,75.2,5,Samir Kumar Nath,CPM,5061,Jyotirmoy Nath,INC,4727,Sundar Mukherjee,IND,1967,334,2.69,Lok Dhaba (ECI),official
+AC-TR-1977-056,tr,Tripura,1983,5,0,56,Dharmanagar,,1,18184,14168,77.9,5,Amarendra Sarma,CPM,7309,Binay Bhushan Ray,INC,5570,Radhagobinda Dutta,IND,1043,1739,12.27,Lok Dhaba (ECI),official
+AC-TR-1977-057,tr,Tripura,1983,5,0,57,Jubarajnagar,,1,16197,13428,82.9,5,Ram Kumar Nath,CPM,6074,Prasanna Kumar Nath,IND,4225,Monoranjan Nath,INC,2214,1849,13.77,Lok Dhaba (ECI),official
+AC-TR-1977-058,tr,Tripura,1983,5,0,58,Pencharthal,Scheduled Tribes,1,20035,15336,76.5,3,Ratna Prava Das,IND,5343,Mohan Lal Chakma,CPM,5000,Temiya Kumar Dewan,TUS,4993,343,2.24,Lok Dhaba (ECI),official
+AC-TR-1977-059,tr,Tripura,1983,5,0,59,Panisagar,,1,15935,12427,78.0,3,Subhodh Chnadra Das,CPM,6642,Bibekananda Chakraborty,IND,3047,Ashutosh Das,INC,2738,3595,28.93,Lok Dhaba (ECI),official
+AC-TR-1977-060,tr,Tripura,1983,5,0,60,Kanchanpur,Scheduled Tribes,1,19543,14006,71.7,4,Len Prasad Malsai,CPM,6052,Draokumar Reang,TUS,4321,Sudhangshu Sen,IND,3524,1731,12.36,Lok Dhaba (ECI),official
+AC-TR-1977-029,tr,Tripura,1986,,1,29,Teliamura,,1,19668,16556,84.2,5,J. Sarkar,CPM,9211,A. K. Baidya,INC,5829,G. Rudrapal,IND,1291,3382,20.43,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-TR-1977-001,tr,Tripura,1988,2,0,1,Simna,Scheduled Tribes,1,20060,17007,84.8,3,Abhiram Deb Barma,CPM,10318,Rabindra Debbarma,TUS,6605,Pabitra Mohan Laskar,IND,84,3713,21.83,Lok Dhaba (ECI),official
+AC-TR-1977-002,tr,Tripura,1988,2,0,2,Mohanpur,,1,20839,17259,82.8,4,Dhirendra Chandra Debnath,INC,8810,Radha Raman Debnath,CPM,7469,Bhuban Bijoy Majumder,IND,789,1341,7.77,Lok Dhaba (ECI),official
+AC-TR-1977-003,tr,Tripura,1988,2,0,3,Bamutia,Scheduled Castes,1,20820,17825,85.6,3,Prakash Chandra Das,INC,9109,Dilip Kumar Das,CPM,8636,Subodh Das,IND,80,473,2.65,Lok Dhaba (ECI),official
+AC-TR-1977-004,tr,Tripura,1988,2,0,4,Barjala,,1,26241,22212,84.7,5,Dipak Kumar Roy,INC,11889,Gouri Bhattacharjee,CPM,10020,Chatta Bin,JNP,147,1869,8.41,Lok Dhaba (ECI),official
+AC-TR-1977-005,tr,Tripura,1988,2,0,5,Khayerpur,,1,25176,21395,85.0,3,Ratan Lal Ghosh,INC,10910,Pabitra Kar,CPM,10419,Santi Debnath,IND,66,491,2.29,Lok Dhaba (ECI),official
+AC-TR-1977-006,tr,Tripura,1988,2,0,6,Agartala,,1,31780,25696,80.9,4,Maharani Bidhu Kumari Debi,INC,12776,Manik Sarkar,CPM,12695,Gita Debbarma,BJP,126,81,0.32,Lok Dhaba (ECI),official
+AC-TR-1977-007,tr,Tripura,1988,2,0,7,Ramnagar,,1,24841,20587,82.9,4,Surajit Datta,INC,10663,Khagen Das,CPM,9802,Debendra Dhar,IND,69,861,4.18,Lok Dhaba (ECI),official
+AC-TR-1977-008,tr,Tripura,1988,2,0,8,Town Bordowali,,1,22508,18076,80.3,4,Sudhir Ranjan Majumdar,INC,10308,Braja Gopal Roy,FBL,7631,Mantu Paul,IND,77,2677,14.81,Lok Dhaba (ECI),official
+AC-TR-1977-009,tr,Tripura,1988,2,0,9,Banamalipur,,1,18888,15361,81.3,4,Ratan Chakraborty,INC,8642,Bibekananda Bhowmik,CPM,6612,Nikhil Debnath,IND,60,2030,13.22,Lok Dhaba (ECI),official
+AC-TR-1977-010,tr,Tripura,1988,2,0,10,Majlishpur,,1,22204,18756,84.5,3,Dipak Nag,INC,9493,Manik Dey,CPM,9187,Haripada Bhowmik,IND,76,306,1.63,Lok Dhaba (ECI),official
+AC-TR-1977-011,tr,Tripura,1988,2,0,11,Mandaibazar,Scheduled Tribes,1,26670,20871,78.3,3,Rashiram Debbarma,CPM,10768,Chandrodoy Rupini,TUS,9898,Rati Rajan Das,IND,205,870,4.17,Lok Dhaba (ECI),official
+AC-TR-1977-012,tr,Tripura,1988,2,0,12,Takarjala,Scheduled Tribes,1,21970,18406,83.8,4,Tarani Debbarma,CPM,9719,Surya Kumar Debbarma,TUS,8483,Bishu Kumar Debbarma,JNP,166,1236,6.72,Lok Dhaba (ECI),official
+AC-TR-1977-013,tr,Tripura,1988,2,0,13,Pratapgarh,Scheduled Castes,1,35106,29534,84.1,3,Anil Sarkar,CPM,15778,Madhu Sudin Das,INC,13492,Birendra Chandra Das,IND,264,2286,7.74,Lok Dhaba (ECI),official
+AC-TR-1977-014,tr,Tripura,1988,2,0,14,Badharghat,,1,33534,27763,82.8,4,Dilip Sarkar,INC,13923,Ila Bhattacherje,CPM,13597,Nikhil Roy,IND,141,326,1.17,Lok Dhaba (ECI),official
+AC-TR-1977-015,tr,Tripura,1988,2,0,15,Kamalasagar,,1,21411,18418,86.0,3,Matlal Sarkar,CPM,9487,Deba Prasad Choudhury,INC,8702,Pradip Bikash Roy,IND,229,785,4.26,Lok Dhaba (ECI),official
+AC-TR-1977-016,tr,Tripura,1988,2,0,16,Bishalgarh,,1,21058,18313,87.0,3,Samir Ranjan Barman,INC,10068,Bhanulal Saha,CPM,8186,Sushil Kumar Das,IND,59,1882,10.28,Lok Dhaba (ECI),official
+AC-TR-1977-017,tr,Tripura,1988,2,0,17,Golaghati,Scheduled Tribes,1,22825,18817,82.4,4,Budha Debbarma,TUS,9141,Niranjan Debbarma,CPM,9132,Rati Rajan Das,IND,470,9,0.05,Lok Dhaba (ECI),official
+AC-TR-1977-018,tr,Tripura,1988,2,0,18,Charilam,,1,22752,18780,82.5,3,Matilal Saha,INC,9680,Brajgopal Bhowmic,CPM,8772,Shyamal Kanti Roy,IND,328,908,4.83,Lok Dhaba (ECI),official
+AC-TR-1977-019,tr,Tripura,1988,2,0,19,Boxanagar,,1,18578,16750,90.2,3,Billal Mia,INC,8621,Araber Rahaman,CPM,8089,Haridas Nama,IND,40,532,3.18,Lok Dhaba (ECI),official
+AC-TR-1977-020,tr,Tripura,1988,2,0,20,Nalchar,Scheduled Castes,1,20119,17865,88.8,4,Sukumar Barman,CPM,9420,Narayan Das,INC,8254,Bijay Krishna Das,IND,112,1166,6.53,Lok Dhaba (ECI),official
+AC-TR-1977-021,tr,Tripura,1988,2,0,21,Sonamura,,1,19665,17343,88.2,3,Rasiklal Roy,INC,8900,Subal Rudra,CPM,8403,Md. Selim Hosseion,IND,40,497,2.87,Lok Dhaba (ECI),official
+AC-TR-1977-022,tr,Tripura,1988,2,0,22,Dhanpur,,1,22124,19853,89.7,4,Samar Choudhoury,CPM,10809,Prabir Kumar Pul,INC,8843,Narayan Nath Sarker,IND,148,1966,9.9,Lok Dhaba (ECI),official
+AC-TR-1977-023,tr,Tripura,1988,2,0,23,Ramchandraghat,Scheduled Tribes,1,16536,14462,87.5,3,Dasaratha Deb,CPM,11306,Sashi Kumar Debbarma,TUS,3048,Sishu Ranjan Roy,IND,108,8258,57.1,Lok Dhaba (ECI),official
+AC-TR-1977-024,tr,Tripura,1988,2,0,24,Khowai,,1,17352,15417,88.8,3,Arun Kumar Kar,INC,7657,Samir Deb Sarkar,CPM,7544,Monomohan Datta,IND,216,113,0.73,Lok Dhaba (ECI),official
+AC-TR-1977-025,tr,Tripura,1988,2,0,25,Asharambari,Scheduled Tribes,1,19385,16317,84.2,5,Bidhya Chandra Debbarma,CPM,12597,Arun Kumar Debbarma,INC,3211,Sishu Ranjan Roy,IND,243,9386,57.52,Lok Dhaba (ECI),official
+AC-TR-1977-026,tr,Tripura,1988,2,0,26,Pramodnagar,,1,23284,20748,89.1,3,Nirpen Chakraborty,CPM,12828,Pradip Kumar Roy,INC,7209,Siromani Roy,IND,711,5619,27.08,Lok Dhaba (ECI),official
+AC-TR-1977-027,tr,Tripura,1988,2,0,27,Kalyanpur,,1,19231,16668,86.7,3,Makhan Lal Chakraborty,CPM,8275,Kajal Chandra Das,INC,7528,Keshav Majumder,IND,865,747,4.48,Lok Dhaba (ECI),official
+AC-TR-1977-028,tr,Tripura,1988,2,0,28,Krishnapur,Scheduled Tribes,1,21135,17066,80.8,3,Khagendra Jamatia,CPM,9861,Karna Singh Jamatia,TUS,6922,Sishu Ranjan Roy,IND,283,2939,17.22,Lok Dhaba (ECI),official
+AC-TR-1977-029,tr,Tripura,1988,2,0,29,Teliamura,,1,23271,19482,83.7,3,Jitendra Sarkar,CPM,9502,Ashok Kumar Baidya,INC,9111,Gouranga Rudra Pal,IND,869,391,2.01,Lok Dhaba (ECI),official
+AC-TR-1977-030,tr,Tripura,1988,2,0,30,Bagma,Scheduled Tribes,1,21621,18494,85.5,4,Rati Mohan Jamatia,TUS,10309,Gunapada Jamatia,CPM,8046,Mohan Lal Sarkar,IND,85,2263,12.24,Lok Dhaba (ECI),official
+AC-TR-1977-031,tr,Tripura,1988,2,0,31,Salgarh,Scheduled Castes,1,21331,18680,87.6,3,Gopal Chandra Das,RSP,9578,Kamini Kumar Das,INC,9064,Nikunja Behari Das,IND,38,514,2.75,Lok Dhaba (ECI),official
+AC-TR-1977-032,tr,Tripura,1988,2,0,32,Radhakishorepur,,1,19795,16879,85.3,6,Chitta Ranjan Saha,RSP,8604,Ranajit Singha Roy,INC,7971,Nitish Saha,BJP,163,633,3.75,Lok Dhaba (ECI),official
+AC-TR-1977-033,tr,Tripura,1988,2,0,33,Matarbari,,1,22162,19161,86.5,4,Kashiram Reang,INC,9514,Madhab Chandra Saha,CPM,9506,Rabindra Paul,JNP,108,8,0.04,Lok Dhaba (ECI),official
+AC-TR-1977-034,tr,Tripura,1988,2,0,34,Kakraban,,1,20893,18192,87.1,3,Keshab Majumder,CPM,10372,Subrata Dhar,INC,7670,Lalit Dutta,IND,150,2702,14.85,Lok Dhaba (ECI),official
+AC-TR-1977-035,tr,Tripura,1988,2,0,35,Rajnagar,Scheduled Castes,1,26006,23302,89.6,3,Nakul Das,CPM,12813,Jogendra Das,INC,10393,Suble Sarkar,IND,96,2420,10.39,Lok Dhaba (ECI),official
+AC-TR-1977-036,tr,Tripura,1988,2,0,36,Belonia,,1,22436,19683,87.7,4,Amal Mallik,INC,10227,Jitendra Lal Das,CPI,9314,Anil Saha,BJP,97,913,4.64,Lok Dhaba (ECI),official
+AC-TR-1977-037,tr,Tripura,1988,2,0,37,Santirbazar,,1,26630,22324,83.8,3,Gouri Sankar Reang,TUS,11582,Manik Majumder,CPM,10470,Madan Baidya,IND,272,1112,4.98,Lok Dhaba (ECI),official
+AC-TR-1977-038,tr,Tripura,1988,2,0,38,Hrishyamukh,,1,23431,21078,90.0,3,Badal Choudhury,CPM,11479,Debabrata Baidya,INC,9539,Gouri Sankar Nandi,IND,60,1940,9.2,Lok Dhaba (ECI),official
+AC-TR-1977-039,tr,Tripura,1988,2,0,39,Jolaibari,Scheduled Tribes,1,18217,15677,86.1,4,Brajamohan Jaimatia,CPM,7800,Brajamohan Tripura,INC,7682,Brajendra Chandra Sarkar,IND,98,118,0.75,Lok Dhaba (ECI),official
+AC-TR-1977-040,tr,Tripura,1988,2,0,40,Manu,Scheduled Tribes,1,26760,23608,88.2,3,Angju Mog,INC,11832,Jitendra Kumar Choudhury,CPM,11663,Brajendra Chandra Sarkar,IND,113,169,0.72,Lok Dhaba (ECI),official
+AC-TR-1977-041,tr,Tripura,1988,2,0,41,Sabroom,,1,23477,20772,88.5,3,Sunil Kumar Choudhury,CPM,10605,Manoranjan Debnath,INC,10109,Nitai Charan Majumdar,IND,58,496,2.39,Lok Dhaba (ECI),official
+AC-TR-1977-042,tr,Tripura,1988,2,0,42,Ampinagar,Scheduled Tribes,1,24195,19926,82.4,3,Nagendra Jamatia,TUS,10882,Debabrata Koloy,IND,8792,Pabitra Mohan Laskar,IND,252,2090,10.49,Lok Dhaba (ECI),official
+AC-TR-1977-043,tr,Tripura,1988,2,0,43,Birganj,,1,26841,22094,82.3,3,Jawhar Shaha,INC,11801,Shyamal Saha,CPM,10007,Narayan Paul,IND,286,1794,8.12,Lok Dhaba (ECI),official
+AC-TR-1977-044,tr,Tripura,1988,2,0,44,Raima Valley,Scheduled Tribes,1,25795,20865,80.9,2,Rabindra Debbarma,TUS,10640,Ram Kumar Debbarma,CPM,10225,,,,415,1.99,Lok Dhaba (ECI),official
+AC-TR-1977-045,tr,Tripura,1988,2,0,45,Kamalpur,,1,17099,15167,88.7,4,Bimal Singha,CPM,8021,Saroj Kumar Chakraborty,INC,7063,Sarada Deb,IND,55,958,6.32,Lok Dhaba (ECI),official
+AC-TR-1977-046,tr,Tripura,1988,2,0,46,Surma,Scheduled Castes,1,20092,17554,87.4,4,Rudreswar Das,CPM,8941,Harendra Chandra Das,INC,8152,Sushil Chandra Malakar,IND,415,789,4.49,Lok Dhaba (ECI),official
+AC-TR-1977-047,tr,Tripura,1988,2,0,47,Salema,Scheduled Tribes,1,21142,18245,86.3,4,Dinesh Debbarma,CPM,9047,Mangal Prashad Deb Barma,TUS,8428,Parimal Choudhury,IND,729,619,3.39,Lok Dhaba (ECI),official
+AC-TR-1977-048,tr,Tripura,1988,2,0,48,Kulai,Scheduled Tribes,1,24458,19957,81.6,4,Diba Chandra Hrangkhowl,TUS,10047,Subindra Deb Barma,CPM,9584,Parimal Choudhury,IND,231,463,2.32,Lok Dhaba (ECI),official
+AC-TR-1977-049,tr,Tripura,1988,2,0,49,Chhawmanu,Scheduled Tribes,1,20352,16480,81.0,2,Purna Mohan Tripura,CPM,9323,Shyama Charan Tripura,TUS,7157,,,,2166,13.14,Lok Dhaba (ECI),official
+AC-TR-1977-050,tr,Tripura,1988,2,0,50,Pabiachhara,Scheduled Castes,1,22144,18650,84.2,4,Bidhu Bhushan Malakar,CPM,9388,Jyotirmoy Malakar,INC,8832,Ramendar Kumar Das,IND,215,556,2.98,Lok Dhaba (ECI),official
+AC-TR-1977-051,tr,Tripura,1988,2,0,51,Fatikroy,,1,19677,17034,86.6,7,Sunil Chandra Das,INC,12288,Bhudeb Bhattacharya,CPM,4299,Barindra Sutradhar,IND,171,7989,46.9,Lok Dhaba (ECI),official
+AC-TR-1977-052,tr,Tripura,1988,2,0,52,Chandipur,,1,20902,18972,90.8,5,Baidyanath Majumdar,CPM,10128,Debasish Sen (Babu),INC,8516,Nagendra Chakraborty,BJP,248,1612,8.5,Lok Dhaba (ECI),official
+AC-TR-1977-053,tr,Tripura,1988,2,0,53,Kailasahar,,1,21551,18707,86.8,5,Birajit Sinha,INC,9519,Tapan Chakrabarti,CPM,8780,Bidhan Das,BJP,268,739,3.95,Lok Dhaba (ECI),official
+AC-TR-1977-054,tr,Tripura,1988,2,0,54,Kurti,,1,20080,16683,83.1,4,Faizur Rahaman,CPM,8405,Abdul Matin Choudhry,INC,7576,Man Kumar Singha,IND,524,829,4.97,Lok Dhaba (ECI),official
+AC-TR-1977-055,tr,Tripura,1988,2,0,55,Kadamtala,,1,19754,15906,80.5,5,Jyotirmoy Nath,INC,6759,Samir Kumar Nath,CPM,6317,Sundar Mukharjee,IND,2414,442,2.78,Lok Dhaba (ECI),official
+AC-TR-1977-056,tr,Tripura,1988,2,0,56,Dharmanagar,,1,21915,17970,82.0,4,Kalidas Dutta,INC,9505,Amarendra Sharma,CPM,8283,Ranjit Kumar Sharma,BJP,110,1222,6.8,Lok Dhaba (ECI),official
+AC-TR-1977-057,tr,Tripura,1988,2,0,57,Jubarajnagar,,1,18969,16169,85.2,4,Biva Rani Nath,INC,7591,Ram Kumar Nath,CPM,7400,Digendra Chandra Nath,IND,972,191,1.18,Lok Dhaba (ECI),official
+AC-TR-1977-058,tr,Tripura,1988,2,0,58,Pencharthal,Scheduled Tribes,1,24451,19188,78.5,4,Sushil Kumar Chakma,INC,8348,Malendhan Chakma,CPM,6527,Minati Rao,IND,4040,1821,9.49,Lok Dhaba (ECI),official
+AC-TR-1977-059,tr,Tripura,1988,2,0,59,Panisagar,,1,19481,15568,79.9,5,Subodh Das,CPM,7774,Ashutosh Das,INC,6491,Raj Mohan Nath,IND,749,1283,8.24,Lok Dhaba (ECI),official
+AC-TR-1977-060,tr,Tripura,1988,2,0,60,Kanchanpur,Scheduled Tribes,1,22046,16373,74.3,3,Drao Kumar Riang,TUS,6457,Len Prasad Malsai,CPM,6263,Sudhangshu Sen,IND,3653,194,1.18,Lok Dhaba (ECI),official
+AC-TR-1977-001,tr,Tripura,1993,2,0,1,Simna,Scheduled Tribes,1,23910,19124,80.0,6,Pranab Deb Barma,CPM,12156,Rabindra Debbarma,TJS,6274,Sukram Debbarma,IND,523,5882,30.76,Lok Dhaba (ECI),official
+AC-TR-1977-002,tr,Tripura,1993,2,0,2,Mohanpur,,1,26155,21012,80.3,8,Ratan Lal Nath,INC,9717,Akhil Chandra Debnath,CPM,9657,Binoy Debbarma,IND,657,60,0.29,Lok Dhaba (ECI),official
+AC-TR-1977-003,tr,Tripura,1993,2,0,3,Bamutia,Scheduled Castes,1,27625,22781,82.5,6,Haricharan Sarkar,CPM,11683,Prakash Chandra Das,INC,10645,Bhajan Das,BJP,258,1038,4.56,Lok Dhaba (ECI),official
+AC-TR-1977-004,tr,Tripura,1993,2,0,4,Barjala,,1,39736,30658,77.2,9,Arun Bhowmik,JD(B),13483,Dipak Kumar Roy,INC,10709,Chuni Lal Roy,IND,5587,2774,9.05,Lok Dhaba (ECI),official
+AC-TR-1977-005,tr,Tripura,1993,2,0,5,Khayerpur,,1,31683,26005,82.1,7,Pabitra Kar,CPM,13022,Ratan Lal Ghosh,INC,12565,Harigopal Das,BJP,215,457,1.76,Lok Dhaba (ECI),official
+AC-TR-1977-006,tr,Tripura,1993,2,0,6,Agartala,,1,39438,30307,76.8,10,Nripen Chakraborty,CPM,15792,Sudip Roy Barman,INC,12863,Ajit Bardhan,BJP,1092,2929,9.66,Lok Dhaba (ECI),official
+AC-TR-1977-007,tr,Tripura,1993,2,0,7,Ramnagar,,1,31350,23967,76.5,8,Surajit Dutta,INC,12862,Chhaya Baul,CPM,10018,Paritosh Pal,BJP,914,2844,11.87,Lok Dhaba (ECI),official
+AC-TR-1977-008,tr,Tripura,1993,2,0,8,Town Bordowali,,1,27556,20633,74.9,7,Brajagopal Ray,FBL,10658,Purnima Bhattacharjee,INC,9404,Ashok Kumar Bhattacharjee,IND,195,1254,6.08,Lok Dhaba (ECI),official
+AC-TR-1977-009,tr,Tripura,1993,2,0,9,Banamalipur,,1,23705,17454,73.6,8,Ratan Chakraborty,INC,8583,Dulal Das Gupta,JD(B),7498,Sankar Paul,BJP,928,1085,6.22,Lok Dhaba (ECI),official
+AC-TR-1977-010,tr,Tripura,1993,2,0,10,Majlishpur,,1,28846,23136,80.2,8,Dipak Nag,INC,11729,Manik Dey,CPM,11018,Gouranga Choudhary,IND,131,711,3.07,Lok Dhaba (ECI),official
+AC-TR-1977-011,tr,Tripura,1993,2,0,11,Mandaibazar,Scheduled Tribes,1,30838,22988,74.5,7,Rashiram Deb Barma,CPM,14142,Shyama Charan Tripura,TJS,7471,Baisakh Deb Barma,IND,841,6671,29.02,Lok Dhaba (ECI),official
+AC-TR-1977-012,tr,Tripura,1993,2,0,12,Takarjala,Scheduled Tribes,1,26796,20970,78.3,7,Kartik Kanya Deb Barma,CPM,10783,Sukhendu Deb Barma,TJS,5715,Bijoy Kumar Hranghal,IND,4183,5068,24.17,Lok Dhaba (ECI),official
+AC-TR-1977-013,tr,Tripura,1993,2,0,13,Pratapgarh,Scheduled Castes,1,47032,37649,80.0,9,Anil Sarkar,CPM,21629,Madhusudan Das,INC,14581,Dinesh Das,BJP,753,7048,18.72,Lok Dhaba (ECI),official
+AC-TR-1977-014,tr,Tripura,1993,2,0,14,Badharghat,,1,47808,37952,79.4,9,Jadab Majumber,CPM,19563,Dilip Sarkar,INC,17096,Sipra De,BJP,628,2467,6.5,Lok Dhaba (ECI),official
+AC-TR-1977-015,tr,Tripura,1993,2,0,15,Kamalasagar,,1,26115,20586,78.8,7,Mati Lal Saha,INC,10813,Narayan Ch. Choudhary,CPM,9339,Ramesh Das,BJP,182,1474,7.16,Lok Dhaba (ECI),official
+AC-TR-1977-016,tr,Tripura,1993,2,0,16,Bishalgarh,,1,25994,21922,84.3,7,Samir Rajan Barman,INC,16404,Bhanu Lal Saha,CPM,4634,Subrata Mahalanabis,IND,540,11770,53.69,Lok Dhaba (ECI),official
+AC-TR-1977-017,tr,Tripura,1993,2,0,17,Golaghati,Scheduled Tribes,1,27260,20809,76.3,9,Niranjan Deb Barma,CPM,10465,Buddha Deb Barma,TJS,7251,Bijoy Kr. Hrangkhal,IND,2555,3214,15.45,Lok Dhaba (ECI),official
+AC-TR-1977-018,tr,Tripura,1993,2,0,18,Charilam,Scheduled Tribes,1,28844,21855,75.8,8,Ahok Deb Barma,INC,10292,Aghore Deb Barma,CPI,9628,Binoy Deb Barma,IND,1114,664,3.04,Lok Dhaba (ECI),official
+AC-TR-1977-019,tr,Tripura,1993,2,0,19,Boxanagar,,1,23566,19681,83.5,7,Sahil Chouwdhury,CPM,11161,Tahera Begum,INC,6858,Nurul Haque Maisan,IND,1095,4303,21.86,Lok Dhaba (ECI),official
+AC-TR-1977-020,tr,Tripura,1993,2,0,20,Nalchar,Scheduled Castes,1,23714,19992,84.3,5,Sukumar Barman,CPM,10526,Narayan Das,INC,9108,Arun Sarkar,IND,143,1418,7.09,Lok Dhaba (ECI),official
+AC-TR-1977-021,tr,Tripura,1993,2,0,21,Sonamura,,1,24399,20621,84.5,7,Subal Rudra,CPM,11181,Rashiklal Roy,INC,8218,Md. Mafizuddin,IND,573,2963,14.37,Lok Dhaba (ECI),official
+AC-TR-1977-022,tr,Tripura,1993,2,0,22,Dhanpur,,1,27277,22809,83.6,6,Samar Choudhury,CPM,13327,Gopal Ch. Roy,INC,9212,Chitta Debnath,IND,105,4115,18.04,Lok Dhaba (ECI),official
+AC-TR-1977-023,tr,Tripura,1993,2,0,23,Ramchandraghat,Scheduled Tribes,1,19562,16285,83.2,5,Dasharath Deb,CPM,12790,Dinesh Deb Barma,TJS,2374,Promode Deb Barma,IND,668,10416,63.96,Lok Dhaba (ECI),official
+AC-TR-1977-024,tr,Tripura,1993,2,0,24,Khowai,,1,21892,19168,87.6,7,Samir Deb Sarkar,CPM,9579,Sukhamoy Kar,INC,8986,Deba Brata Datta,AMB,482,593,3.09,Lok Dhaba (ECI),official
+AC-TR-1977-025,tr,Tripura,1993,2,0,25,Asharambari,Scheduled Tribes,1,22979,18465,80.4,4,Bidya Chandra Deb Bama,CPM,14820,Sudhir Deb Barma,INC,2407,Ranita Sangma,AMB,908,12413,67.22,Lok Dhaba (ECI),official
+AC-TR-1977-026,tr,Tripura,1993,2,0,26,Pramodnagar,Scheduled Tribes,1,27996,22832,81.5,4,Aghore Deb Barma,CPM,15013,Biswajit Deb Rankhal,INC,7569,Dalendra Deb Barma,IND,146,7444,32.6,Lok Dhaba (ECI),official
+AC-TR-1977-027,tr,Tripura,1993,2,0,27,Kalyanpur,,1,24354,19972,82.0,6,Makhan Lal Chakraborty,CPM,9832,Kajal Chandra Das,INC,8695,Keshab Mahumder,AMB,1327,1137,5.69,Lok Dhaba (ECI),official
+AC-TR-1977-028,tr,Tripura,1993,2,0,28,Krishnapur,Scheduled Tribes,1,25474,19679,77.2,5,Khagendra Jamatia,CPM,13850,Karna Singh Jamatia,TJS,5051,Chandramani Deb Barma,AMB,704,8799,44.71,Lok Dhaba (ECI),official
+AC-TR-1977-029,tr,Tripura,1993,2,0,29,Teliamura,,1,27439,22096,80.5,8,Jitendra Sarkar,CPM,11028,Ashok Kumar Baidya,INC,7092,Bimal Singh,IND,1859,3936,17.81,Lok Dhaba (ECI),official
+AC-TR-1977-030,tr,Tripura,1993,2,0,30,Bagma,Scheduled Tribes,1,26091,21684,83.1,3,Rati Mohan Jamaitia,TJS,9899,Saralpada Jamatia,IND,9056,Kripa Sadhan Jamatia,IND,2729,843,3.89,Lok Dhaba (ECI),official
+AC-TR-1977-031,tr,Tripura,1993,2,0,31,Salgarh,Scheduled Castes,1,26448,22142,83.7,5,Gopal Chandra Das,RSP,11286,Kamini Kumar Das,INC,10080,Rabindra Kumar Das,BJP,658,1206,5.45,Lok Dhaba (ECI),official
+AC-TR-1977-032,tr,Tripura,1993,2,0,32,Radhakishorepur,,1,24870,20241,81.4,9,Pannalal Ghosh,RSP,9949,Ranjit Singha Roy,IND,5573,Radhika Ranjan Gupta,INC,3754,4376,21.62,Lok Dhaba (ECI),official
+AC-TR-1977-033,tr,Tripura,1993,2,0,33,Matarbari,,1,27167,23159,85.2,9,Madhab Chandra Saha,CPM,11566,Kashiram Reang,INC,10247,Kirpanjoy Deb Barma,IND,665,1319,5.7,Lok Dhaba (ECI),official
+AC-TR-1977-034,tr,Tripura,1993,2,0,34,Kakraban,,1,25276,20705,81.9,9,Keshab Majumder,CPM,11202,Subrata Dhar,INC,5782,Lakshmi Nag (Bagman),IND,3193,5420,26.18,Lok Dhaba (ECI),official
+AC-TR-1977-035,tr,Tripura,1993,2,0,35,Rajnagar,Scheduled Castes,1,32280,27424,85.0,6,Subhan Das,CPM,14964,Sefali Das,INC,12067,Krishna Kr. Das,IND,166,2897,10.56,Lok Dhaba (ECI),official
+AC-TR-1977-036,tr,Tripura,1993,2,0,36,Belonia,,1,27926,24053,86.1,8,Amal Mallik,INC,14985,Sunil Baran Das Gupta,CPI,8430,Keshab Ch. Sarkar,BJP,232,6555,27.25,Lok Dhaba (ECI),official
+AC-TR-1977-037,tr,Tripura,1993,2,0,37,Santirbazar,Scheduled Tribes,1,32298,26244,81.3,4,Bajuban Riyan,CPM,13242,Gouri Sankar Reang,TJS,12879,Ushananda Tripura,IND,80,363,1.38,Lok Dhaba (ECI),official
+AC-TR-1977-038,tr,Tripura,1993,2,0,38,Hrishyamukh,,1,28211,23995,85.1,5,Dilip Choudhary,INC,15420,Badal Choudhary,CPM,8422,Babul Shil,IND,67,6998,29.16,Lok Dhaba (ECI),official
+AC-TR-1977-039,tr,Tripura,1993,2,0,39,Jolaibari,Scheduled Tribes,1,22282,18084,81.2,4,Brojendra Mog Choudhyry,INC,9385,Gitamohan Tripura,CPM,8357,Mantulal Tripura,IND,222,1028,5.68,Lok Dhaba (ECI),official
+AC-TR-1977-040,tr,Tripura,1993,2,0,40,Manu,Scheduled Tribes,1,32458,27098,83.5,2,Jitendra Choudhury,CPM,14886,Angju Mog,INC,12212,,,,2674,9.87,Lok Dhaba (ECI),official
+AC-TR-1977-041,tr,Tripura,1993,2,0,41,Sabroom,,1,28618,24450,85.4,4,Sunil Kumar Choudhury,CPM,12714,Parimal Nandy,INC,11451,Benode Behari Choudhury,IND,154,1263,5.17,Lok Dhaba (ECI),official
+AC-TR-1977-042,tr,Tripura,1993,2,0,42,Ampinagar,Scheduled Tribes,1,27448,21598,78.7,6,Debabrata Koloy,IND,11488,Negendra Jamatia,TJS,9060,Ganesh Kalai Singh,IND,633,2428,11.24,Lok Dhaba (ECI),official
+AC-TR-1977-043,tr,Tripura,1993,2,0,43,Birganj,,1,30924,26121,84.5,9,Ranjit Debnath,CPM,12704,Jawhar Shaha,INC,11046,Prabodh Bhattacharjee,IND,1367,1658,6.35,Lok Dhaba (ECI),official
+AC-TR-1977-044,tr,Tripura,1993,2,0,44,Raima Valley,Scheduled Tribes,1,31202,24760,79.3,4,Ananda Mohan Roaja,CPM,13426,Rabindra Deb Barma,TJS,11134,Tirtharam Tripura,IND,118,2292,9.26,Lok Dhaba (ECI),official
+AC-TR-1977-045,tr,Tripura,1993,2,0,45,Kamalpur,,1,20941,18121,86.5,4,Bimal Singha,CPM,10100,Saroj Kumar Charkaborty,INC,7159,Santipriya Debnath,BJP,658,2941,16.23,Lok Dhaba (ECI),official
+AC-TR-1977-046,tr,Tripura,1993,2,0,46,Surma,Scheduled Castes,1,24342,20264,83.2,5,Sudhir Das,CPM,11477,Sushendra Malakar,INC,7901,Sushil Malakar,AMB,535,3576,17.65,Lok Dhaba (ECI),official
+AC-TR-1977-047,tr,Tripura,1993,2,0,47,Salema,Scheduled Tribes,1,25264,20488,81.1,5,Prasanta Deb Barma,CPM,12683,Mangal Prasad Deb Barma,TJS,6138,Ranita Sangma,AMB,965,6545,31.95,Lok Dhaba (ECI),official
+AC-TR-1977-048,tr,Tripura,1993,2,0,48,Kulai,Scheduled Tribes,1,29384,22581,76.8,6,Hasmai Reang,CPM,13010,Diba Chandra Hiangkhwal,TJS,7319,Kartik Kumar Kalai,IND,1347,5691,25.2,Lok Dhaba (ECI),official
+AC-TR-1977-049,tr,Tripura,1993,2,0,49,Chhawmanu,Scheduled Tribes,1,23541,17156,72.9,5,Purnamohan Tripura,CPM,10442,Shyamacharan Tripura,TJS,4428,Bhagya Chandra Chakma,IND,1313,6014,35.05,Lok Dhaba (ECI),official
+AC-TR-1977-050,tr,Tripura,1993,2,0,50,Pabiachhara,Scheduled Castes,1,29952,22284,74.4,7,Bindu Bhushan Malakar,CPM,13322,Brajendra Das,INC,8102,Ramananda Barman,BJP,607,5220,23.42,Lok Dhaba (ECI),official
+AC-TR-1977-051,tr,Tripura,1993,2,0,51,Fatikroy,,1,25145,20383,81.1,7,Bhudeb Bhattacharjee,CPM,11742,Sunil Chandra Das,INC,6706,Kripesh Ranjan Deb,IND,1036,5036,24.71,Lok Dhaba (ECI),official
+AC-TR-1977-052,tr,Tripura,1993,2,0,52,Chandipur,,1,26383,21659,82.1,9,Baijyanath Majumdar,CPM,12656,Nirode Baran Das,INC,7662,Santosh Deb Roy,BJP,661,4994,23.06,Lok Dhaba (ECI),official
+AC-TR-1977-053,tr,Tripura,1993,2,0,53,Kailasahar,,1,28684,23659,82.5,9,Tapan Chakraborti,CPM,11592,Birajit Sinha,INC,11126,Bidhan Das,BJP,742,466,1.97,Lok Dhaba (ECI),official
+AC-TR-1977-054,tr,Tripura,1993,2,0,54,Kurti,,1,26020,19573,75.2,8,Faizur Rahaman,CPM,10352,Abdul Rokib,INC,4929,Nikihil Das,BJP,3586,5423,27.71,Lok Dhaba (ECI),official
+AC-TR-1977-055,tr,Tripura,1993,2,0,55,Kadamtala,,1,25968,19294,74.3,9,Umesh Chandra Nath,CPM,6792,Jyotirmoy Nath,INC,4909,Fazlur Rahaman,IND,3814,1883,9.76,Lok Dhaba (ECI),official
+AC-TR-1977-056,tr,Tripura,1993,2,0,56,Dharmanagar,,1,29090,22236,76.4,9,Amitaya Dutta,CPM,10310,Kalidas Dutta,INC,7745,Rasik Ranjan Goswami,BJP,3928,2565,11.54,Lok Dhaba (ECI),official
+AC-TR-1977-057,tr,Tripura,1993,2,0,57,Jubarajnagar,,1,24377,19961,81.9,7,Ramendra Chandra Debnath,CPM,10228,Biva Nath,INC,7732,Rajendra Prasad Nath,BJP,1456,2496,12.5,Lok Dhaba (ECI),official
+AC-TR-1977-058,tr,Tripura,1993,2,0,58,Pencharthal,Scheduled Tribes,1,29787,21528,72.3,9,Anil Chakma,CPM,8990,Sushil Kumar Chakma,INC,5110,Santiswar Barua,AMB,4354,3880,18.02,Lok Dhaba (ECI),official
+AC-TR-1977-059,tr,Tripura,1993,2,0,59,Panisagar,,1,24281,17832,73.4,10,Subodh Das,CPM,8528,Ashutosh Das,INC,6643,Sarpialjoy Hranglong (Halam),IND,1006,1885,10.57,Lok Dhaba (ECI),official
+AC-TR-1977-060,tr,Tripura,1993,2,0,60,Kanchanpur,Scheduled Tribes,1,27027,19653,72.7,7,Lenprasad Malsai,CPM,9228,Drao Kumar Reang,TJS,5749,Minati Roy,AMB,3531,3479,17.7,Lok Dhaba (ECI),official
+AC-TR-1977-037,tr,Tripura,1996,,1,37,Santirbazar,Scheduled Tribes,1,28801,22972,79.8,4,Narayan Rupini,CPM,12278,Gauri Sankar Rand,TUJS,7971,Ram Krishna Tripura,BJP,2549,4307,18.75,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-TR-1977-060,tr,Tripura,1996,,1,60,Kanchanpur,Scheduled Tribes,1,28351,18254,64.4,4,B Induram Reang,CPM,8831,Bijoy Kumar Hrangkhawal,IND,5483,Rang Rung Reang,BJP,3321,3348,18.34,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-TR-1977-045,tr,Tripura,1998,,1,45,Kamalpur,,1,21580,16350,75.8,2,Bijoy Lakshmi Singha,CPM,13027,Sribash Chakraborty,INC,3323,,,,9704,59.35,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-TR-1977-001,tr,Tripura,1998,3,0,1,Simna,Scheduled Tribes,1,25049,18238,72.8,4,Pranab Debbarma,CPM,9641,Rabindra Debbarma,TUJS,8104,Daballa Debbarma,BJP,408,1537,8.43,Lok Dhaba (ECI),official
+AC-TR-1977-002,tr,Tripura,1998,3,0,2,Mohanpur,,1,27350,21752,79.5,9,Ratan Lal Nath,INC,11864,Samir Chakrabarti,CPM,8547,Prabir Debbnath,BJP,940,3317,15.25,Lok Dhaba (ECI),official
+AC-TR-1977-003,tr,Tripura,1998,3,0,3,Bamutia,Scheduled Castes,1,27434,22466,81.9,3,Prakash Ch. Das,INC,11871,Urmila Biswas,CPM,9691,Rash Mohan Sarkar,BJP,904,2180,9.7,Lok Dhaba (ECI),official
+AC-TR-1977-004,tr,Tripura,1998,3,0,4,Barjala,,1,39620,31943,80.6,4,Dipak Kr. Roy,INC,16229,Chhaya Baul,CPM,13407,Manik Das,BJP,2231,2822,8.83,Lok Dhaba (ECI),official
+AC-TR-1977-005,tr,Tripura,1998,3,0,5,Khayerpur,,1,32696,26937,82.4,4,Pabitra Kar,CPM,13226,Sudhir Ranjan Majumder,INC,12745,Pranjit Banik,BJP,910,481,1.79,Lok Dhaba (ECI),official
+AC-TR-1977-006,tr,Tripura,1998,3,0,6,Agartala,,1,42781,32852,76.8,4,Sudip Roy Barman,INC,16098,Krishna Rakshit (Datta),CPM,14036,Sujit Kumar Datta,BJP,2672,2062,6.28,Lok Dhaba (ECI),official
+AC-TR-1977-007,tr,Tripura,1998,3,0,7,Ramnagar,,1,31373,24968,79.6,3,Surajit Datta,INC,13303,Madhu Sengupta,CPM,9862,Mati Lal Das,BJP,1803,3441,13.78,Lok Dhaba (ECI),official
+AC-TR-1977-008,tr,Tripura,1998,3,0,8,Town Bordowali,,1,26756,20761,77.6,5,Ashok Kumar Bhattacharya,INC,11357,Brajagopal Roy,FBL,7665,Arjun Chandra Das,BJP,1662,3692,17.78,Lok Dhaba (ECI),official
+AC-TR-1977-009,tr,Tripura,1998,3,0,9,Banamalipur,,1,23720,18512,78.0,6,Madhu Sudhan Saha,INC,10051,Prasanta Kapali,CPI,6819,Narayan Chandra Ghosh,BJP,1440,3232,17.46,Lok Dhaba (ECI),official
+AC-TR-1977-010,tr,Tripura,1998,3,0,10,Majlishpur,,1,29939,24909,83.2,5,Manik Dey,CPM,12552,Dipak Nag,INC,11692,Kumud Lal Das,BJP,584,860,3.45,Lok Dhaba (ECI),official
+AC-TR-1977-011,tr,Tripura,1998,3,0,11,Mandaibazar,Scheduled Tribes,1,32942,24452,74.2,4,Monoranjan Debbarma,CPM,12632,Jagadish Debbarma,TUJS,11088,Bishu Kumar Debbarma,BJP,604,1544,6.31,Lok Dhaba (ECI),official
+AC-TR-1977-012,tr,Tripura,1998,3,0,12,Takarjala,Scheduled Tribes,1,26325,19460,73.9,4,Baijayanti Kalai,CPM,9420,Rahindra Debbarma,TUJS,9414,Sudhir Ch. Debbarma,IND,329,6,0.03,Lok Dhaba (ECI),official
+AC-TR-1977-013,tr,Tripura,1998,3,0,13,Pratapgarh,Scheduled Castes,1,49572,40188,81.1,6,Anil Sarkar,CPM,20255,Narayan Ch. Das,INC,17262,Amita Malakar,BJP,2412,2993,7.45,Lok Dhaba (ECI),official
+AC-TR-1977-014,tr,Tripura,1998,3,0,14,Badharghat,,1,49098,39331,80.1,9,Dilip Sarkar,INC,19372,Jadab Majumder,CPM,17823,Shipra De,BJP,1905,1549,3.94,Lok Dhaba (ECI),official
+AC-TR-1977-015,tr,Tripura,1998,3,0,15,Kamalasagar,,1,27001,21895,81.1,5,Narayan Chandra Chowdhury,CPM,10907,Mati Lal Saha,INC,10296,Chandan Roy,BJP,543,611,2.79,Lok Dhaba (ECI),official
+AC-TR-1977-016,tr,Tripura,1998,3,0,16,Bishalgarh,,1,25910,20801,80.3,3,Samir Ranjan Barman,INC,10876,Mati Lal Sarkar,CPM,9078,Sadhan Debnath,BJP,847,1798,8.64,Lok Dhaba (ECI),official
+AC-TR-1977-017,tr,Tripura,1998,3,0,17,Golaghati,Scheduled Tribes,1,28228,22197,78.6,4,Niranjan Debbarma,CPM,11028,Ashok Debbarma,INC,10079,Buddha Debbarma,BJP,858,949,4.28,Lok Dhaba (ECI),official
+AC-TR-1977-018,tr,Tripura,1998,3,0,18,Charilam,Scheduled Tribes,1,28308,21805,77.0,6,Narayan Rupini,CPM,10815,Ananta Debbarma,IND,9809,Sumanta Debbarma,BJP,663,1006,4.61,Lok Dhaba (ECI),official
+AC-TR-1977-019,tr,Tripura,1998,3,0,19,Boxanagar,,1,24245,21241,87.6,4,Billal Mia,INC,10645,Sahid Choudhury,CPM,10182,Harun Miah,BJP,397,463,2.18,Lok Dhaba (ECI),official
+AC-TR-1977-020,tr,Tripura,1998,3,0,20,Nalchar,Scheduled Castes,1,24447,20790,85.0,4,Sukumar Barman,CPM,11905,Pulin Behari Bhowmik,INC,8243,Subrata Sarkar,BJP,593,3662,17.61,Lok Dhaba (ECI),official
+AC-TR-1977-021,tr,Tripura,1998,3,0,21,Sonamura,,1,25427,21689,85.3,3,Subal Rudra,CPM,10894,Subal Bhowmik,INC,10205,Swapan Ch. Saha,BJP,590,689,3.18,Lok Dhaba (ECI),official
+AC-TR-1977-022,tr,Tripura,1998,3,0,22,Dhanpur,,1,28052,23692,84.5,3,Manik Sarkar,CPM,12771,Majibur Islam Majumder,INC,9668,Pratima Bhowmik,BJP,1253,3103,13.1,Lok Dhaba (ECI),official
+AC-TR-1977-023,tr,Tripura,1998,3,0,23,Ramchandraghat,Scheduled Tribes,1,19629,12486,63.6,3,Padma Kumar Deb Barma,CPM,9151,Subodh Deb Barma,IND,2563,Samir Deb Barma,BJP,772,6588,52.76,Lok Dhaba (ECI),official
+AC-TR-1977-024,tr,Tripura,1998,3,0,24,Khowai,,1,24753,21003,84.8,6,Samir Deb Sarkar,CPM,10416,Arun Kumar Kar,INC,9785,Krishnadhan Paul,BJP,566,631,3.0,Lok Dhaba (ECI),official
+AC-TR-1977-025,tr,Tripura,1998,3,0,25,Asharambari,Scheduled Tribes,1,23553,16962,72.0,4,Sandhya Rani Deb Barma,CPM,11907,Kripa Sadhan Jamatia,IND,2658,Umesh Deb Barma,BJP,2078,9249,54.53,Lok Dhaba (ECI),official
+AC-TR-1977-026,tr,Tripura,1998,3,0,26,Pramodnagar,Scheduled Tribes,1,28638,21986,76.8,4,Aghore Deb Barma,CPM,12148,Bahuroy (bahu Chandra) Deb Barma,INC,7246,Rabindra Deb Barma,BJP,2087,4902,22.3,Lok Dhaba (ECI),official
+AC-TR-1977-027,tr,Tripura,1998,3,0,27,Kalyanpur,,1,24308,19309,79.4,6,Kajal Chandra Das,IND,9946,Makhan Lal Chakraborty,CPM,7832,Rabindra Deb Nath,BJP,587,2114,10.95,Lok Dhaba (ECI),official
+AC-TR-1977-028,tr,Tripura,1998,3,0,28,Krishnapur,Scheduled Tribes,1,25753,18058,70.1,6,Khagendra Jamatia,CPM,9821,Khagendra Kumar Reang,TUJS,6568,Jagat Debbarma,BJP,1367,3253,18.01,Lok Dhaba (ECI),official
+AC-TR-1977-029,tr,Tripura,1998,3,0,29,Teliamura,,1,28827,22434,77.8,4,Jitendra Sarkar,CPM,10789,Gopal Chandra Roy,INC,10457,Paresh Chandra Biswas,BJP,879,332,1.48,Lok Dhaba (ECI),official
+AC-TR-1977-030,tr,Tripura,1998,3,0,30,Bagma,Scheduled Tribes,1,27184,21932,80.7,4,Rati Mohan Jamatia,TUJS,10940,Gunapada Jamatia,CPM,10333,Raj Kumar Jamatia,BJP,456,607,2.77,Lok Dhaba (ECI),official
+AC-TR-1977-031,tr,Tripura,1998,3,0,31,Salgarh,Scheduled Castes,1,27965,23090,82.6,4,Gopal Chandra Das,RSP,12238,Chandra Mohan Biswas,INC,10106,Rabindra Kumar Das,BJP,703,2132,9.23,Lok Dhaba (ECI),official
+AC-TR-1977-032,tr,Tripura,1998,3,0,32,Radhakishorepur,,1,27388,21637,79.0,5,Joy Gobinda Deb Roy,RSP,10288,Dhirendra Kumar Sen,INC,10101,Rakhal Chakrabaorty,BJP,945,187,0.86,Lok Dhaba (ECI),official
+AC-TR-1977-033,tr,Tripura,1998,3,0,33,Matarbari,,1,28622,23973,83.8,5,Kashiram Reang,INC,12016,Madhab Chandra Saha,CPM,11171,Swapan Ghosh,BJP,732,845,3.52,Lok Dhaba (ECI),official
+AC-TR-1977-034,tr,Tripura,1998,3,0,34,Kakraban,,1,26489,21584,81.5,7,Keshab Majumder,CPM,12096,Gouranga Dhar,INC,8455,Hirudhan Deb,BJP,746,3641,16.87,Lok Dhaba (ECI),official
+AC-TR-1977-035,tr,Tripura,1998,3,0,35,Rajnagar,Scheduled Castes,1,32448,28005,86.3,5,Sudhan Das,CPM,16831,Laxman Malakar,INC,10313,Bibhisan Das,BJP,738,6518,23.27,Lok Dhaba (ECI),official
+AC-TR-1977-036,tr,Tripura,1998,3,0,36,Belonia,,1,27475,23767,86.5,4,Basudev Majumder,CPM,12409,Amal Mallik,INC,10552,Jagadish Ch. Bose,BJP,762,1857,7.81,Lok Dhaba (ECI),official
+AC-TR-1977-037,tr,Tripura,1998,3,0,37,Santirbazar,Scheduled Tribes,1,30937,25042,81.0,3,Durbajoy Reang,CPI,11983,Gauri Sankar Reang,TUJS,11890,Pabitra Kumar Reang,BJP,1169,93,0.37,Lok Dhaba (ECI),official
+AC-TR-1977-038,tr,Tripura,1998,3,0,38,Hrishyamukh,,1,27838,24174,86.8,5,Badal Choudhury,CPM,15999,Dilip Choudhury,INC,7506,Jadu Gopal Datta,BJP,594,8493,35.13,Lok Dhaba (ECI),official
+AC-TR-1977-039,tr,Tripura,1998,3,0,39,Jolaibari,Scheduled Tribes,1,21698,17951,82.7,3,Gitamohan Tripura,CPM,11554,Brajendre Mog Choudhury,INC,5494,Chaisafru Choudhury,BJP,903,6060,33.76,Lok Dhaba (ECI),official
+AC-TR-1977-040,tr,Tripura,1998,3,0,40,Manu,Scheduled Tribes,1,34635,29097,84.0,3,Jitendra Chaudhury,CPM,16236,Joykishore Tripura,INC,12504,Chandi Tripura,BJP,357,3732,12.83,Lok Dhaba (ECI),official
+AC-TR-1977-041,tr,Tripura,1998,3,0,41,Sabroom,,1,30976,26133,84.4,3,Gour Kanti Goswami,CPM,15507,Manoranjan Debnath,INC,10121,Ranajit Roy Chowdhury,BJP,505,5386,20.61,Lok Dhaba (ECI),official
+AC-TR-1977-042,tr,Tripura,1998,3,0,42,Ampinagar,Scheduled Tribes,1,28050,21223,75.7,3,Nagendra Jamatia,TUJS,11054,Upaharan Jamatia,CPM,9674,Khagendra Kalai,BJP,495,1380,6.5,Lok Dhaba (ECI),official
+AC-TR-1977-043,tr,Tripura,1998,3,0,43,Birganj,,1,33053,27117,82.0,4,Jawahar Shaha,INC,13543,Ranjit Debnath,CPM,13084,Ajoy Kanti Saha,BJP,418,459,1.69,Lok Dhaba (ECI),official
+AC-TR-1977-044,tr,Tripura,1998,3,0,44,Raima Valley,Scheduled Tribes,1,32967,24327,73.8,5,Rabindra Debbarma,TUJS,12987,Ananda Mohan Roaja,CPM,10631,Ashok Mitra Chakma,BJP,340,2356,9.68,Lok Dhaba (ECI),official
+AC-TR-1977-045,tr,Tripura,1998,3,0,45,Kamalpur,,1,21580,18021,83.5,4,Bimal Singha,CPM,9255,Gouranga Chandra Ghosh,INC,7722,Rajkishore Singha,BJP,990,1533,8.51,Lok Dhaba (ECI),official
+AC-TR-1977-046,tr,Tripura,1998,3,0,46,Surma,Scheduled Castes,1,25194,20192,80.2,5,Sudhir Das,CPM,10344,Surjalal Das,INC,8667,Anadi Sarkar,BJP,1010,1677,8.31,Lok Dhaba (ECI),official
+AC-TR-1977-047,tr,Tripura,1998,3,0,47,Salema,Scheduled Tribes,1,24156,19014,78.7,4,Prasanta Debbarma,CPM,9996,Sachindra Debbarma,TUJS,7604,Haimanti Debbarma,BJP,1205,2392,12.58,Lok Dhaba (ECI),official
+AC-TR-1977-048,tr,Tripura,1998,3,0,48,Kulai,Scheduled Tribes,1,28643,20680,72.2,4,Bijoy Kumar Hrangkhawl,IND,10377,Gitya Kumar Reang,CPM,8255,Chenjakdhan Tripura,BJP,1760,2122,10.26,Lok Dhaba (ECI),official
+AC-TR-1977-049,tr,Tripura,1998,3,0,49,Chhawmanu,Scheduled Tribes,1,25988,17564,67.6,3,Shyamacharan Tripura,TUJS,8622,Purnamohan Tripura,CPM,7853,Annapurna Chakma,BJP,1089,769,4.38,Lok Dhaba (ECI),official
+AC-TR-1977-050,tr,Tripura,1998,3,0,50,Pabiachhara,Scheduled Castes,1,30762,22917,74.5,4,Bidhu Bhusan Malakar,CPM,11920,Subal Chandra Biswas,INC,8256,Phanindra Das,BJP,2651,3664,15.99,Lok Dhaba (ECI),official
+AC-TR-1977-051,tr,Tripura,1998,3,0,51,Fatikroy,,1,25885,20273,78.3,5,Ananta Pal,CPM,9342,Sujit Paul,INC,8677,Purnendu Bikash Dhar,BJP,2051,665,3.28,Lok Dhaba (ECI),official
+AC-TR-1977-052,tr,Tripura,1998,3,0,52,Chandipur,,1,27613,22739,82.3,3,Baidyanath Majumder,CPM,12553,Debasish Sen,INC,8630,Santosh Debroy,BJP,1556,3923,17.25,Lok Dhaba (ECI),official
+AC-TR-1977-053,tr,Tripura,1998,3,0,53,Kailasahar,,1,30921,25163,81.4,5,Birajit Sinha,INC,12360,Tapan Chakrabarti,CPM,11333,Bidhan Das,BJP,1442,1027,4.08,Lok Dhaba (ECI),official
+AC-TR-1977-054,tr,Tripura,1998,3,0,54,Kurti,,1,26854,21495,80.0,4,Fayzur Rahaman,CPM,9498,Abdul Matin Choudhury,INC,9319,Nikhil Chandra Das,BJP,2558,179,0.83,Lok Dhaba (ECI),official
+AC-TR-1977-055,tr,Tripura,1998,3,0,55,Kadamtala,,1,26060,20033,76.9,5,Umesh Chandra Nath,CPM,7207,Jyotirmoy Nath,INC,6447,Ronajoy Kumar Deb,BJP,3246,760,3.79,Lok Dhaba (ECI),official
+AC-TR-1977-056,tr,Tripura,1998,3,0,56,Dharmanagar,,1,31127,23214,74.6,5,Amitabha Datta,CPM,9434,Sima Paul Chowdhury,INC,8330,Rasikranjan Goswami,BJP,5359,1104,4.76,Lok Dhaba (ECI),official
+AC-TR-1977-057,tr,Tripura,1998,3,0,57,Jubarajnagar,,1,25762,20802,80.8,6,Ramendra Chandra Debnath,CPM,9496,Biva Rani Nath,INC,9209,Manik Debnath,BJP,1824,287,1.38,Lok Dhaba (ECI),official
+AC-TR-1977-058,tr,Tripura,1998,3,0,58,Pencharthal,Scheduled Tribes,1,32160,23366,72.7,4,Anil Chakma,CPM,11257,Nirupama Chakma,INC,8944,Krishna Chandra Chakma,BJP,2843,2313,9.9,Lok Dhaba (ECI),official
+AC-TR-1977-059,tr,Tripura,1998,3,0,59,Panisagar,,1,25799,19341,75.0,6,Subodh Das,CPM,8852,Kalidas Dutta,INC,6988,Tamal Kanti Deb,BJP,3188,1864,9.64,Lok Dhaba (ECI),official
+AC-TR-1977-060,tr,Tripura,1998,3,0,60,Kanchanpur,Scheduled Tribes,1,29500,19983,67.7,5,Binduram Reang,CPM,8948,Nanjira Reang,BJP,4785,Kartik Kumar Kalai,IND,3490,4163,20.83,Lok Dhaba (ECI),official
+AC-TR-1977-037,tr,Tripura,1999,,1,37,Santirbazar,Scheduled Tribes,1,31915,22906,71.8,4,Balaram Reang,CPI,13340,Gouri Sankar Reang,TUJS,5735,Daichand Reang,INC,3576,7605,33.2,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-TR-1977-009,tr,Tripura,2001,,1,9,Banamalipur,,1,25938,16563,63.9,5,Prasanta Kapali,CPI,6304,Ratan Chakraborti,AITC,4914,Mahitosh Saha,INC,4889,1390,8.39,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-TR-1977-055,tr,Tripura,2001,,1,55,Kadamtala,,1,28775,19984,69.5,6,Subodh Nath,CPM,9868,Jyotirmoy Nath,INC,7313,Sundar Mukharjee,JD(U),1524,2555,12.79,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-TR-1977-001,tr,Tripura,2003,3,0,1,Simna,Scheduled Tribes,1,28185,20824,73.9,3,Pranab Debbarma,CPM,10686,Rabindra Debbarma,INPT,9666,Rabindra Debbarma,LJNSP,472,1020,4.9,Lok Dhaba (ECI),official
+AC-TR-1977-002,tr,Tripura,2003,3,0,2,Mohanpur,,1,29541,22732,77.0,5,Ratan Lal Nath,INC,12947,Sanjit Debnath,CPM,8974,Rakhal Raj Datta,AMB,362,3973,17.48,Lok Dhaba (ECI),official
+AC-TR-1977-003,tr,Tripura,2003,3,0,3,Bamutia,Scheduled Castes,1,32046,26100,81.5,3,Prakash Ch. Das,INC,13170,Haricharan Sarkar,CPM,12539,Achalmani Biswas,AITC,391,631,2.42,Lok Dhaba (ECI),official
+AC-TR-1977-004,tr,Tripura,2003,3,0,4,Barjala,,1,45767,37508,82.0,4,Dipak Kumar Roy,INC,18851,Kalyani Dey (Mitra),CPM,17821,Pradip Chakrabarty,AITC,423,1030,2.75,Lok Dhaba (ECI),official
+AC-TR-1977-005,tr,Tripura,2003,3,0,5,Khayerpur,,1,36296,28819,79.4,2,Pabitra Kar,CPM,16429,Lakhsmi Nag,INC,12390,,,,4039,14.02,Lok Dhaba (ECI),official
+AC-TR-1977-006,tr,Tripura,2003,3,0,6,Agartala,,1,47207,35709,75.6,6,Sudip Roy Barman,INC,18656,Sankar Das,CPM,16046,Nilmani Deb,BJP,381,2610,7.31,Lok Dhaba (ECI),official
+AC-TR-1977-007,tr,Tripura,2003,3,0,7,Ramnagar,,1,35259,26677,75.7,3,Surajit Datta,INC,14431,Samir Chakrabarty,CPM,11608,Chandan De,BJP,638,2823,10.58,Lok Dhaba (ECI),official
+AC-TR-1977-008,tr,Tripura,2003,3,0,8,Town Bordowali,,1,30733,22594,73.5,5,"Ashok Kr, Bhattacharyya",INC,12010,Braja Gopal Ray,FBL,9844,Nisith Das,IND,331,2166,9.59,Lok Dhaba (ECI),official
+AC-TR-1977-009,tr,Tripura,2003,3,0,9,Banamalipur,,1,27424,20059,73.1,6,Gopal Ch. Ray,INC,10437,Prashanta Kapali,CPI,8907,Radhashyam Saha,AITC,464,1530,7.63,Lok Dhaba (ECI),official
+AC-TR-1977-010,tr,Tripura,2003,3,0,10,Majlishpur,,1,33859,27709,81.8,4,Manik Dey,CPM,14908,Dipak Nag,INC,12144,Upendra Debbarma,IND,386,2764,9.98,Lok Dhaba (ECI),official
+AC-TR-1977-011,tr,Tripura,2003,3,0,11,Mandaibazar,Scheduled Tribes,1,36515,25446,69.7,2,Manoranjan Debbarma,CPM,13448,Jagadish Debbarma,INPT,11998,,,,1450,5.7,Lok Dhaba (ECI),official
+AC-TR-1977-012,tr,Tripura,2003,3,0,12,Takarjala,Scheduled Tribes,1,26472,16442,62.1,3,Rajeswar Debbarma,INPT,12784,Baijayanti Kalai,CPM,3101,Kartik Kanya Debbarma,NCP,557,9683,58.89,Lok Dhaba (ECI),official
+AC-TR-1977-013,tr,Tripura,2003,3,0,13,Pratapgarh,Scheduled Castes,1,56085,45405,81.0,6,Anil Sarkar,CPM,24638,Narayan Das,INC,18784,Arjun Ch. Das,BJP,764,5854,12.89,Lok Dhaba (ECI),official
+AC-TR-1977-014,tr,Tripura,2003,3,0,14,Badharghat,,1,57836,46275,80.0,6,Subrata Chakrabarty,CPM,22773,Dilip Sarkar,INC,21825,Hrishikesh Dey,BJP,789,948,2.05,Lok Dhaba (ECI),official
+AC-TR-1977-015,tr,Tripura,2003,3,0,15,Kamalasagar,,1,30992,25401,82.0,4,Narayan Ch. Choudhury,CPM,13936,Arun Bhowmik,INC,10615,Bhuban Bijoy Majumder,AMB,562,3321,13.07,Lok Dhaba (ECI),official
+AC-TR-1977-016,tr,Tripura,2003,3,0,16,Bishalgarh,,1,29142,24227,83.1,4,Samir Ranjan Barman,INC,12414,Bhanulal Saha,CPM,10820,Matilal Saha,AITC,697,1594,6.58,Lok Dhaba (ECI),official
+AC-TR-1977-017,tr,Tripura,2003,3,0,17,Golaghati,Scheduled Tribes,1,28933,20764,71.8,3,Ashok Debbarma,INC,10080,Niranjan Debbarma,CPM,10079,Gopal Debbarma,LJNSP,605,1,0.0,Lok Dhaba (ECI),official
+AC-TR-1977-018,tr,Tripura,2003,3,0,18,Charilam,Scheduled Tribes,1,29727,21996,74.0,6,Narayan Rupini,CPM,10573,Narendra Debbarma,INPT,10517,Swapan Debbarma,IND,285,56,0.25,Lok Dhaba (ECI),official
+AC-TR-1977-019,tr,Tripura,2003,3,0,19,Boxanagar,,1,28324,24394,86.1,4,Sahid Choudhury,CPM,13051,Billal Mia,INC,10735,Anich Ahamed Choudhury,IND,343,2316,9.49,Lok Dhaba (ECI),official
+AC-TR-1977-020,tr,Tripura,2003,3,0,20,Nalchar,Scheduled Castes,1,28413,23533,82.8,4,Sukumar Barman,CPM,13220,Nani Gopal Das,INC,9648,Putul Das,AMB,415,3572,15.18,Lok Dhaba (ECI),official
+AC-TR-1977-021,tr,Tripura,2003,3,0,21,Sonamura,,1,30025,25729,85.7,4,Subal Rudra,CPM,13455,Sudhir Ranjan Majumder,INC,11704,Rajjab Ali,CPI(ML)(L),298,1751,6.81,Lok Dhaba (ECI),official
+AC-TR-1977-022,tr,Tripura,2003,3,0,22,Dhanpur,,1,33216,27956,84.2,4,Manik Sarkar,CPM,15613,Dipak Chakrabarty,INC,11111,Manoranjan Das,IND,681,4502,16.1,Lok Dhaba (ECI),official
+AC-TR-1977-023,tr,Tripura,2003,3,0,23,Ramchandraghat,Scheduled Tribes,1,19598,14998,76.5,3,Padma Kumar Debbarma,CPM,9003,Ananta Debbarma,INPT,5569,Pradip Munda,LJNSP,426,3434,22.9,Lok Dhaba (ECI),official
+AC-TR-1977-024,tr,Tripura,2003,3,0,24,Khowai,,1,28314,24223,85.5,4,Samir Deb Sarkar,CPM,13511,Arun Kumar Kar,INC,10084,Dhananjoy Debnath,BJP,404,3427,14.15,Lok Dhaba (ECI),official
+AC-TR-1977-025,tr,Tripura,2003,3,0,25,Asharambari,Scheduled Tribes,1,24154,18362,76.0,2,Sachindra Debbarma,CPM,9924,Amiya Kumar Debbarma,INPT,8438,,,,1486,8.09,Lok Dhaba (ECI),official
+AC-TR-1977-026,tr,Tripura,2003,3,0,26,Pramodnagar,Scheduled Tribes,1,29911,21860,73.1,4,Animesh Debbarma,INPT,10607,Aghore Debbarma,CPM,10220,Managal Urang,BJP,794,387,1.77,Lok Dhaba (ECI),official
+AC-TR-1977-027,tr,Tripura,2003,3,0,27,Kalyanpur,,1,26621,20319,76.3,4,Kajal Ch. Das,INC,10290,Manindra Ch. Das,CPM,9110,Keshab Majumder,AMB,684,1180,5.81,Lok Dhaba (ECI),official
+AC-TR-1977-028,tr,Tripura,2003,3,0,28,Krishnapur,Scheduled Tribes,1,28305,19808,70.0,4,Khagendra Jamatia,CPM,9922,Sabda Kumar Jamatia,INPT,8885,Jagat Debbarma,BJP,649,1037,5.24,Lok Dhaba (ECI),official
+AC-TR-1977-029,tr,Tripura,2003,3,0,29,Teliamura,,1,31249,24330,77.9,5,Ashok Kumar Baidya,INC,12579,Jitendra Sarkar,CPM,10856,Gouranga Rudrapaul,AMB,508,1723,7.08,Lok Dhaba (ECI),official
+AC-TR-1977-030,tr,Tripura,2003,3,0,30,Bagma,Scheduled Tribes,1,31185,25101,80.5,2,Gunapada Jamatia,CPM,12588,Rati Mohan Jamatia,INPT,12513,,,,75,0.3,Lok Dhaba (ECI),official
+AC-TR-1977-031,tr,Tripura,2003,3,0,31,Salgarh,Scheduled Castes,1,32085,27024,84.2,5,Gopal Ch. Das,RSP,15756,Mira Das,INC,10643,Narayan Das (murapara),CPI(ML)(L),288,5113,18.92,Lok Dhaba (ECI),official
+AC-TR-1977-032,tr,Tripura,2003,3,0,32,Radhakishorepur,,1,30700,25754,83.9,8,Joy Gobinda Deb Roy,RSP,12932,Pranjit Singha Roy,INC,12048,Rabindra Kumar Das,BJP,253,884,3.43,Lok Dhaba (ECI),official
+AC-TR-1977-033,tr,Tripura,2003,3,0,33,Matarbari,,1,31766,27191,85.6,3,Madhab Ch. Saha,CPM,14304,Kashiram Reang,INC,12333,Gopal Roy,CPI(ML)(L),554,1971,7.25,Lok Dhaba (ECI),official
+AC-TR-1977-034,tr,Tripura,2003,3,0,34,Kakraban,,1,29768,25057,84.2,5,Keshab Majumder,CPM,15736,Rajib Samaddar,INC,8573,Barun Kumar Jamatia,NCP,297,7163,28.59,Lok Dhaba (ECI),official
+AC-TR-1977-035,tr,Tripura,2003,3,0,35,Rajnagar,Scheduled Castes,1,36153,31428,86.9,4,Sudhan Das,CPM,19462,Bikash Ch. Das,INC,10727,Bibhisan Das,LJNSP,755,8735,27.79,Lok Dhaba (ECI),official
+AC-TR-1977-036,tr,Tripura,2003,3,0,36,Belonia,,1,30846,26076,84.5,5,Basudeb Majumder,CPM,15419,Babul Majumder,INC,9469,Amal Mallik,AITC,673,5950,22.82,Lok Dhaba (ECI),official
+AC-TR-1977-037,tr,Tripura,2003,3,0,37,Santirbazar,Scheduled Tribes,1,34121,27405,80.3,3,Manindra Reang,CPI,14536,Rana Kishore Reang,INPT,12106,Rabindra Reang,BJP,763,2430,8.87,Lok Dhaba (ECI),official
+AC-TR-1977-038,tr,Tripura,2003,3,0,38,Hrishyamukh,,1,30977,27042,87.3,7,Badal Choudhury,CPM,18052,Dilip Choudhury,INC,7987,Rajendra Mahajan,AITC,380,10065,37.22,Lok Dhaba (ECI),official
+AC-TR-1977-039,tr,Tripura,2003,3,0,39,Jolaibari,Scheduled Tribes,1,23457,19026,81.1,4,Jashabir Tripura,CPM,11324,Mever Kumar Jamatia,INPT,6820,Labre Mog,LJNSP,488,4504,23.67,Lok Dhaba (ECI),official
+AC-TR-1977-040,tr,Tripura,2003,3,0,40,Manu,Scheduled Tribes,1,36927,31384,85.0,3,Jitendra Choudhury,CPM,17358,Chandan Tripura,INPT,13253,Chandi Tripura,BJP,773,4105,13.08,Lok Dhaba (ECI),official
+AC-TR-1977-041,tr,Tripura,2003,3,0,41,Sabroom,,1,32803,28090,85.6,4,Gour Kanti Goswami,CPM,16445,Sankar Malla,INC,10861,Sunil Ch. Nath,AITC,427,5584,19.88,Lok Dhaba (ECI),official
+AC-TR-1977-042,tr,Tripura,2003,3,0,42,Ampinagar,Scheduled Tribes,1,29516,22414,75.9,2,Nagendra Jamatia,INPT,11439,Nakshatra Jamatia,CPM,10975,,,,464,2.07,Lok Dhaba (ECI),official
+AC-TR-1977-043,tr,Tripura,2003,3,0,43,Birganj,,1,35779,29879,83.5,3,Ranjit Debnath,CPM,16310,Jawhar Shaha,INC,13070,Ratan Roy,AMB,499,3240,10.84,Lok Dhaba (ECI),official
+AC-TR-1977-044,tr,Tripura,2003,3,0,44,Raima Valley,Scheduled Tribes,1,37921,28104,74.1,4,Rabindra Debbarma,INPT,13483,Lalit Mohan Tripura,CPM,13334,Sumanta Mohan Tripura,CPI(ML)(L),758,149,0.53,Lok Dhaba (ECI),official
+AC-TR-1977-045,tr,Tripura,2003,3,0,45,Kamalpur,,1,24582,20432,83.1,5,Bijoy Lakshmi Singha,CPM,11208,Manoj Kanti Deb,INC,8639,Saroj Mia,NCP,218,2569,12.57,Lok Dhaba (ECI),official
+AC-TR-1977-046,tr,Tripura,2003,3,0,46,Surma,Scheduled Castes,1,28819,23079,80.1,3,Sudhir Das,CPM,12865,Harendra Ch. Das,INC,9626,Satyabrata Das,BJP,588,3239,14.03,Lok Dhaba (ECI),official
+AC-TR-1977-047,tr,Tripura,2003,3,0,47,Salema,Scheduled Tribes,1,27362,22038,80.5,3,Prasanta Debbarma,CPM,13007,Ajit Debbarma,INPT,8285,Jyotsnamoy Dewan,AMB,746,4722,21.43,Lok Dhaba (ECI),official
+AC-TR-1977-048,tr,Tripura,2003,3,0,48,Kulai,Scheduled Tribes,1,32456,23191,71.5,4,Bijoy Kumar Hrangkhawl,INPT,12772,Bijoy Kumar Debbarma,CPM,8792,Jogendra Debbarma,BJP,1132,3980,17.16,Lok Dhaba (ECI),official
+AC-TR-1977-049,tr,Tripura,2003,3,0,49,Chhawmanu,Scheduled Tribes,1,28915,19066,65.9,4,Syamacharan Tripura,INPT,10352,Gajendra Tripura,CPM,7277,Jagatjyoti Chakma,BJP,950,3075,16.13,Lok Dhaba (ECI),official
+AC-TR-1977-050,tr,Tripura,2003,3,0,50,Pabiachhara,Scheduled Castes,1,34882,25266,72.4,5,Bidhubhusan Malakar,CPM,12696,Swapna Das,INC,10729,Achinta Das,BJP,1062,1967,7.79,Lok Dhaba (ECI),official
+AC-TR-1977-051,tr,Tripura,2003,3,0,51,Fatikroy,,1,28900,22805,78.9,6,Bijoy Roy,CPM,11381,Sujit Paul,INC,10144,Jyotirmay Deb,AITC,421,1237,5.42,Lok Dhaba (ECI),official
+AC-TR-1977-052,tr,Tripura,2003,3,0,52,Chandipur,,1,30474,25142,82.5,6,Tapan Chakrabarty,CPM,14010,Debasish Sen,INC,10277,Debasish Urang,BJP,357,3733,14.85,Lok Dhaba (ECI),official
+AC-TR-1977-053,tr,Tripura,2003,3,0,53,Kailasahar,,1,34930,28099,80.4,7,Birajit Sinha,INC,14751,Inuch Mia Khadim,CPM,12750,Bijoy Bhattacharjee,AITC,184,2001,7.12,Lok Dhaba (ECI),official
+AC-TR-1977-054,tr,Tripura,2003,3,0,54,Kurti,,1,30483,24787,81.3,5,Faizur Rohman,CPM,12495,Abdul Matin Choudhury,INC,11484,Abdul Rup,JD(U),406,1011,4.08,Lok Dhaba (ECI),official
+AC-TR-1977-055,tr,Tripura,2003,3,0,55,Kadamtala,,1,29807,23190,77.8,5,Jyotirmoy Nath,INC,9847,Subodh Nath,CPM,9795,"Ranajoy Kr, Deb",BJP,3115,52,0.22,Lok Dhaba (ECI),official
+AC-TR-1977-056,tr,Tripura,2003,3,0,56,Dharmanagar,,1,35027,25514,72.8,5,Amitabha Datta,CPM,11811,Sima Pal Choudhury,INC,11345,Rashikranjan Goswami,BJP,1869,466,1.83,Lok Dhaba (ECI),official
+AC-TR-1977-057,tr,Tripura,2003,3,0,57,Jubarajnagar,,1,30051,24123,80.3,4,Ramendra Ch. Debnath,CPM,11967,Biva Rani Nath,INC,11363,Ranjan Debnath,AMB,521,604,2.5,Lok Dhaba (ECI),official
+AC-TR-1977-058,tr,Tripura,2003,3,0,58,Pencharthal,Scheduled Tribes,1,37100,26517,71.5,4,"Arun Kr,chakma",CPM,12863,Nirupama Chakma,INC,10790,Karnadhan Chakma,AMB,2494,2073,7.82,Lok Dhaba (ECI),official
+AC-TR-1977-059,tr,Tripura,2003,3,0,59,Panisagar,,1,29723,22504,75.7,5,Subodh Das,CPM,10931,Bikash Sharma,INC,9138,Tamal Kanti Deb,BJP,1797,1793,7.97,Lok Dhaba (ECI),official
+AC-TR-1977-060,tr,Tripura,2003,3,0,60,Kanchanpur,Scheduled Tribes,1,34056,21862,64.2,4,Rajendra Reang,CPM,9700,Rajendra Reang,INPT,9699,Rang Rung Reang,BJP,2009,1,0.0,Lok Dhaba (ECI),official
+AC-TR-1977-001,tr,Tripura,2008,3,0,1,Simna,Scheduled Tribes,1,28397,26321,92.7,4,Pranab Debbarma,CPM,14439,Rabindra Debbarma,INPT,11108,Rabindra Kishore Debbarma,IND,517,3331,12.66,Lok Dhaba (ECI),official
+AC-TR-1977-002,tr,Tripura,2008,3,0,2,Mohanpur,,1,30496,28278,92.7,4,Ratan Lal Nath,INC,14349,Subhas Chandra Debnath,CPM,12993,Dhirendra Debnath,BJP,478,1356,4.8,Lok Dhaba (ECI),official
+AC-TR-1977-003,tr,Tripura,2008,3,0,3,Bamutia,Scheduled Castes,1,35499,33272,93.7,5,Haricharan Sarkar,CPM,17324,Prakash Chandra Das,INC,14944,Samir Biswas,BJP,367,2380,7.15,Lok Dhaba (ECI),official
+AC-TR-1977-004,tr,Tripura,2008,3,0,4,Barjala,,1,54467,50789,93.2,6,Sankar Prasad Datta,CPM,24853,Dipak Kumar Roy,INC,24255,Pulak Kumar Debnath,BJP,697,598,1.18,Lok Dhaba (ECI),official
+AC-TR-1977-005,tr,Tripura,2008,3,0,5,Khayerpur,,1,41072,37919,92.3,4,Pabitra Kar,CPM,18833,Ratan Chakraborti,INC,17832,Pranjit Banik,BJP,639,1001,2.64,Lok Dhaba (ECI),official
+AC-TR-1977-006,tr,Tripura,2008,3,0,6,Agartala,,1,47407,41361,87.2,5,Sudip Roy Barman,INC,21019,Bikash Roy,CPM,19194,Milan Chakraborty,BJP,528,1825,4.41,Lok Dhaba (ECI),official
+AC-TR-1977-007,tr,Tripura,2008,3,0,7,Ramnagar,,1,35616,31732,89.1,4,Surajit Datta,INC,16569,Ratan Das,CPM,14198,Nilima Ghosh,BJP,595,2371,7.47,Lok Dhaba (ECI),official
+AC-TR-1977-008,tr,Tripura,2008,3,0,8,Town Bordowali,,1,29287,26070,89.0,5,Sudhir Ranjan Majumder,INC,14190,Dr. Sudhir Chandra Majumder,CPM,10965,Rakhal Chakraborty,BJP,384,3225,12.37,Lok Dhaba (ECI),official
+AC-TR-1977-009,tr,Tripura,2008,3,0,9,Banamalipur,,1,25956,22595,87.0,6,Gopal Chandra Roy,INC,12354,Prasanta Kapali,CPI,9546,Sudhindra Chandra Dasgupta,BJP,365,2808,12.43,Lok Dhaba (ECI),official
+AC-TR-1977-010,tr,Tripura,2008,3,0,10,Majlishpur,,1,37220,34874,93.7,3,Manik Dey,CPM,17745,Dipak Nag,INC,16497,Paresh Chandra Saha,BJP,632,1248,3.58,Lok Dhaba (ECI),official
+AC-TR-1977-011,tr,Tripura,2008,3,0,11,Mandaibazar,Scheduled Tribes,1,37050,33586,90.7,5,Monoranjan Debbarma,CPM,16605,Jagadish Debbarma,INPT,15638,Budhu Kumar Debbarma,IND,650,967,2.88,Lok Dhaba (ECI),official
+AC-TR-1977-012,tr,Tripura,2008,3,0,12,Takarjala,Scheduled Tribes,1,26994,24500,90.8,6,Niranjan Debbarma,CPM,12470,Rajeshwar Debbarma,INPT,11008,Sukumar Debbarma,IND,419,1462,5.97,Lok Dhaba (ECI),official
+AC-TR-1977-013,tr,Tripura,2008,3,0,13,Pratapgarh,Scheduled Castes,1,64673,59691,92.3,5,Anil Sarkar,CPM,32105,Bimal Chandra Barman,INC,25055,Arjun Ch. Das,BJP,1026,7050,11.81,Lok Dhaba (ECI),official
+AC-TR-1977-014,tr,Tripura,2008,3,0,14,Badharghat,,1,66149,61371,92.8,7,Dilip Sarkar,INC,29724,Subrata Chakraborty,CPM,29349,Rama Prasad Paul,BJP,731,375,0.61,Lok Dhaba (ECI),official
+AC-TR-1977-015,tr,Tripura,2008,3,0,15,Kamalasagar,,1,34596,32450,93.8,6,Narayan Chandra Choudhuri,CPM,17042,Matilal Saha,INC,14209,Tulsi Banik,BJP,405,2833,8.73,Lok Dhaba (ECI),official
+AC-TR-1977-016,tr,Tripura,2008,3,0,16,Bishalgarh,,1,32449,30609,94.3,4,Bhanulal Saha,CPM,15457,Samir Ranjan Barman,INC,14543,Subrata Sarkar,BJP,320,914,2.99,Lok Dhaba (ECI),official
+AC-TR-1977-017,tr,Tripura,2008,3,0,17,Golaghati,Scheduled Tribes,1,27815,25886,93.1,5,Kesab Debbarma,CPM,13990,Ashok Debbarma,INC,11003,Santi Kumar Debbarma,IND,356,2987,11.54,Lok Dhaba (ECI),official
+AC-TR-1977-018,tr,Tripura,2008,3,0,18,Charilam,Scheduled Tribes,1,31259,28754,92.0,4,Narayan Rupini,CPM,14216,Narendra Chandra Debbarma,INPT,13729,Harendra Debbarma,IND,466,487,1.69,Lok Dhaba (ECI),official
+AC-TR-1977-019,tr,Tripura,2008,3,0,19,Boxanagar,,1,29627,27832,93.9,5,Sahid Choudhuri,CPM,13791,Billal Mia,INC,13099,Gopal Chandra Das,BJP,330,692,2.49,Lok Dhaba (ECI),official
+AC-TR-1977-020,tr,Tripura,2008,3,0,20,Nalchar,Scheduled Castes,1,29797,28147,94.5,5,Sukumar Barman,CPM,14748,Sukla Das,INC,12216,Sujit Das,BJP,511,2532,9.0,Lok Dhaba (ECI),official
+AC-TR-1977-021,tr,Tripura,2008,3,0,21,Sonamura,,1,31157,29534,94.8,4,Subal Bhowmik,INC,14837,Subal Rudra,CPM,14008,Swapan Chandra Saha,BJP,370,829,2.81,Lok Dhaba (ECI),official
+AC-TR-1977-022,tr,Tripura,2008,3,0,22,Dhanpur,,1,35933,34008,94.6,4,Manik Sarkar,CPM,17992,Shah Alam,INC,15074,Naidar Basi Tripura,IND,525,2918,8.58,Lok Dhaba (ECI),official
+AC-TR-1977-023,tr,Tripura,2008,3,0,23,Ramchandraghat,Scheduled Tribes,1,21367,19607,91.8,7,Padma Kumar Debbarma,CPM,11611,Animesh Debbarma,IND,5108,Ananta Debbarma,INPT,2248,6503,33.17,Lok Dhaba (ECI),official
+AC-TR-1977-024,tr,Tripura,2008,3,0,24,Khowai,,1,29560,28320,95.8,6,Samir Deb Sarkar,CPM,15385,Arun Kumar Kar,INC,12062,Sailen Roy,AMB,310,3323,11.73,Lok Dhaba (ECI),official
+AC-TR-1977-025,tr,Tripura,2008,3,0,25,Asharambari,Scheduled Tribes,1,26225,24242,92.4,5,Sachindra Debbarma,CPM,13765,Amiya Kumar Debbarma,INPT,9234,Prafulla Debbarma,IND,441,4531,18.69,Lok Dhaba (ECI),official
+AC-TR-1977-026,tr,Tripura,2008,3,0,26,Pramodnagar,Scheduled Tribes,1,29781,27726,93.1,7,Aghore Debbarma,CPM,14972,Animesh Debbarma,IND,10153,Bidyut Debbarma,INPT,1028,4819,17.38,Lok Dhaba (ECI),official
+AC-TR-1977-027,tr,Tripura,2008,3,0,27,Kalyanpur,,1,27009,25238,93.4,5,Manindra Chandra Das,CPM,12653,Kajal Chandra Das,INC,11791,Harishankar Paul,BJP,311,862,3.42,Lok Dhaba (ECI),official
+AC-TR-1977-028,tr,Tripura,2008,3,0,28,Krishnapur,Scheduled Tribes,1,28631,25839,90.2,3,Khagendra Jamatia,CPM,13325,Sabda Kumar Jamatia,INC,11508,Mania Debbarma,BJP,1006,1817,7.03,Lok Dhaba (ECI),official
+AC-TR-1977-029,tr,Tripura,2008,3,0,29,Teliamura,,1,31996,29570,92.4,4,Gouri Das,CPM,14816,Ashok Kumar Baidya,INC,13647,Gouranga Rudrapaul,AMB,595,1169,3.95,Lok Dhaba (ECI),official
+AC-TR-1977-030,tr,Tripura,2008,3,0,30,Bagma,Scheduled Tribes,1,30930,28779,93.0,3,Naresh Chandra Jamatia,CPM,14979,Rati Mohan Jamatia,INC,13064,Raj Kumar Jamatia,BJP,736,1915,6.65,Lok Dhaba (ECI),official
+AC-TR-1977-031,tr,Tripura,2008,3,0,31,Salgarh,Scheduled Castes,1,32822,30997,94.4,5,Partha Das,RSP,17235,Mira Das,INC,12284,Sukhen Chandra Sarkar,CPI(ML)(L),626,4951,15.97,Lok Dhaba (ECI),official
+AC-TR-1977-032,tr,Tripura,2008,3,0,32,Radhakishorepur,,1,30992,29321,94.6,5,Joygobinda Deb Roy,RSP,14482,Pranajit Singha Roy,INC,14015,Swapan Adhikari,BJP,301,467,1.59,Lok Dhaba (ECI),official
+AC-TR-1977-033,tr,Tripura,2008,3,0,33,Matarbari,,1,32626,31088,95.3,4,Madhab Chandra Saha,CPM,15601,Bibhu Kumari Devi,INC,14381,Gopal Roy,CPI(ML)(L),601,1220,3.92,Lok Dhaba (ECI),official
+AC-TR-1977-034,tr,Tripura,2008,3,0,34,Kakraban,,1,30203,28296,93.7,4,Keshab Majumder,CPM,16659,Rajib Samaddar,INC,10638,Uttam Deb,IND,521,6021,21.28,Lok Dhaba (ECI),official
+AC-TR-1977-035,tr,Tripura,2008,3,0,35,Rajnagar,Scheduled Castes,1,41539,39077,94.1,6,Sudhan Das,CPM,22111,Bikash Chandra Das,INC,14843,Sunil Chandra Das,AITC,624,7268,18.6,Lok Dhaba (ECI),official
+AC-TR-1977-036,tr,Tripura,2008,3,0,36,Belonia,,1,33282,31645,95.1,6,Basu Dev Majumder,CPM,15971,Amal Mallik,INC,14652,Babul Chandra Pal,CPI(ML)(L),333,1319,4.17,Lok Dhaba (ECI),official
+AC-TR-1977-037,tr,Tripura,2008,3,0,37,Santirbazar,Scheduled Tribes,1,37136,34738,93.5,3,Manindra Reang,CPI,18345,Gouri Sankar Reang,INC,15562,Parikshit Debbarma,BJP,831,2783,8.01,Lok Dhaba (ECI),official
+AC-TR-1977-038,tr,Tripura,2008,3,0,38,Hrishyamukh,,1,34231,32594,95.2,4,Badal Choudhury,CPM,19610,Dilip Choudhury,INC,11849,Sudharshan Majumder,BJP,630,7761,23.81,Lok Dhaba (ECI),official
+AC-TR-1977-039,tr,Tripura,2008,3,0,39,Jolaibari,Scheduled Tribes,1,25111,23326,92.9,5,Jashabir Tripura,CPM,13864,Brajendra Mog Chaudhuri,INC,8356,Purna Chandra Tripura,IND,473,5508,23.61,Lok Dhaba (ECI),official
+AC-TR-1977-040,tr,Tripura,2008,3,0,40,Manu,Scheduled Tribes,1,39999,37629,94.1,4,Jitendra Choudhury,CPM,21100,Thaikhai Mog,INC,14940,Kirat Bahan Tripura,IND,800,6160,16.37,Lok Dhaba (ECI),official
+AC-TR-1977-041,tr,Tripura,2008,3,0,41,Sabroom,,1,35919,33622,93.6,6,Rita Kar (Majumder),CPM,19181,Premtosh Nath,IND,10874,Bibhash Basak,PDS,2062,8307,24.71,Lok Dhaba (ECI),official
+AC-TR-1977-042,tr,Tripura,2008,3,0,42,Ampinagar,Scheduled Tribes,1,29412,26821,91.2,6,Daniel Jamatia,CPM,14284,Nagendra Jamatia,INPT,11340,Sindu Chandra Jamatia,IND,462,2944,10.98,Lok Dhaba (ECI),official
+AC-TR-1977-043,tr,Tripura,2008,3,0,43,Birganj,,1,36751,35086,95.5,5,Manoranjan Acharjee,CPM,18262,Jawhar Saha,INC,15607,Hemanto Uchoi,IND,514,2655,7.57,Lok Dhaba (ECI),official
+AC-TR-1977-044,tr,Tripura,2008,3,0,44,Raima Valley,Scheduled Tribes,1,39404,36367,92.3,7,Sri Lalit Mohan Tripura.,CPM,19120,Sri Rabindra Debbarma,INPT,15256,Sri Sindhu Mani Tripura,IND,649,3864,10.63,Lok Dhaba (ECI),official
+AC-TR-1977-045,tr,Tripura,2008,3,0,45,Kamalpur,,1,26416,24561,93.0,6,Sri Manoj Kanti Deb,INC,11839,Smt Bijoy Lakshmi Singha,CPM,11704,Sri Uma Kanta Debnath,BJP,350,135,0.55,Lok Dhaba (ECI),official
+AC-TR-1977-046,tr,Tripura,2008,3,0,46,Surma,Scheduled Castes,1,30290,27679,91.4,7,Sri Sudir Das,CPM,14359,Sri Sukha Ranjan Das,INC,11711,Sri Nishi Kanta Sarkar,BJP,626,2648,9.57,Lok Dhaba (ECI),official
+AC-TR-1977-047,tr,Tripura,2008,3,0,47,Salema,Scheduled Tribes,1,29114,26499,91.0,6,Prasanta Debbarma,CPM,14354,Jadu Mohan Tripura,INC,10559,Mahendra Debbarma,BJP,605,3795,14.32,Lok Dhaba (ECI),official
+AC-TR-1977-048,tr,Tripura,2008,3,0,48,Kulai,Scheduled Tribes,1,35209,31883,90.5,5,Sri Bijoy Kumar Harngkhawl,INPT,14944,Smt. Sabitri Debbarma,CPM,14829,Sri Kalpa Mohan Tripura,BJP,877,115,0.36,Lok Dhaba (ECI),official
+AC-TR-1977-049,tr,Tripura,2008,3,0,49,Chhawmanu,Scheduled Tribes,1,29128,25597,87.9,5,Sri Nirajoy Tripura,CPM,12329,Sri Shyama Charan Tripura,INPT,11228,Sri Bihari Baishnab (Tripura),IND,1034,1101,4.3,Lok Dhaba (ECI),official
+AC-TR-1977-050,tr,Tripura,2008,3,0,50,Pabiachhara,Scheduled Castes,1,36914,33961,92.0,5,Bidhu Bhusan Malakar,CPM,17354,Phanindra Das,INC,14888,Bhagaban Das,BJP,781,2466,7.26,Lok Dhaba (ECI),official
+AC-TR-1977-051,tr,Tripura,2008,3,0,51,Fatikroy,,1,30661,28323,92.4,8,Bijoy Roy,CPM,14457,Sunil Chandra Das,INC,12144,Bireswar Singha,BJP,617,2313,8.17,Lok Dhaba (ECI),official
+AC-TR-1977-052,tr,Tripura,2008,3,0,52,Chandipur,,1,33736,31121,92.2,6,Tapan Chakraborty,CPM,17565,Rudrendu Bhattacharjee,INC,11531,Kaberi Sinha,BJP,834,6034,19.39,Lok Dhaba (ECI),official
+AC-TR-1977-053,tr,Tripura,2008,3,0,53,Kailasahar,,1,37219,34136,91.7,6,Birajit Sinha,INC,17019,Jayanta Chakraborty,CPM,16088,Santosh Debroy,BJP,446,931,2.73,Lok Dhaba (ECI),official
+AC-TR-1977-054,tr,Tripura,2008,3,0,54,Kurti,,1,32164,28795,89.5,7,Fayzur Rahman,CPM,14337,Abdul Matin Choudhury,IND,11109,Nurul Haque,INC,1796,3228,11.21,Lok Dhaba (ECI),official
+AC-TR-1977-055,tr,Tripura,2008,3,0,55,Kadamtala,,1,31852,28027,88.0,7,Bijita Nath,CPM,12656,Jyotirmoy Nath,INC,12528,Sukanta Nath,BJP,1044,128,0.46,Lok Dhaba (ECI),official
+AC-TR-1977-056,tr,Tripura,2008,3,0,56,Dharmanagar,,1,34419,30952,89.9,7,Biswa Bandhu Sen,INC,15987,Amitabha Datta,CPM,13577,Tamal Kanti Deb,BJP,805,2410,7.79,Lok Dhaba (ECI),official
+AC-TR-1977-057,tr,Tripura,2008,3,0,57,Jubarajnagar,,1,30898,28719,93.0,4,Ramendra Chandra Debnath,CPM,14710,Biva Rani Nath,INC,13094,Pijush Nath,BJP,500,1616,5.63,Lok Dhaba (ECI),official
+AC-TR-1977-058,tr,Tripura,2008,3,0,58,Pencharthal,Scheduled Tribes,1,37926,34049,89.8,7,Arun Kumar Chakma,CPM,17210,Sushil Kumar Chakma,INC,14460,Binoy Reang,IND,804,2750,8.08,Lok Dhaba (ECI),official
+AC-TR-1977-059,tr,Tripura,2008,3,0,59,Panisagar,,1,31406,27995,89.1,6,Subodh Das,CPM,13942,Radhika Ranjan Das,INC,12234,Dhananjay Debnath,BJP,824,1708,6.1,Lok Dhaba (ECI),official
+AC-TR-1977-060,tr,Tripura,2008,3,0,60,Kanchanpur,Scheduled Tribes,1,32807,29030,88.5,5,Rajendra Reang,CPM,13952,Sanjit Kumar Reang,INC,13449,Binoy Reang,IND,689,503,1.73,Lok Dhaba (ECI),official
+AC-TR-1977-008,tr,Tripura,2009,,1,8,Town Bordowali,,1,29287,23454,80.1,5,Asish Kr. Shah,INC,12937,Shyamal Roy,AIFB,9693,Sujit Kr. Dutta,BJP,461,3244,13.83,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-TR-1977-020,tr,Tripura,2012,,1,20,Nalchar,Scheduled Castes,1,,32073,,4,T. C. Das,CPM,18001,D. L. Majumder,INC,13224,P. Barman,BJP,463,4777,14.89,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-TR-2013-001,tr,Tripura,2013,2,0,1,Simna,Scheduled Tribes,1,33593,31389,93.4,4,Pranab Debbarma,CPM,17063,Rabindra Debbarma,INPT,13244,Subodh Debbarma,IPFT,632,3819,12.17,Lok Dhaba (ECI),official
+AC-TR-2013-002,tr,Tripura,2013,2,0,2,Mohanpur,,1,41194,38971,94.6,5,Ratan Lal Nath,INC,19143,Subhas Chandra Debnath,CPM,18368,Mangalia Debbarma,IPFT,640,775,1.99,Lok Dhaba (ECI),official
+AC-TR-2013-003,tr,Tripura,2013,2,0,3,Bamutia,Scheduled Castes,1,39513,37712,95.4,4,Haricharan Sarkar,CPM,19744,Prakash Chandra Das,INC,16994,Bikram Bairagi,BJP,493,2750,7.29,Lok Dhaba (ECI),official
+AC-TR-2013-004,tr,Tripura,2013,2,0,4,Barjala,Scheduled Castes,1,38061,35997,94.6,4,Jitendra Sarkar,INC,17728,Jitendra Das,CPM,17467,Samir Biswas,BJP,511,261,0.73,Lok Dhaba (ECI),official
+AC-TR-2013-005,tr,Tripura,2013,2,0,5,Khayerpur,,1,43397,41345,95.3,3,Pabitra Kar,CPM,20972,Baptu Chakraborty,INC,19675,Nilima Ghosh,BJP,698,1297,3.14,Lok Dhaba (ECI),official
+AC-TR-2013-006,tr,Tripura,2013,2,0,6,Agartala,,1,46252,42381,91.6,3,Sudip Roy Barman,INC,22160,Sankar Prasad Datta,CPM,19398,Sushil Roy,BJP,823,2762,6.52,Lok Dhaba (ECI),official
+AC-TR-2013-007,tr,Tripura,2013,2,0,7,Ramnagar,,1,40915,36712,89.7,3,Ratan Das,CPM,18060,Surajit Datta,INC,17995,Bidyut Ghosh,BJP,657,65,0.18,Lok Dhaba (ECI),official
+AC-TR-2013-008,tr,Tripura,2013,2,0,8,Town Bordowali,,1,45070,39116,86.8,6,Asish Kumar Saha,INC,22474,Shyamal Roy,AIFB,15414,Manoj Kanti Debroy,BJP,498,7060,18.05,Lok Dhaba (ECI),official
+AC-TR-2013-009,tr,Tripura,2013,2,0,9,Banamalipur,,1,39182,33981,86.7,5,Gopal Chandra Roy,INC,19464,Yudhisthir Das,CPI,13702,Gita Roy,BJP,441,5762,16.96,Lok Dhaba (ECI),official
+AC-TR-2013-010,tr,Tripura,2013,2,0,10,Majlishpur,,1,42426,40633,95.8,4,Manik Dey,CPM,21304,Bibekananda Choudhuri,INC,18375,Balaram Debbarma,IPFT,520,2929,7.21,Lok Dhaba (ECI),official
+AC-TR-2013-011,tr,Tripura,2013,2,0,11,Mandaibazar,Scheduled Tribes,1,41262,38284,92.8,4,Monoranjan Debbarma,CPM,19275,Jagadish Debbarma,INPT,17450,Basindra Debbarma,IPFT,910,1825,4.77,Lok Dhaba (ECI),official
+AC-TR-2013-012,tr,Tripura,2013,2,0,12,Takarjala,Scheduled Tribes,1,37816,34718,91.8,4,Niranjan Debbarma,CPM,17315,Rajeshwar Debbarma,INPT,16108,Brajalal Debbarma,IPFT,690,1207,3.48,Lok Dhaba (ECI),official
+AC-TR-2013-013,tr,Tripura,2013,2,0,13,Pratapgarh,Scheduled Castes,1,49009,46668,95.2,3,Anil Sarkar,CPM,23977,Ranjit Kumar Das,INC,21845,Biplab Chandra Sarkar,IND,846,2132,4.57,Lok Dhaba (ECI),official
+AC-TR-2013-014,tr,Tripura,2013,2,0,14,Badharghat,Scheduled Castes,1,52672,49322,93.6,5,Dilip Sarkar,INC,24309,Samar Das,RSP,23666,Bidyut Das,BJP,529,643,1.3,Lok Dhaba (ECI),official
+AC-TR-2013-015,tr,Tripura,2013,2,0,15,Kamalasagar,,1,37268,35288,94.7,5,Narayan Chandra Chowdhuri,CPM,19808,Dipak Kumar Roy,INC,14393,Sujit Sarkar,IND,371,5415,15.35,Lok Dhaba (ECI),official
+AC-TR-2013-016,tr,Tripura,2013,2,0,16,Bishalgarh,,1,43241,41137,95.1,5,Bhanulal Saha,CPM,20987,Samir Ranjan Barman,INC,19263,Ram Narayan Roy,BJP,386,1724,4.19,Lok Dhaba (ECI),official
+AC-TR-2013-017,tr,Tripura,2013,2,0,17,Golaghati,Scheduled Tribes,1,36883,34532,93.6,3,Keshab Debbarma,CPM,19181,Manab Debbarma,INPT,14648,Budhu Kumar Debbarma,IPFT,703,4533,13.13,Lok Dhaba (ECI),official
+AC-TR-2013-018,tr,Tripura,2013,2,0,18,Suryamaninagar,,1,44818,42820,95.5,5,Raj Kumar Chaudhuri,CPM,21613,Avijit Deb,INC,19979,Tapas Majumder,BJP,575,1634,3.82,Lok Dhaba (ECI),official
+AC-TR-2013-019,tr,Tripura,2013,2,0,19,Charilam,Scheduled Tribes,1,34517,32350,93.7,3,Ramendra Narayan Debbarma,CPM,16479,Himani Debbarma,INC,15138,Rammohan Debbarma,IPFT,733,1341,4.15,Lok Dhaba (ECI),official
+AC-TR-2013-020,tr,Tripura,2013,2,0,20,Boxanagar,,1,33550,32139,95.8,3,Sahid Choudhuri,CPM,17100,Billal Mia,INC,14579,Mantu Sarkar,BJP,460,2521,7.84,Lok Dhaba (ECI),official
+AC-TR-2013-021,tr,Tripura,2013,2,0,21,Nalchar,Scheduled Castes,1,38323,36642,95.6,4,Tapan Chandra Das,CPM,21969,Uttam Das,INC,13862,Parimal Barman,BJP,541,8107,22.12,Lok Dhaba (ECI),official
+AC-TR-2013-022,tr,Tripura,2013,2,0,22,Sonamura,,1,36357,34560,95.1,2,Shyamal Chakraborty,CPM,18043,Subal Bhowmik,INC,16517,,,,1526,4.42,Lok Dhaba (ECI),official
+AC-TR-2013-023,tr,Tripura,2013,2,0,23,Dhanpur,,1,38818,37276,96.0,3,Manik Sarkar,CPM,21286,Shah Alam,INC,15269,Abul Kalam,BJP,721,6017,16.14,Lok Dhaba (ECI),official
+AC-TR-2013-024,tr,Tripura,2013,2,0,24,Ramchandraghat,Scheduled Tribes,1,35490,32975,92.9,4,Padma Kumar Debbarma,CPM,19504,Animesh Debbarma,IND,11613,Ananta Debbarma,INPT,1016,7891,23.93,Lok Dhaba (ECI),official
+AC-TR-2013-025,tr,Tripura,2013,2,0,25,Khowai,,1,38860,37309,96.0,5,Samir Debsarkar,CPM,22692,Dipak Majumder,INC,13859,Rupesh Kumar Deb,AMB,310,8833,23.68,Lok Dhaba (ECI),official
+AC-TR-2013-026,tr,Tripura,2013,2,0,26,Asharambari,Scheduled Tribes,1,32239,29934,92.8,4,Aghore Debbarma,CPM,17826,Amiya Kumar Debbarma,INPT,10609,Dhanabhakti Jamatia,BJP,815,7217,24.11,Lok Dhaba (ECI),official
+AC-TR-2013-027,tr,Tripura,2013,2,0,27,Kalyanpur-Pramodenagar,,1,39172,36734,93.8,4,Manindra Chandra Das,CPM,19755,Kajal Chandra Das,INC,15975,Biplab Roy,AMB,609,3780,10.29,Lok Dhaba (ECI),official
+AC-TR-2013-028,tr,Tripura,2013,2,0,28,Teliamura,,1,39199,36571,93.3,5,Gouri Das,CPM,18357,Gourisankar Roy,INC,17044,Patal Kanya Jamatia,IPFT,422,1313,3.59,Lok Dhaba (ECI),official
+AC-TR-2013-029,tr,Tripura,2013,2,0,29,Krishnapur,Scheduled Tribes,1,31350,29363,93.7,4,Khagendra Jamatia,CPM,17125,Sabda Kumar Jamatia,INC,11083,Sunadhan Debbarma,IPFT,606,6042,20.58,Lok Dhaba (ECI),official
+AC-TR-2013-030,tr,Tripura,2013,2,0,30,Bagma,Scheduled Tribes,1,46526,44120,94.8,3,Naresh Chandra Jamatia,CPM,23600,Jyotish Jamatia,INPT,19525,Subodh Jamatia,IPFT,995,4075,9.24,Lok Dhaba (ECI),official
+AC-TR-2013-031,tr,Tripura,2013,2,0,31,Radhakishorepur,,1,42380,40093,94.6,5,Pranajit Singha Roy,INC,20140,Joy Gobinda Deb Roy,RSP,19303,Lokman Husen,CPI(ML)(L),260,837,2.09,Lok Dhaba (ECI),official
+AC-TR-2013-032,tr,Tripura,2013,2,0,32,Matarbari,,1,46272,44280,95.7,5,Madhab Chandra Saha,CPM,22178,Biplab Kumar Ghosh,INC,20868,Madhusudhan Bhattacharjee,BJP,477,1310,2.96,Lok Dhaba (ECI),official
+AC-TR-2013-033,tr,Tripura,2013,2,0,33,Kakraban-Salgarah,Scheduled Castes,1,46155,43713,94.7,4,Ratan Bhowmik,CPM,24947,Rajib Samaddar,INC,17757,Rabindra Kumar Das,BJP,603,7190,16.45,Lok Dhaba (ECI),official
+AC-TR-2013-034,tr,Tripura,2013,2,0,34,Rajnagar,Scheduled Castes,1,39631,37640,95.0,4,Sudhan Das,CPM,23942,Manik Chandra Das,INC,12545,Jagadish Das,CPI(ML)(L),675,11397,30.28,Lok Dhaba (ECI),official
+AC-TR-2013-035,tr,Tripura,2013,2,0,35,Belonia,,1,38720,37022,95.6,4,Basudev Majumder,CPM,20585,Amal Mallik,INC,15761,Gouri Sankar Nandi,AMB,352,4824,13.03,Lok Dhaba (ECI),official
+AC-TR-2013-036,tr,Tripura,2013,2,0,36,Santirbazar,Scheduled Tribes,1,41521,39341,94.8,4,Manindra Reang,CPI,20798,Gouri Sankar Reang,INC,17042,Rana Kishore Reang,IPFT,888,3756,9.55,Lok Dhaba (ECI),official
+AC-TR-2013-037,tr,Tripura,2013,2,0,37,Hrishyamukh,,1,39764,38228,96.1,3,Badal Choudhury,CPM,25009,Susankar Bhowmik,INC,12580,Sudarshan Majumder,BJP,639,12429,32.51,Lok Dhaba (ECI),official
+AC-TR-2013-038,tr,Tripura,2013,2,0,38,Jolaibari,Scheduled Tribes,1,41227,39247,95.2,2,Jashabir Tripura,CPM,24295,Brajendra Mog Chaudhuri,INC,14952,,,,9343,23.81,Lok Dhaba (ECI),official
+AC-TR-2013-039,tr,Tripura,2013,2,0,39,Manu,Scheduled Tribes,1,38329,36715,95.8,3,Jitendra Chaudhury,CPM,21320,Chandi Charan Tripura,INC,14424,Thaiu Mog,BJP,971,6896,18.78,Lok Dhaba (ECI),official
+AC-TR-2013-040,tr,Tripura,2013,2,0,40,Sabroom,,1,40072,38313,95.6,3,Rita Kar (Majumder),CPM,21404,Premtosh Nath,INC,16197,Bhalu Rani Dey,BJP,712,5207,13.59,Lok Dhaba (ECI),official
+AC-TR-2013-041,tr,Tripura,2013,2,0,41,Ampinagar,Scheduled Tribes,1,32997,29823,90.4,5,Daniel Jamatia,CPM,15714,Nagendra Jamatia,INPT,12930,Patal Kanya Jamatia,IPFT,426,2784,9.34,Lok Dhaba (ECI),official
+AC-TR-2013-042,tr,Tripura,2013,2,0,42,Amarpur,,1,36588,34859,95.3,4,Manoranjan Acharjee,CPM,19075,Niranjan Barman,INC,15053,Mahi Bhusan Chakraborty,BJP,410,4022,11.54,Lok Dhaba (ECI),official
+AC-TR-2013-043,tr,Tripura,2013,2,0,43,Karbook,Scheduled Tribes,1,30973,29073,93.9,7,Priyamani Debbarma,CPM,15526,Dharjaroy Tripura,INPT,12091,Mitu Chakma,NCP,351,3435,11.82,Lok Dhaba (ECI),official
+AC-TR-2013-044,tr,Tripura,2013,2,0,44,Raima Valley,Scheduled Tribes,1,38592,35638,92.3,4,Lalit Mohan Tripura,CPM,18527,Nakshatra Jamatia,INPT,15651,Bugerai Reang,IND,798,2876,8.07,Lok Dhaba (ECI),official
+AC-TR-2013-045,tr,Tripura,2013,2,0,45,Kamalpur,,1,40518,37546,92.7,3,Bijoy Lakshmi Singha,CPM,19204,Manoj Kanti Deb,INC,17690,Ahindra Kumar Bhattacharjee,BJP,652,1514,4.03,Lok Dhaba (ECI),official
+AC-TR-2013-046,tr,Tripura,2013,2,0,46,Surma,Scheduled Castes,1,40873,36919,90.3,7,Sudhir Das,CPM,18648,Sukha Ranjan Das,INC,16786,Anadi Sarkar,BJP,415,1862,5.04,Lok Dhaba (ECI),official
+AC-TR-2013-047,tr,Tripura,2013,2,0,47,Ambassa,Scheduled Tribes,1,41203,38190,92.7,5,Lalit Kumar Debbarma,CPM,18755,Bijoy Kumar Hrangkhawl,INPT,17701,Pradip Debbarma,BJP,655,1054,2.76,Lok Dhaba (ECI),official
+AC-TR-2013-048,tr,Tripura,2013,2,0,48,Karamchhara,Scheduled Tribes,1,34074,30963,90.9,7,Diba Chandra Hrangkhawl,INC,15411,Gajendra Tripura,CPM,14039,Chiranjoy Reang,IND,488,1372,4.43,Lok Dhaba (ECI),official
+AC-TR-2013-049,tr,Tripura,2013,2,0,49,Chhawmanu,Scheduled Tribes,1,34797,31241,89.8,3,Nirajoy Tripura,CPM,15870,Zaidami Tripura,INC,14375,Amal Basu Chakma,SP,996,1495,4.79,Lok Dhaba (ECI),official
+AC-TR-2013-050,tr,Tripura,2013,2,0,50,Pabiachhara,Scheduled Castes,1,40125,37152,92.6,5,Samiran Malakar,CPM,18504,Satyaban Das,INC,17254,Bhagaban Das,BJP,543,1250,3.36,Lok Dhaba (ECI),official
+AC-TR-2013-051,tr,Tripura,2013,2,0,51,Fatikroy,Scheduled Castes,1,37846,34976,92.4,5,Tunubala Malakar,CPM,17899,Jugal Malakar,INC,16034,Sajal Das,IND,467,1865,5.33,Lok Dhaba (ECI),official
+AC-TR-2013-052,tr,Tripura,2013,2,0,52,Chandipur,,1,39170,35956,91.8,5,Tapan Chakrabarti,CPM,21009,Nirmalendu Deb,INC,13380,Ranjan Sinha,BJP,643,7629,21.22,Lok Dhaba (ECI),official
+AC-TR-2013-053,tr,Tripura,2013,2,0,53,Kailasahar,,1,41722,38054,91.2,5,Birajit Sinha,INC,18857,Moboshar Ali,CPM,18372,Durga Charan Deb,BJP,412,485,1.27,Lok Dhaba (ECI),official
+AC-TR-2013-054,tr,Tripura,2013,2,0,54,Kadamtala - Kurti,,1,37326,34035,91.2,5,Fayzur Rohaman,CPM,14514,Abdul Matin Chaudhury,INC,12585,Arijit Nath,BJP,6070,1929,5.67,Lok Dhaba (ECI),official
+AC-TR-2013-055,tr,Tripura,2013,2,0,55,Bagbassa,,1,38790,35095,90.5,4,Bijita Nath,CPM,17991,Jyotirmoy Nath,INC,15059,Ronajoy Kumar Deb,BJP,1479,2932,8.35,Lok Dhaba (ECI),official
+AC-TR-2013-056,tr,Tripura,2013,2,0,56,Dharmanagar,,1,38617,35281,91.4,6,Biswabandhu Sen,INC,17991,Amitabha Datta,CPM,16147,Jahar Chakrabarti,BJP,692,1844,5.23,Lok Dhaba (ECI),official
+AC-TR-2013-057,tr,Tripura,2013,2,0,57,Jubarajnagar,,1,37220,34974,94.0,3,Ramendra Chandra Debnath,CPM,18602,Ranadhir Nath,INC,15724,Pijush Nath,BJP,648,2878,8.23,Lok Dhaba (ECI),official
+AC-TR-2013-058,tr,Tripura,2013,2,0,58,Panisagar,,1,32098,29534,92.0,4,Subodh Das,CPM,15196,Radhika Ranjan Das,INC,13285,Suranjan Kumar Das,BJP,618,1911,6.47,Lok Dhaba (ECI),official
+AC-TR-2013-059,tr,Tripura,2013,2,0,59,Pencharthal,Scheduled Tribes,1,36025,32902,91.3,3,Arun Kumar Chakma,CPM,16601,Purnita Chakma,INC,15584,Krishna Chakma,BJP,717,1017,3.09,Lok Dhaba (ECI),official
+AC-TR-2013-060,tr,Tripura,2013,2,0,60,Kanchanpur,Scheduled Tribes,1,37895,34283,90.5,3,Rajendra Reang,CPM,17186,Drao Kumar Reang,INPT,16105,Upendra Reang,BJP,992,1081,3.15,Lok Dhaba (ECI),official
+AC-TR-2013-039,tr,Tripura,2014,,1,39,Manu,Scheduled Tribes,1,38329,33657,87.8,6,Pravat Chowdhury,CPM,21759,Mailafru Mog,INC,5788,Mithun Joy Tripura,IPFT,3018,15971,47.45,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-TR-2013-013,tr,Tripura,2015,,1,13,Pratapgarh,Scheduled Castes,1,49009,43840,89.5,5,Ramu Das (E),CPI,27555,Mousumi Das,BJP,10229,Ranjit Kumar Das,INC,5187,17326,39.52,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-TR-2013-046,tr,Tripura,2015,,1,46,Surma,Scheduled Castes,1,40873,34101,83.4,4,Anjan Das,CPM,23275,Ashis Das,BJP,7966,Nagendra Chandra Biswas,INC,2528,15309,44.89,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-TR-2013-004,tr,Tripura,2016,,1,4,Barjala,Scheduled Castes,1,38061,35164,92.4,5,Jhumu Sarkar 'E',CPI(Marxist),15769,Sistamohan Das,BJP,12395,Prakash Chandra Das,AITC,5692,3374,9.6,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-TR-2013-025,tr,Tripura,2016,,1,25,Khowai,,1,38860,37076,95.4,5,Biswajit Datta,CPI(Marxist),24810,Manoj Das,AITC,8716,Tapan Pal,BJP,2528,16094,43.41,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-TR-2013-042,tr,Tripura,2016,,1,42,Amarpur,,1,36588,33478,91.5,7,Parimal Debnath,CPI(Marxist),20355,Ranjit Das,BJP,9758,Pabitra Mohan Jamatia,IPFT,1623,10597,31.65,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-TR-2013-001,tr,Tripura,2018,3,0,1,Simna,Scheduled Tribes,1,35881,33030,92.0,6,Brishaketu Debbarma,IPFT,15977,Pranab Debbarma,CPM,14014,Rabindra Debbarma,INPT,1628,1963,5.94,Lok Dhaba (ECI),official
+AC-TR-2013-002,tr,Tripura,2018,3,0,2,Mohanpur,,1,43454,40860,94.0,4,Ratan Lal Nath,BJP,22516,Subhas Chandra Debnath,CPM,17340,Haralal Debnath,AMB,347,5176,12.67,Lok Dhaba (ECI),official
+AC-TR-2013-003,tr,Tripura,2018,3,0,3,Bamutia,Scheduled Castes,1,42374,40271,95.0,5,Krishnadhan Das,BJP,20014,Haricharan Sarkar,CPM,19042,Swapanananda Das,INC,402,972,2.41,Lok Dhaba (ECI),official
+AC-TR-2013-004,tr,Tripura,2018,3,0,4,Barjala,Scheduled Castes,1,41951,39246,93.5,5,Dilip Kumar Das,BJP,22052,Jhumu Sarkar,CPM,15825,Dipak Das,INC,650,6227,15.87,Lok Dhaba (ECI),official
+AC-TR-2013-005,tr,Tripura,2018,3,0,5,Khayerpur,,1,47401,45011,95.0,4,Ratan Chakraborty,BJP,25496,Pabitra Kar,CPM,18457,Sukhamay Saha,INC,482,7039,15.64,Lok Dhaba (ECI),official
+AC-TR-2013-006,tr,Tripura,2018,3,0,6,Agartala,,1,48906,44593,91.2,5,Sudip Roy Barman,BJP,25234,Krishna Majumder,CPM,17852,Prashanta Sen Chowdhury,INC,646,7382,16.55,Lok Dhaba (ECI),official
+AC-TR-2013-007,tr,Tripura,2018,3,0,7,Ramnagar,,1,43444,38580,88.8,4,Surajit Datta,BJP,21092,Ratan Das,CPM,16237,Pujan Biswas,INC,648,4855,12.58,Lok Dhaba (ECI),official
+AC-TR-2013-008,tr,Tripura,2018,3,0,8,Town Bordowali,,1,45500,39216,86.2,4,Asish Kumar Saha,BJP,24293,Biswanath Saha,AIFB,13115,Ratna Datta,INC,1303,11178,28.5,Lok Dhaba (ECI),official
+AC-TR-2013-009,tr,Tripura,2018,3,0,9,Banamalipur,,1,40248,35332,87.8,8,Biplab Kumar Deb,BJP,21755,Amal Chakraborty,CPM,12206,Gopal Chandra Roy,INC,832,9549,27.03,Lok Dhaba (ECI),official
+AC-TR-2013-010,tr,Tripura,2018,3,0,10,Majlishpur,,1,45555,43534,95.6,3,Sushanta Chowdhury,BJP,23249,Manik Dey,CPM,19359,Rajib Gope,INC,509,3890,8.94,Lok Dhaba (ECI),official
+AC-TR-2013-011,tr,Tripura,2018,3,0,11,Mandaibazar,Scheduled Tribes,1,44272,40528,91.5,5,Dhirendra Debbarma,IPFT,21381,Monoranjan Debbarma,CPM,15517,Jagadish Debbarma,INPT,2215,5864,14.47,Lok Dhaba (ECI),official
+AC-TR-2013-012,tr,Tripura,2018,3,0,12,Takarjala,Scheduled Tribes,1,40150,35569,88.6,5,Narendra Chandra Debbarma,IPFT,22056,Ramendra Debbarma,CPM,9404,Amiya Kumar Debbarma,INPT,2002,12652,35.57,Lok Dhaba (ECI),official
+AC-TR-2013-013,tr,Tripura,2018,3,0,13,Pratapgarh,Scheduled Castes,1,52697,50134,95.1,5,Rebati Mohan Das,BJP,25834,Ramu Das,CPM,22686,Arjun Das,INC,628,3148,6.28,Lok Dhaba (ECI),official
+AC-TR-2013-014,tr,Tripura,2018,3,0,14,Badharghat,Scheduled Castes,1,57394,53040,92.4,5,Dilip Sarkar,BJP,28561,Jharna Das (Baidya),CPM,23113,Ratan Ch. Das,INC,505,5448,10.27,Lok Dhaba (ECI),official
+AC-TR-2013-015,tr,Tripura,2018,3,0,15,Kamalasagar,,1,39814,37248,93.6,5,Narayan Chandra Chowdhuri,CPM,18847,Arun Bhowmik,BJP,16968,Biswanath Ghosh,AITC,394,1879,5.04,Lok Dhaba (ECI),official
+AC-TR-2013-016,tr,Tripura,2018,3,0,16,Bishalgarh,,1,45530,43097,94.7,4,Bhanulal Saha,CPM,21254,Nitai Chaudhuri,BJP,20488,Jaydul Hossain,INC,715,766,1.78,Lok Dhaba (ECI),official
+AC-TR-2013-017,tr,Tripura,2018,3,0,17,Golaghati,Scheduled Tribes,1,38810,36301,93.5,4,Birendra Kishore Debbarma,BJP,19228,Keshab Debbarma,CPM,15730,Nishi Kanta Debbarma,INC,472,3498,9.64,Lok Dhaba (ECI),official
+AC-TR-2013-018,tr,Tripura,2018,3,0,18,Suryamaninagar,,1,49015,46563,95.0,6,Ram Prasad Paul,BJP,24874,Rajkumar Choudhury,CPM,20307,Prasanta Bhattacharjee,INC,436,4567,9.81,Lok Dhaba (ECI),official
+AC-TR-2013-019,tr,Tripura,2018,3,0,19,Charilam,Scheduled Tribes,1,36793,29753,80.9,5,Jishnu Dev Varma,BJP,26580,Palash Debbarma,CPM,1030,Arjun Debbarma,INC,775,25550,85.87,Lok Dhaba (ECI),official
+AC-TR-2013-020,tr,Tripura,2018,3,0,20,Boxanagar,,1,37703,34387,91.2,4,Sahid Choudhuri,CPM,19862,Baharul Islam Majumder,BJP,11847,Billal Mia,INC,1866,8015,23.31,Lok Dhaba (ECI),official
+AC-TR-2013-021,tr,Tripura,2018,3,0,21,Nalchar,Scheduled Castes,1,41474,39242,94.6,4,Subhash Chandra Das,BJP,19261,Tapan Chandra Das,CPM,18810,Rakesh Das,INC,594,451,1.15,Lok Dhaba (ECI),official
+AC-TR-2013-022,tr,Tripura,2018,3,0,22,Sonamura,,1,40332,36753,91.1,5,Shyamal Chakraborty,CPM,19275,Subal Bhowmik,BJP,15843,Majibur Islam Majumdar,INC,684,3432,9.34,Lok Dhaba (ECI),official
+AC-TR-2013-023,tr,Tripura,2018,3,0,23,Dhanpur,,1,43728,40600,92.8,4,Manik Sarkar,CPM,22176,Pratima Bhoumik,BJP,16735,Laxmi Nag (Barman),INC,832,5441,13.4,Lok Dhaba (ECI),official
+AC-TR-2013-024,tr,Tripura,2018,3,0,24,Ramchandraghat,Scheduled Tribes,1,39067,36035,92.2,4,Prasanta Debbarma,IPFT,19439,Padma Kumar Deb Barma,CPM,15204,Animesh Debbarma,IND,603,4235,11.75,Lok Dhaba (ECI),official
+AC-TR-2013-025,tr,Tripura,2018,3,0,25,Khowai,,1,40911,39210,95.8,4,Nirmal Biswas,CPM,20629,Amit Rakshit,BJP,17893,Goutam Deb,AMB,330,2736,6.98,Lok Dhaba (ECI),official
+AC-TR-2013-026,tr,Tripura,2018,3,0,26,Asharambari,Scheduled Tribes,1,36369,33396,91.8,6,Mevar Kr Jamatia,IPFT,19188,Aghore Deb Barma,CPM,12201,Dilip Kumar Munda,TLSP,501,6987,20.92,Lok Dhaba (ECI),official
+AC-TR-2013-027,tr,Tripura,2018,3,0,27,Kalyanpur-Pramodenagar,,1,41973,38633,92.0,5,Pinaki Das Chowdhury,BJP,20293,Manindra Chandra Das,CPM,17152,Bikram Kishore Sinha,INC,347,3141,8.13,Lok Dhaba (ECI),official
+AC-TR-2013-028,tr,Tripura,2018,3,0,28,Teliamura,,1,42444,38532,90.8,5,Kalyani Roy,BJP,22077,Gouri Das,CPM,14898,Nityagopal Rudra Pal,INC,438,7179,18.63,Lok Dhaba (ECI),official
+AC-TR-2013-029,tr,Tripura,2018,3,0,29,Krishnapur,Scheduled Tribes,1,35000,32398,92.6,4,Atul Debbarma,BJP,16730,Khagendra Jamatia,CPM,14735,Saratal Jamatia,INC,397,1995,6.16,Lok Dhaba (ECI),official
+AC-TR-2013-030,tr,Tripura,2018,3,0,30,Bagma,Scheduled Tribes,1,51158,46859,91.6,4,Ram Pada Jamatia,BJP,24074,Naresh Chandra Jamatia,CPM,21241,Jyotish Jamatia,INPT,695,2833,6.05,Lok Dhaba (ECI),official
+AC-TR-2013-031,tr,Tripura,2018,3,0,31,Radhakishorepur,,1,45443,42147,92.8,5,Pranajit Singha Roy,BJP,22414,Srikanta Datta,RSP,17568,Milan Chandra Kar,INC,843,4846,11.5,Lok Dhaba (ECI),official
+AC-TR-2013-032,tr,Tripura,2018,3,0,32,Matarbari,,1,50413,46293,91.8,7,Biplab Kumar Ghosh,BJP,23069,Madhab Chandra Saha,CPM,21500,Abhijit Sarkar,INC,497,1569,3.39,Lok Dhaba (ECI),official
+AC-TR-2013-033,tr,Tripura,2018,3,0,33,Kakraban-Salgarah,Scheduled Castes,1,50221,46665,92.9,2,Ratan Kumar Bhowmik,CPM,24835,Jitendra Majumder,BJP,21068,,,,3767,8.07,Lok Dhaba (ECI),official
+AC-TR-2013-034,tr,Tripura,2018,3,0,34,Rajnagar,Scheduled Castes,1,43615,39747,91.1,5,Sudhan Das,CPM,22004,Bibhishan Chandra Das,BJP,16291,Manik Das,INC,459,5713,14.37,Lok Dhaba (ECI),official
+AC-TR-2013-035,tr,Tripura,2018,3,0,35,Belonia,,1,41613,39242,94.3,6,Arun Chandra Bhaumik,BJP,19307,Basudev Majumder,CPM,18554,Bhola Nath Dhar,INC,399,753,1.92,Lok Dhaba (ECI),official
+AC-TR-2013-036,tr,Tripura,2018,3,0,36,Santirbazar,Scheduled Tribes,1,45465,42350,93.2,4,Pramod Reang,BJP,21701,Manindra Reang,CPI,19352,Baneti Reang,INC,446,2349,5.55,Lok Dhaba (ECI),official
+AC-TR-2013-037,tr,Tripura,2018,3,0,37,Hrishyamukh,,1,43131,40341,93.5,4,Badal Choudhury,CPM,22673,Ashesh Baidya,BJP,16343,Dilip Kumar Chowdhury (Muhury),INC,462,6330,15.69,Lok Dhaba (ECI),official
+AC-TR-2013-038,tr,Tripura,2018,3,0,38,Jolaibari,Scheduled Tribes,1,44797,42345,94.5,5,Jashabir Tripura,CPM,21160,Ankya Mog Choudhuri,BJP,19592,Madhu Sudan Tripura,AITC,435,1568,3.7,Lok Dhaba (ECI),official
+AC-TR-2013-039,tr,Tripura,2018,3,0,39,Manu,Scheduled Tribes,1,42785,40458,94.6,4,Pravat Chowdhury,CPM,19432,Dhananjoy Tripura,IPFT,19239,Mongla Mog,INC,819,193,0.48,Lok Dhaba (ECI),official
+AC-TR-2013-040,tr,Tripura,2018,3,0,40,Sabroom,,1,43813,41169,94.0,4,Sankar Roy,BJP,21059,Rita Kar Majumder,CPM,18877,Manoranjan Datta,INC,470,2182,5.3,Lok Dhaba (ECI),official
+AC-TR-2013-041,tr,Tripura,2018,3,0,41,Ampinagar,Scheduled Tribes,1,37520,34083,90.8,4,Sindhu Chandra Jamatia,IPFT,18202,Daniel Jamatia,CPM,13255,Ram Krishna Jamatia,INPT,1303,4947,14.51,Lok Dhaba (ECI),official
+AC-TR-2013-042,tr,Tripura,2018,3,0,42,Amarpur,,1,40466,38187,94.4,6,Ranjit Das,BJP,18970,Parimal Debnath,CPM,17954,Biplab Kumar Saha,INC,312,1016,2.66,Lok Dhaba (ECI),official
+AC-TR-2013-043,tr,Tripura,2018,3,0,43,Karbook,Scheduled Tribes,1,34699,31972,92.1,6,Burba Mohan Tripura,BJP,15622,Priyamani Debbarma,CPM,14825,Ram Bahadur Reang,INC,461,797,2.49,Lok Dhaba (ECI),official
+AC-TR-2013-044,tr,Tripura,2018,3,0,44,Raima Valley,Scheduled Tribes,1,43415,39516,91.0,6,Dhananjoy Tripura,IPFT,18673,Lalit Mohan Tripura,CPM,16751,Shib Chandra Debbarma,INPT,1815,1922,4.86,Lok Dhaba (ECI),official
+AC-TR-2013-045,tr,Tripura,2018,3,0,45,Kamalpur,,1,43115,38674,89.7,5,Manoj Kanti Deb,BJP,20165,Bijoy Laxmi Singha,CPM,17206,Bijoy Krishna Chatterjee,INC,443,2959,7.65,Lok Dhaba (ECI),official
+AC-TR-2013-046,tr,Tripura,2018,3,0,46,Surma,Scheduled Castes,1,44462,40099,90.2,6,Ashis Das,BJP,20767,Anjan Das,CPM,18057,Tapas Kumar Das,INC,317,2710,6.76,Lok Dhaba (ECI),official
+AC-TR-2013-047,tr,Tripura,2018,3,0,47,Ambassa,Scheduled Tribes,1,45644,41692,91.3,5,Parimal Debbarma,BJP,20842,Bharat Reang,CPM,17257,Bijoy Kumar Hrangkhawl,INPT,2184,3585,8.6,Lok Dhaba (ECI),official
+AC-TR-2013-048,tr,Tripura,2018,3,0,48,Karamchhara,Scheduled Tribes,1,39097,34986,89.5,6,Diba Chandra Hrangkhawl,BJP,19397,Umakanta Tripura,CPM,12061,Ratish Tripura,INPT,1864,7336,20.97,Lok Dhaba (ECI),official
+AC-TR-2013-049,tr,Tripura,2018,3,0,49,Chhawmanu,Scheduled Tribes,1,39319,34958,88.9,6,Sambhu Lal Chakma,BJP,18290,Nirajoy Tripura,CPM,14535,Bihari Baishnab Tripura,INPT,665,3755,10.74,Lok Dhaba (ECI),official
+AC-TR-2013-050,tr,Tripura,2018,3,0,50,Pabiachhara,Scheduled Castes,1,45318,41399,91.3,5,Bhagaban Das,BJP,22815,Samiran Malakar,CPM,16988,Swagata Das,INC,850,5827,14.08,Lok Dhaba (ECI),official
+AC-TR-2013-051,tr,Tripura,2018,3,0,51,Fatikroy,Scheduled Castes,1,41847,37637,89.9,5,Sudhangshu Das,BJP,19512,Tunubala Malakar,CPM,16683,Rakhu Das,INC,730,2829,7.52,Lok Dhaba (ECI),official
+AC-TR-2013-052,tr,Tripura,2018,3,0,52,Chandipur,,1,42889,38737,90.3,6,Tapan Chakraborti,CPM,18545,Kaberi Singha,BJP,18143,Nirmalendu Deb,INC,1025,402,1.04,Lok Dhaba (ECI),official
+AC-TR-2013-053,tr,Tripura,2018,3,0,53,Kailasahar,,1,46054,39787,86.4,4,Moboshar Ali,CPM,18093,Nitish De,BJP,13259,Birajit Sinha,INC,7787,4834,12.15,Lok Dhaba (ECI),official
+AC-TR-2013-054,tr,Tripura,2018,3,0,54,Kadamtala - Kurti,,1,41394,36554,88.3,6,Islam Uddin,CPM,20721,Tinku Roy,BJP,13839,Giyas Uddin Chowdhury,INC,936,6882,18.83,Lok Dhaba (ECI),official
+AC-TR-2013-055,tr,Tripura,2018,3,0,55,Bagbassa,,1,42738,37182,87.0,6,Bijita Nath,CPM,18001,Pradip Kumar Nath,BJP,17731,Jyotirmoy Nath,INC,552,270,0.73,Lok Dhaba (ECI),official
+AC-TR-2013-056,tr,Tripura,2018,3,0,56,Dharmanagar,,1,41492,36698,88.5,6,Biswabandhu Sen,BJP,21357,Abhijit De,CPM,14070,Kebal Kanti Nandi,INC,642,7287,19.86,Lok Dhaba (ECI),official
+AC-TR-2013-057,tr,Tripura,2018,3,0,57,Jubarajnagar,,1,40858,37110,90.8,5,Ramendra Chandra Debnath,CPM,18147,Jadab Lal Debnath,BJP,17498,Digbijoy Chakraborty,INC,689,649,1.75,Lok Dhaba (ECI),official
+AC-TR-2013-058,tr,Tripura,2018,3,0,58,Panisagar,,1,36104,32458,89.9,5,Binay Bhushan Das,BJP,15892,Ajit Kumar Das,CPM,15331,Gouranga Das Talukdar,INC,555,561,1.73,Lok Dhaba (ECI),official
+AC-TR-2013-059,tr,Tripura,2018,3,0,59,Pencharthal,Scheduled Tribes,1,40171,35783,89.1,6,Santana Chakma,BJP,17743,Anil Chakma,CPM,16370,Nandini Chakma,INC,644,1373,3.84,Lok Dhaba (ECI),official
+AC-TR-2013-060,tr,Tripura,2018,3,0,60,Kanchanpur,Scheduled Tribes,1,41970,37026,88.2,6,Prem Kumar Reang,IPFT,19448,Rajendra Reang,CPM,15317,Sindrai Reang,INPT,856,4131,11.16,Lok Dhaba (ECI),official
+AC-TR-2013-014,tr,Tripura,2019,,1,14,Badharghat,Scheduled Castes,1,57908,45940,79.3,5,Smt Mimi Majumder,BJP,20487,Smt Bulti Biswas,CPM,15211,Sri Ratan Chandra Das,INC,9105,5276,11.48,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-TR-2013-006,tr,Tripura,2022,,1,6,Agartala,,1,51913,40111,77.3,7,Sudip Roy Barman,INC,17431,Ashok Sinha,BJP,14268,Krishna Majumder,CPM,6808,3163,7.89,in-rolls (ECI),"official, a figure or the month is missing"
+AC-TR-2013-008,tr,Tripura,2022,,1,8,Town Bordowali,,1,46658,33277,71.3,7,Manik Saha,BJP,17181,Asish Kumar Saha,INC,11077,Raghunath Sarkar,AIFB,3376,6104,18.34,in-rolls (ECI),"official, a figure or the month is missing"
+AC-TR-2013-046,tr,Tripura,2022,,1,46,Surma,Scheduled Castes,1,47601,39389,82.8,6,Swapna Das (Paul),BJP,16677,Baburam Satnami,IND,12094,Anjan Das,CPM,8415,4583,11.64,in-rolls (ECI),"official, a figure or the month is missing"
+AC-TR-2013-057,tr,Tripura,2022,,1,57,Jubarajnagar,,1,43533,36215,83.2,6,Malina Debnath,BJP,18769,Sailendra Chandra Nath,CPM,14197,Susmita Debnath,INC,1440,4572,12.62,in-rolls (ECI),"official, a figure or the month is missing"
+AC-TR-2013-001,tr,Tripura,2023,3,0,1,Simna,Scheduled Tribes,1,39362,35071,89.1,5,Brishaketu Debbarma,TMP,22757,Kumodh Debbarma,CPM,5811,Binod Debbarma,BJP,5663,16946,48.32,Lok Dhaba (ECI),official
+AC-TR-2013-002,tr,Tripura,2023,3,0,2,Mohanpur,,1,48071,43364,90.2,5,Ratan Lal Nath,BJP,19663,Tapas Dey,TMP,12278,Prasanta Sen Chowdhury,INC,10588,7385,17.03,Lok Dhaba (ECI),official
+AC-TR-2013-003,tr,Tripura,2023,3,0,3,Bamutia,Scheduled Castes,1,47896,43365,90.5,7,Nayan Sarkar,CPM,20119,Krishnadhan Das,BJP,18093,Nitai Sarkar,TMP,3478,2026,4.67,Lok Dhaba (ECI),official
+AC-TR-2013-004,tr,Tripura,2023,3,0,4,Barjala,Scheduled Castes,1,47931,42184,88.0,3,Sudip Sarkar,CPM,21486,Dr. Dilip Kumar Das,BJP,19697,Nota,None of the Above,1001,1789,4.24,Lok Dhaba (ECI),official
+AC-TR-2013-005,tr,Tripura,2023,3,0,5,Khayerpur,,1,52426,47293,90.2,5,Ratan Chakraborty,BJP,22453,Pabitra Kar,CPM,18343,Lakshmi Nag (Barman),TMP,5147,4110,8.69,Lok Dhaba (ECI),official
+AC-TR-2013-006,tr,Tripura,2023,3,0,6,Agartala,,1,54496,46092,84.6,7,Sudip Roy Barman,INC,26435,Papia Dutta,BJP,18273,Nota,None of the Above,562,8162,17.71,Lok Dhaba (ECI),official
+AC-TR-2013-007,tr,Tripura,2023,3,0,7,Ramnagar,,1,47240,37782,80.0,5,Surajit Datta,BJP,17455,Purushuttam Roy Barman,IND,16558,Pujan Biswas,AITC,2079,897,2.37,Lok Dhaba (ECI),official
+AC-TR-2013-008,tr,Tripura,2023,3,0,8,Town Bordowali,,1,49225,39350,79.9,7,Manik Saha,BJP,19586,Asish Kumar Saha,INC,18329,Ananta Banerjee,AITC,639,1257,3.19,Lok Dhaba (ECI),official
+AC-TR-2013-009,tr,Tripura,2023,3,0,9,Banamalipur,,1,42912,34548,80.5,6,Gopal Chandra Roy,INC,17128,Rajib Bhattacharjee,BJP,15759,Santanu Saha,AITC,732,1369,3.96,Lok Dhaba (ECI),official
+AC-TR-2013-010,tr,Tripura,2023,3,0,10,Majlishpur,,1,50412,45622,90.5,5,Sushanta Chowdhury,BJP,21349,Sanjoy Das,CPM,16177,Samir Basu,TMP,6996,5172,11.34,Lok Dhaba (ECI),official
+AC-TR-2013-011,tr,Tripura,2023,3,0,11,Mandaibazar,Scheduled Tribes,1,48858,43293,88.6,5,Swapna Debbarma,TMP,28726,Radhacharan Debbarma,CPM,7077,Tarit Debbarma,BJP,6603,21649,50.01,Lok Dhaba (ECI),official
+AC-TR-2013-012,tr,Tripura,2023,3,0,12,Takarjala,Scheduled Tribes,1,45712,39993,87.5,5,Biswajit Kalai,TMP,34717,Bidhan Debbarma,Indigenous People's Front of Tripura,2262,Shyamal Debbarma,CPM,1796,32455,81.15,Lok Dhaba (ECI),official
+AC-TR-2013-013,tr,Tripura,2023,3,0,13,Pratapgarh,Scheduled Castes,1,58839,53255,90.5,5,Ramu Das,CPM,26422,Rebati Mohan Das,BJP,24336,Kuheli Das,AITC,1181,2086,3.92,Lok Dhaba (ECI),official
+AC-TR-2013-014,tr,Tripura,2023,3,0,14,Badharghat,Scheduled Castes,1,63905,56044,87.7,5,Mina Rani Sarkar,BJP,27427,Partha Ranjan Sarkar,AIFB,26138,Sushil Chandra Das,IND,1036,1289,2.3,Lok Dhaba (ECI),official
+AC-TR-2013-015,tr,Tripura,2023,3,0,15,Kamalasagar,,1,44508,40199,90.3,5,Antara Sarkar Deb,BJP,19052,Hiranmay Narayan Debnath,CPM,17308,Ashis Das,TMP,2311,1744,4.34,Lok Dhaba (ECI),official
+AC-TR-2013-016,tr,Tripura,2023,3,0,16,Bishalgarh,,1,51135,45985,89.9,5,Sushanta Deb,BJP,22314,Partha Pratim Majumder,CPM,20988,Md. Saha Alam Miah,TMP,1606,1326,2.88,Lok Dhaba (ECI),official
+AC-TR-2013-017,tr,Tripura,2023,3,0,17,Golaghati,Scheduled Tribes,1,43404,38981,89.8,5,Manab Debbarma,TMP,19800,Himani Debbarma,BJP,10602,Brinda Rani Debbarma,CPM,7606,9198,23.6,Lok Dhaba (ECI),official
+AC-TR-2013-018,tr,Tripura,2023,3,0,18,Suryamaninagar,,1,55325,50063,90.5,5,Ram Prasad Paul,BJP,24991,Susanta Chakraborty,INC,23083,Mohanta Barman,IND,756,1908,3.81,Lok Dhaba (ECI),official
+AC-TR-2013-019,tr,Tripura,2023,3,0,19,Charilam,Scheduled Tribes,1,40949,36579,89.3,4,Subodh Deb Barma,TMP,13657,Jishnu Dev Varma,BJP,12799,Ashok Deb Barma,INC,9627,858,2.35,Lok Dhaba (ECI),official
+AC-TR-2013-020,tr,Tripura,2023,3,0,20,Boxanagar,,1,43909,38543,87.8,6,Samsul Haque,CPM,19404,Tafajjal Hossain,BJP,14555,Abu Khayer Miah,TMP,3010,4849,12.58,Lok Dhaba (ECI),official
+AC-TR-2013-021,tr,Tripura,2023,3,0,21,Nalchar,Scheduled Castes,1,46040,41712,90.6,6,Kishor Barman,BJP,20836,Tapan Ch. Das,CPM,18452,Lutan Das,AITC,889,2384,5.72,Lok Dhaba (ECI),official
+AC-TR-2013-022,tr,Tripura,2023,3,0,22,Sonamura,,1,45599,39703,87.1,5,Shyamal Chakraborty,CPM,20039,Debabrata Bhattacharjee,BJP,17624,Neel Kamal Saha,AITC,1046,2415,6.08,Lok Dhaba (ECI),official
+AC-TR-2013-023,tr,Tripura,2023,3,0,23,Dhanpur,,1,51168,45319,88.6,7,Pratima Bhoumik,BJP,19148,Kaushik Chanda,CPM,15648,Amiya Dayal Noatia,TMP,8671,3500,7.72,Lok Dhaba (ECI),official
+AC-TR-2013-024,tr,Tripura,2023,3,0,24,Ramchandraghat,Scheduled Tribes,1,42555,38018,89.3,6,Ranjit Debbarma,TMP,23143,Ranjit Debbarma,CPM,6941,Sanjib Debbarma,IND,6010,16202,42.62,Lok Dhaba (ECI),official
+AC-TR-2013-025,tr,Tripura,2023,3,0,25,Khowai,,1,43436,39609,91.2,4,Nirmal Biswas,CPM,19696,Subrata Majumdar,BJP,18656,Kishore Roy,IND,670,1040,2.63,Lok Dhaba (ECI),official
+AC-TR-2013-026,tr,Tripura,2023,3,0,26,Asharambari,Scheduled Tribes,1,40589,35815,88.2,6,Animesh Debbarma,TMP,23838,Jayanti Deb Barma,Indigenous People's Front of Tripura,5510,Dilip Debbarma,CPM,4420,18328,51.17,Lok Dhaba (ECI),official
+AC-TR-2013-027,tr,Tripura,2023,3,0,27,Kalyanpur-Pramodenagar,,1,45741,41075,89.8,5,Pinaki Das Chowdhury,BJP,17903,Manihar Debbarma,TMP,11290,Manindra Chandra Das,CPM,10981,6613,16.1,Lok Dhaba (ECI),official
+AC-TR-2013-028,tr,Tripura,2023,3,0,28,Teliamura,,1,45836,39799,86.8,6,Kalyani Saha Roy,BJP,16755,Ashok Kr. Baidya,INC,12603,Abhijit Sarkar,TMP,8904,4152,10.43,Lok Dhaba (ECI),official
+AC-TR-2013-029,tr,Tripura,2023,3,0,29,Krishnapur,Scheduled Tribes,1,38814,34525,89.0,5,Bikash Debbarma,BJP,13800,Mahendra Debbarma,TMP,11162,Swasti Debbarma,CPM,8679,2638,7.64,Lok Dhaba (ECI),official
+AC-TR-2013-030,tr,Tripura,2023,3,0,30,Bagma,Scheduled Tribes,1,56617,50287,88.8,4,Ram Pada Jamatia,BJP,19482,Purna Ch. Jamatia,TMP,17399,Naresh Chandra Jamatia,CPM,12613,2083,4.14,Lok Dhaba (ECI),official
+AC-TR-2013-031,tr,Tripura,2023,3,0,31,Radhakishorepur,,1,50020,43552,87.1,6,Pranajit Singha Roy,BJP,24421,Srikanta Datta,RSP,17007,Partha Karmakar,Communist Party of India(Marxist-Leninist)(Liberation),1020,7414,17.02,Lok Dhaba (ECI),official
+AC-TR-2013-032,tr,Tripura,2023,3,0,32,Matarbari,,1,56004,49933,89.2,5,Abhishek Debroy,BJP,25494,Pranajit Roy,INC,16453,Biralal Noatia,TMP,7101,9041,18.11,Lok Dhaba (ECI),official
+AC-TR-2013-033,tr,Tripura,2023,3,0,33,Kakraban-Salgarah,Scheduled Castes,1,55372,49048,88.6,5,Jitendra Majumder,BJP,23625,Ratan Kr. Bhowmik,CPM,18574,Kshir Mohan Das,TMP,5896,5051,10.3,Lok Dhaba (ECI),official
+AC-TR-2013-034,tr,Tripura,2023,3,0,34,Rajnagar,Scheduled Castes,1,48794,43368,88.9,4,Swapna Majumder,BJP,20849,Sudhan Das,CPM,19514,Abhijit Malakar,TMP,2267,1335,3.08,Lok Dhaba (ECI),official
+AC-TR-2013-035,tr,Tripura,2023,3,0,35,Belonia,,1,45926,41466,90.3,5,Dipankar Sen,CPM,20016,Goutam Sarkar,BJP,19613,Dilip Kumar Chowdhury,AITC,760,403,0.97,Lok Dhaba (ECI),official
+AC-TR-2013-036,tr,Tripura,2023,3,0,36,Santirbazar,Scheduled Tribes,1,51545,46720,90.6,5,Pramod Reang,BJP,18709,Harendra Reang,TMP,14615,Satyajit Reang,CPI,12063,4094,8.76,Lok Dhaba (ECI),official
+AC-TR-2013-037,tr,Tripura,2023,3,0,37,Hrishyamukh,,1,47761,43104,90.2,4,Asoke Ch. Mitra,CPM,19986,Dipayan Choudhury,BJP,18568,Arup Deb,TMP,3856,1418,3.29,Lok Dhaba (ECI),official
+AC-TR-2013-038,tr,Tripura,2023,3,0,38,Jolaibari,Scheduled Tribes,1,49809,45719,91.8,5,Sukla Charan Noatia,Indigenous People's Front of Tripura,17621,Debendra Tripura,CPM,17246,Gaurab Mog Choudhury,TMP,8833,375,0.82,Lok Dhaba (ECI),official
+AC-TR-2013-039,tr,Tripura,2023,3,0,39,Manu,Scheduled Tribes,1,48697,44835,92.1,4,Mailafru Mog,BJP,15469,Pravat Chowdhury,CPM,14922,Dhananjoy Tripura,TMP,13650,547,1.22,Lok Dhaba (ECI),official
+AC-TR-2013-040,tr,Tripura,2023,3,0,40,Sabroom,,1,49069,44471,90.6,3,Jitendra Chaudhury,CPM,21801,Sankar Roy,BJP,21405,Nota,None of the Above,1265,396,0.89,Lok Dhaba (ECI),official
+AC-TR-2013-041,tr,Tripura,2023,3,0,41,Ampinagar,Scheduled Tribes,1,42905,37743,88.0,6,Pathan Lal Jamatia,TMP,21525,Patal Kanya Jamatia,BJP,9339,Parikhit Kalai,CPM,4151,12186,32.29,Lok Dhaba (ECI),official
+AC-TR-2013-042,tr,Tripura,2023,3,0,42,Amarpur,,1,44975,40693,90.5,7,Ranjit Das,BJP,17989,Parimal Debnath,CPM,13395,Ashiram Reang,TMP,8116,4594,11.29,Lok Dhaba (ECI),official
+AC-TR-2013-043,tr,Tripura,2023,3,0,43,Karbook,Scheduled Tribes,1,41408,37089,89.6,5,Sanjoy Manik Tripura,TMP,16647,Ashim Kumar Tripura,BJP,12200,Priyamani Debbarma,CPM,6934,4447,11.99,Lok Dhaba (ECI),official
+AC-TR-2013-044,tr,Tripura,2023,3,0,44,Raima Valley,Scheduled Tribes,1,53942,47393,87.9,4,Nandita Debbarma (Reang),TMP,19269,Bikash Chakma,BJP,15827,Pabin Tripura,CPM,11339,3442,7.26,Lok Dhaba (ECI),official
+AC-TR-2013-045,tr,Tripura,2023,3,0,45,Kamalpur,,1,47056,40496,86.1,6,Manoj Kanti Deb,BJP,18287,Rubi Ghosh,INC,13027,Meri Debbarma,TMP,7534,5260,12.99,Lok Dhaba (ECI),official
+AC-TR-2013-046,tr,Tripura,2023,3,0,46,Surma,,1,49613,42964,86.6,7,Swapna Das Paul,BJP,17313,Anjan Das,CPM,12475,Shyamal Sarkar,TMP,11467,4838,11.26,Lok Dhaba (ECI),official
+AC-TR-2013-047,tr,Tripura,2023,3,0,47,Ambassa,Scheduled Tribes,1,52533,46045,87.7,7,Chitta Ranjan Debbarma,TMP,15317,Suchitra Debbarma,BJP,14824,Amalendu Debbarma,CPM,13373,493,1.07,Lok Dhaba (ECI),official
+AC-TR-2013-048,tr,Tripura,2023,3,0,48,Karamchhara,Scheduled Tribes,1,44207,38871,87.9,6,Paul Dangshu,TMP,20496,Braja Lal Tripura,BJP,9901,Dibachandra Hrangkhawl,INC,7344,10595,27.26,Lok Dhaba (ECI),official
+AC-TR-2013-049,tr,Tripura,2023,3,0,49,Chhawmanu,Scheduled Tribes,1,45847,39772,86.8,7,Sambhu Lal Chakma,BJP,16644,Hangsa Kumar Tripura,TMP,13745,Jiban Mohan Tripura,CPM,7402,2899,7.29,Lok Dhaba (ECI),official
+AC-TR-2013-050,tr,Tripura,2023,3,0,50,Pabiachhara,Scheduled Castes,1,50140,43952,87.7,5,Bhagaban Chandra Das,BJP,19542,Satyaban Das,INC,19134,Gobinda Das,TMP,4331,408,0.93,Lok Dhaba (ECI),official
+AC-TR-2013-051,tr,Tripura,2023,3,0,51,Fatikroy,Scheduled Castes,1,44787,39170,87.5,6,Sudhangshu Das,BJP,19570,Subrata Das,CPM,14458,Bilas Bindu Malakar,TMP,4298,5112,13.05,Lok Dhaba (ECI),official
+AC-TR-2013-052,tr,Tripura,2023,3,0,52,Chandipur,,1,47358,40761,86.1,5,Tinku Roy,BJP,17395,Krishnendu Choudhury,CPM,16818,Ranjan Singha,TMP,5379,577,1.42,Lok Dhaba (ECI),official
+AC-TR-2013-053,tr,Tripura,2023,3,0,53,Kailasahar,,1,52040,42433,81.5,5,Birajit Sinha,INC,25300,Moboshar Ali,BJP,15614,Md. Abdul Matin,AITC,696,9686,22.83,Lok Dhaba (ECI),official
+AC-TR-2013-054,tr,Tripura,2023,3,0,54,Kadamtala - Kurti,,1,47619,40309,84.7,5,Islam Uddin,CPM,20012,Dilip Tanti,BJP,18120,Abdul Hasim,AITC,1061,1892,4.69,Lok Dhaba (ECI),official
+AC-TR-2013-055,tr,Tripura,2023,3,0,55,Bagbassa,,1,47965,39878,83.1,5,Jadab Lal Debnath,BJP,18905,Bijita Nath,CPM,17444,Kalpana Sinha,TMP,2281,1461,3.66,Lok Dhaba (ECI),official
+AC-TR-2013-056,tr,Tripura,2023,3,0,56,Dharmanagar,,1,45310,37861,83.6,7,Biswa Bandhu Sen,BJP,18684,Chayan Bhattacharya,INC,17586,Saurabh Goswami,IND,658,1098,2.9,Lok Dhaba (ECI),official
+AC-TR-2013-057,tr,Tripura,2023,3,0,57,Jubarajnagar,,1,45331,39329,86.8,3,Sailendra Chandra Nath,CPM,19386,Malina Debnath,BJP,19090,Nota,None of the Above,853,296,0.75,Lok Dhaba (ECI),official
+AC-TR-2013-058,tr,Tripura,2023,3,0,58,Panisagar,,1,45278,37843,83.6,5,Binay Bhushan Das,BJP,15745,Sital Das,CPM,13247,Joy Chuangthang Halam,TMP,7612,2498,6.6,Lok Dhaba (ECI),official
+AC-TR-2013-059,tr,Tripura,2023,3,0,59,Pencharthal,Scheduled Tribes,1,46373,39078,84.3,6,Santana Chakma,BJP,17781,Sadhan Kumar Chakma,CPM,9808,Hollywood Chakma,TMP,9644,7973,20.4,Lok Dhaba (ECI),official
+AC-TR-2013-060,tr,Tripura,2023,3,0,60,Kanchanpur,Scheduled Tribes,1,52075,42295,81.2,7,Philip Kumar Reang,TMP,15413,Rajendra Reang,CPM,10522,Bimanjoy Reang,IND,10014,4891,11.56,Lok Dhaba (ECI),official
+AC-TR-2013-020,tr,Tripura,2023,9,1,20,Boxanagar,,1,43225,38814,89.8,4,Tafajjal Hossain,BJP,34146,Mizan Hossain,CPM,3909,Md: Selim,IND,181,30237,77.9,in-rolls (ECI),official
+AC-TR-2013-023,tr,Tripura,2023,9,1,23,Dhanpur,,1,50427,42666,84.6,4,Bindu Debnath,BJP,30017,Kaushik Chanda,CPM,11146,Anil Reang,IND,544,18871,44.23,in-rolls (ECI),official
+AC-TR-2013-007,tr,Tripura,2024,4,1,7,Ramnagar,,1,45803,33633,73.4,2,Dipak Majumder,BJP,25380,Ratan Das,CPM,7366,,,,18014,53.56,in-rolls (ECI),official
+AC-TR-2013-056,tr,Tripura,2026,4,1,56,Dharmanagar,,1,46233,37298,80.7,6,Jahar Chakraborti,BJP,24291,Amitabha Datta,CPM,6001,Chayan Bhattacharya,INC,5936,18290,49.04,in-rolls (ECI),official

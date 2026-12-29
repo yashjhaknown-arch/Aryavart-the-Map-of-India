@@ -1,0 +1,162 @@
+column,what,unit,subject,time
+growth_in_people_2001_to_2011_pct,"Growth in people, 2001 to 2011",%,People,Census 2011
+women_per_1_000_men,"Women per 1,000 men",number,People,Census 2011
+girls_per_1_000_boys_ages_0_to_6,"Girls per 1,000 boys, ages 0 to 6",number,People,Census 2011
+children_aged_0_to_6_pct,Children aged 0 to 6,%,People,Census 2011
+people_per_household,People per household,number,People,Census 2011
+scheduled_castes_pct,Scheduled Castes,%,People,Census 2011
+scheduled_tribes_pct,Scheduled Tribes,%,People,Census 2011
+living_in_towns_pct,Living in towns,%,People,Census 2011
+villagers_per_square_kilometre,Villagers per square kilometre,number,People,Census 2011
+can_read_and_write_ages_7_and_over_pct,"Can read and write, ages 7 and over",%,Literacy,Census 2011
+women_who_can_read_and_write_pct,Women who can read and write,%,Literacy,Census 2011
+men_who_can_read_and_write_pct,Men who can read and write,%,Literacy,Census 2011
+gap_between_men_and_women_in_points,"Gap between men and women, in points",number,Literacy,Census 2011
+people_who_work_pct,People who work,%,Work,Census 2011
+women_who_work_pct,Women who work,%,Work,Census 2011
+men_who_work_pct,Men who work,%,Work,Census 2011
+workers_employed_six_months_or_more_pct,Workers employed six months or more,%,Work,Census 2011
+workers_who_farm_their_own_or_leased_land_pct,Workers who farm their own or leased land,%,Work,Census 2011
+workers_who_are_farm_labourers_pct,Workers who are farm labourers,%,Work,Census 2011
+workers_in_household_industry_pct,Workers in household industry,%,Work,Census 2011
+workers_in_other_jobs_pct,Workers in other jobs,%,Work,Census 2011
+treated_tap_water,Treated tap water,% of village people whose village has it,Water and power,Census 2011
+untreated_tap_water,Untreated tap water,% of village people whose village has it,Water and power,Census 2011
+hand_pump,Hand pump,% of village people whose village has it,Water and power,Census 2011
+tube_well_or_borewell,Tube well or borewell,% of village people whose village has it,Water and power,Census 2011
+covered_well,Covered well,% of village people whose village has it,Water and power,Census 2011
+open_well,Open well,% of village people whose village has it,Water and power,Census 2011
+spring,Spring,% of village people whose village has it,Water and power,Census 2011
+river_or_canal,River or canal,% of village people whose village has it,Water and power,Census 2011
+tank_pond_or_lake,"Tank, pond or lake",% of village people whose village has it,Water and power,Census 2011
+electricity_supply,Electricity supply,% of village people whose village has it,Water and power,Census 2011
+hours_of_household_power_a_day,Hours of household power a day,number,Water and power,Census 2011
+closed_drains,Closed drains,% of village people whose village has it,Water and power,Census 2011
+open_drains,Open drains,% of village people whose village has it,Water and power,Census 2011
+primary_school,Primary school,% of village people whose village has it,Services,Census 2011
+middle_school,Middle school,% of village people whose village has it,Services,Census 2011
+secondary_school,Secondary school,% of village people whose village has it,Services,Census 2011
+senior_secondary_school,Senior secondary school,% of village people whose village has it,Services,Census 2011
+degree_college,Degree college,% of village people whose village has it,Services,Census 2011
+public_library,Public library,% of village people whose village has it,Services,Census 2011
+nutrition_or_childcare_centre,Nutrition or childcare centre,% of village people whose village has it,Services,Census 2011
+health_sub_centre,Health sub-centre,% of village people whose village has it,Services,Census 2011
+primary_or_community_health_centre,Primary or community health centre,% of village people whose village has it,Services,Census 2011
+maternity_and_child_centre,Maternity and child centre,% of village people whose village has it,Services,Census 2011
+hospital_or_dispensary,Hospital or dispensary,% of village people whose village has it,Services,Census 2011
+medicine_shop,Medicine shop,% of village people whose village has it,Services,Census 2011
+paved_road,Paved road,% of village people whose village has it,Services,Census 2011
+all_weather_road,All-weather road,% of village people whose village has it,Services,Census 2011
+on_a_national_or_state_highway,On a national or state highway,% of village people whose village has it,Services,Census 2011
+bus_service,Bus service,% of village people whose village has it,Services,Census 2011
+railway_station,Railway station,% of village people whose village has it,Services,Census 2011
+mobile_phone_coverage,Mobile phone coverage,% of village people whose village has it,Services,Census 2011
+landline_phones,Landline phones,% of village people whose village has it,Services,Census 2011
+internet_caf_or_service_centre,Internet café or service centre,% of village people whose village has it,Services,Census 2011
+post_office,Post office,% of village people whose village has it,Services,Census 2011
+bank,Bank,% of village people whose village has it,Services,Census 2011
+cash_machine,Cash machine,% of village people whose village has it,Services,Census 2011
+ration_shop,Ration shop,% of village people whose village has it,Services,Census 2011
+market_or_weekly_fair,Market or weekly fair,% of village people whose village has it,Services,Census 2011
+self_help_group,Self-help group,% of village people whose village has it,Services,Census 2011
+village_land_under_crops_pct,Village land under crops,%,Land,Census 2011
+cropland_that_is_irrigated_pct,Cropland that is irrigated,%,Land,Census 2011
+village_land_under_forest_pct,Village land under forest,%,Land,Census 2011
+people_in_2026_official_projection,"People in 2026, official projection",count,People now,Census 2011
+growth_since_the_2011_census_pct,Growth since the 2011 census,%,People now,Census 2011
+adults_aged_18_and_over,"Adults, aged 18 and over",count,People now,Census 2011
+people_for_each_lok_sabha_seat,People for each Lok Sabha seat,count,People now,Census 2011
+fall_in_voters_since_the_revision,Fall in voters since the revision,number,Voters,Census 2011
+voters_on_the_newest_roll,Voters on the newest roll,count,Voters,Census 2011
+women_for_every_1_000_men_on_the_roll,"Women for every 1,000 men on the roll",number,Voters,Census 2011
+voters_aged_18_to_29_pct,Voters aged 18 to 29,%,Voters,Census 2011
+voters_for_every_100_adults,Voters for every 100 adults,number,Voters,Census 2011
+rural_homes_with_a_tap_connection_pct,Rural homes with a tap connection,%,Tap water today,Census 2011
+homes_with_piped_water_pct,Homes with piped water,%,Water and homes,Census 2011
+every_home_has_piped_water,Every home has piped water,% of village people whose village has it,Water and homes,Census 2011
+electricity_in_the_village,Electricity in the village,% of village people whose village has it,Water and homes,Census 2011
+homes_given_cooking_gas_under_ujjwala_pct,Homes given cooking gas under Ujjwala,%,Water and homes,Census 2011
+homes_built_under_pm_awas_pct,Homes built under PM Awas,%,Water and homes,Census 2011
+homes_without_a_toilet_pct,Homes without a toilet,%,Water and homes,Census 2011
+closed_drains_2,Closed drains,% of village people whose village has it,Water and homes,Census 2011
+all_weather_road_2,All-weather road,% of village people whose village has it,Roads and internet,Census 2011
+paved_roads_inside_the_village,Paved roads inside the village,% of village people whose village has it,Roads and internet,Census 2011
+bus_or_other_public_transport,Bus or other public transport,% of village people whose village has it,Roads and internet,Census 2011
+phone_service,Phone service,% of village people whose village has it,Roads and internet,Census 2011
+broadband_internet,Broadband internet,% of village people whose village has it,Roads and internet,Census 2011
+internet_or_common_service_centre,Internet or common service centre,% of village people whose village has it,Roads and internet,Census 2011
+post_office_2,Post office,% of village people whose village has it,Roads and internet,Census 2011
+homes_with_a_jan_dhan_account_pct,Homes with a Jan Dhan account,%,Banking and welfare,Census 2011
+bank_2,Bank,% of village people whose village has it,Banking and welfare,Census 2011
+bank_agent,Bank agent,% of village people whose village has it,Banking and welfare,Census 2011
+cash_machine_2,Cash machine,% of village people whose village has it,Banking and welfare,Census 2011
+homes_registered_for_ayushman_bharat_health_cover_pct,Homes registered for Ayushman Bharat health cover,%,Banking and welfare,Census 2011
+homes_in_a_women_s_self_help_group_pct,Homes in a women’s self-help group,%,Banking and welfare,Census 2011
+ration_shop_2,Ration shop,% of village people whose village has it,Banking and welfare,Census 2011
+nutrition_or_childcare_centre_2,Nutrition or childcare centre,% of village people whose village has it,Banking and welfare,Census 2011
+health_sub_centre_2,Health sub-centre,% of village people whose village has it,Banking and welfare,Census 2011
+homes_with_electricity_pct,Homes with electricity,%,Family survey,Census 2011
+homes_with_safer_drinking_water_pct,Homes with safer drinking water,%,Family survey,Census 2011
+homes_with_an_improved_toilet_of_their_own_pct,Homes with an improved toilet of their own,%,Family survey,Census 2011
+homes_cooking_with_gas_or_other_clean_fuel_pct,Homes cooking with gas or other clean fuel,%,Family survey,Census 2011
+homes_with_health_insurance_pct,Homes with health insurance,%,Family survey,Census 2011
+overall_score,Overall score,number,Council scores,Census 2011
+water,Water,number,Council scores,Census 2011
+buildings_and_services,Buildings and services,number,Council scores,Census 2011
+clean_and_green,Clean and green,number,Council scores,Census 2011
+health,Health,number,Council scores,Census 2011
+children,Children,number,Council scores,Census 2011
+jobs_and_poverty,Jobs and poverty,number,Council scores,Census 2011
+social_security,Social security,number,Council scores,Census 2011
+good_governance,Good governance,number,Council scores,Census 2011
+women,Women,number,Council scores,Census 2011
+growth_in_night_light_2012_to_2023_pct,"Growth in night light, 2012 to 2023",%,Night light,Census 2011
+people_in_2026_official_projection_later,"People in 2026, official projection",count,People now,after 2011
+growth_since_the_2011_census_pct_later,Growth since the 2011 census,%,People now,after 2011
+adults_aged_18_and_over_later,"Adults, aged 18 and over",count,People now,after 2011
+people_for_each_lok_sabha_seat_later,People for each Lok Sabha seat,count,People now,after 2011
+fall_in_voters_since_the_revision_later,Fall in voters since the revision,number,Voters,after 2011
+voters_on_the_newest_roll_later,Voters on the newest roll,count,Voters,after 2011
+women_for_every_1_000_men_on_the_roll_later,"Women for every 1,000 men on the roll",number,Voters,after 2011
+voters_aged_18_to_29_pct_later,Voters aged 18 to 29,%,Voters,after 2011
+voters_for_every_100_adults_later,Voters for every 100 adults,number,Voters,after 2011
+rural_homes_with_a_tap_connection_pct_later,Rural homes with a tap connection,%,Tap water today,after 2011
+homes_with_piped_water_pct_later,Homes with piped water,%,Water and homes,after 2011
+every_home_has_piped_water_later,Every home has piped water,% of village people whose village has it,Water and homes,after 2011
+electricity_in_the_village_later,Electricity in the village,% of village people whose village has it,Water and homes,after 2011
+homes_given_cooking_gas_under_ujjwala_pct_later,Homes given cooking gas under Ujjwala,%,Water and homes,after 2011
+homes_built_under_pm_awas_pct_later,Homes built under PM Awas,%,Water and homes,after 2011
+homes_without_a_toilet_pct_later,Homes without a toilet,%,Water and homes,after 2011
+closed_drains_later,Closed drains,% of village people whose village has it,Water and homes,after 2011
+all_weather_road_later,All-weather road,% of village people whose village has it,Roads and internet,after 2011
+paved_roads_inside_the_village_later,Paved roads inside the village,% of village people whose village has it,Roads and internet,after 2011
+bus_or_other_public_transport_later,Bus or other public transport,% of village people whose village has it,Roads and internet,after 2011
+phone_service_later,Phone service,% of village people whose village has it,Roads and internet,after 2011
+broadband_internet_later,Broadband internet,% of village people whose village has it,Roads and internet,after 2011
+internet_or_common_service_centre_later,Internet or common service centre,% of village people whose village has it,Roads and internet,after 2011
+post_office_later,Post office,% of village people whose village has it,Roads and internet,after 2011
+homes_with_a_jan_dhan_account_pct_later,Homes with a Jan Dhan account,%,Banking and welfare,after 2011
+bank_later,Bank,% of village people whose village has it,Banking and welfare,after 2011
+bank_agent_later,Bank agent,% of village people whose village has it,Banking and welfare,after 2011
+cash_machine_later,Cash machine,% of village people whose village has it,Banking and welfare,after 2011
+homes_registered_for_ayushman_bharat_health_cover_pct_later,Homes registered for Ayushman Bharat health cover,%,Banking and welfare,after 2011
+homes_in_a_women_s_self_help_group_pct_later,Homes in a women’s self-help group,%,Banking and welfare,after 2011
+ration_shop_later,Ration shop,% of village people whose village has it,Banking and welfare,after 2011
+nutrition_or_childcare_centre_later,Nutrition or childcare centre,% of village people whose village has it,Banking and welfare,after 2011
+health_sub_centre_later,Health sub-centre,% of village people whose village has it,Banking and welfare,after 2011
+homes_with_electricity_pct_later,Homes with electricity,%,Family survey,after 2011
+homes_with_safer_drinking_water_pct_later,Homes with safer drinking water,%,Family survey,after 2011
+homes_with_an_improved_toilet_of_their_own_pct_later,Homes with an improved toilet of their own,%,Family survey,after 2011
+homes_cooking_with_gas_or_other_clean_fuel_pct_later,Homes cooking with gas or other clean fuel,%,Family survey,after 2011
+homes_with_health_insurance_pct_later,Homes with health insurance,%,Family survey,after 2011
+overall_score_later,Overall score,number,Council scores,after 2011
+water_later,Water,number,Council scores,after 2011
+buildings_and_services_later,Buildings and services,number,Council scores,after 2011
+clean_and_green_later,Clean and green,number,Council scores,after 2011
+health_later,Health,number,Council scores,after 2011
+children_later,Children,number,Council scores,after 2011
+jobs_and_poverty_later,Jobs and poverty,number,Council scores,after 2011
+social_security_later,Social security,number,Council scores,after 2011
+good_governance_later,Good governance,number,Council scores,after 2011
+women_later,Women,number,Council scores,after 2011
+growth_in_night_light_2012_to_2023_pct_later,"Growth in night light, 2012 to 2023",%,Night light,after 2011

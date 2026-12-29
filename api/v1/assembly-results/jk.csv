@@ -1,0 +1,915 @@
+seat_id,state_code,state,year,month,by_election,seat_no,seat_name,reserved_for,seats_in_constituency,registered_voters,valid_votes,turnout_pct,candidates,winner,winner_party,winner_votes,second,second_party,second_votes,third,third_party,third_votes,margin_votes,margin_pct,source,confidence
+AC-JK-1962-001,jk,Jammu and Kashmir,1962,2,0,1,Akhnur,Scheduled Castes,1,26176,16696,63.8,4,Shiv Ram,NC,10156,Sat Dev,PP,5204,Punnu Ram,HM,901,4952,29.66,TCPD 1951-62,official
+AC-JK-1962-002,jk,Jammu and Kashmir,1962,2,0,2,Chhamb,,1,26698,19190,71.9,4,Chhaju Ram,NC,10142,Sahdev Singh,PP,6401,Devi Dayal,IND,1683,3741,19.49,TCPD 1951-62,official
+AC-JK-1962-003,jk,Jammu and Kashmir,1962,2,0,3,Ranbirsinghpura,Scheduled Castes,1,19017,14767,77.7,4,Bhagat Chhaju Ram,NC,8199,Shiv Ram,DNC,5027,Karam Chand S/o Gulab Dass,HM,1207,3172,21.48,TCPD 1951-62,official
+AC-JK-1962-004,jk,Jammu and Kashmir,1962,2,0,4,Miran Sahib,,1,17174,12653,73.7,6,Kulbir Singh,NC,6317,Sant Singh,IND,2244,Bachan Singh Panchi,PP,1823,4073,32.19,TCPD 1951-62,official
+AC-JK-1962-005,jk,Jammu and Kashmir,1962,2,0,5,Marh,Scheduled Castes,1,16842,12533,74.4,5,Guranditta Mal,NC,5200,Ram Rakha Mal,PP,3734,Milkhi Ram,HM,2877,1466,11.7,TCPD 1951-62,official
+AC-JK-1962-006,jk,Jammu and Kashmir,1962,2,0,6,Jandrah Gharota,,1,26703,17489,65.5,5,Rounaq Singh,NC,8867,Rajinder Singh,PP,5677,Hari Chand,HM,1983,3190,18.24,TCPD 1951-62,official
+AC-JK-1962-007,jk,Jammu and Kashmir,1962,2,0,7,Bisnah,,1,22128,18692,84.5,4,Trilochan Datt,NC,8783,Ram Piara Saraf,DNC,5768,Shiv Lal,PP,3899,3015,16.13,TCPD 1951-62,official
+AC-JK-1962-008,jk,Jammu and Kashmir,1962,2,0,8,Ramgarh,Scheduled Castes,1,22990,16366,71.2,5,Parmanad,NC,5674,Shivdass,PP,3903,Nahar Singh,DNC,3870,1771,10.82,TCPD 1951-62,official
+AC-JK-1962-009,jk,Jammu and Kashmir,1962,2,0,9,Basohli,,1,24406,12509,51.2,3,Mahant Ram Sharma,NC,7394,Uttam Chand,PP,4459,Ram Krishan,DNC,656,2935,23.46,TCPD 1951-62,official
+AC-JK-1962-010,jk,Jammu and Kashmir,1962,2,0,10,Bilawar,,1,25664,15706,61.2,4,Ram Chander Khajuria,NC,7819,Dhian Singh,PP,7307,Ali Akbar,IND,301,512,3.26,TCPD 1951-62,official
+AC-JK-1962-011,jk,Jammu and Kashmir,1962,2,0,11,Kathua,,1,23414,17758,75.8,6,Randhir Singh,NC,9826,Chagar Singh,PP,4642,Major Singh,HM,1305,5184,29.19,TCPD 1951-62,official
+AC-JK-1962-012,jk,Jammu and Kashmir,1962,2,0,12,Jasmergarh,,1,30408,23869,78.5,5,Girdhari Lal Dogra,NC,13958,Baldev Singh,PP,7789,Behari Lal,IND,1049,6169,25.85,TCPD 1951-62,official
+AC-JK-1962-013,jk,Jammu and Kashmir,1962,2,0,13,Samba,,1,23398,17146,73.3,5,K. Sagar Singh,NC,7495,Dhyan Singh,PP,6727,Ram Dass,HM,1334,768,4.48,TCPD 1951-62,official
+AC-JK-1962-014,jk,Jammu and Kashmir,1962,2,0,14,Jammu City Northern,,1,31776,22100,69.5,3,Prem Nath,PP,14728,Hardatt Bakshi,NC,6966,Jagdish Chander,IND,406,7762,35.12,TCPD 1951-62,official
+AC-JK-1962-015,jk,Jammu and Kashmir,1962,2,0,15,Jammu City Southern,,1,26011,18194,70.0,7,Ram Chand Mahajan,NC,9329,Ram Nath,PP,5835,Som Nath,IND,779,3494,19.2,TCPD 1951-62,official
+AC-JK-1962-016,jk,Jammu and Kashmir,1962,2,0,16,Nowshera,,1,34800,21377,61.4,5,Beli Ram,NC,11608,Krishan Dev Sethi,DNC,4939,Nand Kumar,PSP,2651,6669,31.2,TCPD 1951-62,official
+AC-JK-1962-017,jk,Jammu and Kashmir,1962,2,0,17,Rajouri,,1,27795,18489,66.5,2,Abdul Aziz Shawal,NC,14192,Dev Raj,DNC,4297,,,,9895,53.52,TCPD 1951-62,official
+AC-JK-1962-018,jk,Jammu and Kashmir,1962,2,0,18,Darhal,,1,23168,19151,82.7,2,Mohammad Iqbal,NC,13601,Adbul Rehman,PSP,5550,,,,8051,42.04,TCPD 1951-62,official
+AC-JK-1962-019,jk,Jammu and Kashmir,1962,2,0,19,Mendhar,,1,43930,,,1,Pir Jamat Ali Shah,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-020,jk,Jammu and Kashmir,1962,2,0,20,Poonch,,1,30561,21292,69.7,3,Gulam Ahmed,NC,15148,Ghulam Qadir Bandey,IND,5819,Bhagwan Dass,DNC,325,9329,43.81,TCPD 1951-62,official
+AC-JK-1962-021,jk,Jammu and Kashmir,1962,2,0,21,Ramnagar,,1,27353,18624,68.1,5,Hem Raj,NC,11680,Hans Raj,PP,6077,Thakar Dass,DNC,477,5603,30.08,TCPD 1951-62,official
+AC-JK-1962-022,jk,Jammu and Kashmir,1962,2,0,22,Udhampur,,1,26282,16134,61.4,3,Amar Nath Sharma,NC,8003,Paras Ram,PP,7815,Shiv Lal,IND,316,188,1.17,TCPD 1951-62,official
+AC-JK-1962-023,jk,Jammu and Kashmir,1962,2,0,23,Landar Tikri,,1,26716,15980,59.8,5,Shiv Charan,PP,7595,Faqir Chand,NC,6929,Moti Ram,DNC,778,666,4.17,TCPD 1951-62,official
+AC-JK-1962-024,jk,Jammu and Kashmir,1962,2,0,24,Reasi,,1,28090,19452,69.2,6,Rishi Kumar Kaushal,PP,8842,Rikhi Kesh,NC,8595,Makhan Lal,HM,635,247,1.27,TCPD 1951-62,official
+AC-JK-1962-025,jk,Jammu and Kashmir,1962,2,0,25,Arnas,,1,28965,22329,77.1,2,Mohammad Ayub Khan,NC,21378,Lakhmi Chand,PP,951,,,,20427,91.48,TCPD 1951-62,official
+AC-JK-1962-026,jk,Jammu and Kashmir,1962,2,0,26,Ramban,,1,27930,21983,78.7,3,Mir Assadullah,NC,18332,Devi Dass,PSP,2981,Labhu Ram,PP,670,15351,69.83,TCPD 1951-62,official
+AC-JK-1962-027,jk,Jammu and Kashmir,1962,2,0,27,Doda,,1,26202,18067,69.0,2,Lassa Wani,NC,16146,Abdul Rehman,IND,1921,,,,14225,78.73,TCPD 1951-62,official
+AC-JK-1962-028,jk,Jammu and Kashmir,1962,2,0,28,Kishtwar,,1,27397,19740,72.0,2,Syed Mir Badshah,NC,14988,Sewa Ram,PP,4752,,,,10236,51.85,TCPD 1951-62,official
+AC-JK-1962-029,jk,Jammu and Kashmir,1962,2,0,29,Bhaderwah,,1,26612,15522,58.3,2,Chuni Lal,NC,11150,Abdul Rehman,PP,4372,,,,6778,43.67,TCPD 1951-62,official
+AC-JK-1962-030,jk,Jammu and Kashmir,1962,2,0,30,Bhalesa Bunjwah,,1,23119,15395,66.6,2,Abdul Gani Goni,NC,13717,Rup Chand,PP,1678,,,,12039,78.2,TCPD 1951-62,official
+AC-JK-1962-031,jk,Jammu and Kashmir,1962,2,0,31,Anantnag,,1,23746,,,1,Shamas - Ud- Din,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-032,jk,Jammu and Kashmir,1962,2,0,32,Kothar,,1,23229,,,1,Manohar Nath Kaul,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-033,jk,Jammu and Kashmir,1962,2,0,33,Naubug Brang Vally,,1,21629,,,1,Nizam - Ud- Din,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-034,jk,Jammu and Kashmir,1962,2,0,34,Doru Shahbad,,1,22901,,,1,Mir Qasim,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-035,jk,Jammu and Kashmir,1962,2,0,35,Khowarpara,,1,24576,,,1,Noor - Ud - Din - Dar,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-036,jk,Jammu and Kashmir,1962,2,0,36,Dachhinpora,,1,18126,,,1,Mohammad Syed,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-037,jk,Jammu and Kashmir,1962,2,0,37,Devasar,,1,24243,,,1,Abdul Aziz Zargar,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-038,jk,Jammu and Kashmir,1962,2,0,38,Kulgam,,1,24928,,,1,Mohd. Yaqub Bhat,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-039,jk,Jammu and Kashmir,1962,2,0,39,Nandi,,1,23274,,,1,Abdul Kabir Wani,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-040,jk,Jammu and Kashmir,1962,2,0,40,Norbad,,1,24594,,,1,Ghulam Hussain Khan,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-041,jk,Jammu and Kashmir,1962,2,0,41,Shopian,,1,25376,,,1,Abdul Majid Bandey,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-042,jk,Jammu and Kashmir,1962,2,0,42,Pampur,,1,26855,,,1,Peerzada Ghulam Jeelani,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-043,jk,Jammu and Kashmir,1962,2,0,43,Pulwama,,1,25815,,,1,Master Sanaullah Sheikh,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-044,jk,Jammu and Kashmir,1962,2,0,44,Tral,,1,25441,,,1,A. G. Trali,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-045,jk,Jammu and Kashmir,1962,2,0,45,Rajpora,,1,26220,22499,85.8,3,Ghulam Mohammad Rajpori,NC,22196,Abdul Satar Ranjur,DNC,181,Gh. Mohi Uddin Mir,IND,122,22015,97.85,TCPD 1951-62,official
+AC-JK-1962-046,jk,Jammu and Kashmir,1962,2,0,46,Amira Kadal,,1,18895,12066,63.9,2,Sham Lal Saraf,NC,10313,Om Prakash,PSP,1753,,,,8560,70.94,TCPD 1951-62,official
+AC-JK-1962-047,jk,Jammu and Kashmir,1962,2,0,47,Habba Kadal,,1,19923,15233,76.5,3,Durga Prashad Dhar,NC,14495,Ghulam Mohamad Malik,DNC,516,Piaray Lal Kaul,PSP,222,13979,91.77,TCPD 1951-62,official
+AC-JK-1962-048,jk,Jammu and Kashmir,1962,2,0,48,Tankipura,,1,25169,,,1,G. M. Sadiq,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-049,jk,Jammu and Kashmir,1962,2,0,49,Khanyar,,1,19309,13295,68.8,2,Gazi Abdul Rehman,NC,12762,Baha - Ud - Din,DNC,533,,,,12229,91.98,TCPD 1951-62,official
+AC-JK-1962-050,jk,Jammu and Kashmir,1962,2,0,50,Safa Kadal,,1,17728,,,1,Bakhshi Ghulam Mohammad,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-051,jk,Jammu and Kashmir,1962,2,0,51,Zadibal,,1,24665,16825,68.2,2,Shaik Mohammad Abdullah,NC,14093,Syed Abdullah Shah,IND,2732,,,,11361,67.52,TCPD 1951-62,official
+AC-JK-1962-052,jk,Jammu and Kashmir,1962,2,0,52,Kangan,,1,23907,,,1,Main Nizam Ud-din,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-053,jk,Jammu and Kashmir,1962,2,0,53,Ganderbal,,1,26165,,,1,Abdul Salam Aitu,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-054,jk,Jammu and Kashmir,1962,2,0,54,Hazaratbal,,1,27198,,,1,Mohd. Yahya Sidiqi,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-055,jk,Jammu and Kashmir,1962,2,0,55,Birwa,,1,25067,,,1,Syed Abdul Qudus Azad,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-056,jk,Jammu and Kashmir,1962,2,0,56,Badgam,,1,25200,19689,78.1,2,Agha Syed Ali Safvi,NC,18719,Ghulam Nabi Wani Gohar,IND,970,,,,17749,90.15,TCPD 1951-62,official
+AC-JK-1962-057,jk,Jammu and Kashmir,1962,2,0,57,Darhgam,,1,22843,14100,61.7,2,Ghulam Nabi Wani,IND,7573,Ghulam Mohd. Mir,NC,6527,,,,1046,7.42,TCPD 1951-62,official
+AC-JK-1962-058,jk,Jammu and Kashmir,1962,2,0,58,Khan Sahib,,1,21182,12694,59.9,2,Ghulam Mohi-ud-din Khan,NC,9687,Ghulam Mohd. Bakshi,IND,3007,,,,6680,52.62,TCPD 1951-62,official
+AC-JK-1962-059,jk,Jammu and Kashmir,1962,2,0,59,Char I Shariff,,1,23683,,,1,Bakshi Abdul Rashid,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-060,jk,Jammu and Kashmir,1962,2,0,60,Baramulla,,1,25119,19244,76.6,2,Harbans Singh Azad,NC,17021,Sant Singh,IND,2223,,,,14798,76.9,TCPD 1951-62,official
+AC-JK-1962-061,jk,Jammu and Kashmir,1962,2,0,61,Tangamarg,,1,21088,,,1,Mohammad Akbar,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-062,jk,Jammu and Kashmir,1962,2,0,62,Magam,,1,22263,,,1,Syed Abbas,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-063,jk,Jammu and Kashmir,1962,2,0,63,Pattan,,1,23717,,,1,Ghulam Mohammad Bhat Zalib,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-064,jk,Jammu and Kashmir,1962,2,0,64,Sopore,,1,24481,,,1,Abdul Ghani Malik,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-065,jk,Jammu and Kashmir,1962,2,0,65,Rafiabad,,1,26461,,,1,Ghulam Rasul Kar,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-066,jk,Jammu and Kashmir,1962,2,0,66,Bandipur Gurez,,1,23958,21514,89.8,2,Abdul Kabir Khan,NC,21138,Gh. Mohammad Lone,DNC,376,,,,20762,96.5,TCPD 1951-62,official
+AC-JK-1962-067,jk,Jammu and Kashmir,1962,2,0,67,Sonawari,,1,23534,,,1,Abdul Khaliq Bhat,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-068,jk,Jammu and Kashmir,1962,2,0,68,Handwara,,1,23645,18851,79.7,2,Abdul Gani Mir,IND,11429,Ghulam Qadir Massala,NC,7422,,,,4007,21.26,TCPD 1951-62,official
+AC-JK-1962-069,jk,Jammu and Kashmir,1962,2,0,69,Drugmulla,,1,22512,,,1,Mohd. Sultan Tantery,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-070,jk,Jammu and Kashmir,1962,2,0,70,Lolab,,1,24790,,,1,Ghulam Nabi Wani,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-071,jk,Jammu and Kashmir,1962,2,0,71,Ramhal,,1,21088,,,1,Ghulam Mohammad Wani,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-072,jk,Jammu and Kashmir,1962,2,0,72,Karnah,,1,22019,,,1,Mohd. Yunis Khan,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-073,jk,Jammu and Kashmir,1962,2,0,73,Uri,,1,20689,,,1,Mohd. Afzal Khan Raja,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1962-074,jk,Jammu and Kashmir,1962,2,0,74,Leh,,1,22944,20653,90.0,2,Kushak Bakula,NC,20095,Chering Punchok,IND,558,,,,19537,94.6,TCPD 1951-62,official
+AC-JK-1962-075,jk,Jammu and Kashmir,1962,2,0,75,Kargil,,1,22010,,,1,Agha Sayad Ibrahim Shah,NC,0,,,,,,,,,TCPD 1951-62,"official, a figure or the month is missing"
+AC-JK-1967-001,jk,Jammu and Kashmir,1967,2,0,1,Karnah,,1,29430,,,1,M. Younas,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1967-002,jk,Jammu and Kashmir,1967,2,0,2,Kupwara,,1,23576,,,1,M. S. Tantray,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1967-003,jk,Jammu and Kashmir,1967,2,0,3,Lolab,,1,26060,,,1,G. N. Wani,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1967-004,jk,Jammu and Kashmir,1967,2,0,4,Bandipora,,1,32546,22185,68.2,3,M. A. Khan,INC,12733,A. K. Khan,JKN,8288,G. M. Lone,DNC,1164,4445,20.04,Lok Dhaba (ECI),official
+AC-JK-1967-005,jk,Jammu and Kashmir,1967,2,0,5,Handwara,,1,28800,,,1,A. G. Lone,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1967-006,jk,Jammu and Kashmir,1967,2,0,6,Harli,,1,31313,16651,53.2,2,A. G. Mir,INC,11226,G. Rasool,IND,5425,,,,5801,34.84,Lok Dhaba (ECI),official
+AC-JK-1967-007,jk,Jammu and Kashmir,1967,2,0,7,Refiabad,,1,27190,15472,56.9,2,G. R. Kar,INC,8951,J. Singh,JKN,6521,,,,2430,15.71,Lok Dhaba (ECI),official
+AC-JK-1967-008,jk,Jammu and Kashmir,1967,2,0,8,Baramulla,,1,31085,15752,50.7,2,Shamas-ud-din,JKN,9180,H. Singh,INC,6572,,,,2608,16.56,Lok Dhaba (ECI),official
+AC-JK-1967-009,jk,Jammu and Kashmir,1967,2,0,9,Sopore,,1,26152,7828,29.9,3,G. N. Mircha,INC,4434,A. G. Panzoo,JKN,3068,F. M. Zaki,BJS,326,1366,17.45,Lok Dhaba (ECI),official
+AC-JK-1967-010,jk,Jammu and Kashmir,1967,2,0,10,Pattan,,1,26592,13645,51.3,2,G. R. Dar,JKN,7764,G. Q. B. Bedar,INC,5881,,,,1883,13.8,Lok Dhaba (ECI),official
+AC-JK-1967-011,jk,Jammu and Kashmir,1967,2,0,11,Sonawari,,1,34150,20844,61.0,2,A. A. Parey,INC,13563,G. Rather,JKN,7281,,,,6282,30.14,Lok Dhaba (ECI),official
+AC-JK-1967-012,jk,Jammu and Kashmir,1967,2,0,12,Gulmarg,,1,27530,12370,44.9,2,S. S. Singh,JKN,9970,G. M. B. Jalile,INC,2400,,,,7570,61.2,Lok Dhaba (ECI),official
+AC-JK-1967-013,jk,Jammu and Kashmir,1967,2,0,13,Uri,,1,23068,,,1,M. M. Khan,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1967-014,jk,Jammu and Kashmir,1967,2,0,14,Kangan,,1,25997,,,1,M. B. Ahmad,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1967-015,jk,Jammu and Kashmir,1967,2,0,15,Ganderbal,,1,24647,,,1,M. M. Bhat,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1967-016,jk,Jammu and Kashmir,1967,2,0,16,Amirakadal,,1,27722,14245,51.4,2,G. M. Sadiq,INC,10480,G. A. Sofi,JKN,3765,,,,6715,47.14,Lok Dhaba (ECI),official
+AC-JK-1967-017,jk,Jammu and Kashmir,1967,2,0,17,Habakadal,,1,22254,7431,33.4,6,S. K. Kaul,INC,3486,R. N. Kaul,JKN,1555,T. Nath,BJS,1516,1931,25.99,Lok Dhaba (ECI),official
+AC-JK-1967-018,jk,Jammu and Kashmir,1967,2,0,18,Tankipora,,1,20544,7910,38.5,2,N. Mohamad,INC,5340,A. R. Keng,JKN,2570,,,,2770,35.02,Lok Dhaba (ECI),official
+AC-JK-1967-019,jk,Jammu and Kashmir,1967,2,0,19,Khanyar,,1,23503,5906,25.1,3,G. Ahmed,INC,2656,G. A. R. Bhat,JKN,2595,B. U. D. Zahid,DNC,655,61,1.03,Lok Dhaba (ECI),official
+AC-JK-1967-020,jk,Jammu and Kashmir,1967,2,0,20,Safakadal,,1,26423,6450,24.4,2,B. G. Mohamad,JKN,4558,M. M. Salali,INC,1892,,,,2666,41.33,Lok Dhaba (ECI),official
+AC-JK-1967-021,jk,Jammu and Kashmir,1967,2,0,21,Zadibal,,1,25338,6908,27.3,5,S. Abdullah,JKN,3599,M. A. Shair,INC,1974,S. Nath,BJS,856,1625,23.52,Lok Dhaba (ECI),official
+AC-JK-1967-022,jk,Jammu and Kashmir,1967,2,0,22,Hazaratbal,,1,30144,11906,39.5,4,M. Y. Sidiqi,JKN,6550,G. A. Sofi,INC,4763,M. Q. Shah,IND,340,1787,15.01,Lok Dhaba (ECI),official
+AC-JK-1967-023,jk,Jammu and Kashmir,1967,2,0,23,Beerwa,,1,26429,,,1,A. Quddus,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1967-024,jk,Jammu and Kashmir,1967,2,0,24,Khan Sahib,,1,28558,,,1,A. G. Namthali,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1967-025,jk,Jammu and Kashmir,1967,2,0,25,Badgam,,1,25146,9748,38.8,3,H. S. Mehdi,JKN,6250,M. S. Ali,INC,2304,A. Dar,CPI,1194,3946,40.48,Lok Dhaba (ECI),official
+AC-JK-1967-026,jk,Jammu and Kashmir,1967,2,0,26,Charari Sharief,,1,24871,11954,48.1,3,A. Qayum,INC,6241,G. N. Wani,JKN,4766,D. Bhat,DNC,947,1475,12.34,Lok Dhaba (ECI),official
+AC-JK-1967-027,jk,Jammu and Kashmir,1967,2,0,27,Chadura,,1,24188,13517,55.9,2,G. M. Mir,INC,9050,A. R. Magrey,JKN,4467,,,,4583,33.91,Lok Dhaba (ECI),official
+AC-JK-1967-028,jk,Jammu and Kashmir,1967,2,0,28,Rajpura,,1,28190,,,1,G. M. Rajpori,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1967-029,jk,Jammu and Kashmir,1967,2,0,29,Pulwama,,1,27706,,,1,M. Sonaullah,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1967-030,jk,Jammu and Kashmir,1967,2,0,30,Pampore,,1,23446,8126,34.7,2,P. M. Shah,INC,5271,A. A. Dar,IND,2855,,,,2416,29.73,Lok Dhaba (ECI),official
+AC-JK-1967-031,jk,Jammu and Kashmir,1967,2,0,31,Tral,,1,23000,17716,77.0,2,A. M. Naik,IND,12781,A. G. Trali,INC,4935,,,,7846,44.29,Lok Dhaba (ECI),official
+AC-JK-1967-032,jk,Jammu and Kashmir,1967,2,0,32,Shopian,,1,27320,16578,60.7,3,S. A. Shamim,IND,7576,G. H. Khan,INC,6195,A. S. Ramjore,CPI,2807,1381,8.33,Lok Dhaba (ECI),official
+AC-JK-1967-033,jk,Jammu and Kashmir,1967,2,0,33,Noorabad,,1,29634,,,1,A. Aziy,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1967-034,jk,Jammu and Kashmir,1967,2,0,34,Devsar,,1,27407,,,1,M. N. Koul,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1967-035,jk,Jammu and Kashmir,1967,2,0,35,Kulgam,,1,28729,,,1,M. Y. Bhat,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1967-036,jk,Jammu and Kashmir,1967,2,0,36,Nandi,,1,26438,,,1,A. Rehman,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1967-037,jk,Jammu and Kashmir,1967,2,0,37,Pahalgam,,1,25244,,,1,M. Lal,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1967-038,jk,Jammu and Kashmir,1967,2,0,38,Bijibehara,,1,25412,,,1,M. M. Syeed,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1967-039,jk,Jammu and Kashmir,1967,2,0,39,Anantnag,,1,22966,,,1,Shamasuddin,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1967-040,jk,Jammu and Kashmir,1967,2,0,40,Kothar,,1,25026,,,1,M. A. Khan,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1967-041,jk,Jammu and Kashmir,1967,2,0,41,Verinag,,1,24817,,,1,M. Qasim,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1967-042,jk,Jammu and Kashmir,1967,2,0,42,Naubug,,1,24710,,,1,Hassan-ud-din,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1967-043,jk,Jammu and Kashmir,1967,2,0,43,Leh,,1,24984,19917,79.7,2,S. Wangyal,INC,16270,N. C. Stanzin,IND,3647,,,,12623,63.38,Lok Dhaba (ECI),official
+AC-JK-1967-044,jk,Jammu and Kashmir,1967,2,0,44,Kargil,,1,26829,18177,67.8,2,K. M. A. Khan,IND,10868,A. I. Shah,INC,7309,,,,3559,19.58,Lok Dhaba (ECI),official
+AC-JK-1967-045,jk,Jammu and Kashmir,1967,2,0,45,Kishtwar,,1,26950,11185,41.5,2,G. Mustafa,INC,7726,G. Nabi,IND,3459,,,,4267,38.15,Lok Dhaba (ECI),official
+AC-JK-1967-046,jk,Jammu and Kashmir,1967,2,0,46,Inderwal,,1,26069,10693,41.0,3,A. G. Goni,INC,5993,L. Mallik,JKN,3235,S. Raj,BJS,1465,2758,25.79,Lok Dhaba (ECI),official
+AC-JK-1967-047,jk,Jammu and Kashmir,1967,2,0,47,Bhaderwah,Scheduled Castes,1,25225,9498,37.6,2,J. Ram,INC,5562,Faqiroo,IND,3936,,,,1626,17.12,Lok Dhaba (ECI),official
+AC-JK-1967-048,jk,Jammu and Kashmir,1967,2,0,48,Doda,,1,24578,10321,42.0,3,L. Wani,INC,5497,M. A. Kichloo,JKN,3225,A. R. Sheikh,BJS,1599,2272,22.01,Lok Dhaba (ECI),official
+AC-JK-1967-049,jk,Jammu and Kashmir,1967,2,0,49,Ramban,,1,22510,9209,40.9,3,H. Raj,INC,3913,D. Dass,PSP,2729,L. Ram,BJS,2567,1184,12.86,Lok Dhaba (ECI),official
+AC-JK-1967-050,jk,Jammu and Kashmir,1967,2,0,50,Banehal,,1,24590,13961,56.8,2,M. Akhtar,JKN,7570,Assad-ullah,INC,6391,,,,1179,8.44,Lok Dhaba (ECI),official
+AC-JK-1967-051,jk,Jammu and Kashmir,1967,2,0,51,Gulabgarh,,1,31836,24187,76.0,2,M. A. Khan,INC,23307,F. Mohamad,JKN,880,,,,22427,92.72,Lok Dhaba (ECI),official
+AC-JK-1967-052,jk,Jammu and Kashmir,1967,2,0,52,Reasi,,1,26003,17392,66.9,3,B. L. Kohstani,INC,8417,R. K. Kaushal,BJS,7999,B. L. Suri,JKN,976,418,2.4,Lok Dhaba (ECI),official
+AC-JK-1967-053,jk,Jammu and Kashmir,1967,2,0,53,Tikri,,1,30184,18074,59.9,6,Shivcharan,BJS,8926,M. Ram,INC,7793,H. Chand,JKN,568,1133,6.27,Lok Dhaba (ECI),official
+AC-JK-1967-054,jk,Jammu and Kashmir,1967,2,0,54,Udhampur,,1,30378,18080,59.5,5,H. Raj,INC,7267,P. Ram,BJS,5993,B. Singh,IND,4201,1274,7.05,Lok Dhaba (ECI),official
+AC-JK-1967-055,jk,Jammu and Kashmir,1967,2,0,55,Ramnagar,Scheduled Castes,1,31592,17322,54.8,4,C. Lal,INC,10687,R. Dass,BJS,5017,D. Chand,DNC,1146,5670,32.73,Lok Dhaba (ECI),official
+AC-JK-1967-056,jk,Jammu and Kashmir,1967,2,0,56,Basohli,,1,27300,14657,53.7,5,M. Ram,INC,7805,U. Chand,BJS,4073,B. Dass,IND,1779,3732,25.46,Lok Dhaba (ECI),official
+AC-JK-1967-057,jk,Jammu and Kashmir,1967,2,0,57,Billawar,,1,26578,18315,68.9,4,B. Singh,INC,10711,D. Singh,BJS,6415,B. Lal,JKN,699,4296,23.46,Lok Dhaba (ECI),official
+AC-JK-1967-058,jk,Jammu and Kashmir,1967,2,0,58,Kathua,Scheduled Castes,1,30895,19722,63.8,4,P. Ram,INC,10598,K. Chand,BJS,6176,V. Parkash,JKN,2185,4422,22.42,Lok Dhaba (ECI),official
+AC-JK-1967-059,jk,Jammu and Kashmir,1967,2,0,59,Jasmargarh,,1,34169,25903,75.8,4,G. L. Dogra,INC,14823,B. Singh,BJS,10162,C. L. Sharma,JKN,660,4661,17.99,Lok Dhaba (ECI),official
+AC-JK-1967-060,jk,Jammu and Kashmir,1967,2,0,60,Samba,Scheduled Castes,1,25722,17917,69.7,4,P. Nand,INC,8349,G. Chand,BJS,5156,P. Singh,DNC,2969,3193,17.82,Lok Dhaba (ECI),official
+AC-JK-1967-061,jk,Jammu and Kashmir,1967,2,0,61,Ramgarh,,1,26799,18601,69.4,5,D. Nath,INC,9789,D. Dass,BJS,4525,G. Lal,DNC,2852,5264,28.3,Lok Dhaba (ECI),official
+AC-JK-1967-062,jk,Jammu and Kashmir,1967,2,0,62,Bishnah,Scheduled Castes,1,25780,19955,77.4,4,B. C. Ram,INC,11037,S. Dass,BJS,3832,M. N. Singh,DNC,2641,7205,36.11,Lok Dhaba (ECI),official
+AC-JK-1967-063,jk,Jammu and Kashmir,1967,2,0,63,Ranbirsinghpura,,1,23904,17053,71.3,8,K. Singh,INC,8525,J. Raj,JKN,4985,B. Singh,BJS,1148,3540,20.76,Lok Dhaba (ECI),official
+AC-JK-1967-064,jk,Jammu and Kashmir,1967,2,0,64,Jandrah Gharota,,1,21891,13915,63.6,5,R. Singh,INC,8304,R. Singh,BJS,3685,R. Singh,JKN,964,4619,33.19,Lok Dhaba (ECI),official
+AC-JK-1967-065,jk,Jammu and Kashmir,1967,2,0,65,Marh,Scheduled Castes,1,18445,13196,71.5,4,G. Mal,INC,5393,N. Mal,BJS,4357,M. Ram,JKN,2953,1036,7.85,Lok Dhaba (ECI),official
+AC-JK-1967-066,jk,Jammu and Kashmir,1967,2,0,66,Jammu Cantonment,,1,26766,19581,73.2,5,P. T. Dutta,INC,10692,R. Singh,JKN,4945,A. Nath,BJS,2757,5747,29.35,Lok Dhaba (ECI),official
+AC-JK-1967-067,jk,Jammu and Kashmir,1967,2,0,67,Jammu South,,1,28821,19267,66.8,5,R. Nath,BJS,10590,R. Nath,INC,6832,S. R. Sudhir,JKN,1290,3758,19.5,Lok Dhaba (ECI),official
+AC-JK-1967-068,jk,Jammu and Kashmir,1967,2,0,68,Jammu North,,1,26085,17188,65.9,5,P. Nath,BJS,10262,B. Ram,INC,5938,J. Nath,IND,434,4324,25.16,Lok Dhaba (ECI),official
+AC-JK-1967-069,jk,Jammu and Kashmir,1967,2,0,69,Akhnoor,,1,24417,18640,76.3,6,D. Pal,INC,11267,K. Lal,BJS,3322,S. Ram,IND,2327,7945,42.62,Lok Dhaba (ECI),official
+AC-JK-1967-070,jk,Jammu and Kashmir,1967,2,0,70,Chamb,,1,27110,21358,78.8,6,C. Ram,INC,9267,S. Singh,BJS,8135,D. Raj,DNC,1535,1132,5.3,Lok Dhaba (ECI),official
+AC-JK-1967-071,jk,Jammu and Kashmir,1967,2,0,71,Nowshera,,1,26836,16615,61.9,4,B. Ram,INC,6454,N. Kumar,PSP,5060,D. Nath,DNC,3441,1394,8.39,Lok Dhaba (ECI),official
+AC-JK-1967-072,jk,Jammu and Kashmir,1967,2,0,72,Darhal,,1,32341,18403,56.9,3,M. Hussain,INC,13071,R. Lal,BJS,3055,G. R. Dar,DNC,2277,10016,54.43,Lok Dhaba (ECI),official
+AC-JK-1967-073,jk,Jammu and Kashmir,1967,2,0,73,Rajouri,,1,20925,13536,64.7,4,A. Rashid,INC,7653,P. Ram,BJS,2823,L. Hussain,JKN,2193,4830,35.68,Lok Dhaba (ECI),official
+AC-JK-1967-074,jk,Jammu and Kashmir,1967,2,0,74,Mendhar,,1,39954,,,1,M. Aslam,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1967-075,jk,Jammu and Kashmir,1967,2,0,75,Poonch,,1,32284,14592,45.2,3,M. G. Mohamad,INC,10935,S. R. Nath,BJS,3145,B. Dass,DNC,512,7790,53.39,Lok Dhaba (ECI),official
+AC-JK-1967-001,jk,Jammu and Kashmir,1972,3,0,1,Karnah,,1,33250,24027,72.3,3,Mohd Yaseen Shah,IND,10310,Mohd. Yunis,INC,9652,Abdul Rahman B Dhana,IND,4065,658,2.74,Lok Dhaba (ECI),official
+AC-JK-1967-002,jk,Jammu and Kashmir,1972,3,0,2,Kupwara,,1,24583,14691,59.8,4,Ghulam Mohd. Shah,INC,10988,Mohd. Sultan Tantrey,IND,2331,Sh. Ahmad Dar,IND,1130,8657,58.93,Lok Dhaba (ECI),official
+AC-JK-1967-003,jk,Jammu and Kashmir,1972,3,0,3,Lolab,,1,28239,17689,62.6,5,Saif Ullah Bhat,INC,9424,Nabi Shah,IND,5638,Ab. Rasheed Mir,IND,1379,3786,21.4,Lok Dhaba (ECI),official
+AC-JK-1967-004,jk,Jammu and Kashmir,1972,3,0,4,Bandipora,,1,36711,23400,63.7,4,M. A. Khan,INC,14148,Mohd. Sultan Shah,JMI,6774,Gulam Mohiudin Mir,IND,2310,7374,31.51,Lok Dhaba (ECI),official
+AC-JK-1967-005,jk,Jammu and Kashmir,1972,3,0,5,Handwara,,1,32362,27474,84.9,2,Abdul Gani Lone,INC,24291,Sharif Ud Din,IND,3183,,,,21108,76.83,Lok Dhaba (ECI),official
+AC-JK-1967-006,jk,Jammu and Kashmir,1972,3,0,6,Harl,,1,35426,21692,61.2,4,Abdul Gani Mir,INC,12474,Syed Alishah Jeelani,JMI,4511,Gulam Qadir Masala,IND,4310,7963,36.71,Lok Dhaba (ECI),official
+AC-JK-1967-007,jk,Jammu and Kashmir,1972,3,0,7,Rafiabad,,1,32550,21050,64.7,2,Mohd. Yosuf Dar,INC,12971,Abdul Ahmad Mir,IND,8079,,,,4892,23.24,Lok Dhaba (ECI),official
+AC-JK-1967-008,jk,Jammu and Kashmir,1972,3,0,8,Baramulla,,1,35437,17211,48.6,6,Mohd. Macbool Mahjoo,INC,7809,Abdul Hamid Khan,IND,5517,Abdul Hamid Kakroo,IND,1876,2292,13.32,Lok Dhaba (ECI),official
+AC-JK-1967-009,jk,Jammu and Kashmir,1972,3,0,9,Sopore,,1,30570,18882,61.8,2,Syed Ali Shah Gilani,JMI,11396,Gulam Nabi Mircha,INC,7486,,,,3910,20.71,Lok Dhaba (ECI),official
+AC-JK-1967-010,jk,Jammu and Kashmir,1972,3,0,10,Pattan,,1,29864,19542,65.4,3,Gulam Qadir Bhdar,INC,15002,Yousuf Shah,IND,2508,Basir Ahmad,IND,2032,12494,63.93,Lok Dhaba (ECI),official
+AC-JK-1967-011,jk,Jammu and Kashmir,1972,3,0,11,Sonawari,,1,39151,29494,75.3,3,Abdul Aziz Parray,INC,25121,Abdul Khaliq Parray,JMI,2819,Ghulam Mohd. Bhat,IND,1554,22302,75.62,Lok Dhaba (ECI),official
+AC-JK-1967-012,jk,Jammu and Kashmir,1972,3,0,12,Gulmarg,,1,30467,17651,57.9,9,Surinder Singh,INC,8987,Mirza Ghulam Ahmad Beg,IND,3502,Mohamad Akbar,IND,1735,5485,31.07,Lok Dhaba (ECI),official
+AC-JK-1967-013,jk,Jammu and Kashmir,1972,3,0,13,Uri,,1,24259,15213,62.7,3,Mohd. Shafi,IND,9543,Mohamad Muzafar Khan,INC,4916,Raja Mohamad Afzal Khan,IND,754,4627,30.41,Lok Dhaba (ECI),official
+AC-JK-1967-014,jk,Jammu and Kashmir,1972,3,0,14,Kangan,,1,27885,20829,74.7,3,Bashir Ahmed Mian,INC,16593,Ahad Bhat,JMI,3974,Abdul Rehman Magrey,SWA,262,12619,60.58,Lok Dhaba (ECI),official
+AC-JK-1967-015,jk,Jammu and Kashmir,1972,3,0,15,Ganderbal,,1,29466,17797,60.4,5,Mohd. Maqbool Bhat,INC,11891,Ghulam Mohamad Ganai,JMI,3554,Bashir Ahmed Beg,IND,1250,8337,46.84,Lok Dhaba (ECI),official
+AC-JK-1967-016,jk,Jammu and Kashmir,1972,3,0,16,Amirakadal,,1,34187,19531,57.1,6,Zainab Begum,INC,7446,Mohammed Farooq,JMI,7374,Saif Ud Din,IND,2390,72,0.37,Lok Dhaba (ECI),official
+AC-JK-1967-017,jk,Jammu and Kashmir,1972,3,0,17,Habakadal,,1,27393,14363,52.4,12,Ghulam Mohammad Bhat,IND,5069,Tikalal,BJS,3443,Jager Nath Zutshi,INC,2637,1626,11.32,Lok Dhaba (ECI),official
+AC-JK-1967-018,jk,Jammu and Kashmir,1972,3,0,18,Tankipora,,1,26979,15166,56.2,9,Ghulam Nabi Nowsheshri,JMI,5121,Mohan Kishen Tikoo,IND,3942,Noor Mohammad,INC,3153,1179,7.77,Lok Dhaba (ECI),official
+AC-JK-1967-019,jk,Jammu and Kashmir,1972,3,0,19,Khanyar,,1,28562,15631,54.7,12,Saif Ud Din Qari,JMI,9530,Gazy Abdul Rahman,IND,2176,Gulam Ahmed Burza,INC,1246,7354,47.05,Lok Dhaba (ECI),official
+AC-JK-1967-020,jk,Jammu and Kashmir,1972,3,0,20,Safakadal,,1,33409,20366,61.0,8,Abdul Rashid Kabli,IND,8050,Mir Mukhtar Kanth,IND,5970,Ghulam Mohiuddin Salati,INC,2539,2080,10.21,Lok Dhaba (ECI),official
+AC-JK-1967-021,jk,Jammu and Kashmir,1972,3,0,21,Zadibal,,1,32724,18692,57.1,13,Salim Anwar,IND,6173,Aga Syed Afzil Jalali,IND,3491,Ali Mohmed,IND,1842,2682,14.35,Lok Dhaba (ECI),official
+AC-JK-1967-022,jk,Jammu and Kashmir,1972,3,0,22,Hazratbal,,1,35029,20868,59.6,7,Sofi Ghulam Ahamad,IND,8069,Mohd. Yehya Siddiqi,INC,7777,Ghulam Rasool Shah,IND,2541,292,1.4,Lok Dhaba (ECI),official
+AC-JK-1967-023,jk,Jammu and Kashmir,1972,3,0,23,Beerwa,,1,29509,,,1,Abdul Khaliq Mir,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1967-024,jk,Jammu and Kashmir,1972,3,0,24,Khan Sahib,,1,30831,18634,60.4,3,Ghulam Qadir War,INC,15998,Ghulam Ahamad Parry,IND,2094,Raj Nath,IND,542,13904,74.62,Lok Dhaba (ECI),official
+AC-JK-1967-025,jk,Jammu and Kashmir,1972,3,0,25,Badgam,,1,28675,17286,60.3,5,Ali Mohd. Mir,INC,8448,Agha Sayed Ali Shah Safvi,IND,5918,Mirza Gh Hassan Beg,IND,2041,2530,14.64,Lok Dhaba (ECI),official
+AC-JK-1967-026,jk,Jammu and Kashmir,1972,3,0,26,Charari Shariff,,1,26853,21642,80.6,4,Abdul Qayum,INC,16788,Abdul Rahim Rather,IND,2744,Rough Nath Bhat,IND,2054,14044,64.89,Lok Dhaba (ECI),official
+AC-JK-1967-027,jk,Jammu and Kashmir,1972,3,0,27,Chadura,,1,27119,23492,86.6,3,Ghulam Mustiffa Mir,INC,20774,Samad Dar,IND,1783,Pear Abdul Rashid Bulbul,IND,935,18991,80.84,Lok Dhaba (ECI),official
+AC-JK-1967-028,jk,Jammu and Kashmir,1972,3,0,28,Rajpura,,1,31832,21010,66.0,5,Bashir Ahmed Magrey,INC,9079,Ghulam Qadir Mir,IND,8248,Ali Mohd. Bhat,IND,1340,831,3.96,Lok Dhaba (ECI),official
+AC-JK-1967-029,jk,Jammu and Kashmir,1972,3,0,29,Pulwama,,1,28937,19576,67.7,5,Sona Ullah Dar,INC,10002,Ghulam Hassan Mir,IND,4978,Qhulam Ahmad,JMI,3692,5024,25.66,Lok Dhaba (ECI),official
+AC-JK-1967-030,jk,Jammu and Kashmir,1972,3,0,30,Pampore,,1,25894,17377,67.1,4,Gulam Hassan Mansooda,INC,9269,Pirzada Ghulam Jeelani,IND,5868,Noor Illahi,IND,1736,3401,19.57,Lok Dhaba (ECI),official
+AC-JK-1967-031,jk,Jammu and Kashmir,1972,3,0,31,Tral,,1,25078,18088,72.1,3,Ali Mohd. Naik,IND,11594,Gulam Hassan Beg,INC,4195,Hakim Ghulam Nabi,JMI,2299,7399,40.91,Lok Dhaba (ECI),official
+AC-JK-1967-032,jk,Jammu and Kashmir,1972,3,0,32,Shopian,,1,30562,19949,65.3,3,Abdul Majid Bandey,IND,8401,Haki Gulam Nabi Shah,JMI,6388,Abdul Satar Ranjoo,CPI,5160,2013,10.09,Lok Dhaba (ECI),official
+AC-JK-1967-033,jk,Jammu and Kashmir,1972,3,0,33,Norabad,,1,32332,25345,78.4,3,Abdul Aziz Zargar,INC,23815,Abdul Aziz Sheikh,IND,1454,Shamim Ahmed,IND,76,22361,88.23,Lok Dhaba (ECI),official
+AC-JK-1967-034,jk,Jammu and Kashmir,1972,3,0,34,Devsar,,1,29854,18836,63.1,3,Ghulam Hassan Parry,IND,9406,Manohar Nath Koul,INC,8055,Mohmad Afzal Malik,JMI,1375,1351,7.17,Lok Dhaba (ECI),official
+AC-JK-1967-035,jk,Jammu and Kashmir,1972,3,0,35,Kulgam,,1,32951,21046,63.9,3,Ab. Razak Mir,JMI,8137,Habibulla Lawi,IND,7094,Mohd. Yazoob Bhat,INC,5815,1043,4.96,Lok Dhaba (ECI),official
+AC-JK-1967-036,jk,Jammu and Kashmir,1972,3,0,36,Nandi,,1,30441,18332,60.2,5,Ali Mohd. Dar,JMI,7201,Ghulam Hassan Rathir,INC,4773,Abdul Salam Jeeline,IND,3513,2428,13.24,Lok Dhaba (ECI),official
+AC-JK-1967-037,jk,Jammu and Kashmir,1972,3,0,37,Pahalgam,,1,26957,21148,78.5,2,Makhan Lal Fotedar,INC,16628,Hami Ullah,IND,4520,,,,12108,57.25,Lok Dhaba (ECI),official
+AC-JK-1967-038,jk,Jammu and Kashmir,1972,3,0,38,Bij Behara,,1,28879,19585,67.8,2,Saif Ud Din Dar,INC,14300,Mohd Sultan,JMI,5285,,,,9015,46.03,Lok Dhaba (ECI),official
+AC-JK-1967-039,jk,Jammu and Kashmir,1972,3,0,39,Anantnag,,1,27176,21955,80.8,6,Shamsuddin,INC,7401,Piary Lal Handoo,IND,5383,Gulab Hasan Naib,IND,4944,2018,9.19,Lok Dhaba (ECI),official
+AC-JK-1967-040,jk,Jammu and Kashmir,1972,3,0,40,Kothar,,1,27324,21106,77.2,2,Mohd Ashraf Khan,INC,14901,Mohd Maqubool Dar,IND,6205,,,,8696,41.2,Lok Dhaba (ECI),official
+AC-JK-1967-041,jk,Jammu and Kashmir,1972,3,0,41,Verinag,,1,26945,,,1,Syed Mir Qasim,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1967-042,jk,Jammu and Kashmir,1972,3,0,42,Naubug,,1,26731,,,1,Pir Husan Qasim,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1967-043,jk,Jammu and Kashmir,1972,3,0,43,Leh,,1,29571,22333,75.5,3,Sonam Wangyal,INC,11041,Koushok Tokdan,IND,10670,Nurbo Gyilchan,IND,622,371,1.66,Lok Dhaba (ECI),official
+AC-JK-1967-044,jk,Jammu and Kashmir,1972,3,0,44,Kargil,,1,34099,,,1,Kachoo Mohd Ali Khan,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1967-045,jk,Jammu and Kashmir,1972,3,0,45,Kishtwar,,1,28347,15342,54.1,4,Pir Nizam Ud Din,INC,9283,Ghulam Hussain Arman,IND,3796,Jia Lal Shan,BJS,2054,5487,35.76,Lok Dhaba (ECI),official
+AC-JK-1967-046,jk,Jammu and Kashmir,1972,3,0,46,Inderwal,,1,28088,12107,43.1,3,Kh. Abdul Gani Goni,INC,9721,Abdul Rashid,JMI,1412,Badri Nath,BJS,974,8309,68.63,Lok Dhaba (ECI),official
+AC-JK-1967-047,jk,Jammu and Kashmir,1972,3,0,47,Bhaderwah,Scheduled Castes,1,27738,9366,33.8,4,Bodh Raj,INC,6114,Narain Dass,BJS,2885,Lal Chand,NCO,190,3229,34.48,Lok Dhaba (ECI),official
+AC-JK-1967-048,jk,Jammu and Kashmir,1972,3,0,48,Doda,,1,26750,12121,45.3,6,Hans Raj Dogra,INC,4833,Ghulam Qadir,IND,3857,Saadullah,JMI,1578,976,8.05,Lok Dhaba (ECI),official
+AC-JK-1967-049,jk,Jammu and Kashmir,1972,3,0,49,Ramban,,1,26575,13050,49.1,3,Mohd. Akhtar Nizami,INC,7870,Labu Ram,BJS,2692,Jagdev Singh,IND,2488,5178,39.68,Lok Dhaba (ECI),official
+AC-JK-1967-050,jk,Jammu and Kashmir,1972,3,0,50,Banihal,,1,25837,,,1,Hajra Begum,INC,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1967-051,jk,Jammu and Kashmir,1972,3,0,51,Gulabgarh,,1,35818,25081,70.0,3,Mohd Ayub Khan,INC,22638,Abdul Guani,IND,2213,Noor Ud Din Kalana,IND,230,20425,81.44,Lok Dhaba (ECI),official
+AC-JK-1967-052,jk,Jammu and Kashmir,1972,3,0,52,Reasi,,1,28040,19145,68.3,3,Rishi Kumar Koushal,BJS,10480,L. D. Thakar,INC,8050,Raghunath Dass,IND,615,2430,12.69,Lok Dhaba (ECI),official
+AC-JK-1967-053,jk,Jammu and Kashmir,1972,3,0,53,Tikri,,1,32205,18823,58.5,6,Nirmal Devi,INC,11929,Shiv Charan,BJS,5488,Rangil Singh,NCO,615,6441,34.22,Lok Dhaba (ECI),official
+AC-JK-1967-054,jk,Jammu and Kashmir,1972,3,0,54,Udhampur,,1,33369,20372,61.0,6,Dev Datt,INC,12111,Paras Ram,BJS,7107,Jeewan Lal,NCO,499,5004,24.56,Lok Dhaba (ECI),official
+AC-JK-1967-055,jk,Jammu and Kashmir,1972,3,0,55,Ramnagar,Scheduled Castes,1,34228,17108,50.0,4,Chandu Lal,INC,10963,Amar Nath,BJS,5442,Chhunku Ram,IND,426,5521,32.27,Lok Dhaba (ECI),official
+AC-JK-1967-056,jk,Jammu and Kashmir,1972,3,0,56,Basohli,,1,29616,16804,56.7,4,Mangat Ram,INC,9482,Baldev Singh,BJS,5871,Major Durga Dass,IND,1290,3611,21.49,Lok Dhaba (ECI),official
+AC-JK-1967-057,jk,Jammu and Kashmir,1972,3,0,57,Billawar,,1,31158,19845,63.7,7,Randhir Singh,INC,9575,Dhian Singh,BJS,8554,Ram Dass,NCO,586,1021,5.14,Lok Dhaba (ECI),official
+AC-JK-1967-058,jk,Jammu and Kashmir,1972,3,0,58,Kathua,Scheduled Castes,1,31155,20694,66.4,2,Panjaboo Ram Alias Singh,INC,11539,Ved Prakash,IND,9155,,,,2384,11.52,Lok Dhaba (ECI),official
+AC-JK-1967-059,jk,Jammu and Kashmir,1972,3,0,59,Jasmergarh,,1,38875,27723,71.3,4,Girdhari Lal Dogra,INC,14581,Baldev Singh,BJS,10248,Durga Dass,IND,2242,4333,15.63,Lok Dhaba (ECI),official
+AC-JK-1967-060,jk,Jammu and Kashmir,1972,3,0,60,Samba,Scheduled Castes,1,30352,17664,58.2,3,Gouri Shankar,INC,9700,Gian Chand,BJS,5882,Munshi Ram,IND,2082,3818,21.61,Lok Dhaba (ECI),official
+AC-JK-1967-061,jk,Jammu and Kashmir,1972,3,0,61,Ramgarh,,1,30974,19620,63.3,4,Baldev Sharma,INC,11849,Jagdish Rai,BJS,6091,Ramail Singh,IND,1455,5758,29.35,Lok Dhaba (ECI),official
+AC-JK-1967-062,jk,Jammu and Kashmir,1972,3,0,62,Bishnah,Scheduled Castes,1,32054,23394,73.0,6,Parma Nand,INC,14971,Shiv Ram,BJS,6489,Behari Lal,IND,625,8482,36.26,Lok Dhaba (ECI),official
+AC-JK-1967-063,jk,Jammu and Kashmir,1972,3,0,63,Ranbirsinghpura,,1,28535,22456,78.7,8,Rangil Singh,INC,13577,Sain Dass,IND,5206,Baldev Singh Chib,IND,1772,8371,37.28,Lok Dhaba (ECI),official
+AC-JK-1967-064,jk,Jammu and Kashmir,1972,3,0,64,Jandrah Gharota,,1,25033,16171,64.6,3,Shanta Bharti,INC,10172,Rajinder Singh,BJS,3903,Ranjit Singh,IND,2096,6269,38.77,Lok Dhaba (ECI),official
+AC-JK-1967-065,jk,Jammu and Kashmir,1972,3,0,65,Marh,Scheduled Castes,1,21863,14397,65.8,3,Sushil Kumar,INC,7406,Tulsi Ram,BJS,4201,Milkhi Ram,IND,2790,3205,22.26,Lok Dhaba (ECI),official
+AC-JK-1967-066,jk,Jammu and Kashmir,1972,3,0,66,Jammu Cantonment,,1,32249,21607,67.0,8,Trilochan Dutta,INC,11905,Ram Lal,IND,2905,Bachan Singh Panchhi,IND,2757,9000,41.65,Lok Dhaba (ECI),official
+AC-JK-1967-067,jk,Jammu and Kashmir,1972,3,0,67,Jammu South,,1,31133,21175,68.0,16,Chamanlal,BJS,10892,Amrit Kumar Malhotra,INC,7873,Hussan Ara,IND,534,3019,14.26,Lok Dhaba (ECI),official
+AC-JK-1967-068,jk,Jammu and Kashmir,1972,3,0,68,Jammu North,,1,32096,20654,64.3,7,Abdul Rehman,BJS,12439,Nilam Ber Dev Sharma,INC,7590,Shiv Kumar,IND,238,4849,23.48,Lok Dhaba (ECI),official
+AC-JK-1967-069,jk,Jammu and Kashmir,1972,3,0,69,Akhnoor,,1,28635,21815,76.2,4,Dharm Paul,INC,16364,Bakshi Thakur Das,BJS,3577,Hari Chand,IND,1020,12787,58.62,Lok Dhaba (ECI),official
+AC-JK-1967-070,jk,Jammu and Kashmir,1972,3,0,70,Chamb,,1,29641,22411,75.6,8,Diwakar Singh,INC,12495,Ram Nath,BJS,5558,Bodh Raj,IND,2999,6937,30.95,Lok Dhaba (ECI),official
+AC-JK-1967-071,jk,Jammu and Kashmir,1972,3,0,71,Nowshera,,1,31539,19445,61.6,4,Beli Ram,INC,8563,Nand Kumar,IND,8512,Sat Pal,BJS,1570,51,0.26,Lok Dhaba (ECI),official
+AC-JK-1967-072,jk,Jammu and Kashmir,1972,3,0,72,Darhal,,1,40231,26291,65.3,4,Abdul Rashid,INC,16848,Gulzar Ahmed,IND,8073,Kuldip Raj,BJS,1237,8775,33.38,Lok Dhaba (ECI),official
+AC-JK-1967-073,jk,Jammu and Kashmir,1972,3,0,73,Rajouri,,1,31759,16659,52.5,4,Talid Hussain,INC,14159,Roop Lal,BJS,1835,Gulzar Ahmed,IND,457,12324,73.98,Lok Dhaba (ECI),official
+AC-JK-1967-074,jk,Jammu and Kashmir,1972,3,0,74,Mendhar,,1,50008,32748,65.5,2,Choudhry Mohd. Aslam,INC,22094,Mohd Sayeed Beig,IND,10654,,,,11440,34.93,Lok Dhaba (ECI),official
+AC-JK-1967-075,jk,Jammu and Kashmir,1972,3,0,75,Poonch,,1,36997,16919,45.7,5,Mir Ghulam Mohd,INC,10706,Ghulam Ahmed,IND,3117,Mohan Singh,IND,1916,7589,44.85,Lok Dhaba (ECI),official
+AC-JK-1977-001,jk,Jammu and Kashmir,1977,7,0,1,Karnah,,1,41360,26684,64.5,4,Ghulam Qadir Mir,JKN,12357,Mohd. Yunus,INC,7641,Ghulam Rasool Malik,JNP,5868,4716,17.67,Lok Dhaba (ECI),official
+AC-JK-1977-002,jk,Jammu and Kashmir,1977,7,0,2,Handwara,,1,40387,32869,81.4,4,Abdul Gani Lone,JNP,17021,Sharif Ud Din,JKN,14702,Sheikh Abdul Rahman,IND,575,2319,7.06,Lok Dhaba (ECI),official
+AC-JK-1977-003,jk,Jammu and Kashmir,1977,7,0,3,Langet,,1,33645,23934,71.1,6,Mohammad Sultan Ganai,JKN,11976,Abdul Gani Mir,IND,3657,Ghulam Rasool,JMI,2978,8319,34.76,Lok Dhaba (ECI),official
+AC-JK-1977-004,jk,Jammu and Kashmir,1977,7,0,4,Kupwara,,1,40324,24430,60.6,6,Assad Ullah Shah,JKN,13780,Ghulam Nabi,JNP,4834,Ashraf Sahrai,JMI,2711,8946,36.62,Lok Dhaba (ECI),official
+AC-JK-1977-005,jk,Jammu and Kashmir,1977,7,0,5,Bandipora,,1,39637,25419,64.1,6,Mohamad Khalil,JKN,18032,Mohamad Anwar Khan,INC,2299,Nizam - Ul - Din,JNP,2240,15733,61.89,Lok Dhaba (ECI),official
+AC-JK-1977-006,jk,Jammu and Kashmir,1977,7,0,6,Sonawari,,1,38570,30997,80.4,2,Abdul Aziz Parry,JKN,21074,"Mohd, Akbar Lon",JNP,9923,,,,11151,35.97,Lok Dhaba (ECI),official
+AC-JK-1977-007,jk,Jammu and Kashmir,1977,7,0,7,Pattan,,1,34370,29148,84.8,3,Abdul Rashid Shaheen,JKN,15738,Molvlftikhar Hussain Ansari,JNP,12734,Ghulam Qadir Bedar,INC,676,3004,10.31,Lok Dhaba (ECI),official
+AC-JK-1977-008,jk,Jammu and Kashmir,1977,7,0,8,Gulmarg,,1,51007,19976,39.2,4,Mohmad Akbar Lone,JKN,15700,Mirza Ghulam Ahamad Beg,JNP,2334,Ghulam Ahmad Lone,INC,1524,13366,66.91,Lok Dhaba (ECI),official
+AC-JK-1977-009,jk,Jammu and Kashmir,1977,7,0,9,Sangrama,,1,27262,19251,70.6,4,Ghulam Rasool,JKN,13609,Sharif Ud Din,JNP,2106,Gulam Hassan Ganai,INC,2020,11503,59.75,Lok Dhaba (ECI),official
+AC-JK-1977-010,jk,Jammu and Kashmir,1977,7,0,10,Sopore,,1,40609,34019,83.8,4,Syed Ali Shah Geelani,JMI,16717,Hakeem Habibullah,JKN,16684,Abdul Khaliq Tak,IND,456,33,0.1,Lok Dhaba (ECI),official
+AC-JK-1977-011,jk,Jammu and Kashmir,1977,7,0,11,Refibad,,1,31192,21447,68.8,4,Mohammad Dillawar Mir,JKN,14696,Ghulam Rasool Kar,INC,3517,Ghulam Mustafa,JNP,2881,11179,52.12,Lok Dhaba (ECI),official
+AC-JK-1977-012,jk,Jammu and Kashmir,1977,7,0,12,Baramulla,,1,32149,20684,64.3,7,Ghulam Ud Din Shah,JKN,11509,Ghulam Meha Safi,JMI,4472,Abdul Hamid Kakroo,JNP,3632,7037,34.02,Lok Dhaba (ECI),official
+AC-JK-1977-013,jk,Jammu and Kashmir,1977,7,0,13,Uri,,1,27412,18184,66.3,4,Mohd. Shafi,JKN,11921,Mohd. Mazaffar Khan,INC,3309,Ghulam Mohi Ud Din Wani,JNP,2695,8612,47.36,Lok Dhaba (ECI),official
+AC-JK-1977-014,jk,Jammu and Kashmir,1977,7,0,14,Kangan,,1,32623,23898,73.3,2,Bashir Ahmad,JKN,20808,Mohd. Afzi,JNP,3090,,,,17718,74.14,Lok Dhaba (ECI),official
+AC-JK-1977-015,jk,Jammu and Kashmir,1977,7,0,15,Ganderbal,,1,35118,29671,84.5,2,Sheikh Mohammad Abdullah,JKN,26162,Ali Mohamd Taria,IND,3509,,,,22653,76.35,Lok Dhaba (ECI),official
+AC-JK-1977-016,jk,Jammu and Kashmir,1977,7,0,16,Hazaratbal,,1,35617,28527,80.1,4,Hissa Ud Din,JKN,23032,Mohd Iliyas,JNP,5081,Mohd. Yehya Sidiqi,IND,346,17951,62.93,Lok Dhaba (ECI),official
+AC-JK-1977-017,jk,Jammu and Kashmir,1977,7,0,17,Amirakadal,,1,34644,25138,72.6,3,Gulam Mohi Ud Din Shah,JKN,14515,Gulam Mohi U Din Wani (karra),JNP,10340,Gulam Mohamad Bhat,IND,283,4175,16.61,Lok Dhaba (ECI),official
+AC-JK-1977-018,jk,Jammu and Kashmir,1977,7,0,18,Habakadal,,1,49722,34415,69.2,7,Ghulam Mohammad Butt,JKN,16356,Jag Mohini,JNP,14084,Tika Lal Taploo,IND,2990,2272,6.6,Lok Dhaba (ECI),official
+AC-JK-1977-019,jk,Jammu and Kashmir,1977,7,0,19,Zainakadal,,1,45128,37890,84.0,2,Molvi Mohd. Yasin Hamdani,JKN,23414,Sheikh Ali Mohammad,JNP,14476,,,,8938,23.59,Lok Dhaba (ECI),official
+AC-JK-1977-020,jk,Jammu and Kashmir,1977,7,0,20,Idgah,,1,43541,34553,79.4,2,Abdul Rashid Kabli,JNP,18255,Ghulam Rasool Rashi,JKN,16298,,,,1957,5.66,Lok Dhaba (ECI),official
+AC-JK-1977-021,jk,Jammu and Kashmir,1977,7,0,21,Zadibal,,1,56400,45392,80.5,3,Ghulam Ahmad Shunthoo,JKN,23401,Salin Anwar Dhar,JNP,21522,Ghulam Nabi Nowshehri,JMI,469,1879,4.14,Lok Dhaba (ECI),official
+AC-JK-1977-022,jk,Jammu and Kashmir,1977,7,0,22,Nagin,,1,29490,22527,76.4,4,Abdus Samad Teli,JKN,13856,Ghulam Mohmmad Bavan,JNP,8397,Malik Ghulam Mohammd,INC,220,5459,24.23,Lok Dhaba (ECI),official
+AC-JK-1977-023,jk,Jammu and Kashmir,1977,7,0,23,Beerwah,,1,35225,24563,69.7,4,Ahmad Saeed,JKN,14918,Syed Ali Shah,JNP,7737,Mohd. Sarafraz Khan,INC,1473,7181,29.24,Lok Dhaba (ECI),official
+AC-JK-1977-024,jk,Jammu and Kashmir,1977,7,0,24,Khan Sahib,,1,34359,21163,61.6,4,Hakim Mohammed Yasin Shah,JKN,15647,Ghulam Qadir War,JNP,3814,Abdul Q\ayum Shah,IND,1035,11833,55.91,Lok Dhaba (ECI),official
+AC-JK-1977-025,jk,Jammu and Kashmir,1977,7,0,25,Badgam,,1,35587,28744,80.8,4,Ghulam Hussain Geelani,JKN,14324,Agha Sayeed Hassan,JNP,11799,Mohamed Yousuf Shah,JMI,1761,2525,8.78,Lok Dhaba (ECI),official
+AC-JK-1977-026,jk,Jammu and Kashmir,1977,7,0,26,Chadura,,1,29306,20203,68.9,5,Abdul Samad Mir,JKN,13103,Mir Ghulam Mustafa,INC,4699,Syed Farooq Anderabi,JNP,1389,8404,41.6,Lok Dhaba (ECI),official
+AC-JK-1977-027,jk,Jammu and Kashmir,1977,7,0,27,Chari Sharif,,1,29668,20521,69.2,3,Abdul Rahim Rather,JKN,14766,Abdul Qayoom,INC,4764,Peerzada Ali Shah,JNP,991,10002,48.74,Lok Dhaba (ECI),official
+AC-JK-1977-028,jk,Jammu and Kashmir,1977,7,0,28,Pulwama,,1,36853,25780,70.0,5,Mohammad Ibrahim Dar,JKN,18712,Abdul Kashid Wani,JMI,2537,Mohammad Shafi Simnani,JNP,1853,16175,62.74,Lok Dhaba (ECI),official
+AC-JK-1977-029,jk,Jammu and Kashmir,1977,7,0,29,Pampore,,1,34854,27862,79.9,4,Malik Mohi Ud Din,JKN,22877,Peer Ghulam Hassan Masoodi,JNP,2409,Sanaullah Dar,IND,1798,20468,73.46,Lok Dhaba (ECI),official
+AC-JK-1977-030,jk,Jammu and Kashmir,1977,7,0,30,Tral,,1,35073,28913,82.4,4,Mohd. Subhan Bhat,JKN,13315,Ali Mohd. Naik,IND,11859,Ghulam Rasool,JMI,2685,1456,5.04,Lok Dhaba (ECI),official
+AC-JK-1977-031,jk,Jammu and Kashmir,1977,7,0,31,Wachi,,1,33533,24897,74.2,5,Ghulam Qadir Wani,JKN,16690,Bashir Ahmed Magrey,INC,3172,Mohamad Abdullah,JMI,2671,13518,54.3,Lok Dhaba (ECI),official
+AC-JK-1977-032,jk,Jammu and Kashmir,1977,7,0,32,Shopian,,1,36409,25502,70.0,7,Sheikh Modh. Mansoor,JKN,15133,Hakim Ghulam Nabi,JMI,4763,Shamim Ahmed Shamim,JNP,3217,10370,40.66,Lok Dhaba (ECI),official
+AC-JK-1977-033,jk,Jammu and Kashmir,1977,7,0,33,Noorabad,,1,30825,21115,68.5,4,Walimohd Itoo,JKN,12407,Abdul Aziz Zargar,INC,5589,Abdul Malid Matoo,JNP,2538,6818,32.29,Lok Dhaba (ECI),official
+AC-JK-1977-034,jk,Jammu and Kashmir,1977,7,0,34,Devsar,,1,32220,24888,77.2,4,Ghulam Nabi Kochak,JKN,14921,Manohar Nath,INC,4623,Mohd. Yosuf Mantoo,JNP,3286,10298,41.38,Lok Dhaba (ECI),official
+AC-JK-1977-035,jk,Jammu and Kashmir,1977,7,0,35,Kulgam,,1,28643,20718,72.3,6,Ghulam Nabi Dar,JKN,8833,Abdul Razak Mir,JMI,6403,Mohammad Yaqub Baht,JNP,2944,2430,11.73,Lok Dhaba (ECI),official
+AC-JK-1977-036,jk,Jammu and Kashmir,1977,7,0,36,Homshalibug,,1,28727,22827,79.5,4,Abdul Salam Deva,JKN,12959,Ali Mohd. Dar,JMI,5897,Abdul Rahman Dar,INC,2104,7062,30.94,Lok Dhaba (ECI),official
+AC-JK-1977-037,jk,Jammu and Kashmir,1977,7,0,37,Pahalgam,,1,29839,21467,71.9,3,Piyaree Lal Handoo,JKN,14764,Ghulam Rasool Kochah,JNP,4283,Mohammed Tahir,INC,2420,10481,48.82,Lok Dhaba (ECI),official
+AC-JK-1977-038,jk,Jammu and Kashmir,1977,7,0,38,Bijbehara,,1,31048,25124,80.9,3,Agdul Gani Shah,JKN,16059,Mufti Mohamad Sayeed,INC,8081,Ali Mohd. Majid,JNP,984,7978,31.75,Lok Dhaba (ECI),official
+AC-JK-1977-039,jk,Jammu and Kashmir,1977,7,0,39,Anantnag,,1,29061,25176,86.6,2,Mirza Mohd Afzal Beg,JKN,15893,Sheikh Abdul Majid,JNP,9283,,,,6610,26.26,Lok Dhaba (ECI),official
+AC-JK-1977-040,jk,Jammu and Kashmir,1977,7,0,40,Shawngas,,1,30085,22173,73.7,4,Mohd. Ashraf Khan,JKN,15568,Mohamad Maqbool,INC,4162,Abdul Rashid Dar,JNP,2185,11406,51.44,Lok Dhaba (ECI),official
+AC-JK-1977-041,jk,Jammu and Kashmir,1977,7,0,41,Kokernag,,1,32202,22672,70.4,3,Malik Ghulam Ud Din,JKN,14854,Peer Hissam Ud Din,INC,5339,Chaudri Mohd Shafi,JNP,2479,9515,41.97,Lok Dhaba (ECI),official
+AC-JK-1977-042,jk,Jammu and Kashmir,1977,7,0,42,Doru,,1,29739,21029,70.7,4,Haji Abdul Gani Khan,JKN,10817,Sneer Aki Boda,INC,5472,Abdul Samad Rak,JNP,3248,5345,25.42,Lok Dhaba (ECI),official
+AC-JK-1977-043,jk,Jammu and Kashmir,1977,7,0,43,Leh,,1,31310,19186,61.3,2,Sonam Narboo,INC,11736,Soham Gyaltsan,JNP,7450,,,,4286,22.34,Lok Dhaba (ECI),official
+AC-JK-1977-044,jk,Jammu and Kashmir,1977,7,0,44,Kargil,,1,35327,24897,70.5,3,Munshi Habibullah,JKN,13549,Kacho Mohmad Ali,INC,11021,Chnereng Motup,IND,327,2528,10.15,Lok Dhaba (ECI),official
+AC-JK-1977-045,jk,Jammu and Kashmir,1977,7,0,45,Kishtwar,,1,29192,14399,49.3,9,Bashir Ahmed Kichloo,JKN,3910,Ghulam Hussain Arman,JNP,3385,Manmohan Pargal,IND,1797,525,3.65,Lok Dhaba (ECI),official
+AC-JK-1977-046,jk,Jammu and Kashmir,1977,7,0,46,Inderwal,,1,33124,11934,36.0,12,Ghulam Mohd Sheikh,JKN,5296,Abdul Ghani Goni,JNP,2530,Ghulam Hussain,IND,1373,2766,23.18,Lok Dhaba (ECI),official
+AC-JK-1977-047,jk,Jammu and Kashmir,1977,7,0,47,Bhadarwah,Scheduled Castes,1,31213,11072,35.5,7,Narain Dass,JNP,4535,Thakur Dass,JKN,3745,Hari Lal,INC,1359,790,7.14,Lok Dhaba (ECI),official
+AC-JK-1977-048,jk,Jammu and Kashmir,1977,7,0,48,Doda,,1,29026,13691,47.2,8,Gulam Qadir Wani,JNP,5342,Atta Ullah Soharawardy,JKN,4384,Mohd. Akbar Kichloo,INC,1202,958,7.0,Lok Dhaba (ECI),official
+AC-JK-1977-049,jk,Jammu and Kashmir,1977,7,0,49,Ramban,,1,27139,12124,44.7,8,Prem Nath,JKN,3472,Labhu Ram,IND,3035,Jagdev Singh,JNP,2967,437,3.6,Lok Dhaba (ECI),official
+AC-JK-1977-050,jk,Jammu and Kashmir,1977,7,0,50,Banihal,,1,28419,14393,50.6,8,Molvi Abdul Rashid,JKN,7460,Modh. Akthar Nizami,INC,3290,Sanaullah,JNP,2279,4170,28.97,Lok Dhaba (ECI),official
+AC-JK-1977-051,jk,Jammu and Kashmir,1977,7,0,51,Gulabgarh,,1,32279,15002,46.5,5,Haji Buland Khan,JKN,8723,Mohd. Ayub Khan,INC,3203,Abdul Gnani Bhutt,JNP,2050,5520,36.8,Lok Dhaba (ECI),official
+AC-JK-1977-052,jk,Jammu and Kashmir,1977,7,0,52,Reasi,,1,34828,18794,54.0,8,Rishi Kumar Kaushal,JNP,9931,Raghunath Das,JKN,2699,Ranjit Singh,IND,2583,7232,38.48,Lok Dhaba (ECI),official
+AC-JK-1977-053,jk,Jammu and Kashmir,1977,7,0,53,Udhampur,,1,40375,21213,52.5,9,Shiv Charan,IND,9363,Faqir Chand,INC,8763,Sadhu Ram,JKN,1198,600,2.83,Lok Dhaba (ECI),official
+AC-JK-1977-054,jk,Jammu and Kashmir,1977,7,0,54,Chenani Ghordi,,1,33477,14636,43.7,12,Bhim Singh,INC,7674,Ishar Dass,JNP,4005,Chuni Lal,JKN,1755,3669,25.07,Lok Dhaba (ECI),official
+AC-JK-1977-055,jk,Jammu and Kashmir,1977,7,0,55,Ramnagar,Scheduled Castes,1,36787,13724,37.3,3,Prithvi Chand,JNP,7300,Ram Dass,INC,4071,Charan Dass,JKN,2353,3229,23.53,Lok Dhaba (ECI),official
+AC-JK-1977-056,jk,Jammu and Kashmir,1977,7,0,56,Samba,,1,40884,24792,60.6,14,Dhayan Singh,IND,6349,Harbans Singh,INC,4728,Rawel Singh,JKN,3453,1621,6.54,Lok Dhaba (ECI),official
+AC-JK-1977-057,jk,Jammu and Kashmir,1977,7,0,57,Bari Brahminan,Scheduled Castes,1,35352,20720,58.6,8,Gurbachan Kumari,JNP,8124,Gouri Shankar,INC,7521,Inder Lal,JKN,2019,603,2.91,Lok Dhaba (ECI),official
+AC-JK-1977-058,jk,Jammu and Kashmir,1977,7,0,58,Bishna,Scheduled Castes,1,35679,21870,61.3,7,Parma Nand,INC,9441,Ram Chand,JNP,7357,Sain Dass,JKN,2476,2084,9.53,Lok Dhaba (ECI),official
+AC-JK-1977-059,jk,Jammu and Kashmir,1977,7,0,59,Ranbir Singh Pura,,1,35431,26007,73.4,7,Janak Raj,INC,12603,Rangil Singh,JNP,7166,Chuni Lal,IND,3298,5437,20.91,Lok Dhaba (ECI),official
+AC-JK-1977-060,jk,Jammu and Kashmir,1977,7,0,60,Jammu Cantonment,,1,36083,19578,54.3,13,Parduman Singh,INC,5600,Ved Bhasin,JNP,5426,Onkar Seth,IND,3722,174,0.89,Lok Dhaba (ECI),official
+AC-JK-1977-061,jk,Jammu and Kashmir,1977,7,0,61,Jammu West,,1,37810,20006,52.9,8,Harbans Lal Bhagotra,JNP,10956,Romesh Chander,INC,7599,Rattan Lal Gupta,JKN,684,3357,16.78,Lok Dhaba (ECI),official
+AC-JK-1977-062,jk,Jammu and Kashmir,1977,7,0,62,Jammu East,,1,40693,21333,52.4,13,Ram Nath Bhalgotra,JNP,13179,Amrit Kumar Malhotra,INC,5141,Subash Dutta,IND,754,8038,37.68,Lok Dhaba (ECI),official
+AC-JK-1977-063,jk,Jammu and Kashmir,1977,7,0,63,Jandrah Gharota,,1,37477,22454,59.9,6,Dhan Raj,JNP,8550,Ranjit Singh,INC,6112,Choudhary Nurul Din Karatia,JKN,3450,2438,10.86,Lok Dhaba (ECI),official
+AC-JK-1977-064,jk,Jammu and Kashmir,1977,7,0,64,Marh,Scheduled Castes,1,31393,16771,53.4,7,Tulsi Ram,JNP,5527,Sushil Kumar,INC,4553,Milkhi Ram,JKN,4155,974,5.81,Lok Dhaba (ECI),official
+AC-JK-1977-065,jk,Jammu and Kashmir,1977,7,0,65,Akhnoor,,1,33101,22924,69.2,5,Dharam Pal,INC,8635,Gobind Ram,IND,4517,Dewan Chand,JNP,4342,4118,17.96,Lok Dhaba (ECI),official
+AC-JK-1977-066,jk,Jammu and Kashmir,1977,7,0,66,Chhamb,,1,33170,24279,73.2,7,Ram Nath,IND,9352,Dewan Singh,INC,4106,Bodh Raj,JKN,3904,5246,21.61,Lok Dhaba (ECI),official
+AC-JK-1977-067,jk,Jammu and Kashmir,1977,7,0,67,Basohli,,1,36244,16118,44.5,9,Mangat Ram,INC,4829,Uttam Chand,IND,3885,Surinder Kumar,JKN,2459,944,5.86,Lok Dhaba (ECI),official
+AC-JK-1977-068,jk,Jammu and Kashmir,1977,7,0,68,Bhillawar,,1,40069,21413,53.4,5,Dhian Singh,JNP,12328,Thakur Randhir Singh,INC,6258,Kashmir Singh,JKN,2180,6070,28.35,Lok Dhaba (ECI),official
+AC-JK-1977-069,jk,Jammu and Kashmir,1977,7,0,69,Kathua,Scheduled Castes,1,37300,22319,59.8,3,Dhain Chand,JNP,10022,Punjabu Ram Alias Punjab Singh,INC,9023,Ved Parkash,JKN,3274,999,4.48,Lok Dhaba (ECI),official
+AC-JK-1977-070,jk,Jammu and Kashmir,1977,7,0,70,Hiranagar,,1,39483,27035,68.5,6,Girdhari Lal Dogra,INC,13623,Rattan Lal,JNP,9912,Major Piar Singh,JKN,1653,3711,13.73,Lok Dhaba (ECI),official
+AC-JK-1977-071,jk,Jammu and Kashmir,1977,7,0,71,Nowshera,,1,43048,25357,58.9,5,Beli Ram,INC,7832,Rattan Singh,IND,7416,Tilak Raj,JNP,6077,416,1.64,Lok Dhaba (ECI),official
+AC-JK-1977-072,jk,Jammu and Kashmir,1977,7,0,72,Darhal,,1,42982,19732,45.9,4,Mohd. Hussain,JKN,11433,Abdul Rashid,INC,4717,Nulzar Ahmad,JNP,2629,6716,34.04,Lok Dhaba (ECI),official
+AC-JK-1977-073,jk,Jammu and Kashmir,1977,7,0,73,Rajouri,,1,40291,23489,58.3,5,Talib Hussain,INC,9390,Mohd. Sharif,JKN,7365,Mohd. Aslam,IND,4969,2025,8.62,Lok Dhaba (ECI),official
+AC-JK-1977-074,jk,Jammu and Kashmir,1977,7,0,74,Suran,,1,32764,22167,67.7,5,Mohd. Aslam,INC,11608,Mohd. Syed Beg,JKN,9346,Mushtaq Ahmed Shah,JNP,922,2262,10.2,Lok Dhaba (ECI),official
+AC-JK-1977-075,jk,Jammu and Kashmir,1977,7,0,75,Mendhar,,1,33070,21177,64.0,4,Rafiq Hissain Khan,IND,6556,Mohd. Sadiq,JKN,6479,Shah Mohd.,INC,6148,77,0.36,Lok Dhaba (ECI),official
+AC-JK-1977-076,jk,Jammu and Kashmir,1977,7,0,76,Haveli,,1,36709,17374,47.3,5,Ghulam Ahmed,JKN,8915,Lal Hussain Mustaq,JNP,4616,Mir Ghulam Mohd.,INC,3569,4299,24.74,Lok Dhaba (ECI),official
+AC-JK-1977-043,jk,Jammu and Kashmir,1980,,1,43,Leh,,1,31310,19106,61.0,3,S. Angdoo,IND,9173,T. Targais,INC(I),5861,S. Ganbo,JKN,4072,3312,17.33,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1977-070,jk,Jammu and Kashmir,1980,,1,70,Hiranagar,,1,39483,30877,78.2,10,B. Singh,BJP,14846,R. Das,INC(I),8857,K. Chander,JKN,4439,5989,19.4,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1977-001,jk,Jammu and Kashmir,1983,5,0,1,Karnah,,1,48131,34241,71.1,9,Abdul Gani Lone,JKP,15407,Gulam Qadar Mir,JKN,12194,Mehboob Illahi,INC,2877,3213,9.38,Lok Dhaba (ECI),official
+AC-JK-1977-002,jk,Jammu and Kashmir,1983,5,0,2,Handwara,,1,52280,38641,73.9,6,Chowdry Mohmad Ramzan,JKN,17575,Abdul Gani Lone,JKP,17565,Gh. Rasool,INC,1658,10,0.03,Lok Dhaba (ECI),official
+AC-JK-1977-003,jk,Jammu and Kashmir,1983,5,0,3,Langet,,1,33947,24731,72.8,8,Abdul Ahad Wani,JKN,10954,Ghulam Nabi,JKP,4637,Ghulam Qadir Lone,JMI,3971,6317,25.54,Lok Dhaba (ECI),official
+AC-JK-1977-004,jk,Jammu and Kashmir,1983,5,0,4,Kupwara,,1,45271,27176,60.0,7,Peer Abdul Gani,JKN,13119,Abdul Haq,JKP,6046,Mohd. Ashraf Khan,JMI,3717,7073,26.03,Lok Dhaba (ECI),official
+AC-JK-1977-005,jk,Jammu and Kashmir,1983,5,0,5,Bandipora,,1,45824,34239,74.7,5,Mohd. Khalil,JKN,18253,Nizamudin Bhat,JKP,7380,Habibullah Bhat,INC,5245,10873,31.76,Lok Dhaba (ECI),official
+AC-JK-1977-006,jk,Jammu and Kashmir,1983,5,0,6,Sonawari,,1,44363,33009,74.4,4,Gh. Rasool Bahar,JKN,19245,Abdul Aziz Barray,INC,6813,Mohd. Akbar Lone,JKP,5470,12432,37.66,Lok Dhaba (ECI),official
+AC-JK-1977-007,jk,Jammu and Kashmir,1983,5,0,7,Pattan,,1,40093,29987,74.8,4,Molvi Iftikhar Hussain,INC,11761,Abdul Aziz Parrey,JKN,10904,Abdul Rashid Shaheen,IND,3713,857,2.86,Lok Dhaba (ECI),official
+AC-JK-1977-008,jk,Jammu and Kashmir,1983,5,0,8,Gulmarg,,1,34765,23582,67.8,4,Gh. Hassan Mir,JKN,14747,Mirza Gh. Ahmad Beg,INC,4657,Nisar Ahmad Nisar,JKP,3810,10090,42.79,Lok Dhaba (ECI),official
+AC-JK-1977-009,jk,Jammu and Kashmir,1983,5,0,9,Sangrama,,1,31255,22937,73.4,7,Gulam Rasool Bhat,JKN,13133,Mohd. Maqbool Malik,INC,4020,Gulam Ahmad Gulzar,JKP,3415,9113,39.73,Lok Dhaba (ECI),official
+AC-JK-1977-010,jk,Jammu and Kashmir,1983,5,0,10,Sopore,,1,45937,37077,80.7,4,Hakim Habibullah,JKN,17048,Syed Alishah Geelani,JMI,12974,Gh. Rasool Kar,INC,6582,4074,10.99,Lok Dhaba (ECI),official
+AC-JK-1977-011,jk,Jammu and Kashmir,1983,5,0,11,Rafibad,,1,36308,26020,71.7,7,Mohd. Dilawar Mir,JKN,12976,Sheikh Bashir Ali Vakil,JKP,4000,Abdul Ghani Ganai,INC,3850,8976,34.5,Lok Dhaba (ECI),official
+AC-JK-1977-012,jk,Jammu and Kashmir,1983,5,0,12,Baramulla,,1,38967,27221,69.9,8,Sheik Mohd. Maqbool,JKN,9812,Gh. Mohd. Safi,JMI,6185,Muzaffar Hussain Beig,JKP,5163,3627,13.32,Lok Dhaba (ECI),official
+AC-JK-1977-013,jk,Jammu and Kashmir,1983,5,0,13,Uri,,1,31639,23886,75.5,2,Mohammad Shafi,JKN,15940,Qazi Mohammad,IND,7946,,,,7994,33.47,Lok Dhaba (ECI),official
+AC-JK-1977-014,jk,Jammu and Kashmir,1983,5,0,14,Kangari,,1,35922,25843,71.9,5,Sheikh Abdul Jabar,JKN,17696,Mohd. Afzal Qazi,INC,5780,Gul. Mohd. War,JMI,1709,11916,46.11,Lok Dhaba (ECI),official
+AC-JK-1977-015,jk,Jammu and Kashmir,1983,5,0,15,Ganderbal,,1,39769,33745,84.8,4,Farooq Abdullah,JKN,32331,Ghulam Mohi Ud Din Saiati,INC,1235,Lochan Singh,IND,125,31096,92.15,Lok Dhaba (ECI),official
+AC-JK-1977-016,jk,Jammu and Kashmir,1983,5,0,16,Hazaratbal,,1,34189,26853,78.5,5,Hissam Ud Din Bandey,JKN,18744,Sofi Gh. Ahmed,IND,4674,Gaffar Mir,IND,2219,14070,52.4,Lok Dhaba (ECI),official
+AC-JK-1977-017,jk,Jammu and Kashmir,1983,5,0,17,Amirakadal,,1,46146,32978,71.5,7,Ghulam Mohudin Shah,JKN,25533,Abdul Aziz,INC,6086,Mohammed Sadiq,JKP,719,19447,58.97,Lok Dhaba (ECI),official
+AC-JK-1977-018,jk,Jammu and Kashmir,1983,5,0,18,Habakadal,,1,54421,39906,73.3,6,Gh. Mohamad Butt,JKN,27745,Piaray Lal Kharihalu,INC,11462,Soom Nath,BJP,337,16283,40.8,Lok Dhaba (ECI),official
+AC-JK-1977-019,jk,Jammu and Kashmir,1983,5,0,19,Zainakadal,,1,42700,39576,92.7,6,Ali Mohd.,JKN,38366,Noor Mohd,IND,587,Altaf,JMI,461,37779,95.46,Lok Dhaba (ECI),official
+AC-JK-1977-020,jk,Jammu and Kashmir,1983,5,0,20,Idgah,,1,45600,39169,85.9,7,Mubarik Ahmed (gul),JKN,36769,Ghulam Mohamad Misgar,INC,1285,Mohmad Ashraf Aram,IND,420,35484,90.59,Lok Dhaba (ECI),official
+AC-JK-1977-021,jk,Jammu and Kashmir,1983,5,0,21,Zadibal,,1,64380,56399,87.6,6,Sheikh Abdul Rashid,JKN,49937,Jehangir Ali Khan,IND,4001,Mohmmed Amim Bhat,INC,1710,45936,81.45,Lok Dhaba (ECI),official
+AC-JK-1977-022,jk,Jammu and Kashmir,1983,5,0,22,Nagin,,1,43240,32460,75.1,7,Abdul Samad Teli,JKN,21893,Gh. Mohmad Bawan,INC,9670,Sheikh Ghulam Rasool,BJP,307,12223,37.66,Lok Dhaba (ECI),official
+AC-JK-1977-023,jk,Jammu and Kashmir,1983,5,0,23,Beerwah,,1,40739,22747,55.8,6,Syed Ahmad Saeed,JKN,13879,Abdul Ahad Magray,JKP,2903,Mohd. Sarfaraz Khan,INC,2149,10976,48.25,Lok Dhaba (ECI),official
+AC-JK-1977-024,jk,Jammu and Kashmir,1983,5,0,24,Khan Sahib,,1,36282,23648,65.2,4,Hakim Mohd. Yaseen,JKN,13737,Gh. Ahmad Barray,INC,4557,Ali Mohmad Shahnaz,IND,2903,9180,38.82,Lok Dhaba (ECI),official
+AC-JK-1977-025,jk,Jammu and Kashmir,1983,5,0,25,Badgam,,1,42376,30606,72.2,5,Gulam Hussain Geelani,JKN,17037,Assadullan Mir,INC,8392,Mohd. Sultan Bhat,JMI,2971,8645,28.25,Lok Dhaba (ECI),official
+AC-JK-1977-026,jk,Jammu and Kashmir,1983,5,0,26,Chadura,,1,37314,25299,67.8,6,Abdul Samad,JKN,13614,Mir Mustaffa,IND,5736,Ghulam Mohammad Mir,INC,4574,7878,31.14,Lok Dhaba (ECI),official
+AC-JK-1977-027,jk,Jammu and Kashmir,1983,5,0,27,Chari Sharif,,1,32968,25330,76.8,4,Abdul Rahim Rather,JKN,17678,Abdul Qauoom,INC,6567,"Ghulam Mohd,",JKN,937,11111,43.86,Lok Dhaba (ECI),official
+AC-JK-1977-028,jk,Jammu and Kashmir,1983,5,0,28,Pulwama,,1,39682,30702,77.4,7,Sana Ullah Dar,JKN,15707,Mohd. Ayub,INC,5189,Mohd Ibrahim Dar,IND,4353,10518,34.26,Lok Dhaba (ECI),official
+AC-JK-1977-029,jk,Jammu and Kashmir,1983,5,0,29,Pampore,,1,38039,30139,79.2,5,Mohd. Sultan,JKN,21672,Peerzada Gh. Jeelani,INC,5136,Pin Noor- U - Din,JMI,2050,16536,54.87,Lok Dhaba (ECI),official
+AC-JK-1977-030,jk,Jammu and Kashmir,1983,5,0,30,Tral,,1,40313,34861,86.5,2,Ali Mohd. Naik,IND,21283,Mohd. Subhan Bhat,JKN,13578,,,,7705,22.1,Lok Dhaba (ECI),official
+AC-JK-1977-031,jk,Jammu and Kashmir,1983,5,0,31,Wachi,,1,37186,29045,78.1,6,Ghulam Qadirwani,JKN,16314,Ghulam Qadir,INC,6430,Ali Mohd.,JMI,5092,9884,34.03,Lok Dhaba (ECI),official
+AC-JK-1977-032,jk,Jammu and Kashmir,1983,5,0,32,Shopian,,1,40197,30540,76.0,7,Sheikh Mohd. Mansoor,JKN,14662,Moulana Mohd. Amin,JMI,8805,Ghulam Hassa Khan,IND,3376,5857,19.18,Lok Dhaba (ECI),official
+AC-JK-1977-033,jk,Jammu and Kashmir,1983,5,0,33,Noorabad,,1,38029,29152,76.7,4,Wali Mohd. Itoo,JKN,15846,Abdul Aziz,INC,9548,Bashir Ahmad,IND,2713,6298,21.6,Lok Dhaba (ECI),official
+AC-JK-1977-034,jk,Jammu and Kashmir,1983,5,0,34,Devsar,,1,36900,28937,78.4,4,"Gh, Ahmad Shah",JKN,15534,Manohar Nath Kaul,INC,9757,Abdul Rohman,IND,2680,5777,19.96,Lok Dhaba (ECI),official
+AC-JK-1977-035,jk,Jammu and Kashmir,1983,5,0,35,Kulgam,,1,33431,25566,76.5,9,Gh. Nabi Dar,JKN,9723,Sheikh Ghulam Hassan,JMI,6843,Habib Ullah Laway,INC,5002,2880,11.26,Lok Dhaba (ECI),official
+AC-JK-1977-036,jk,Jammu and Kashmir,1983,5,0,36,Homshalibug,,1,36217,29660,81.9,6,Abdul Salam Deva,JKN,13752,Mufti Mohd. Syed,INC,7722,Abdul Rasak Mir,JMI,7118,6030,20.33,Lok Dhaba (ECI),official
+AC-JK-1977-037,jk,Jammu and Kashmir,1983,5,0,37,Pahalgam,,1,35886,27572,76.8,4,Piyare Lal Handoo,JKN,15654,Mohamad Tahir,INC,9995,Manzoor Ahmad Gaina,JKP,1402,5659,20.52,Lok Dhaba (ECI),official
+AC-JK-1977-038,jk,Jammu and Kashmir,1983,5,0,38,Bijbehera,,1,38546,32100,83.3,4,Abdul Gani Shah,JKN,17303,Mufti Mahd. Syed,INC,14214,Ghulam Nabi Mir,JKP,454,3089,9.62,Lok Dhaba (ECI),official
+AC-JK-1977-039,jk,Jammu and Kashmir,1983,5,0,39,Anantnag,,1,35435,28629,80.8,9,Mirza Mehboob Beg,JKN,15575,Gh. Hassan Naik,INC,9963,Ali Mohd. Dar,JMI,1811,5612,19.6,Lok Dhaba (ECI),official
+AC-JK-1977-040,jk,Jammu and Kashmir,1983,5,0,40,Shawngas,,1,35323,28331,80.2,3,Mohd. Maqbool,INC,14403,"Mohd, Ashraf Khan",JKN,13042,Peer Wali Ullah,IND,886,1361,4.8,Lok Dhaba (ECI),official
+AC-JK-1977-041,jk,Jammu and Kashmir,1983,5,0,41,Kokernag,,1,36711,28235,76.9,2,Malik Ghulam Ud Din,JKN,17112,Peer Hissam Ud Din,INC,11123,,,,5989,21.21,Lok Dhaba (ECI),official
+AC-JK-1977-042,jk,Jammu and Kashmir,1983,5,0,42,Doru,,1,34685,25445,73.4,4,Mohd. Akbar Ganie,JKN,12854,Sher Ali Boda,INC,8367,Noor Ud Din,JMI,2983,4487,17.63,Lok Dhaba (ECI),official
+AC-JK-1977-043,jk,Jammu and Kashmir,1983,5,0,43,Leh,,1,37766,23972,63.5,3,Sonam Gyalsan,INC,15404,Sonam Wangchuk Narboo,JKN,8287,Chhering Stobadan,IND,281,7117,29.69,Lok Dhaba (ECI),official
+AC-JK-1977-044,jk,Jammu and Kashmir,1983,5,0,44,Kargil,,1,49284,37198,75.5,2,Munshi Habibullah,JKN,18729,Kachoo Mohamad Ali Khan,INC,18469,,,,260,0.7,Lok Dhaba (ECI),official
+AC-JK-1977-045,jk,Jammu and Kashmir,1983,5,0,45,Kistwar,,1,33415,23657,70.8,8,Ghulam Hussain Arman,INC,12213,Bashir Ahmad Kichloo,JKN,9004,Seva Ram Parihat,BJP,1066,3209,13.56,Lok Dhaba (ECI),official
+AC-JK-1977-046,jk,Jammu and Kashmir,1983,5,0,46,Inderwal,,1,39290,24155,61.5,9,Sheikh Ghulam Mohamad,JKN,10367,Mohd. Sharief,INC,8104,Noor Mohd.,IND,2454,2263,9.37,Lok Dhaba (ECI),official
+AC-JK-1977-047,jk,Jammu and Kashmir,1983,5,0,47,Bhadarwah,Scheduled Castes,1,37521,23953,63.8,4,Hari Lal Hitaishit,INC,11706,Bodh Raj,JKN,11209,Manohar Lal,LKD,752,497,2.07,Lok Dhaba (ECI),official
+AC-JK-1977-048,jk,Jammu and Kashmir,1983,5,0,48,Doda,,1,1,,,1,Result Whithheld By High Court Of J And K,IND,0,,,,,,,,,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1977-049,jk,Jammu and Kashmir,1983,5,0,49,Ramban,,1,32844,19733,60.1,10,Jagdev Singh,INC,8519,Prem Singh,JKN,7467,Labhu Ram,BJP,1578,1052,5.33,Lok Dhaba (ECI),official
+AC-JK-1977-050,jk,Jammu and Kashmir,1983,5,0,50,Banihal,,1,35942,23630,65.7,5,Abdul Rashid,JKN,15046,Sona Ullah,INC,6821,Abdul Samad,IND,1246,8225,34.81,Lok Dhaba (ECI),official
+AC-JK-1977-051,jk,Jammu and Kashmir,1983,5,0,51,Gulab Garh,,1,38712,23729,61.3,5,Bulandkhan,JKN,14348,Mohd. Ayoub Khan,INC,7994,Gh. Mohd. Shah,IND,546,6354,26.78,Lok Dhaba (ECI),official
+AC-JK-1977-052,jk,Jammu and Kashmir,1983,5,0,52,Reasi,,1,41215,24027,58.3,6,Jagjivan Lal,JKN,7895,Rajit Singh,INC,6693,Rishi Kumar Koushal,BJP,4671,1202,5.0,Lok Dhaba (ECI),official
+AC-JK-1977-053,jk,Jammu and Kashmir,1983,5,0,53,Udhampur,,1,47211,27396,58.0,17,Balak Ram,INC,12417,Shiv Charan,BJP,5998,Jay Mala,IND,3768,6419,23.43,Lok Dhaba (ECI),official
+AC-JK-1977-054,jk,Jammu and Kashmir,1983,5,0,54,Chehani Ghordi,,1,39453,22372,56.7,7,Bhim Singh,IND,7690,Yashpaul,INC,7428,Chuni Lal,JKN,4679,262,1.17,Lok Dhaba (ECI),official
+AC-JK-1977-055,jk,Jammu and Kashmir,1983,5,0,55,Ramnagar,Scheduled Castes,1,41740,22731,54.5,4,Ram Dass,INC,12729,Charan Dass,JKN,4983,Narayan Chand,IND,3428,7746,34.08,Lok Dhaba (ECI),official
+AC-JK-1977-056,jk,Jammu and Kashmir,1983,5,0,56,Samba,,1,48223,30262,62.8,17,Parkash Sharma,INC,13515,Surjeet Singh,JKN,6400,Satya Pal,BJP,3760,7115,23.51,Lok Dhaba (ECI),official
+AC-JK-1977-057,jk,Jammu and Kashmir,1983,5,0,57,Bari Brahminan,Scheduled Castes,1,41837,29711,71.0,6,Gori Shankar,INC,15721,Gurbachan Kumari Rana,JKN,10131,Babu Ram,IND,1559,5590,18.81,Lok Dhaba (ECI),official
+AC-JK-1977-058,jk,Jammu and Kashmir,1983,5,0,58,Bishna,Scheduled Castes,1,41830,31442,75.2,4,Bhagat Chhaju Ram,INC,21123,Parma Nand,JKN,8159,Yash Pal,IND,1721,12964,41.23,Lok Dhaba (ECI),official
+AC-JK-1977-059,jk,Jammu and Kashmir,1983,5,0,59,Ranbir Singh Pura,,1,43697,31661,72.5,10,Janak Raj,INC,15744,Rajinder Singh Chib,JKN,11221,Chuni Lal,BJP,2164,4523,14.29,Lok Dhaba (ECI),official
+AC-JK-1977-060,jk,Jammu and Kashmir,1983,5,0,60,Jammu Cantonment,,1,52625,31798,60.4,10,Trilochan Datta,IND,16094,Harbans Singh,INC,10986,Hans Raj Dogra,JKN,2379,5108,16.06,Lok Dhaba (ECI),official
+AC-JK-1977-061,jk,Jammu and Kashmir,1983,5,0,61,Jammu West,,1,49676,25117,50.6,13,Rangil Singh,INC,16672,Tilak Raj Sharma,BJP,4331,Udhey Chand,IND,1824,12341,49.13,Lok Dhaba (ECI),official
+AC-JK-1977-062,jk,Jammu and Kashmir,1983,5,0,62,Jammu East,,1,43723,25476,58.3,17,Om Parkash,INC,14262,Chaman Lal,BJP,7619,Ajay Kumar,JKN,1595,6643,26.08,Lok Dhaba (ECI),official
+AC-JK-1977-063,jk,Jammu and Kashmir,1983,5,0,63,Jandrah Gharota,,1,46364,29225,63.0,12,Balwan Singh,INC,12628,Rattan Chand,IND,4190,Dhan Raj,JNP,3751,8438,28.87,Lok Dhaba (ECI),official
+AC-JK-1977-064,jk,Jammu and Kashmir,1983,5,0,64,Marh,Scheduled Castes,1,37179,25065,67.4,11,Mulu Ram,INC,14543,Krit Paul,IND,3295,Tilak Raj Atri,JKN,3128,11248,44.88,Lok Dhaba (ECI),official
+AC-JK-1977-065,jk,Jammu and Kashmir,1983,5,0,65,Akhnoor,,1,38073,28614,75.2,8,Dharam Pal,INC,13067,Gavind Ram,JKN,9527,Dewan Chand,BJP,2621,3540,12.37,Lok Dhaba (ECI),official
+AC-JK-1977-066,jk,Jammu and Kashmir,1983,5,0,66,Chhamba,,1,33696,24618,73.1,7,Madan Lal,INC,14090,Ram Nath,BJP,4208,Bodh Raj,JKN,4145,9882,40.14,Lok Dhaba (ECI),official
+AC-JK-1977-067,jk,Jammu and Kashmir,1983,5,0,67,Basohli,,1,42060,26245,62.4,9,Mangat Ram,INC,14019,Darshan Kumar Sharma,JKN,8939,Parkash Rani,BJP,1958,5080,19.36,Lok Dhaba (ECI),official
+AC-JK-1977-068,jk,Jammu and Kashmir,1983,5,0,68,Bhillawar,,1,46659,27790,59.6,19,Puran Singh,INC,12054,Kashmir Singh,JKN,4539,Rattan Chand,IND,3414,7515,27.04,Lok Dhaba (ECI),official
+AC-JK-1977-069,jk,Jammu and Kashmir,1983,5,0,69,Kathua,Scheduled Castes,1,48513,27950,57.6,6,Sanji Ram,INC,14667,Baldev Raj,BJP,5905,Dhain Chand,JKN,4641,8762,31.35,Lok Dhaba (ECI),official
+AC-JK-1977-070,jk,Jammu and Kashmir,1983,5,0,70,Hiranagar,,1,49475,33119,66.9,12,Ram Dass,INC,13218,Baldev Singh,BJP,9788,Nek Ram,IND,3169,3430,10.36,Lok Dhaba (ECI),official
+AC-JK-1977-071,jk,Jammu and Kashmir,1983,5,0,71,Nowshera,,1,54078,34597,64.0,15,Beli Ram,INC,10395,Rachpal Singh,JKN,7202,Rattan Singh,IND,6310,3193,9.23,Lok Dhaba (ECI),official
+AC-JK-1977-072,jk,Jammu and Kashmir,1983,5,0,72,Darhal,,1,49284,33313,67.6,6,Bashir Ahmed,INC,13435,Mohd. Hussain,JKN,11100,Mohd. Sadiq,IND,7345,2335,7.01,Lok Dhaba (ECI),official
+AC-JK-1977-073,jk,Jammu and Kashmir,1983,5,0,73,Rajouri,,1,51109,35403,69.3,7,Talib Hussaian,JKN,17683,Mirza Abdul Rashid,INC,15488,Nazir Ahmed Mir,JKP,1145,2195,6.2,Lok Dhaba (ECI),official
+AC-JK-1977-074,jk,Jammu and Kashmir,1983,5,0,74,Suran,,1,41728,29313,70.2,3,Mohammed Aslam,INC,14150,Mohammed Sayeed Beig,JKN,12268,Mohammed Ayoub Shabnam,IND,2895,1882,6.42,Lok Dhaba (ECI),official
+AC-JK-1977-075,jk,Jammu and Kashmir,1983,5,0,75,Mendhar,,1,41607,31860,76.6,3,Ragfiq Hussain Khan,JKN,17445,Mohd. Sadiq,INC,13926,Majid Ahmed Khan,JKP,489,3519,11.05,Lok Dhaba (ECI),official
+AC-JK-1977-076,jk,Jammu and Kashmir,1983,5,0,76,Haveli,,1,44502,28865,64.9,8,Ghulam Ahmad,JKN,8555,Yash Lal,IND,7241,Mir Ghulam Mohamad,INC,4715,1314,4.55,Lok Dhaba (ECI),official
+AC-JK-1977-059,jk,Jammu and Kashmir,1985,,1,59,Ranbir Singh Pura,,1,43697,35509,81.3,17,M. M. Sayed,INC,19615,R. S. Chip,JKN,13701,T. Dass,IND,758,5914,16.65,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1977-001,jk,Jammu and Kashmir,1987,3,0,1,Karnah,,1,53262,39839,74.8,7,Shrief-ud Din Shariq,JKN,20269,Abdul Rashid Mirchl,JKP,14844,Amir-ud Din,IND,3570,5425,13.62,Lok Dhaba (ECI),official
+AC-JK-1977-002,jk,Jammu and Kashmir,1987,3,0,2,Handwara,,1,55258,43516,78.8,7,Chowdry Mohamad Ramzan,JKN,20423,Abdul-gani-lone,JKP,19093,Nazir Ahmed Bhat,IND,2438,1330,3.06,Lok Dhaba (ECI),official
+AC-JK-1977-003,jk,Jammu and Kashmir,1987,3,0,3,Langet,,1,34897,26983,77.3,6,Abdul Ahad Wani,JKN,10676,Ghulam Quadir Lone,IND,9371,Abdul Hamid,JKP,4241,1305,4.84,Lok Dhaba (ECI),official
+AC-JK-1977-004,jk,Jammu and Kashmir,1987,3,0,4,Kupwara,,1,50762,33954,66.9,5,Mushtaq Ahmed Lone,JKN,12585,Abdul Haq Khan,JKP,10806,Mohmad Ashraf Sehrai,IND,8959,1779,5.24,Lok Dhaba (ECI),official
+AC-JK-1977-005,jk,Jammu and Kashmir,1987,3,0,5,Bandipora,,1,51932,38691,74.5,5,Ghulam Rosool Mir,JKN,17894,Nizam-ud-din,JKP,14668,Abdulla Malik,IND,4843,3226,8.34,Lok Dhaba (ECI),official
+AC-JK-1977-006,jk,Jammu and Kashmir,1987,3,0,6,Sonawari,,1,52591,39716,75.5,7,Mohmad Ud Din Kochey,JKN,26819,Abdul Khaliq Haneef,IND,11146,Abdul Rahim Kalloo,JKP,869,15673,39.46,Lok Dhaba (ECI),official
+AC-JK-1977-007,jk,Jammu and Kashmir,1987,3,0,7,Pattan,,1,48114,38330,79.7,9,Aga Syed Mehmood,JKN,16871,Moulvi Mustafa Hussain,IND,9291,Abdul Hamid Wani,IND,5539,7580,19.78,Lok Dhaba (ECI),official
+AC-JK-1977-008,jk,Jammu and Kashmir,1987,3,0,8,Gulmarg,,1,40073,30885,77.1,4,Sheikh Mustaffa Kamal,JKN,19260,Ghulam Hassan Mir,IND,10526,Syed Nisar Ahmad Nisar,JKP,967,8734,28.28,Lok Dhaba (ECI),official
+AC-JK-1977-009,jk,Jammu and Kashmir,1987,3,0,9,Sangrama,,1,35908,25477,71.0,6,Ghulam Mohiuddin Bhat,JKN,10509,Vakil Abdul Majid,IND,6810,Ghulam Ahmed Dar,JKP,6340,3699,14.52,Lok Dhaba (ECI),official
+AC-JK-1977-010,jk,Jammu and Kashmir,1987,3,0,10,Sopore,,1,54401,44970,82.7,3,Syed Ali Shahgilani,IND,24392,Abdul Ahmad Vakil,JKN,19942,Gh. Nabi Ganai,JKP,636,4450,9.9,Lok Dhaba (ECI),official
+AC-JK-1977-011,jk,Jammu and Kashmir,1987,3,0,11,Refiabad,,1,41312,30955,74.9,5,Gulam Mohd. Khan,JKN,12378,Abdul Majid Bhat,IND,7066,Md. Dilawal Mir,IND,6268,5312,17.16,Lok Dhaba (ECI),official
+AC-JK-1977-012,jk,Jammu and Kashmir,1987,3,0,12,Baramulla,,1,44429,33806,76.1,6,Shiekh Mohamad Maqbol,JKN,16247,Ghulam Mohmad,IND,14811,Manjeet Singh,IND,1399,1436,4.25,Lok Dhaba (ECI),official
+AC-JK-1977-013,jk,Jammu and Kashmir,1987,3,0,13,Uri,,1,37545,31016,82.6,3,Mohd. Shafi,JKN,27793,Abdul Rehman,IND,2565,Mohd. Hanif,IND,658,25228,81.34,Lok Dhaba (ECI),official
+AC-JK-1977-014,jk,Jammu and Kashmir,1987,3,0,14,Kangan,,1,40784,31810,78.0,9,Mian Altaf,INC,14644,Gul Mohd. War,IND,9952,Rasool,IND,3845,4692,14.75,Lok Dhaba (ECI),official
+AC-JK-1977-015,jk,Jammu and Kashmir,1987,3,0,15,Ganderbal,,1,47051,38418,81.7,4,Farooq Abdulla,JKN,30255,Abdul Khaliq Sofi,IND,7446,Ghulam Hassan Mir,IND,609,22809,59.37,Lok Dhaba (ECI),official
+AC-JK-1977-016,jk,Jammu and Kashmir,1987,3,0,16,Hazaratbal,,1,41538,31210,75.1,4,Mohmad Yasin Shah,JKN,19167,Syed Fayaz Naqashbandi,IND,7936,Sofi Ghulam Ahmad,IND,2587,11231,35.99,Lok Dhaba (ECI),official
+AC-JK-1977-017,jk,Jammu and Kashmir,1987,3,0,17,Amirakadal,,1,51875,35351,68.2,5,Gulam Mohi Ud Din Shoh,JKN,19567,Mohd. Yussouf Shoh,IND,15278,Omm Prakash,BJP,211,4289,12.13,Lok Dhaba (ECI),official
+AC-JK-1977-018,jk,Jammu and Kashmir,1987,3,0,18,Habakadal,,1,59900,35537,59.3,6,P. L. Handoo,JKN,17240,Mushtaq Ahmad,IND,15951,Teka Lal Taploo,BJP,1736,1289,3.63,Lok Dhaba (ECI),official
+AC-JK-1977-019,jk,Jammu and Kashmir,1987,3,0,19,Zainakadal,,1,48211,35426,73.5,6,Ali Mohammad Charloo,JKN,22820,Firdous Atta,IND,12243,Ghulam Nabi Naqash,IND,158,10577,29.86,Lok Dhaba (ECI),official
+AC-JK-1977-020,jk,Jammu and Kashmir,1987,3,0,20,Idgah,,1,50627,38212,75.5,4,Mohd. Shafi Khan,JKN,26904,Bashir Ahmad,IND,11122,Mushtq Ahmad,IND,98,15782,41.3,Lok Dhaba (ECI),official
+AC-JK-1977-021,jk,Jammu and Kashmir,1987,3,0,21,Zadibal,,1,72225,50192,69.5,3,Peer Mohd. Shafi,JKN,27316,Peer Abdul Rouf,IND,22121,A. R. Wani,IND,755,5195,10.35,Lok Dhaba (ECI),official
+AC-JK-1977-022,jk,Jammu and Kashmir,1987,3,0,22,Nagin,,1,30321,29217,96.4,6,Abdul Samad Teeli,JKN,14093,Hakim Mohd. Jawad,IND,12510,Nazir Ahmad,JKP,1175,1583,5.42,Lok Dhaba (ECI),official
+AC-JK-1977-023,jk,Jammu and Kashmir,1987,3,0,23,Beerwah,,1,45062,32446,72.0,6,Syed Ahmad Syed,JKN,15341,Ghulam Mohmad Mir,IND,10016,Bilal Ahmed,JKP,3975,5325,16.41,Lok Dhaba (ECI),official
+AC-JK-1977-024,jk,Jammu and Kashmir,1987,3,0,24,Khan Sahib,,1,42869,34526,80.5,5,Gulam Mohmad Mir,INC,24180,Gulam Qadir War,JKP,4166,Hakim Mohmad Yasin Shah,IND,3202,20014,57.97,Lok Dhaba (ECI),official
+AC-JK-1977-025,jk,Jammu and Kashmir,1987,3,0,25,Badgam,,1,51611,42059,81.5,3,Syed Ghulam Hussain Gilani,JKN,18911,Mohd. Sultan Bhat,IND,12556,Aga Syed Mahadi,IND,10592,6355,15.11,Lok Dhaba (ECI),official
+AC-JK-1977-026,jk,Jammu and Kashmir,1987,3,0,26,Chadura,,1,44886,31833,70.9,8,Mir Mustafa,IND,12920,Abdul Samad Mir,JKN,11514,Mohd. Ismaial,IND,6347,1406,4.42,Lok Dhaba (ECI),official
+AC-JK-1977-027,jk,Jammu and Kashmir,1987,3,0,27,Chari Sharif,,1,37997,30680,80.7,6,Abdul Rahim Rather,JKN,25447,Abdul Rashid,IND,3062,Ghulam Mohmad,JKP,1787,22385,72.96,Lok Dhaba (ECI),official
+AC-JK-1977-028,jk,Jammu and Kashmir,1987,3,0,28,Pulwama,,1,49212,39109,79.5,3,Bashir Ahmed Nengroo,JKN,23297,Mushtaq Ahmed,IND,14910,Bashir Ahmad,CPI,902,8387,21.45,Lok Dhaba (ECI),official
+AC-JK-1977-029,jk,Jammu and Kashmir,1987,3,0,29,Pampore,,1,48212,38696,80.3,5,Ghulam Mohi Ud Din,JKN,22186,Ali Mohd. Lone,IND,15383,Jalal Ud Din,JKP,725,6803,17.58,Lok Dhaba (ECI),official
+AC-JK-1977-030,jk,Jammu and Kashmir,1987,3,0,30,Tral,,1,45254,38757,85.6,4,Ghulam Nabi Naik,INC,13629,Mohmad Sultan,IND,12274,Ali Mohd. Naik,IND,11171,1355,3.5,Lok Dhaba (ECI),official
+AC-JK-1977-031,jk,Jammu and Kashmir,1987,3,0,31,Wachi,,1,45380,36042,79.4,3,Nazir Ahmad Wani,JKN,17900,Mohmad Abdullah,IND,17778,Pran Nath Bhat,IND,364,122,0.34,Lok Dhaba (ECI),official
+AC-JK-1977-032,jk,Jammu and Kashmir,1987,3,0,32,Shopian,,1,47495,37671,79.3,6,Sheikh Mohd. Mansoor,JKN,18083,Abdul Ahad Thoker,IND,17747,Abdul Rahman Bhat,CPI,1285,336,0.89,Lok Dhaba (ECI),official
+AC-JK-1977-033,jk,Jammu and Kashmir,1987,3,0,33,Noorabad,,1,43821,35462,80.9,4,Abdul Aziz Zargar,INC,27132,Bashir Ahmad Malik,IND,7430,Ama Gull,IND,538,19702,55.56,Lok Dhaba (ECI),official
+AC-JK-1977-034,jk,Jammu and Kashmir,1987,3,0,34,Devsar,,1,44873,34002,75.8,6,Peerzada-ghulam-ahmad,JKN,17169,Hamid Ulla Rangrez,IND,14550,Mahender Singh,IND,1254,2619,7.7,Lok Dhaba (ECI),official
+AC-JK-1977-035,jk,Jammu and Kashmir,1987,3,0,35,Kulgam,,1,40282,31247,77.6,4,Haji Abdul Pazak Mir,IND,15607,Ghulam Nabi Dar,JKN,12031,Mohd. Yousuf,CPM,3196,3576,11.44,Lok Dhaba (ECI),official
+AC-JK-1977-036,jk,Jammu and Kashmir,1987,3,0,36,Homshalibug,,1,44437,35877,80.7,4,Ghulam Nabi,IND,20886,Abdul Salam Deva,JKN,14180,Gulzar,IND,676,6706,18.69,Lok Dhaba (ECI),official
+AC-JK-1977-037,jk,Jammu and Kashmir,1987,3,0,37,Pahalgam,,1,40771,30737,75.4,5,Rafi Ahmad Mir,JKN,16257,Ghulam Nabi Hagroo,IND,13476,Ghulam Nabi Vaid,IND,580,2781,9.05,Lok Dhaba (ECI),official
+AC-JK-1977-038,jk,Jammu and Kashmir,1987,3,0,38,Bijbehara,,1,43845,35242,80.4,4,Haji Abdul Gani Shah,JKN,16818,Mohd. Sultan,IND,16718,Ghulam Mohd. Loan,IND,1580,100,0.28,Lok Dhaba (ECI),official
+AC-JK-1977-039,jk,Jammu and Kashmir,1987,3,0,39,Anantnag,,1,41024,33549,81.8,4,Mohd. Syeed Shah,IND,24800,Mirza Masood Beg,INC,8095,Bashir Ahmad Malik,IND,327,16705,49.79,Lok Dhaba (ECI),official
+AC-JK-1977-040,jk,Jammu and Kashmir,1987,3,0,40,Shawngas,,1,40719,32485,79.8,5,Abdul Rashid Dar,JKN,14283,Jamseed Ghulam Mohd.,IND,8237,Mohd. Maqbool Dar,IND,6996,6046,18.61,Lok Dhaba (ECI),official
+AC-JK-1977-041,jk,Jammu and Kashmir,1987,3,0,41,Kokernag,,1,40540,35176,86.8,5,Peerzada Mohd. Syed,INC,28463,Haji Mohd. Abdulla Sheikh,IND,4778,Ghulam Nabi Bhat,CPM,1349,23685,67.33,Lok Dhaba (ECI),official
+AC-JK-1977-042,jk,Jammu and Kashmir,1987,3,0,42,Doru,,1,39873,27873,69.9,5,Mohd. Akbar Ganie,JKN,13826,Noor Ud Din Shah,IND,12594,Qassim Sajjad,IND,1018,1232,4.42,Lok Dhaba (ECI),official
+AC-JK-1977-043,jk,Jammu and Kashmir,1987,3,0,43,Leh,,1,43455,28624,65.9,6,Tsering Samphel,INC,16142,Tokdan Rinpochey,IND,7138,Nurboo Gialchan,IND,3528,9004,31.46,Lok Dhaba (ECI),official
+AC-JK-1977-044,jk,Jammu and Kashmir,1987,3,0,44,Kargil,,1,51646,39986,77.4,2,Qamar Ali,JKN,35559,Kacho Mohd. Ali Khan,IND,4427,,,,31132,77.86,Lok Dhaba (ECI),official
+AC-JK-1977-045,jk,Jammu and Kashmir,1987,3,0,45,Kishtwar,,1,38706,26553,68.6,6,Bashir Ahmed Kichloo,JKN,18044,Man Mohan,BJP,3309,Wali Mohd.,IND,2640,14735,55.49,Lok Dhaba (ECI),official
+AC-JK-1977-046,jk,Jammu and Kashmir,1987,3,0,46,Inderwal,,1,45921,29818,64.9,8,Shareef Naiz,INC,27069,Sheikh Ghulam Mohd.,IND,1045,Jai Lal Shah,BJP,899,26024,87.28,Lok Dhaba (ECI),official
+AC-JK-1977-047,jk,Jammu and Kashmir,1987,3,0,47,Bhadarwah,Scheduled Castes,1,43009,21732,50.5,10,Hari Lal,INC,11772,Gian Chand,LKD,8333,Isher Lal,CPI,778,3439,15.82,Lok Dhaba (ECI),official
+AC-JK-1977-048,jk,Jammu and Kashmir,1987,3,0,48,Doda,,1,40697,31615,77.7,9,Attaullah Sohrawardi,JKN,29232,Chuni Lal,LKD,1395,Parmanand,BJP,447,27837,88.05,Lok Dhaba (ECI),official
+AC-JK-1977-049,jk,Jammu and Kashmir,1987,3,0,49,Ramban,,1,37312,24585,65.9,11,Bharat Gandhi,INC,14339,Tirth Singh,IND,8597,Nazir Ahmed,BJP,1086,5742,23.36,Lok Dhaba (ECI),official
+AC-JK-1977-050,jk,Jammu and Kashmir,1987,3,0,50,Banihal,,1,38840,24083,62.0,6,Molvi Abdul Rashid,JKN,13949,Mohd. Akhter Nizam,IND,6056,Abdul Ahad Malik,IND,2743,7893,32.77,Lok Dhaba (ECI),official
+AC-JK-1977-051,jk,Jammu and Kashmir,1987,3,0,51,Gulabgarh,,1,44962,32136,71.5,5,Haji Buland Khan,JKN,15545,Abdul Gani,IND,11143,Moulana Saddrud- Din,IND,4587,4402,13.7,Lok Dhaba (ECI),official
+AC-JK-1977-052,jk,Jammu and Kashmir,1987,3,0,52,Reasi,,1,50545,33078,65.4,9,Mohd. Ayub Khan,INC,15545,Jagjiwan Lal,IND,5762,Bhim Singh,JPP,5534,9783,29.58,Lok Dhaba (ECI),official
+AC-JK-1977-053,jk,Jammu and Kashmir,1987,3,0,53,Udhampur,,1,54857,35082,64.0,11,Balak Ram,INC,18847,Shiv Charan,BJP,13552,Romesh Kumar Kapoor,JPP,1034,5295,15.09,Lok Dhaba (ECI),official
+AC-JK-1977-054,jk,Jammu and Kashmir,1987,3,0,54,Chenani Ghordi,,1,45772,28285,61.8,9,Yash Paul Khajuria,INC,15842,Thakur Dass Chanotra,JPP,10462,Kedar Nath,BJP,817,5380,19.02,Lok Dhaba (ECI),official
+AC-JK-1977-055,jk,Jammu and Kashmir,1987,3,0,55,Ramnagar,Scheduled Castes,1,48369,24352,50.4,5,Chandhu Lal,INC,14311,Girdhari Lal,JPP,6807,Prithvi Chand,BJP,2615,7504,30.81,Lok Dhaba (ECI),official
+AC-JK-1977-056,jk,Jammu and Kashmir,1987,3,0,56,Samba,,1,55218,37736,68.3,14,Parkash Sharma,INC,10318,Hoshiar Singh,IND,7407,Satya Pal,BJP,7248,2911,7.71,Lok Dhaba (ECI),official
+AC-JK-1977-057,jk,Jammu and Kashmir,1987,3,0,57,Bari Brahmanan,Scheduled Castes,1,42415,31949,75.3,7,Swaran Lata,INC,14539,Gurnbachan Kumari,IND,8466,Sewa Raman,IND,5637,6073,19.01,Lok Dhaba (ECI),official
+AC-JK-1977-058,jk,Jammu and Kashmir,1987,3,0,58,Bishna,Scheduled Castes,1,46580,30416,65.3,9,Parma Nand,JKN,16319,Gian Chand,IND,6495,Mela Ram,IND,3793,9824,32.3,Lok Dhaba (ECI),official
+AC-JK-1977-059,jk,Jammu and Kashmir,1987,3,0,59,Ranbirsingh Pura,,1,48903,37439,76.6,19,Ranjit Singh,INC,14043,Thakur Dass,IND,9523,Chuni Lal,BJP,6904,4520,12.07,Lok Dhaba (ECI),official
+AC-JK-1977-060,jk,Jammu and Kashmir,1987,3,0,60,Jammu Contonment,,1,61710,41202,66.8,24,H. S Bali,IND,10970,Trilochan Dutta,INC,10110,Amar Nath,IND,5140,860,2.09,Lok Dhaba (ECI),official
+AC-JK-1977-061,jk,Jammu and Kashmir,1987,3,0,61,Jammu West,Scheduled Castes,1,54692,33047,60.4,17,Mangat Ram,INC,16204,Chander Mohan Sharma,BJP,10130,Bishwa Nath,IND,3131,6074,18.38,Lok Dhaba (ECI),official
+AC-JK-1977-062,jk,Jammu and Kashmir,1987,3,0,62,Jammu East,,1,44743,28132,62.9,19,Chaman Lal,BJP,13930,Ved Parkash,INC,10697,Shanti Devi,IND,1398,3233,11.49,Lok Dhaba (ECI),official
+AC-JK-1977-063,jk,Jammu and Kashmir,1987,3,0,63,Jandrah Gharota,,1,53162,37962,71.4,7,Shiv Dev Singh,INC,13121,Rattan Chand Gandhi,IND,8887,Dhan Raj Bargotra,JNP,8047,4234,11.15,Lok Dhaba (ECI),official
+AC-JK-1977-064,jk,Jammu and Kashmir,1987,3,0,64,Marh,Scheduled Castes,1,42929,32854,76.5,6,Mula Ram,INC,17162,Sat Pal,JPP,11818,Banarsi Lal,IND,1645,5344,16.27,Lok Dhaba (ECI),official
+AC-JK-1977-065,jk,Jammu and Kashmir,1987,3,0,65,Akhnoor,,1,42339,33000,77.9,11,Gobind Ram,IND,19642,Dharam Pal,INC,9202,Shiv Ram,IND,1712,10440,31.64,Lok Dhaba (ECI),official
+AC-JK-1977-066,jk,Jammu and Kashmir,1987,3,0,66,Chhamb,,1,37000,29577,79.9,9,Madan Lal,INC,15527,Ram Nath,BJP,10795,Dayal Singh,IND,2285,4732,16.0,Lok Dhaba (ECI),official
+AC-JK-1977-067,jk,Jammu and Kashmir,1987,3,0,67,Basohli,Scheduled Castes,1,45740,27823,60.8,8,Jagdish Rajspolia,INC,11322,Lal Chand,IND,10054,Ravinder Kumar,BJP,3378,1268,4.56,Lok Dhaba (ECI),official
+AC-JK-1977-068,jk,Jammu and Kashmir,1987,3,0,68,Bhillawar,Scheduled Castes,1,50228,30058,59.8,10,Swram Singh,INC,17731,Loknath Sangra,BJP,7143,Abdul A Had.,IND,1694,10588,35.23,Lok Dhaba (ECI),official
+AC-JK-1977-069,jk,Jammu and Kashmir,1987,3,0,69,Kathua,Scheduled Castes,1,49243,33876,68.8,11,Om Parkash,INC,16805,Kulbhushan Kumar,BJP,10175,Roop Lal,IND,3260,6630,19.57,Lok Dhaba (ECI),official
+AC-JK-1977-070,jk,Jammu and Kashmir,1987,3,0,70,Hiranagar,,1,53257,37833,71.0,9,Baldev Singh,BJP,17088,Ram Das Dogra,INC,14580,Nek Ram,IND,3999,2508,6.63,Lok Dhaba (ECI),official
+AC-JK-1977-071,jk,Jammu and Kashmir,1987,3,0,71,Nowshera,,1,58942,39749,67.4,8,Beli Ram,INC,24053,Balwant Singh,IND,5808,Krishan Lal,IND,4545,18245,45.9,Lok Dhaba (ECI),official
+AC-JK-1977-072,jk,Jammu and Kashmir,1987,3,0,72,Darhal,,1,59568,44620,74.9,4,Mohd. Hussain,JKN,28707,Mohd. Sadiq Malik,IND,13496,Kuldeep Raj Gupta,BJP,2375,15211,34.09,Lok Dhaba (ECI),official
+AC-JK-1977-073,jk,Jammu and Kashmir,1987,3,0,73,Rajouri,,1,57187,46438,81.2,11,Mirsa Abdul Rashid,INC,33443,Ch. Talab Hussain,IND,10648,Ashok Kumar Sharma,IND,1348,22795,49.09,Lok Dhaba (ECI),official
+AC-JK-1977-074,jk,Jammu and Kashmir,1987,3,0,74,Suran,,1,48100,38356,79.7,3,Mohd. Aslam,INC,26394,Mohd. Ayoub Shabnam,IND,11677,Kalu Khan,IND,285,14717,38.37,Lok Dhaba (ECI),official
+AC-JK-1977-075,jk,Jammu and Kashmir,1987,3,0,75,Mendhar,Scheduled Castes,1,47412,37782,79.7,5,Nisar Ahamed Khan,JKN,19820,Lal Mohd. Sabir,IND,16049,Sardar Rafiq Hussain,IND,1442,3771,9.98,Lok Dhaba (ECI),official
+AC-JK-1977-076,jk,Jammu and Kashmir,1987,3,0,76,Haveli,,1,50911,33981,66.8,4,Ch. Bashir Ahmed,IND,19103,Ghulam Ahmed Ganai,JKN,14384,Dwarka Nath,BJP,346,4719,13.89,Lok Dhaba (ECI),official
+AC-JK-1996-001,jk,Jammu and Kashmir,1996,7,0,1,Karnah,,1,26667,17269,64.8,3,Kafeel-u-rehman,JKN,10739,Ab. Rahman Badana,JD,4311,Mohd. Sakander Khan,INC,2219,6428,37.22,Lok Dhaba (ECI),official
+AC-JK-1996-002,jk,Jammu and Kashmir,1996,7,0,2,Kupwara,,1,63946,15212,23.8,7,Saifullah Mir,JKN,5766,Ch. Salam-ud-din,INC,4755,Ghulam Mohi-ud-din,IND,1301,1011,6.65,Lok Dhaba (ECI),official
+AC-JK-1996-003,jk,Jammu and Kashmir,1996,7,0,3,Lolab,,1,61022,25638,42.0,4,Mushtaq Ahmad Lone,JKN,9554,Abdul Rahim Wani,JD,7367,Ch. Jalah-ud-din,INC,5318,2187,8.53,Lok Dhaba (ECI),official
+AC-JK-1996-004,jk,Jammu and Kashmir,1996,7,0,4,Handwara,,1,52943,16394,31.0,4,Mohd. Ramzan Chowdry,JKN,10937,Ali Mohd. Dar,INC,3017,Gulam Nabi Peer,JD,1467,7920,48.31,Lok Dhaba (ECI),official
+AC-JK-1996-005,jk,Jammu and Kashmir,1996,7,0,5,Langate,,1,41451,15800,38.1,6,Ab. Ahad Wanie,JKN,9734,Gulam Mohi-ud-din War,INC,2886,K. M. Ganaie,JD,1197,6848,43.34,Lok Dhaba (ECI),official
+AC-JK-1996-006,jk,Jammu and Kashmir,1996,7,0,6,Uri,,1,48912,33754,69.0,5,Mohd. Shafi,JKN,18117,Taj Mohi-ud-din,INC,9731,Syed Anayat Shah,IND,2604,8386,24.84,Lok Dhaba (ECI),official
+AC-JK-1996-007,jk,Jammu and Kashmir,1996,7,0,7,Rafiabad,,1,50276,20550,40.9,9,Mohmad Dilawar Mir,JD,9084,Ghulam Mohd. Khan,JKN,5666,Mohamad Yousaf Dar,INC,1796,3418,16.63,Lok Dhaba (ECI),official
+AC-JK-1996-008,jk,Jammu and Kashmir,1996,7,0,8,Sopore,,1,64495,22400,34.7,6,Haji Abdul Ahad Vakil,JKN,14441,Gh. Nabi Mircha,INC,2842,Ghulam Nabi Sofi,JD,1734,11599,51.78,Lok Dhaba (ECI),official
+AC-JK-1996-009,jk,Jammu and Kashmir,1996,7,0,9,Gurez,,1,9900,7318,73.9,7,Faqir Mohd. Khan,IND,2175,Mohd. Anwar,JKN,1398,Nazir Ahmad Khan,JD,1340,777,10.62,Lok Dhaba (ECI),official
+AC-JK-1996-010,jk,Jammu and Kashmir,1996,7,0,10,Bandipora,,1,52645,25132,47.7,6,Gh. Rasool Mir,JKN,9625,Ab. Majid,JKAL,5652,Habib-ullah Bhat,INC,4429,3973,15.81,Lok Dhaba (ECI),official
+AC-JK-1996-011,jk,Jammu and Kashmir,1996,7,0,11,Sonawari,,1,63750,37910,59.5,4,M0hd. Yousuf Parray,JKAL,15601,Mohd. Akbar Lone,JKN,14875,Qasim,IND,7045,726,1.92,Lok Dhaba (ECI),official
+AC-JK-1996-012,jk,Jammu and Kashmir,1996,7,0,12,Sangrama,,1,36245,20015,55.2,4,Mohd. Maqbool,JKN,9779,Shiekh Mohd. Sadiq,INC,5160,Gh. Mohd. Shah,JD,3311,4619,23.08,Lok Dhaba (ECI),official
+AC-JK-1996-013,jk,Jammu and Kashmir,1996,7,0,13,Baramulla,,1,52566,18531,35.2,7,Mujahid Mohd. Abdullah,JKN,7649,Mohd. Sareer Khan,INC,2474,Ghulam Mohi-ud-din,JD,2113,5175,27.93,Lok Dhaba (ECI),official
+AC-JK-1996-014,jk,Jammu and Kashmir,1996,7,0,14,Gulmarg,,1,59098,37730,63.8,3,Shiek Mustafa Kamal,JKN,18575,Ghulam Hassan Mir,INC,16822,Ghulam Rasool Dar,JD,2333,1753,4.65,Lok Dhaba (ECI),official
+AC-JK-1996-015,jk,Jammu and Kashmir,1996,7,0,15,Pattan,,1,60047,41069,68.4,4,Iftikhar Hussain Ansari,INC,18868,Abdul Rashid Shaheen,JD,10540,Abdul Ahad Yatoo,IND,9836,8328,20.28,Lok Dhaba (ECI),official
+AC-JK-1996-016,jk,Jammu and Kashmir,1996,7,0,16,Kangan,,1,38836,23886,61.5,4,Mian Altaf Ahmed,JKN,21553,Qazi Mohd. Afzal,INC,954,Latief Shah,IND,949,20599,86.24,Lok Dhaba (ECI),official
+AC-JK-1996-017,jk,Jammu and Kashmir,1996,7,0,17,Ganderbal,,1,49558,23403,47.2,4,Farooq Abdullah,JKN,16440,Qazi Mohd. Afzal,INC,3617,Mohd. Yousuf,IND,1729,12823,54.79,Lok Dhaba (ECI),official
+AC-JK-1996-018,jk,Jammu and Kashmir,1996,7,0,18,Hazratbal,,1,69222,15532,22.4,5,Mohmmad Syed Akhoon,JKN,10109,Ghulam Mohi-ud-din,BSP,3855,Malik Ghulam Mohamad,INC,618,6254,40.27,Lok Dhaba (ECI),official
+AC-JK-1996-019,jk,Jammu and Kashmir,1996,7,0,19,Zadibal,,1,48887,6007,12.3,5,Sadiq Ali,JKN,2948,Abdul Hassan Bhat,JD,1451,Syed Abdulla Safvi,INC,1107,1497,24.92,Lok Dhaba (ECI),official
+AC-JK-1996-020,jk,Jammu and Kashmir,1996,7,0,20,Idgah,,1,55838,10504,18.8,4,Mubarak Ahmad Gul,JKN,8206,Farooq Ahmad,JD,1035,Abdul Rashid Kabli,IND,637,7171,68.27,Lok Dhaba (ECI),official
+AC-JK-1996-021,jk,Jammu and Kashmir,1996,7,0,21,Khanyar,,1,59696,7077,11.9,3,Ali Mohammed Sagar,JKN,6194,Nazir Ahmed,JD,607,Abdul Rashid Kabli,IND,276,5587,78.95,Lok Dhaba (ECI),official
+AC-JK-1996-022,jk,Jammu and Kashmir,1996,7,0,22,Habbakadal,,1,59329,10002,16.9,5,Piyare Lal Handoo,JKN,5984,Sarla Taploo,BJP,1969,Moti Lal Koul,INC,1027,4015,40.14,Lok Dhaba (ECI),official
+AC-JK-1996-023,jk,Jammu and Kashmir,1996,7,0,23,Amirakadal,,1,56462,6665,11.8,7,Muhammed Shafi Bhat,JKN,4256,Mohd. Altaf Dar,JD,968,Lalit Kumar Moza,BJP,554,3288,49.33,Lok Dhaba (ECI),official
+AC-JK-1996-024,jk,Jammu and Kashmir,1996,7,0,24,Sonawar,,1,51675,16757,32.4,6,Ghulam Mohd. Bawan,JKN,9873,Bashir Ahmad Kuthoo,JD,3137,Sheikh Ghulam Qadir Pardesi,INC,2783,6736,40.2,Lok Dhaba (ECI),official
+AC-JK-1996-025,jk,Jammu and Kashmir,1996,7,0,25,Batamaloo,,1,74601,13883,18.6,6,Ghulam Mohi-ud-din Shah,JKN,9583,Ghulam Mohammed Sheikh,INC,1576,Gul Mohammed,IND,1299,8007,57.67,Lok Dhaba (ECI),official
+AC-JK-1996-026,jk,Jammu and Kashmir,1996,7,0,26,Chadoora,,1,42812,25077,58.6,5,Ali Mohammad,JKN,11230,Gh. Nabi Mir,INC,6134,Farooq Ahmad,JD,4656,5096,20.32,Lok Dhaba (ECI),official
+AC-JK-1996-027,jk,Jammu and Kashmir,1996,7,0,27,Badgam,,1,58029,37000,63.8,5,Syed Gh. Hussain Geelani,JKN,15360,Aga Syed Mehdi,INC,13766,Roshan,JD,5550,1594,4.31,Lok Dhaba (ECI),official
+AC-JK-1996-028,jk,Jammu and Kashmir,1996,7,0,28,Beerwah,,1,62988,43550,69.1,6,Aga Syed Mehmood Almosvi,JKN,19456,Sarfarz Khan,JD,17798,Abdul Khaliq,INC,3561,1658,3.81,Lok Dhaba (ECI),official
+AC-JK-1996-029,jk,Jammu and Kashmir,1996,7,0,29,Khansahib,,1,51700,31448,60.8,8,Ab. Gani Naseem,JKN,12785,Nazir Ahmad Khan,JD,6254,Tariq Mohi-ud-din,INC,5643,6531,20.77,Lok Dhaba (ECI),official
+AC-JK-1996-030,jk,Jammu and Kashmir,1996,7,0,30,Chrari Sharief,,1,52975,32483,61.3,4,Abdul Rahim Rather,JKN,19590,Gh. Hassan Wani,JD,6395,Gh. Nabi,INC,5302,13195,40.62,Lok Dhaba (ECI),official
+AC-JK-1996-031,jk,Jammu and Kashmir,1996,7,0,31,Tral,,1,53830,29172,54.2,5,Ali Mohd. Naik,JKN,22732,Krishan Singh,JPP,2127,Ali Mohd.,AIIC(T),1863,20605,70.63,Lok Dhaba (ECI),official
+AC-JK-1996-032,jk,Jammu and Kashmir,1996,7,0,32,Pampore,,1,44742,25939,58.0,4,Mushtaq Ahmad,JKN,18112,Mohd. Anwar,INC,6162,Gh. Mohd. Lone,JKAL,1014,11950,46.07,Lok Dhaba (ECI),official
+AC-JK-1996-033,jk,Jammu and Kashmir,1996,7,0,33,Pulwama,,1,49162,22933,46.6,4,Bashir Ahmad Nengroo,JKN,12030,Syed Bashir Ahmad,JD,7398,Ab. Gani Bhat,INC,2483,4632,20.2,Lok Dhaba (ECI),official
+AC-JK-1996-034,jk,Jammu and Kashmir,1996,7,0,34,Rajpora,,1,52993,25253,47.6,4,Gh. Mohi-ud-din Mir,JKN,15455,Naba Mir,JD,6083,Gh. Nabi Wani,JKAL,1866,9372,37.11,Lok Dhaba (ECI),official
+AC-JK-1996-035,jk,Jammu and Kashmir,1996,7,0,35,Wachi,,1,45260,21788,48.1,5,Mohd. Jabar Mir,JKN,12169,Gh. Hassan Khan,INC,3113,Gh. Mustafa,JD,3039,9056,41.56,Lok Dhaba (ECI),official
+AC-JK-1996-036,jk,Jammu and Kashmir,1996,7,0,36,Shopian,,1,46715,21061,45.1,4,Shiekh Mohd. Rafi,JKN,10340,Gh. Nabi Shah,JD,7040,Mohd. Shafi Banday,INC,2266,3300,15.67,Lok Dhaba (ECI),official
+AC-JK-1996-037,jk,Jammu and Kashmir,1996,7,0,37,Noorabad,,1,41329,23631,57.2,6,Sakina Akhtar,JKN,12553,Gulzar Dar,JD,7694,A. R. Lone,INC,1138,4859,20.56,Lok Dhaba (ECI),official
+AC-JK-1996-038,jk,Jammu and Kashmir,1996,7,0,38,Kulgam,,1,55292,31351,56.7,4,Mohd. Yousuf,CPM,21837,Habibullah Laway,JD,5671,Mohd. Ismail Bhat,JKAL,2745,16166,51.56,Lok Dhaba (ECI),official
+AC-JK-1996-039,jk,Jammu and Kashmir,1996,7,0,39,Homeshalibugh,,1,42685,18208,42.7,5,Gul Md. Rafiqui,JKN,5863,Md. Sikander,JKAL,3948,Anaatullah Khan,JD,3838,1915,10.52,Lok Dhaba (ECI),official
+AC-JK-1996-040,jk,Jammu and Kashmir,1996,7,0,40,Anantnag,,1,58235,19257,33.1,6,Safdar Ali Beg,JKN,6066,Bashir Ahmad Dada,JKAL,5448,Mehboob Beg,INC,4412,618,3.21,Lok Dhaba (ECI),official
+AC-JK-1996-041,jk,Jammu and Kashmir,1996,7,0,41,Devsar,,1,51332,24850,48.4,4,Peerzada Ghulam Ahmad,JKN,8763,Mohd. Yousuf,INC,6777,Abdul Hamid Rather,JKAL,5507,1986,7.99,Lok Dhaba (ECI),official
+AC-JK-1996-042,jk,Jammu and Kashmir,1996,7,0,42,Doru,,1,46388,21882,47.2,7,Gh. Hassan Wani,JKN,10076,Gh. Ahmad Mir,INC,5175,Qasim Sajad,JD,2687,4901,22.4,Lok Dhaba (ECI),official
+AC-JK-1996-043,jk,Jammu and Kashmir,1996,7,0,43,Kokernag,,1,58733,22928,39.0,7,Syed Abdul Rashid,JKN,11436,Abdul Rashid Rather,JKAL,4145,Peerzada Mohmad Sayeed,INC,3575,7291,31.8,Lok Dhaba (ECI),official
+AC-JK-1996-044,jk,Jammu and Kashmir,1996,7,0,44,Shangus,,1,47298,24025,50.8,5,Abdul Majeed,JKN,10703,Gowhar Maqbool,JD,9710,Gulzar Ahmad,INC,2768,993,4.13,Lok Dhaba (ECI),official
+AC-JK-1996-045,jk,Jammu and Kashmir,1996,7,0,45,Bijbehara,,1,64626,22196,34.4,7,Mehbooba Mufti,INC,10051,Abdul Gani Shah,JKN,7780,Md. Yusuf,JPP,1405,2271,10.23,Lok Dhaba (ECI),official
+AC-JK-1996-046,jk,Jammu and Kashmir,1996,7,0,46,Pahalgam,,1,46668,22243,47.7,5,Ab. Kabir Bhat,JKN,13749,Gulshan Akhter,INC,4078,Muzaffar Khalid,JD,2468,9671,43.48,Lok Dhaba (ECI),official
+AC-JK-1996-047,jk,Jammu and Kashmir,1996,7,0,47,Nobra,,1,9816,6269,63.9,2,Tsetan Namgyal,JKN,3176,Stanzin Tundup,INC,3093,,,,83,1.32,Lok Dhaba (ECI),official
+AC-JK-1996-048,jk,Jammu and Kashmir,1996,7,0,48,Leh,,1,57410,32435,56.5,4,Chering Dorjay,INC,16712,Sonam Wangchuk Narboo,JKN,10225,Tashi Rabstan,IND,3024,6487,20.0,Lok Dhaba (ECI),official
+AC-JK-1996-049,jk,Jammu and Kashmir,1996,7,0,49,Kargil,,1,52642,41971,79.7,4,Qamar Ali Akhoon,JKN,24183,Hassan Khan,INC,12104,Nussurullah,IND,4792,12079,28.78,Lok Dhaba (ECI),official
+AC-JK-1996-050,jk,Jammu and Kashmir,1996,7,0,50,Zanskar,,1,18599,14616,78.6,3,Mohmad Abbass,JKN,6855,Kachoo Mohd. Ali Khan,INC,5559,Stanzin Lakpa,BJP,2202,1296,8.87,Lok Dhaba (ECI),official
+AC-JK-1996-051,jk,Jammu and Kashmir,1996,7,0,51,Kishtwar,,1,52016,35348,68.0,7,Bashir Ahmed Kichloo,JKN,17889,Rajinder Singh,BJP,10900,Abdul Majid Malik,IND,2465,6989,19.77,Lok Dhaba (ECI),official
+AC-JK-1996-052,jk,Jammu and Kashmir,1996,7,0,52,Inderwal,,1,49066,29304,59.7,6,Qazi Jalal-ud-din,JKN,11097,Gh. Mohd. Saroree,IND,10002,Balwant Singh,BJP,6351,1095,3.74,Lok Dhaba (ECI),official
+AC-JK-1996-053,jk,Jammu and Kashmir,1996,7,0,53,Doda,,1,47956,30246,63.1,9,Maulana Attaullah Suharwardy,JKN,13230,Ghulam Qadir,JD,8065,Kulbushan,BJP,7152,5165,17.08,Lok Dhaba (ECI),official
+AC-JK-1996-054,jk,Jammu and Kashmir,1996,7,0,54,Bhaderwah,,1,64450,42191,65.5,8,Abdul Rehman,BSP,21615,Daya Krishan Kotwal,BJP,17260,Swami Raj Sharma,INC,2064,4355,10.32,Lok Dhaba (ECI),official
+AC-JK-1996-055,jk,Jammu and Kashmir,1996,7,0,55,Ramban,Scheduled Castes,1,43696,26420,60.5,6,Bali Bhagat,BJP,12359,Suram Chand,JKN,10123,Jagat Ram,BSP,1768,2236,8.46,Lok Dhaba (ECI),official
+AC-JK-1996-056,jk,Jammu and Kashmir,1996,7,0,56,Banihal,,1,45595,23401,51.3,9,Mohd. Farooq Mir,IND,10925,Molvi Abdul Rashid,JKN,7778,Abdul Aziz,BJP,2084,3147,13.45,Lok Dhaba (ECI),official
+AC-JK-1996-057,jk,Jammu and Kashmir,1996,7,0,57,Gulabgarh,,1,43183,28487,66.0,6,Abdul Ghani Malik,JD,11644,Ajaz Ahmad,JKN,10688,Abdul Ghani Bhat,INC,3086,956,3.36,Lok Dhaba (ECI),official
+AC-JK-1996-058,jk,Jammu and Kashmir,1996,7,0,58,Reasi,,1,70987,42812,60.3,12,Jagjiven Lal,JD,11974,Baldev Raj,BJP,7072,Gandharb Singh,IND,6140,4902,11.45,Lok Dhaba (ECI),official
+AC-JK-1996-059,jk,Jammu and Kashmir,1996,7,0,59,Gool Arnas,,1,37959,21795,57.4,4,Abdul Wahid Shah,JKN,9783,Mohd. Ayub Khan,INC,5669,Keshib Singh,BJP,4819,4114,18.88,Lok Dhaba (ECI),official
+AC-JK-1996-060,jk,Jammu and Kashmir,1996,7,0,60,Udhampur,,1,71725,39645,55.3,7,Shiv Charan Gupta,BJP,22928,Balak Ram,INC,7463,Bharat Bhushan,JKN,6487,15465,39.01,Lok Dhaba (ECI),official
+AC-JK-1996-061,jk,Jammu and Kashmir,1996,7,0,61,Chanani,Scheduled Castes,1,51517,24359,47.3,8,Prithvi Chand,BJP,10493,Krishan Chander,INC,7589,Dhani Ram,BSP,2935,2904,11.92,Lok Dhaba (ECI),official
+AC-JK-1996-062,jk,Jammu and Kashmir,1996,7,0,62,Ramnagar,,1,69413,36840,53.1,8,Harsh Dev Singh,JPP,9049,Khalil-allah,BSP,8448,Bhupinder Singh,INC,8071,601,1.63,Lok Dhaba (ECI),official
+AC-JK-1996-063,jk,Jammu and Kashmir,1996,7,0,63,Bani,,1,27068,17086,63.1,8,Ghulam Hyder,JKN,5810,Lal Chand,JD,3446,Prem Sagar,INC,2832,2364,13.84,Lok Dhaba (ECI),official
+AC-JK-1996-064,jk,Jammu and Kashmir,1996,7,0,64,Basohli,,1,50098,31580,63.0,8,Lal Singh,AIIC(T),12140,Jagdish Raj,INC,7912,Darshan Kumar,IND,4882,4228,13.39,Lok Dhaba (ECI),official
+AC-JK-1996-065,jk,Jammu and Kashmir,1996,7,0,65,Kathua,,1,75739,48026,63.4,14,Sagar Chand,BSP,12130,Lal Chand Sharma,IND,11001,Subash Chander Sharma,INC,6082,1129,2.35,Lok Dhaba (ECI),official
+AC-JK-1996-066,jk,Jammu and Kashmir,1996,7,0,66,Billawar,,1,59629,36835,61.8,8,Balbir Singh,INC,13354,Rajinder Singh,JPP,12722,Suram Singh,JKN,7379,632,1.72,Lok Dhaba (ECI),official
+AC-JK-1996-067,jk,Jammu and Kashmir,1996,7,0,67,Hiranagar,Scheduled Castes,1,73663,44290,60.1,6,Prem Lal,BJP,15922,Girdhari Lal,INC,13630,Gopal Dass,IND,6878,2292,5.17,Lok Dhaba (ECI),official
+AC-JK-1996-068,jk,Jammu and Kashmir,1996,7,0,68,Samba,Scheduled Castes,1,60779,33521,55.1,8,Som Nath,BSP,14107,Swaran Lata,INC,8090,Parma Nand,BJP,5498,6017,17.95,Lok Dhaba (ECI),official
+AC-JK-1996-069,jk,Jammu and Kashmir,1996,7,0,69,Vijaypur,,1,73696,49037,66.5,10,Surjit Singh,JKN,17529,Manjit Singh,BSP,17311,Rani Gargi Blowria,INC,5484,218,0.44,Lok Dhaba (ECI),official
+AC-JK-1996-070,jk,Jammu and Kashmir,1996,7,0,70,Nagrota,,1,44196,27716,62.7,11,Ajat Shatru Singh,JKN,7849,Dhan Raj Bargotra,JD,5731,Hans Raj,BSP,4217,2118,7.64,Lok Dhaba (ECI),official
+AC-JK-1996-071,jk,Jammu and Kashmir,1996,7,0,71,Gandhinagar,,1,105598,52599,49.8,10,Piara Singh,BJP,19779,Harbans Singh,JKN,17142,Rangil Singh,INC,7560,2637,5.01,Lok Dhaba (ECI),official
+AC-JK-1996-072,jk,Jammu and Kashmir,1996,7,0,72,Jammu East,,1,69525,32466,46.7,10,Vaid Vishno Dutt,BJP,19047,Raman Bhalla,INC,6546,Rattan Lal,JKN,3688,12501,38.5,Lok Dhaba (ECI),official
+AC-JK-1996-073,jk,Jammu and Kashmir,1996,7,0,73,Jammu West,,1,115286,49283,42.8,10,Hans Raj,BJP,22506,Yogesh Sawhney,INC,10068,Pawan Kumar,BSP,6767,12438,25.24,Lok Dhaba (ECI),official
+AC-JK-1996-074,jk,Jammu and Kashmir,1996,7,0,74,Bishnah,,1,60274,41401,68.7,10,Jagdish Raj Dubey,JD,10941,Hari Chand,BSP,9057,Kamal Verma,IND,7239,1884,4.55,Lok Dhaba (ECI),official
+AC-JK-1996-075,jk,Jammu and Kashmir,1996,7,0,75,R.S. Pura,Scheduled Castes,1,52830,35143,66.5,5,Ram Chand,BSP,13379,Romesh Lal,INC,11850,Raj Kumar,JKN,5843,1529,4.35,Lok Dhaba (ECI),official
+AC-JK-1996-076,jk,Jammu and Kashmir,1996,7,0,76,Suchetgarh,,1,42762,30151,70.5,8,Chuni Lal,BJP,7925,Gharu Ram,INC,7789,Rajinder Singh Chib,JPP,5912,136,0.45,Lok Dhaba (ECI),official
+AC-JK-1996-077,jk,Jammu and Kashmir,1996,7,0,77,Marh,,1,48697,33850,69.5,8,Ajay Kumar,JKN,10072,Sukhnandan,BJP,9259,Girdhari Lal,BSP,5160,813,2.4,Lok Dhaba (ECI),official
+AC-JK-1996-078,jk,Jammu and Kashmir,1996,7,0,78,Raipur Domana,Scheduled Castes,1,53551,32589,60.9,8,Sat Paul,JD,9076,Bansi Lal Bharti,BJP,6346,Bharat Bhushan,JKN,5579,2730,8.38,Lok Dhaba (ECI),official
+AC-JK-1996-079,jk,Jammu and Kashmir,1996,7,0,79,Akhnoor,,1,58647,42119,71.8,9,Govind Ram,JKN,8855,Ram Saroop,BJP,8583,Lakhbir Singh,BSP,7684,272,0.65,Lok Dhaba (ECI),official
+AC-JK-1996-080,jk,Jammu and Kashmir,1996,7,0,80,Chhamb,Scheduled Castes,1,50448,36030,71.4,5,Tara Chand,INC,12663,Tej Ram,BJP,12001,Ganga Datt,JKN,9485,662,1.84,Lok Dhaba (ECI),official
+AC-JK-1996-081,jk,Jammu and Kashmir,1996,7,0,81,Nowshera,,1,64532,39921,61.9,6,Radhay Sham Sharma,INC,20238,Rattan Singh,JKN,10702,Darshan Lal,BJP,7984,9536,23.89,Lok Dhaba (ECI),official
+AC-JK-1996-082,jk,Jammu and Kashmir,1996,7,0,82,Darhal,,1,67002,36593,54.6,6,Ch. Mohd. Hussain,JKN,14969,Abdul Rashid Mirza,IND,9803,Tassdiq Hussain,INC,8119,5166,14.12,Lok Dhaba (ECI),official
+AC-JK-1996-083,jk,Jammu and Kashmir,1996,7,0,83,Rajouri,,1,79073,51120,64.7,6,Mohd. Sharief Tariq,JKN,25934,Ch. Talib Hussain,INC,18048,Vibod Kumar Gupta,BJP,6103,7886,15.43,Lok Dhaba (ECI),official
+AC-JK-1996-084,jk,Jammu and Kashmir,1996,7,0,84,Kalakote,,1,57209,31137,54.4,10,Ashok Kumar Sharma,INC,14169,Puran Singh Thakur,JKN,4194,Gian Singh,IND,4096,9975,32.04,Lok Dhaba (ECI),official
+AC-JK-1996-085,jk,Jammu and Kashmir,1996,7,0,85,Surankote,,1,64230,47201,73.5,5,Mushtaq Ahmed Shah,JKN,27275,Ch. Mohd. Aslam,INC,18743,Mohd. Aslam,BJP,398,8532,18.08,Lok Dhaba (ECI),official
+AC-JK-1996-086,jk,Jammu and Kashmir,1996,7,0,86,Mendhar,,1,65888,44613,67.7,7,Nisar Ahmed Khan,JKN,16716,Javed Ahmed Rana,IND,14256,Sardar Rafiq Hussain Khan,JD,5645,2460,5.51,Lok Dhaba (ECI),official
+AC-JK-1996-087,jk,Jammu and Kashmir,1996,7,0,87,Poonch Haveli,,1,72786,47763,65.6,10,Ghulam Mohd. Jan,JKN,16150,Yashpal Sharma,JD,10722,Choudhery Bashir Ahmad,IND,10547,5428,11.36,Lok Dhaba (ECI),official
+AC-JK-1996-053,jk,Jammu and Kashmir,1997,,1,53,Doda,,1,47956,31353,65.4,2,Khalid Najeeb,JKN,23564,Ajay Kumar,BJP,7789,,,,15775,50.31,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1996-072,jk,Jammu and Kashmir,1998,,1,72,Jammueast,,1,71832,23973,33.4,9,Ashok Kumar,BJP,13164,Ved Kumar,INC,6967,Rattan Lal Gupta Advocate,JKNC,2693,6197,25.85,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1996-005,jk,Jammu and Kashmir,1999,,1,5,Langate,,1,42426,17232,40.6,6,Mohd. Sultan Pandit,IND,4537,Bashir Ahmad Wani,JKN,4465,Mohd. Amin,INC,3757,72,0.42,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1996-045,jk,Jammu and Kashmir,1999,,1,45,Bijbehera,,1,54547,8610,15.8,7,Abdul Rehman,IND,3756,Rafi Ahmad Mir,JKN,2506,Mohammad Ashraf,JKAL,1168,1250,14.52,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1996-001,jk,Jammu and Kashmir,2002,10,0,1,Karnah,,1,28948,18922,65.4,7,Kafil-u-rehman,JKN,8707,Mohd Sikander Khan,INC,6719,Abdul Rashid Mirchal,IND,2117,1988,10.51,Lok Dhaba (ECI),official
+AC-JK-1996-002,jk,Jammu and Kashmir,2002,10,0,2,Kupwara,,1,80536,43889,54.5,8,Mir Saifullah,JKN,19233,Gh. Qadir Mir,IND,19101,Chowdhary Salam-u-din,INC,2085,132,0.3,Lok Dhaba (ECI),official
+AC-JK-1996-003,jk,Jammu and Kashmir,2002,10,0,3,Lolab,,1,72715,34093,46.9,11,Qaiser Ahmed Lone Alias Qaiser Jamsheed Lone,JKN,14408,Ab. Haq Khan,IND,12412,Mushtaq Ahmad Wani,LJNSP,1473,1996,5.85,Lok Dhaba (ECI),official
+AC-JK-1996-004,jk,Jammu and Kashmir,2002,10,0,4,Handwara,,1,64056,32976,51.5,9,Gh. Mohi-ud-din Sofi,IND,15389,Chowdry Mohd Ramzan,JKN,12392,Bashir Ahmad Bara,JD(U),1463,2997,9.09,Lok Dhaba (ECI),official
+AC-JK-1996-005,jk,Jammu and Kashmir,2002,10,0,5,Langate,,1,49501,26717,54.0,10,Sharief-ud-din Shariq,JKN,8058,M. Sultan Pandithpori,PDP,5658,Mohd Amin Khan,INC,5313,2400,8.98,Lok Dhaba (ECI),official
+AC-JK-1996-006,jk,Jammu and Kashmir,2002,10,0,6,Uri,,1,63429,42174,66.5,3,Taj Mohi-u-din,INC,20460,Mohammed Shafi,JKN,20276,Mohammad Akber,BJP,1438,184,0.44,Lok Dhaba (ECI),official
+AC-JK-1996-007,jk,Jammu and Kashmir,2002,10,0,7,Rafiabad,,1,62942,33072,52.5,7,Mohamad Dilawar Mir,JKN,11576,Abdul Gani Vakil,INC,10944,Javid Ahmad Dar,PDP,7535,632,1.91,Lok Dhaba (ECI),official
+AC-JK-1996-008,jk,Jammu and Kashmir,2002,10,0,8,Sopore,,1,76779,6212,8.1,6,Abdul Rashid,INC,2062,Abdul Ahad Vakil,JKN,1515,Ghulam Mohamad Mir,PDP,1500,547,8.81,Lok Dhaba (ECI),official
+AC-JK-1996-009,jk,Jammu and Kashmir,2002,10,0,9,Gurez,,1,14140,10817,76.5,5,Nazir Ahmad,JKN,5782,Faqir Mohd,IND,4532,Mohd Yasin Lone,IND,210,1250,11.56,Lok Dhaba (ECI),official
+AC-JK-1996-010,jk,Jammu and Kashmir,2002,10,0,10,Bandipora,,1,70963,22179,31.2,6,Usman Abdul Majid,JKAL,5722,Habibullah Bhat,INC,5469,Javeed Hussain Shah,JKN,5407,253,1.14,Lok Dhaba (ECI),official
+AC-JK-1996-011,jk,Jammu and Kashmir,2002,10,0,11,Sonawari,,1,78299,44246,56.5,6,Mohd Akbar Lone,JKN,25687,Mohd Yousuf Parray,JKAL,12929,Ab. Rashid Rather,PDP,2610,12758,28.83,Lok Dhaba (ECI),official
+AC-JK-1996-012,jk,Jammu and Kashmir,2002,10,0,12,Sangrama,,1,46566,10294,22.1,7,Ghulam Nabi Lone,PDP,3697,Mohd Yousuf,JKN,2638,Mohd Muzafar Parray,INC,2022,1059,10.29,Lok Dhaba (ECI),official
+AC-JK-1996-013,jk,Jammu and Kashmir,2002,10,0,13,Baramulla,,1,73274,17693,24.1,13,Muzaffer Hussain Baigh,PDP,6833,Ghulam Nabi Kachru,JKN,3984,Khursheed Ahmed,IND,1673,2849,16.1,Lok Dhaba (ECI),official
+AC-JK-1996-014,jk,Jammu and Kashmir,2002,10,0,14,Gulmarg,,1,70378,35486,50.4,2,Ghulam Hassan Mir,PDP,27737,Sheikh Mustafa Kamal,JKN,7749,,,,19988,56.33,Lok Dhaba (ECI),official
+AC-JK-1996-015,jk,Jammu and Kashmir,2002,10,0,15,Pattan,,1,69803,29008,41.6,3,Molvi Ifthikar Hussain Ansari,JKN,15268,Dr. Abdul Ahad Yatoo,INC,13084,Nazir Ahmad Mir,JKAL,656,2184,7.53,Lok Dhaba (ECI),official
+AC-JK-1996-016,jk,Jammu and Kashmir,2002,10,0,16,Kangan,,1,50452,26249,52.0,7,Altaf Ahmad,JKN,16987,Ghulam Mohd. Dar,PDP,5948,Nazir Ahmad,JKNPP,1039,11039,42.05,Lok Dhaba (ECI),official
+AC-JK-1996-017,jk,Jammu and Kashmir,2002,10,0,17,Ganderbal,,1,68402,24081,35.2,6,Qazi Mohd Afzal,PDP,11622,Omar Abdullah,JKN,8752,Gh. Hassan Shah,IND,1144,2870,11.92,Lok Dhaba (ECI),official
+AC-JK-1996-018,jk,Jammu and Kashmir,2002,10,0,18,Hazratbal,,1,85827,6110,7.1,7,Mohd. Syed Akhoon,JKN,3042,Ghulam Mohi-ud-din Akhoon,PDP,1639,Ghulam Mohd. Shakhsaz,IND,696,1403,22.96,Lok Dhaba (ECI),official
+AC-JK-1996-019,jk,Jammu and Kashmir,2002,10,0,19,Zadibal,,1,67852,3244,4.8,9,Shahjahan Dar,IND,1514,Khawja Sadiq Ali,JKN,1220,Syed Abdullah Rizvi,INC,205,294,9.06,Lok Dhaba (ECI),official
+AC-JK-1996-020,jk,Jammu and Kashmir,2002,10,0,20,Idgah,,1,70372,3342,4.8,5,Mubarak Ahmad Gul,JKN,2026,Mohd Ashraf Bakashi,IND,747,Abdul Gani Khan,INC,395,1279,38.27,Lok Dhaba (ECI),official
+AC-JK-1996-021,jk,Jammu and Kashmir,2002,10,0,21,Khanyar,,1,72495,3056,4.2,3,Ali Mohd. Sagar,JKN,2868,Mushtaq Ahmad,INC,127,Wali Mohd. Wani,BJP,61,2741,89.69,Lok Dhaba (ECI),official
+AC-JK-1996-022,jk,Jammu and Kashmir,2002,10,0,22,Habbakadal,,1,66782,2062,3.1,11,Raman Mattoo,IND,587,Hira Lal Chatta,BJP,416,Sanjay Saraf,LJNSP,371,171,8.29,Lok Dhaba (ECI),official
+AC-JK-1996-023,jk,Jammu and Kashmir,2002,10,0,23,Amirakadal,,1,74442,2280,3.1,8,Mohd. Shafi Bhat,INC,1163,Gh. Nabi Mir,JKN,672,Lalit Kumar Moza,BJP,193,491,21.54,Lok Dhaba (ECI),official
+AC-JK-1996-024,jk,Jammu and Kashmir,2002,10,0,24,Sonawar,,1,63272,6303,10.0,5,Mohd. Yaseen Shah,JKN,3445,Gh. Hussain Wani,PDP,1740,Smt. Khemlata Wakhloo,INC,680,1705,27.05,Lok Dhaba (ECI),official
+AC-JK-1996-025,jk,Jammu and Kashmir,2002,10,0,25,Batamaloo,,1,104213,4171,4.0,9,Gh. Mohi-ud-din Shah,JKN,2065,Tariq Hamid Qara,PDP,1223,Ghulam Mohd. Sheikh,INC,470,842,20.19,Lok Dhaba (ECI),official
+AC-JK-1996-026,jk,Jammu and Kashmir,2002,10,0,26,Chadoora,,1,52315,27439,52.5,8,Javid Mir,PDP,15923,Ali Mohd Dar,JKN,7876,Ghulam Mohd. Hajam,IND,1050,8047,29.33,Lok Dhaba (ECI),official
+AC-JK-1996-027,jk,Jammu and Kashmir,2002,10,0,27,Badgam,,1,67450,22531,33.4,7,Aga Syed Roohullah Mehdi,JKN,11398,Aga Syed Mahmood Almosvi,IND,4753,Mohd. Kamal Malik,PDP,3883,6645,29.49,Lok Dhaba (ECI),official
+AC-JK-1996-028,jk,Jammu and Kashmir,2002,10,0,28,Beerwah,,1,72976,25583,35.1,6,Mohd Sarfraz Khan,PDP,16886,Mohd Amin Banday,JKN,4966,Bashir Ahmed Beigh,IND,1274,11920,46.59,Lok Dhaba (ECI),official
+AC-JK-1996-029,jk,Jammu and Kashmir,2002,10,0,29,Khansahib,,1,60645,30028,49.5,4,Hakim Mohd Yassin,IND,20186,Abdul Gani Naseem,JKN,4393,Tariq Mohi-ud-din,INC,3696,15793,52.59,Lok Dhaba (ECI),official
+AC-JK-1996-030,jk,Jammu and Kashmir,2002,10,0,30,Chrari Sharief,,1,62040,39527,63.7,4,Abdul Rahim Rather,JKN,20275,Advocate Ghulam Nabi Lone,PDP,16520,Zahid Hussain,INC,1697,3755,9.5,Lok Dhaba (ECI),official
+AC-JK-1996-031,jk,Jammu and Kashmir,2002,10,0,31,Tral,,1,59555,6878,11.6,3,Ghulam Nabi Bhat,JKN,3253,Surinder Singh,INC,2944,Surjeet Singh,BSP,681,309,4.49,Lok Dhaba (ECI),official
+AC-JK-1996-032,jk,Jammu and Kashmir,2002,10,0,32,Pampore,,1,51688,9908,19.2,11,Ab. Aziz Mir,PDP,3811,Mohd. Anwar Bhat,INC,3106,Gh. Nabi Bhat,JKN,2003,705,7.12,Lok Dhaba (ECI),official
+AC-JK-1996-033,jk,Jammu and Kashmir,2002,10,0,33,Pulwama,,1,54107,9811,18.1,6,Mohamad Khalil Band,PDP,5209,Bashir Ahmad Nengroo,JKN,2782,Mohamad Maqbool Bhat,INC,1143,2427,24.74,Lok Dhaba (ECI),official
+AC-JK-1996-034,jk,Jammu and Kashmir,2002,10,0,34,Rajpora,,1,64829,23799,36.7,6,Syed Bashir Ahmad,PDP,13946,Ghulam Mohi-ud-din,JKN,5860,Mohd Yousf Dar,JKAL,1641,8086,33.98,Lok Dhaba (ECI),official
+AC-JK-1996-035,jk,Jammu and Kashmir,2002,10,0,35,Wachi,,1,50054,14160,28.3,6,Khalil Naik,CPM,4133,Gh. Hassan Bhat,PDP,4053,Ab. Qayoom Shah,INC,2526,80,0.56,Lok Dhaba (ECI),official
+AC-JK-1996-036,jk,Jammu and Kashmir,2002,10,0,36,Shopian,,1,55812,15012,26.9,6,Gh. Hassan Khan,PDP,4083,Sheikh Mohd. Rafi,JKN,3363,Mohd. Shafi Banday,INC,2980,720,4.8,Lok Dhaba (ECI),official
+AC-JK-1996-037,jk,Jammu and Kashmir,2002,10,0,37,Noorabad,,1,51946,12157,23.4,8,Ab. Aziz Zargar,PDP,3616,Sakeena Akhtar,JKN,3301,Ab. Majid Padder,INC,1790,315,2.59,Lok Dhaba (ECI),official
+AC-JK-1996-038,jk,Jammu and Kashmir,2002,10,0,38,Kulgam,,1,66159,16138,24.4,6,Mohd. Yousf Tarigami,CPM,8346,Gh. Nabi Dar,JKN,3461,Mohd. Yousf Lone,PDP,3011,4885,30.27,Lok Dhaba (ECI),official
+AC-JK-1996-039,jk,Jammu and Kashmir,2002,10,0,39,Homeshalibugh,,1,50635,11612,22.9,5,Ab. Gafar Sofi,PDP,6803,Mohd. Amin Dar,CPM,2327,Firdous Ahmad,JKN,1764,4476,38.55,Lok Dhaba (ECI),official
+AC-JK-1996-040,jk,Jammu and Kashmir,2002,10,0,40,Anantnag,,1,69815,5002,7.2,5,Dr. Mehboob Beigh,JKN,3513,Liyakat Ali Khan,JKAL,652,Vikram Kumar,BJP,495,2861,57.2,Lok Dhaba (ECI),official
+AC-JK-1996-041,jk,Jammu and Kashmir,2002,10,0,41,Devsar,,1,63667,22639,35.6,7,Mohd. Sartaj Madni,PDP,8721,Mohd. Yaqub,CPM,5695,Peerzada Ghulam Ahmad,JKN,5513,3026,13.37,Lok Dhaba (ECI),official
+AC-JK-1996-042,jk,Jammu and Kashmir,2002,10,0,42,Doru,,1,53974,21848,40.5,7,Gh. Ahmad Mir,INC,14461,Syed Manzoor Ahmad,JKN,3119,Syed Farooq Ahmad Andrabi,PDP,2217,11342,51.91,Lok Dhaba (ECI),official
+AC-JK-1996-043,jk,Jammu and Kashmir,2002,10,0,43,Kokernag,,1,57743,8817,15.3,8,Peerzada Mohd. Syed,INC,3356,Gh. Rasool Malik,PDP,2920,Syed Ab. Rashid,JKN,925,436,4.94,Lok Dhaba (ECI),official
+AC-JK-1996-044,jk,Jammu and Kashmir,2002,10,0,44,Shangus,,1,54319,13799,25.4,7,Peer Mohd. Hussain,PDP,5115,Gulzar Ahamad,INC,4774,Ab. Majeed Mir,JKN,2563,341,2.47,Lok Dhaba (ECI),official
+AC-JK-1996-045,jk,Jammu and Kashmir,2002,10,0,45,Bijbehara,,1,61322,10221,16.7,8,Ab. Rehman Bhat,PDP,5961,Haji Ab. Gani Shah,JKN,2084,Mohd. Ashraf Thakroo,IND,552,3877,37.93,Lok Dhaba (ECI),official
+AC-JK-1996-046,jk,Jammu and Kashmir,2002,10,0,46,Pahalgam,,1,57363,18940,33.0,7,Mehbooba Mufti,PDP,8544,Rafi Ah. Mir,JKN,6405,Ghulam Nabi,CPM,1788,2139,11.29,Lok Dhaba (ECI),official
+AC-JK-1996-047,jk,Jammu and Kashmir,2002,10,0,47,Nobra,,1,12244,1,,1,Sonam Wangchuk Narboo,IND,1,,,,,,,,,Lok Dhaba (ECI),official
+AC-JK-1996-048,jk,Jammu and Kashmir,2002,10,0,48,Leh,,1,74471,1,,1,Sh. Nawang Rigzin,IND,1,,,,,,,,,Lok Dhaba (ECI),official
+AC-JK-1996-049,jk,Jammu and Kashmir,2002,10,0,49,Kargil,,1,64646,48372,74.8,2,Haji Nissar Ali,IND,27384,Qamar Ali Akhoon,JKN,20988,,,,6396,13.22,Lok Dhaba (ECI),official
+AC-JK-1996-050,jk,Jammu and Kashmir,2002,10,0,50,Zanskar,,1,22792,17998,79.0,4,Mohd Abass,JKN,8580,Tsering Chhosphel,IND,5393,Akhoon Hassan,INC,3734,3187,17.71,Lok Dhaba (ECI),official
+AC-JK-1996-051,jk,Jammu and Kashmir,2002,10,0,51,Kishtwar,,1,73838,40473,54.8,9,Sajjad Hussain,JKN,16725,Gulam Haider Sheikh,INC,15062,Rajinder Singh,IND,6551,1663,4.11,Lok Dhaba (ECI),official
+AC-JK-1996-052,jk,Jammu and Kashmir,2002,10,0,52,Inderwal,,1,66991,37917,56.6,9,Gulam Mohammad,INC,24551,Jalal-ud-din,JKN,5667,Salam Din,BJP,5273,18884,49.8,Lok Dhaba (ECI),official
+AC-JK-1996-053,jk,Jammu and Kashmir,2002,10,0,53,Doda,,1,70413,39104,55.5,10,Abdul Majid,IND,13799,Khalid Najib Soharawardy,JKN,13192,Ghulam Qadir Wani,PDP,5753,607,1.55,Lok Dhaba (ECI),official
+AC-JK-1996-054,jk,Jammu and Kashmir,2002,10,0,54,Bhaderwah,,1,91478,49628,54.2,13,Mohd. Sharief,INC,16962,Mohd. Aslam,JKN,10135,Daya Kirshan Kotwal,BJP,9711,6827,13.76,Lok Dhaba (ECI),official
+AC-JK-1996-055,jk,Jammu and Kashmir,2002,10,0,55,Ramban,Scheduled Castes,1,73011,42133,57.7,6,Chaman Lal,JKN,15220,Ashok Kumar,INC,12681,Bali Bhagat,BJP,12064,2539,6.03,Lok Dhaba (ECI),official
+AC-JK-1996-056,jk,Jammu and Kashmir,2002,10,0,56,Banihal,,1,59137,23980,40.5,9,Molvi Abdul Rashid,IND,11393,Mohd. Farooq Mir,JKN,4719,Mohd Ayub Khan,INC,4289,6674,27.83,Lok Dhaba (ECI),official
+AC-JK-1996-057,jk,Jammu and Kashmir,2002,10,0,57,Gulabgarh,,1,63386,35492,56.0,10,Ab. Gani Malik,JKN,12476,Ajaz Ahmad Khan,IND,9546,Prem Singh,IND,5283,2930,8.26,Lok Dhaba (ECI),official
+AC-JK-1996-058,jk,Jammu and Kashmir,2002,10,0,58,Reasi,,1,100222,62333,62.2,12,Jugal Kishore,INC,23045,Baldev Raj,BJP,20989,Jagjiwan Lal,JKN,14781,2056,3.3,Lok Dhaba (ECI),official
+AC-JK-1996-059,jk,Jammu and Kashmir,2002,10,0,59,Gool Arnas,,1,54286,32614,60.1,10,Aijaz Ahmad,IND,10881,Kabala Singh,BJP,5895,Gulzar Ahmad,INC,4816,4986,15.29,Lok Dhaba (ECI),official
+AC-JK-1996-060,jk,Jammu and Kashmir,2002,10,0,60,Udhampur,,1,104642,61103,58.4,14,Balwant Singh,JKNPP,24679,Pawan Kumar Gupta,BJP,14727,Yash Paul Khajuria,INC,11623,9952,16.29,Lok Dhaba (ECI),official
+AC-JK-1996-061,jk,Jammu and Kashmir,2002,10,0,61,Chanani,Scheduled Castes,1,74330,45743,61.5,7,Sh Faquir Nath,JKNPP,17118,Sh. Krishan Chander,INC,15353,Sh Lal Chand,JKN,9290,1765,3.86,Lok Dhaba (ECI),official
+AC-JK-1996-062,jk,Jammu and Kashmir,2002,10,0,62,Ramnagar,,1,97787,59354,60.7,9,Harsh Dev Singh,JKNPP,29914,Khalil Allaha Qazi,BSP,13430,Subhash Chander,JKN,7715,16484,27.77,Lok Dhaba (ECI),official
+AC-JK-1996-063,jk,Jammu and Kashmir,2002,10,0,63,Bani,,1,36015,24356,67.6,6,Prem Sagar,INC,10395,Gh. Haider Malik,JKN,6708,Lal Chand,BJP,6567,3687,15.14,Lok Dhaba (ECI),official
+AC-JK-1996-064,jk,Jammu and Kashmir,2002,10,0,64,Basohli,,1,68710,43380,63.1,9,Lal Singh,INC,18916,Jagdish Raj Sapolia,BJP,15248,Raj Singh,JKN,6356,3668,8.46,Lok Dhaba (ECI),official
+AC-JK-1996-065,jk,Jammu and Kashmir,2002,10,0,65,Kathua,,1,112359,64021,57.0,22,Jatinder Singh,DM,16366,Sagar Chand,BSP,13307,Lal Chand Sharma,BJP,9767,3059,4.78,Lok Dhaba (ECI),official
+AC-JK-1996-066,jk,Jammu and Kashmir,2002,10,0,66,Billawar,,1,81170,51783,63.8,14,Manohar Lal Sharma,IND,24736,Balbir Singh,INC,10175,Kashmir Singh,IND,7369,14561,28.12,Lok Dhaba (ECI),official
+AC-JK-1996-067,jk,Jammu and Kashmir,2002,10,0,67,Hiranagar,Scheduled Castes,1,95173,57215,60.1,9,Girdhari Lal,INC,31402,Gopal Dass,BJP,13190,Prem Lal,JKN,6251,18212,31.83,Lok Dhaba (ECI),official
+AC-JK-1996-068,jk,Jammu and Kashmir,2002,10,0,68,Samba,Scheduled Castes,1,74934,43780,58.4,8,Yash Paul,JKNPP,11079,Swarn Lata,INC,10333,Som Nath,BSP,9367,746,1.7,Lok Dhaba (ECI),official
+AC-JK-1996-069,jk,Jammu and Kashmir,2002,10,0,69,Vijaypur,,1,101046,64802,64.1,11,Manjit Singh,BSP,25406,Surjit Singh Salathia,JKN,20329,Chader Prakash Sharma,BJP,13332,5077,7.83,Lok Dhaba (ECI),official
+AC-JK-1996-070,jk,Jammu and Kashmir,2002,10,0,70,Nagrota,,1,62238,39723,63.8,11,Jugal Kishore,BJP,10653,Ajat Shatru Singh,JKN,10586,Ab. Hamid,INC,8376,67,0.17,Lok Dhaba (ECI),official
+AC-JK-1996-071,jk,Jammu and Kashmir,2002,10,0,71,Gandhinagar,,1,153334,74299,48.5,14,Raman Bhalla,INC,37010,Harbans Singh,JKN,26517,Charanjit Singh,BJP,3700,10493,14.12,Lok Dhaba (ECI),official
+AC-JK-1996-072,jk,Jammu and Kashmir,2002,10,0,72,Jammu East,,1,87314,33753,38.7,17,Yogesh Kumar Sawhney,INC,11784,Ashok Kumar,BJP,8448,Tilak Raj Sharma,IND,4653,3336,9.88,Lok Dhaba (ECI),official
+AC-JK-1996-073,jk,Jammu and Kashmir,2002,10,0,73,Jammu West,,1,163689,63327,38.7,17,Mangat Ram Sharma,INC,25627,Virander Kumar Gupta,IND,17704,Chander Mohan Sharma,JKN,7631,7923,12.51,Lok Dhaba (ECI),official
+AC-JK-1996-074,jk,Jammu and Kashmir,2002,10,0,74,Bishnah,,1,81424,54895,67.4,16,Ashwani Kumar Sharma,IND,17961,Kamal Verma,JKN,13298,Jagdish Raj Dubey,INC,8268,4663,8.49,Lok Dhaba (ECI),official
+AC-JK-1996-075,jk,Jammu and Kashmir,2002,10,0,75,R.S. Pura,Scheduled Castes,1,77388,47507,61.4,12,Suman Lata Bhagat,INC,19669,Romesh Lal Mottan,NCP,16485,Rachh Paul Singh,BSP,3430,3184,6.7,Lok Dhaba (ECI),official
+AC-JK-1996-076,jk,Jammu and Kashmir,2002,10,0,76,Suchetgarh,,1,59238,41332,69.8,15,Gharu Ram,INC,11344,Rajinder Singh Chib,BJP,11207,Taranjeet Singh,JKN,5524,137,0.33,Lok Dhaba (ECI),official
+AC-JK-1996-077,jk,Jammu and Kashmir,2002,10,0,77,Marh,,1,68194,46935,68.8,13,Ajay Kumar,JKN,14959,Sukhnandan Kumar,BJP,13792,Balwan Singh,INC,13564,1167,2.49,Lok Dhaba (ECI),official
+AC-JK-1996-078,jk,Jammu and Kashmir,2002,10,0,78,Raipur Domana,Scheduled Castes,1,77364,47230,61.0,13,Mulla Ram,INC,20538,Bharat Bhushan,IND,8852,Sat Paul,JKN,6899,11686,24.74,Lok Dhaba (ECI),official
+AC-JK-1996-079,jk,Jammu and Kashmir,2002,10,0,79,Akhnoor,,1,81788,58242,71.2,10,Madan Lal Sharma,INC,17102,Govind Ram Sharma,JKN,16037,Dr. Gafoor Ahmed,BSP,9737,1065,1.83,Lok Dhaba (ECI),official
+AC-JK-1996-080,jk,Jammu and Kashmir,2002,10,0,80,Chhamb,Scheduled Castes,1,63294,44562,70.4,7,Tara Chand,INC,20630,Chhaju Ram,JKN,10296,Chaman Lal,IND,9288,10334,23.19,Lok Dhaba (ECI),official
+AC-JK-1996-081,jk,Jammu and Kashmir,2002,10,0,81,Nowshera,,1,88099,50957,57.8,5,Romesh Chander,INC,20511,Radhey Sham Sharma,JKN,16037,Vishwinder Dev,IND,9424,4474,8.78,Lok Dhaba (ECI),official
+AC-JK-1996-082,jk,Jammu and Kashmir,2002,10,0,82,Darhal,,1,90353,42115,46.6,9,Puran Singh,IND,11832,Ch. Liaqat Ali,JKN,11615,Zulfkar Ali,IND,7870,217,0.52,Lok Dhaba (ECI),official
+AC-JK-1996-083,jk,Jammu and Kashmir,2002,10,0,83,Rajouri,,1,110458,29836,27.0,14,Mohd Aslam,JKN,11933,Qammer Hussain,INC,9255,Yog Raj,BJP,6120,2678,8.98,Lok Dhaba (ECI),official
+AC-JK-1996-084,jk,Jammu and Kashmir,2002,10,0,84,Kalakote,,1,85210,41462,48.7,5,Rachpal Singh,JKN,19324,Ashok Kumar Sharma,INC,18124,Fallail Singh,PDP,2585,1200,2.89,Lok Dhaba (ECI),official
+AC-JK-1996-085,jk,Jammu and Kashmir,2002,10,0,85,Surankote,,1,83113,33254,40.0,6,Mushtaq Ahmad Shah,JKN,15243,Mohd Aslam,INC,13271,Abdul Hamid Manhas,IND,3172,1972,5.93,Lok Dhaba (ECI),official
+AC-JK-1996-086,jk,Jammu and Kashmir,2002,10,0,86,Mendhar,,1,79826,47729,59.8,5,Javed Ahmad Rana,JKN,24530,Rafiq Hussain Khan,IND,16665,Mohd Zaffar-ullah,INC,4299,7865,16.48,Lok Dhaba (ECI),official
+AC-JK-1996-087,jk,Jammu and Kashmir,2002,10,0,87,Poonch Haveli,,1,95028,57712,60.7,6,Ghulam Mohd Jan,JKN,27364,Yeshpal Sharma,INC,26718,Chaman Lal,JKNPP,1176,646,1.12,Lok Dhaba (ECI),official
+AC-JK-1996-032,jk,Jammu and Kashmir,2003,,1,32,Pampore,,1,51688,19432,37.6,9,Zahoor Ahmad Mir,PDP,14317,Mushtaq Ahmad,NC,1535,Gh. Mohammad Yatoo,IND,983,12782,65.78,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1996-025,jk,Jammu and Kashmir,2004,,1,25,Batamalloo,,1,106131,12443,11.7,13,Tariq Ahmed Kara,JKPDP,6856,Irfan Ahmed Shah,JKN,3588,Abdul Hamid Rather,IND,570,3268,26.26,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1996-046,jk,Jammu and Kashmir,2004,,1,46,Pahalgam,,1,64121,13875,21.6,4,Mufti Mohammad Sayeed,JKPDP,9056,Rafi Ahmad Mir,JKN,3882,Bashir Ahmad,IND,521,5174,37.29,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1996-064,jk,Jammu and Kashmir,2004,,1,64,Basohli,,1,71915,42977,59.8,12,Kanta Andotra,INC,18759,Jagdish Raj Spolia,BJP,14980,Raj Singh,JKN,6231,3779,8.79,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1996-079,jk,Jammu and Kashmir,2004,,1,79,Akhnoor,,1,85878,55302,64.4,14,Sham Lal Sharma,INC,17251,Govind Ram Sharma,IND,13675,Ram Saroop,BJP,10078,3576,6.47,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1996-050,jk,Jammu and Kashmir,2005,,1,50,Zanskar,,1,22183,16300,73.5,5,Ghulam Raza,IND,8942,Syed Abass,JKN,4976,Tsring Gyalpo,IND,1843,3966,24.33,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1996-007,jk,Jammu and Kashmir,2006,,1,7,Rafiabad,,1,67026,50621,75.5,4,Mohd. Dilawar Mir,JKPDP,28138,Mohd. Maqbool Mir,JKNC,19479,Mohd. Maqbool War,BJP,1760,8659,17.11,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1996-012,jk,Jammu and Kashmir,2006,,1,12,Sangrama,,1,55461,35110,63.3,7,Shuib Nabi,IND,18526,Javid Hassan Beigh,JKPDP,12208,Gh. Mohiuddin Bhat,IND,2322,6318,17.99,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1996-015,jk,Jammu and Kashmir,2006,,1,15,Pattan,,1,76356,52663,69.0,4,Sheikh Mustafa Kamal,JKNC,26736,Iftikhar Hussain Ansari,JKPDP,23969,Abdul Ahad Najar,JKNPP,996,2767,5.25,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-1996-054,jk,Jammu and Kashmir,2006,,1,54,Bhaderwah,,1,,66129,,2,Sh. Ghulam Nabi Azad,INC,62072,Sh. Dhantar Singh,BJP,4057,,,,58015,87.73,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-2008-001,jk,Jammu and Kashmir,2008,12,0,1,Karnah,,1,26941,21458,79.7,14,Kafil Ur Rehman,JKN,4110,Ab Rehman Bhadana,JKANC,2962,Javid Ahmad Mirchal,SDP,2911,1148,5.35,Lok Dhaba (ECI),official
+AC-JK-2008-002,jk,Jammu and Kashmir,2008,12,0,2,Kupwara,,1,88942,55525,62.4,19,Mir Saifullah,JKN,16696,Fayaz Ahmad Mir,JKPDP,11514,Shabnam Gani Lone,IND,11050,5182,9.33,Lok Dhaba (ECI),official
+AC-JK-2008-003,jk,Jammu and Kashmir,2008,12,0,3,Lolab,,1,84198,57382,68.2,10,Abdul Haq Khan,JKPDP,23337,Qaisar Jamsheed Lone,JKN,17990,Farooq Ahmad Mir,INC,4417,5347,9.32,Lok Dhaba (ECI),official
+AC-JK-2008-004,jk,Jammu and Kashmir,2008,12,0,4,Handwara,,1,76316,57678,75.6,13,Chowdary Mohd Ramzan,JKN,27907,Gh Mohi-ud-din Sofi,IND,16317,Mohd Yaseen Bhat,IND,4825,11590,20.09,Lok Dhaba (ECI),official
+AC-JK-2008-005,jk,Jammu and Kashmir,2008,12,0,5,Langate,,1,59403,36429,61.3,15,Ab Rashid Sheikh,IND,7964,Mohd Sultan Pandithpori,JKPDP,7754,Sharif-ud-din Shariq,JKN,5266,210,0.58,Lok Dhaba (ECI),official
+AC-JK-2008-006,jk,Jammu and Kashmir,2008,12,0,6,Uri,,1,66028,53964,81.7,13,Taj Mohi-ud-din,INC,24036,Mohammad Shafi,JKN,22157,Shabir Ahmad Mangral,JKPDP,1550,1879,3.48,Lok Dhaba (ECI),official
+AC-JK-2008-007,jk,Jammu and Kashmir,2008,12,0,7,Rafiabad,,1,70900,36772,51.9,9,Javaid Ahmad Dar,JKN,13198,Mohammad Dilawar Mir,JKPDP,12982,Abdul Gani Vakil,INC,7513,216,0.59,Lok Dhaba (ECI),official
+AC-JK-2008-008,jk,Jammu and Kashmir,2008,12,0,8,Sopore,,1,90259,18017,20.0,24,Mohd Ashraf Ganie,JKN,4368,Abdul Rashid Dar,INC,3304,Ab Khaliq Bhat,JKPDP,2357,1064,5.91,Lok Dhaba (ECI),official
+AC-JK-2008-009,jk,Jammu and Kashmir,2008,12,0,9,Gurez,,1,15390,11392,74.0,6,Nazir Ahmad Khan,JKN,5817,Faqeer Ahmad Khan,INC,5085,Nazir Ahmad Bhat,JKPDP,170,732,6.43,Lok Dhaba (ECI),official
+AC-JK-2008-010,jk,Jammu and Kashmir,2008,12,0,10,Bandipora,,1,87596,49997,57.1,19,Nizamuddin Bhat,JKPDP,13051,Usman Abdul Majid,IND,12231,Mohammad Abdullah Wani,PDF,5356,820,1.64,Lok Dhaba (ECI),official
+AC-JK-2008-011,jk,Jammu and Kashmir,2008,12,0,11,Sonawari,,1,84402,50595,60.0,22,Mohd. Akbar Lone,JKN,20108,Abid Hussain Ansari,IND,7951,Imtiaz Ahmed Parray,JKAL,6472,12157,24.03,Lok Dhaba (ECI),official
+AC-JK-2008-012,jk,Jammu and Kashmir,2008,12,0,12,Sangrama,,1,59659,27809,46.6,19,Syed Basharat Ahmad,JKPDP,7812,Shoaib Nabi Lone,IND,6482,Ghulam Qadir Bhat,JKN,3962,1330,4.78,Lok Dhaba (ECI),official
+AC-JK-2008-013,jk,Jammu and Kashmir,2008,12,0,13,Baramulla,,1,73112,24355,33.3,12,Muzaffar Hussain Baig,JKPDP,13019,Nazir Hussain Khan,JKN,7621,Mushtaq Ahmad Mir,INC,1367,5398,22.16,Lok Dhaba (ECI),official
+AC-JK-2008-014,jk,Jammu and Kashmir,2008,12,0,14,Gulmarg,,1,82935,49592,59.8,15,Gh Hassan Mir,JKDPN,18253,Sheikh Mushtafa Kamal,JKN,11812,Gh Mohi Ud Din Sheikh,JKPDP,8854,6441,12.99,Lok Dhaba (ECI),official
+AC-JK-2008-015,jk,Jammu and Kashmir,2008,12,0,15,Pattan,,1,79628,40482,50.8,13,Iftikhar Hussain Ansari,JKPDP,20703,Abdul Rashid Shaheen,JKN,9432,Abdul Ahad Yatoo,INC,5152,11271,27.84,Lok Dhaba (ECI),official
+AC-JK-2008-016,jk,Jammu and Kashmir,2008,12,0,16,Kangan,,1,58688,34939,59.5,10,Altaf Ahmad,JKN,19210,Bashir Ahmad Mir,JKPDP,11495,Nazir Ahmad Raina,BJP,869,7715,22.08,Lok Dhaba (ECI),official
+AC-JK-2008-017,jk,Jammu and Kashmir,2008,12,0,17,Ganderbal,,1,76971,39818,51.7,12,Omar Abdullah,JKN,16519,Qazi Mohammad Afzal,JKPDP,8304,Sheikh Ishfaq Ahmad,INC,8077,8215,20.63,Lok Dhaba (ECI),official
+AC-JK-2008-018,jk,Jammu and Kashmir,2008,12,0,18,Hazratbal,,1,85514,24722,28.9,18,Farooq Abdullah,JKN,11041,Asiea,JKPDP,6769,Aga Syed Mohasin,INC,2913,4272,17.28,Lok Dhaba (ECI),official
+AC-JK-2008-019,jk,Jammu and Kashmir,2008,12,0,19,Zadibal,,1,71819,12426,17.3,16,Peer Aafaq Ahmed,JKN,4335,Shahi Jahan Dar,JKPDP,3094,Tanvir Sadiq Ali,IND,2759,1241,9.99,Lok Dhaba (ECI),official
+AC-JK-2008-020,jk,Jammu and Kashmir,2008,12,0,20,Eidgah,,1,56150,12390,22.1,14,Mubarak Ahmad Gul,JKN,4457,Asifa Tariq Qara,JKPDP,2778,Ali Mohammad Wani,IND,1916,1679,13.55,Lok Dhaba (ECI),official
+AC-JK-2008-021,jk,Jammu and Kashmir,2008,12,0,21,Khanyar,,1,48900,8514,17.4,10,Ali Mohammad Sagar,JKN,6314,Showkat Ahmad Hafiz,JKPDP,806,Firdous Ahmad Sheikh,JKPDF,644,5508,64.69,Lok Dhaba (ECI),official
+AC-JK-2008-022,jk,Jammu and Kashmir,2008,12,0,22,Habba Kadal,,1,49667,5770,11.6,21,Shameema Firdous,JKN,2374,Hira Lal Chatta,BJP,672,Sanjay Saraf,LJP,493,1702,29.5,Lok Dhaba (ECI),official
+AC-JK-2008-023,jk,Jammu and Kashmir,2008,12,0,23,Amira Kadal,,1,75277,11258,15.0,29,Nasir Aslam Wani,JKN,3912,Parvaiz Ahmed Bhat,JKPDP,3103,Mohd. Altaf Dar,IND,935,809,7.19,Lok Dhaba (ECI),official
+AC-JK-2008-024,jk,Jammu and Kashmir,2008,12,0,24,Sonawar,,1,67796,24856,36.7,26,Farooq Abdullah,JKN,7018,Sheikh Ghulam Qadir Pardesi,JKPDP,6924,Khem Lata Wakhloo,INC,4301,94,0.38,Lok Dhaba (ECI),official
+AC-JK-2008-025,jk,Jammu and Kashmir,2008,12,0,25,Batmaloo,,1,105556,21073,20.0,18,Mohamad Irfan Shah,JKN,9447,Tariq Hameed Karra,JKPDP,6738,Abdul Hamid Rather,INC,1561,2709,12.86,Lok Dhaba (ECI),official
+AC-JK-2008-026,jk,Jammu and Kashmir,2008,12,0,26,Chadoora,,1,73169,39354,53.8,18,Javaid Mustaffa Mir,JKPDP,16278,Ali Mohammad Dar,JKN,13338,Bashir Ahmad Matoo,LJP,3066,2940,7.47,Lok Dhaba (ECI),official
+AC-JK-2008-027,jk,Jammu and Kashmir,2008,12,0,27,Budgam,,1,88713,48942,55.2,16,Aga Syed Ruhullah,JKN,19652,Mohammad Kamal Malik,JKPDP,9692,Aga Syed Mehmood,IND,8383,9960,20.35,Lok Dhaba (ECI),official
+AC-JK-2008-028,jk,Jammu and Kashmir,2008,12,0,28,Beerwah,,1,83941,47995,57.2,17,Shafi Ahmad Wani,JKPDP,11720,Ab Majid Matoo,JKN,11556,Nazir Ahmad Khan,JKDPN,9958,164,0.34,Lok Dhaba (ECI),official
+AC-JK-2008-029,jk,Jammu and Kashmir,2008,12,0,29,Khan Sahib,,1,72169,53930,74.7,11,Hakeem Mohammad Yasin,PDF,22616,Saif Ud Din Bhat,JKPDP,14221,Tariq Mohi Ud Din,JKN,10658,8395,15.57,Lok Dhaba (ECI),official
+AC-JK-2008-030,jk,Jammu and Kashmir,2008,12,0,30,Chrar,,1,68229,50883,74.6,9,Abdul Rahim Rather,JKN,24579,Ghulam Nabi Lone,JKPDP,18204,Nazir Ahmad Yatoo,PDF,3232,6375,12.53,Lok Dhaba (ECI),official
+AC-JK-2008-031,jk,Jammu and Kashmir,2008,12,0,31,Tral,,1,74992,36510,48.7,21,Mushtaq Ahmad Shah,JKPDP,10393,Mohd Ashraf Bhat,JKN,6586,Gh. Mohd Mir,IND,3733,3807,10.43,Lok Dhaba (ECI),official
+AC-JK-2008-032,jk,Jammu and Kashmir,2008,12,0,32,Pampore,,1,69488,30178,43.4,15,Zahoor Ahmad,JKPDP,11117,Mohd Anwar Bhat,INC,5969,Gh. Nabi Mir,JKN,3686,5148,17.06,Lok Dhaba (ECI),official
+AC-JK-2008-033,jk,Jammu and Kashmir,2008,12,0,33,Pulwama,,1,71466,29188,40.8,19,Mohd Khalil Bandh,JKPDP,10639,Sonaullah Dar,IND,4003,Gh. Nabi Wani,JKN,3246,6636,22.74,Lok Dhaba (ECI),official
+AC-JK-2008-034,jk,Jammu and Kashmir,2008,12,0,34,Rajpora,,1,80044,40508,50.6,18,Syed Bashir Ahmad Shah,JKPDP,10177,Gulam Mohi-ud-din Mir,IND,9230,Gh Nabi Wani,JKN,7222,947,2.34,Lok Dhaba (ECI),official
+AC-JK-2008-035,jk,Jammu and Kashmir,2008,12,0,35,Wachi,,1,69518,33749,48.5,19,Mehbooba Mufti,JKPDP,12810,Showkat Hussain Ganie,JKN,4474,Nazir Ahmad Shah,INC,2512,8336,24.7,Lok Dhaba (ECI),official
+AC-JK-2008-036,jk,Jammu and Kashmir,2008,12,0,36,Shopian,,1,71517,37704,52.7,21,Abdul Razaq Wagay,JKPDP,8006,Mohd. Shafi,INC,5208,Shabir Ahmad Kulley,JKN,4929,2798,7.42,Lok Dhaba (ECI),official
+AC-JK-2008-037,jk,Jammu and Kashmir,2008,12,0,37,Noorabad,,1,62202,46092,74.1,15,Sakina Itoo,JKN,16240,Abdul Aziz Zagar,JKPDP,11722,Abdul Majeed Padder,INC,11156,4518,9.8,Lok Dhaba (ECI),official
+AC-JK-2008-038,jk,Jammu and Kashmir,2008,12,0,38,Kulgam,,1,81414,50163,61.6,18,Mohmad Yousuf Rather,CPM,17175,Nazir Ahmad Laway,JKPDP,16939,Safder Ali Khan,JKN,5792,236,0.47,Lok Dhaba (ECI),official
+AC-JK-2008-039,jk,Jammu and Kashmir,2008,12,0,39,Hom Shali Bugh,,1,66796,36309,54.4,13,Abdul Gaffar Sofi,JKPDP,12249,Abdul Majeed,JKN,7439,Anayatullah Rather,INC,5223,4810,13.25,Lok Dhaba (ECI),official
+AC-JK-2008-040,jk,Jammu and Kashmir,2008,12,0,40,Anantnag,,1,76410,31499,41.2,23,Mufti Mohammad Sayeed,JKPDP,12439,Mirza Mehboob Beigh,JKN,7548,Liyaqat Ali Khan,IND,1895,4891,15.53,Lok Dhaba (ECI),official
+AC-JK-2008-041,jk,Jammu and Kashmir,2008,12,0,41,Devsar,,1,77406,52914,68.4,20,Mohammad Sartaj Madni,JKPDP,14175,Peerzada Ghulam Ahmad Shah,JKN,10174,Mohammad Rafiq Khan,IND,7778,4001,7.56,Lok Dhaba (ECI),official
+AC-JK-2008-042,jk,Jammu and Kashmir,2008,12,0,42,Dooru,,1,62803,43855,69.8,20,Ghulam Ahmad Mir,INC,15870,Syed Farooq Ahmad Andrabi,JKPDP,9952,Mohd. Akbar Ganie,JKN,7674,5918,13.49,Lok Dhaba (ECI),official
+AC-JK-2008-043,jk,Jammu and Kashmir,2008,12,0,43,Kokernag,,1,71118,50030,70.3,20,Peerzada Mohd. Syed,INC,13384,Gulam Nabi Bhat,JKN,12114,Sehar Iqbal,JKPDP,9223,1270,2.54,Lok Dhaba (ECI),official
+AC-JK-2008-044,jk,Jammu and Kashmir,2008,12,0,44,Shangus,,1,71429,49495,69.3,17,Peerzada Mansoor Hussain,JKPDP,13853,Gulzar Ahmad Wani,INC,12423,Abdul Rashid Dar,IND,7144,1430,2.89,Lok Dhaba (ECI),official
+AC-JK-2008-045,jk,Jammu and Kashmir,2008,12,0,45,Bijbehara,,1,76954,46752,60.8,12,Abdul Rehman Bhat,JKPDP,23320,Bashir Ahmad Shah,JKN,13046,Ghulam Qadir Tak,IND,4612,10274,21.98,Lok Dhaba (ECI),official
+AC-JK-2008-046,jk,Jammu and Kashmir,2008,12,0,46,Pahalgam,,1,70229,49334,70.2,12,Rafi Ahmad Mir,JKPDP,24316,Altaf Ahmad Wani,JKN,13394,Irfan Ahmad Bhat,IND,3861,10922,22.14,Lok Dhaba (ECI),official
+AC-JK-2008-047,jk,Jammu and Kashmir,2008,12,0,47,Nubra,,1,12093,8617,71.3,4,Tsetan Namgyal,IND,4608,Tsewang Rigzin,INC,3678,Urgain Chostak,IND,193,930,10.79,Lok Dhaba (ECI),official
+AC-JK-2008-048,jk,Jammu and Kashmir,2008,12,0,48,Leh,,1,61659,37640,61.0,5,Nawang Rigzin,INC,19008,Thupstan Chhewang,IND,17485,Ponchuk Tundup,BSP,484,1523,4.05,Lok Dhaba (ECI),official
+AC-JK-2008-049,jk,Jammu and Kashmir,2008,12,0,49,Kargil,,1,56975,42757,75.0,5,Qamar Ali Akhoon,JKN,22935,Haji Nissar Ali,IND,17635,Mohd. Ismail,JKANC,1131,5300,12.4,Lok Dhaba (ECI),official
+AC-JK-2008-050,jk,Jammu and Kashmir,2008,12,0,50,Zanskar,,1,20295,14652,72.2,5,Feroz Ahmed Khan,JKN,6552,Ghulam Raza,INC,5634,Sonam Stobgais,IND,1993,918,6.27,Lok Dhaba (ECI),official
+AC-JK-2008-051,jk,Jammu and Kashmir,2008,12,0,51,Kishtwar,,1,68974,51356,74.5,13,Sajjad Ahmad Kichloo,JKN,19248,Sunil Kumar,BJP,16783,Syed Asgar Ali,JKPDP,10403,2465,4.8,Lok Dhaba (ECI),official
+AC-JK-2008-052,jk,Jammu and Kashmir,2008,12,0,52,Inderwal,,1,73012,53157,72.8,18,Ghulam Mohd Saroori,INC,22684,Shakti Raj,BJP,12269,Abdul Karim,JKN,9002,10415,19.59,Lok Dhaba (ECI),official
+AC-JK-2008-053,jk,Jammu and Kashmir,2008,12,0,53,Doda,,1,71457,52196,73.0,20,Abdul Majid Wani,INC,23254,Khalid Najib Suharwardy,JKN,16102,Ishtiaq Ahmed Wani,BJP,2756,7152,13.7,Lok Dhaba (ECI),official
+AC-JK-2008-054,jk,Jammu and Kashmir,2008,12,0,54,Bhaderwah,,1,93183,60835,65.3,13,Ghulam Nabi Azad,INC,38238,Daya Krishan,BJP,8802,Mohammad Aslam Goni,JKN,6687,29436,48.39,Lok Dhaba (ECI),official
+AC-JK-2008-055,jk,Jammu and Kashmir,2008,12,0,55,Ramban,Scheduled Castes,1,76384,50097,65.6,13,Ashok Kumar,INC,21779,Bali Bhagat,BJP,11460,Chaman Lal,JKN,11395,10319,20.6,Lok Dhaba (ECI),official
+AC-JK-2008-056,jk,Jammu and Kashmir,2008,12,0,56,Banihal,,1,70186,47683,67.9,24,Vikar Rasool,INC,8287,Showkat Javed,IND,5254,Molvi Abdul Rashid,IND,4960,3033,6.36,Lok Dhaba (ECI),official
+AC-JK-2008-057,jk,Jammu and Kashmir,2008,12,0,57,Gulab Garh,,1,58727,45609,77.7,14,Abdul Gani Malik,JKN,14268,Mumtaz Ahmed,IND,11020,Mumtaz Kouser,JKPDP,5193,3248,7.12,Lok Dhaba (ECI),official
+AC-JK-2008-058,jk,Jammu and Kashmir,2008,12,0,58,Reasi,,1,95553,70336,73.6,16,Baldev Raj,BJP,26031,Jugal Kishore,INC,19369,Jagjeevan Lal,JKN,15653,6662,9.47,Lok Dhaba (ECI),official
+AC-JK-2008-059,jk,Jammu and Kashmir,2008,12,0,59,Gool Arnas,,1,54872,42086,76.7,9,Ajaz Ahmed Khan,INC,15594,Gulam Qadir Mughal,JKN,12142,Kabla Singh,BJP,8204,3452,8.2,Lok Dhaba (ECI),official
+AC-JK-2008-060,jk,Jammu and Kashmir,2008,12,0,60,Udhampur,,1,103673,71164,68.6,18,Balwant Singh Mankotia,JKNPP,25259,Pawan Kumar Gupta,BJP,22494,Brij Mohan,INC,10617,2765,3.89,Lok Dhaba (ECI),official
+AC-JK-2008-061,jk,Jammu and Kashmir,2008,12,0,61,Chenani,Scheduled Castes,1,79968,45881,57.4,12,Krishan Chander,INC,16276,Dina Nath,BJP,9838,Faqir Nath,JKNPP,9131,6438,14.03,Lok Dhaba (ECI),official
+AC-JK-2008-062,jk,Jammu and Kashmir,2008,12,0,62,Ram Nagar,,1,100517,64871,64.5,12,Harsh Dev Singh,JKNPP,30609,Vinod Khajuria,BSP,18463,Ranbir Singh Pathania,IND,9285,12146,18.72,Lok Dhaba (ECI),official
+AC-JK-2008-063,jk,Jammu and Kashmir,2008,12,0,63,Bani,,1,36669,27903,76.1,11,Lal Chand,BJP,11041,Ghulam Hyder Malik,JKN,8792,Prem Sagar,INC,4510,2249,8.06,Lok Dhaba (ECI),official
+AC-JK-2008-064,jk,Jammu and Kashmir,2008,12,0,64,Basohli,,1,67669,47235,69.8,9,Jagdish Raj Sapolia,BJP,16651,Davinder Singh,JKN,13770,Kanta Andotra,INC,13678,2881,6.1,Lok Dhaba (ECI),official
+AC-JK-2008-065,jk,Jammu and Kashmir,2008,12,0,65,Kathua,,1,101495,74070,73.0,20,Charanjit Singh,IND,19123,Som Raj,BSP,16761,Jatinder Singh Alias Babu Singh,IND,10887,2362,3.19,Lok Dhaba (ECI),official
+AC-JK-2008-066,jk,Jammu and Kashmir,2008,12,0,66,Billawar,,1,87754,62215,70.9,15,Manohar Lal Sharma,INC,22262,Satish Sharma,BJP,13879,Sanjeev Khajuria,JKN,9398,8383,13.47,Lok Dhaba (ECI),official
+AC-JK-2008-067,jk,Jammu and Kashmir,2008,12,0,67,Hira Nagar,Scheduled Castes,1,97950,64680,66.0,11,Durga Dass,BJP,19730,Prem Lal,IND,16993,Girdhari Lal,INC,14113,2737,4.23,Lok Dhaba (ECI),official
+AC-JK-2008-068,jk,Jammu and Kashmir,2008,12,0,68,Samba,Scheduled Castes,1,74325,53899,72.5,12,Yash Paul Kundal,JKNPP,14631,Satwant Kour,BJP,12642,Suash Chander,INC,10714,1989,3.69,Lok Dhaba (ECI),official
+AC-JK-2008-069,jk,Jammu and Kashmir,2008,12,0,69,Vijay Pur,,1,96568,77515,80.3,19,Surjit Singh,JKN,21090,Chander Parkash,BJP,19878,Manjit Singh,JKPDP,12536,1212,1.56,Lok Dhaba (ECI),official
+AC-JK-2008-070,jk,Jammu and Kashmir,2008,12,0,70,Nagrota,,1,61715,48958,79.3,25,Jugal Kishore,BJP,11141,M. K Ajat Shatru,JKN,9521,Shiv Dev Singh,IND,7817,1620,3.31,Lok Dhaba (ECI),official
+AC-JK-2008-071,jk,Jammu and Kashmir,2008,12,0,71,Gandhi Nagar,,1,143629,92138,64.2,17,Raman Bhalla,INC,33486,Nirmal Singh,BJP,31223,Trilochan Singh Wazir,JKN,18935,2263,2.46,Lok Dhaba (ECI),official
+AC-JK-2008-072,jk,Jammu and Kashmir,2008,12,0,72,Jammu East,,1,51660,31364,60.7,20,Ashok Kumar Khajuria,BJP,15907,Narender Singh,INC,5474,Sanjay Mahey,IND,3885,10433,33.26,Lok Dhaba (ECI),official
+AC-JK-2008-073,jk,Jammu and Kashmir,2008,12,0,73,Jammu West,,1,139965,85174,60.9,34,Chaman Lal Gupta,BJP,34288,Surinder Singh Shangari,IND,21251,Mangat Ram Sharma,INC,13848,13037,15.31,Lok Dhaba (ECI),official
+AC-JK-2008-074,jk,Jammu and Kashmir,2008,12,0,74,Bishnah,,1,82719,62674,75.8,27,Ashwani Kumar Sharma,IND,14078,Kamal Verma,BSP,13589,Gulchain Singh Charak,INC,8212,489,0.78,Lok Dhaba (ECI),official
+AC-JK-2008-075,jk,Jammu and Kashmir,2008,12,0,75,Ranbir Singh Pura,Scheduled Castes,1,71752,54932,76.6,14,Gharu Ram Bhagat,BJP,15902,Suman Lata Bhagat,INC,14272,Romesh Lal Mottan,JKN,11929,1630,2.97,Lok Dhaba (ECI),official
+AC-JK-2008-076,jk,Jammu and Kashmir,2008,12,0,76,Suchet Garh,,1,57246,45682,79.8,19,Sham Lal Choudhary,BJP,17995,Taranjeet Singh,JKN,10403,Garu Ram Choudhary,INC,6545,7592,16.62,Lok Dhaba (ECI),official
+AC-JK-2008-077,jk,Jammu and Kashmir,2008,12,0,77,Marh,,1,63943,52417,82.0,15,Sukh Nandan Kumar,BJP,18368,Ajay Kumar Sadhotra,JKN,11787,Balwan Singh,IND,9207,6581,12.56,Lok Dhaba (ECI),official
+AC-JK-2008-078,jk,Jammu and Kashmir,2008,12,0,78,Raipur Domana,Scheduled Castes,1,85094,60036,70.5,11,Bharat Bhushan,BJP,28685,Mula Ram,INC,16416,Sat Paul,JKN,6333,12269,20.44,Lok Dhaba (ECI),official
+AC-JK-2008-079,jk,Jammu and Kashmir,2008,12,0,79,Akhnoor,,1,82673,65872,79.7,21,Sham Lal Sharma,INC,31600,Govind Ram Sharma,BJP,17716,Vijay Kumar,BSP,6668,13884,21.08,Lok Dhaba (ECI),official
+AC-JK-2008-080,jk,Jammu and Kashmir,2008,12,0,80,Chhamb,Scheduled Castes,1,66545,52140,78.3,7,Tara Chand,INC,25335,Chaman Lal,BJP,22940,Mohan Lal,JKN,2321,2395,4.59,Lok Dhaba (ECI),official
+AC-JK-2008-081,jk,Jammu and Kashmir,2008,12,0,81,Nowshera,,1,85347,62365,73.1,11,Radhay Sham Sharma,JKN,16511,Romesh Chander Sharma,INC,12691,Surinder Kumar Choudhary,BSP,12186,3820,6.13,Lok Dhaba (ECI),official
+AC-JK-2008-082,jk,Jammu and Kashmir,2008,12,0,82,Darhal,,1,87831,67952,77.4,12,Zulfkar Ali,JKPDP,19399,Mohd Iqbal,IND,14858,Liaqat Ali,JKN,14510,4541,6.68,Lok Dhaba (ECI),official
+AC-JK-2008-083,jk,Jammu and Kashmir,2008,12,0,83,Rajouri,,1,104783,73469,70.1,23,Shabbir Ahmed Khan,INC,10013,Tasadiq Hussain,JKPDP,9680,Chaudhari Talib Hussain,IND,8763,333,0.45,Lok Dhaba (ECI),official
+AC-JK-2008-084,jk,Jammu and Kashmir,2008,12,0,84,Kala Kote,,1,75684,55494,73.3,13,Rachhpal Singh,JKN,25314,Ashok Kumar Sharma,IND,13894,Abdul Khaliq,JKPDP,7742,11420,20.58,Lok Dhaba (ECI),official
+AC-JK-2008-085,jk,Jammu and Kashmir,2008,12,0,85,Surankote,,1,84829,63553,74.9,11,Mohd. Aslam,INC,28102,Mushtaq Ahmed Shah Bukhari,JKN,26051,Mumtaz Hussain Shah,JKPDP,6585,2051,3.23,Lok Dhaba (ECI),official
+AC-JK-2008-086,jk,Jammu and Kashmir,2008,12,0,86,Mendhar,,1,78302,60958,77.8,12,Sardar Rafiq Hussain Khan,JKPDP,29036,Javid Ahmed Rana,JKN,28294,Majid Ahmed Khan,INC,1559,742,1.22,Lok Dhaba (ECI),official
+AC-JK-2008-087,jk,Jammu and Kashmir,2008,12,0,87,Poonch Haveli,,1,96028,71415,74.4,13,Ajaz Ahmed Jan,JKN,28297,Ch. Bashir Ahmed Naaz,INC,18364,Imtiaz Ali Bandey,JKPDP,11950,9933,13.91,Lok Dhaba (ECI),official
+AC-JK-2008-018,jk,Jammu and Kashmir,2009,,1,18,Hazratbal,,1,85514,17372,20.3,5,S. M. Kamal,JKNC,8555,Asiea,JKPDP,7003,Mufti Nazimudin,IND,1467,1552,8.93,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-2008-024,jk,Jammu and Kashmir,2009,,1,24,Sonawar,,1,67796,19677,29.0,3,Md. Yasin Shah,JKNC,9306,Md. Ashraf Mir,JKPDP,9256,Md. Ahmad Shah,JKANC,1115,50,0.25,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-2008-054,jk,Jammu and Kashmir,2009,,1,54,Bhaderwah,,1,93183,53200,57.1,8,Md. Sharief Niaz,INC,21966,Daleep Singh,BJP,19219,Sheikh Mujib Ali,J&K NPP,7146,2747,5.16,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-2008-001,jk,Jammu and Kashmir,2014,12,0,1,Karnah,,1,33132,25910,78.2,7,Raja Manzoor Ahmad,JKPDP,12371,Kifil Ur Rehman Khan,JKN,6596,Ali Asgar Khan,INC,2894,5775,22.29,Lok Dhaba (ECI),official
+AC-JK-2008-002,jk,Jammu and Kashmir,2014,12,0,2,Kupwara,,1,107033,71818,67.1,12,Bashir Ahmad Dar,JPC,24754,Mir Mohd Fayaz,JKPDP,24603,Mir Saifullah,JKN,17390,151,0.21,Lok Dhaba (ECI),official
+AC-JK-2008-003,jk,Jammu and Kashmir,2014,12,0,3,Lolab,,1,100045,71617,71.6,9,Abdul Haq Khan,JKPDP,29408,Qaiser Jamsheed Lone,JKN,26538,Haji Farooq Ahmad Mir,INC,7629,2870,4.01,Lok Dhaba (ECI),official
+AC-JK-2008-004,jk,Jammu and Kashmir,2014,12,0,4,Handwara,,1,89983,67974,75.5,12,Sajad Gani Lone,JPC,29355,Chowdry Mohamad Ramzan,JKN,23932,Ghulam Mohi-ui-din Sofi,JKPDP,9849,5423,7.98,Lok Dhaba (ECI),official
+AC-JK-2008-005,jk,Jammu and Kashmir,2014,12,0,5,Langate,,1,70608,51196,72.5,11,Abdul Rashid Sheikh,IND,18172,Ghulam Nabi Ganai,JKPDP,15667,Mohd Abdullah Mir,JPC,10015,2505,4.89,Lok Dhaba (ECI),official
+AC-JK-2008-006,jk,Jammu and Kashmir,2014,12,0,6,Uri,,1,74909,62061,82.8,5,Mohammad Shafi,JKN,24359,Aijaz Ali Khan,JKPDP,18567,Taj Mohi-ud-din,INC,16588,5792,9.33,Lok Dhaba (ECI),official
+AC-JK-2008-007,jk,Jammu and Kashmir,2014,12,0,7,Rafiabad,,1,80165,55451,69.2,12,Yawar Ahmad Mir,JKPDP,17918,Abdul Gani Vakil,INC,15584,Javed Ahmad Dar,JKN,14980,2334,4.21,Lok Dhaba (ECI),official
+AC-JK-2008-008,jk,Jammu and Kashmir,2014,12,0,8,Sopore,,1,103782,31952,30.8,15,Abdul Rashid Dar,INC,8429,Nazir Ahmad Naikoo,JKPDP,5674,Irshad Rasool Kar,IND,5324,2755,8.62,Lok Dhaba (ECI),official
+AC-JK-2008-009,jk,Jammu and Kashmir,2014,12,0,9,Gurez,,1,17624,13801,78.3,4,Nazir Ahmad Khan,JKN,6664,Faqir Mohmad Khan,INC,6523,Mohd. Ismail Lone,JKPDP,448,141,1.02,Lok Dhaba (ECI),official
+AC-JK-2008-010,jk,Jammu and Kashmir,2014,12,0,10,Bandipora,,1,98701,66560,67.4,13,Usman Abdul Majid,INC,25084,Nizam-u-din Bhat,JKPDP,21341,Abdullah Wani,JKN,6754,3743,5.62,Lok Dhaba (ECI),official
+AC-JK-2008-011,jk,Jammu and Kashmir,2014,12,0,11,Sonawari,,1,99490,80359,80.8,7,Mohammad Akbar Lone,JKN,32567,Yasir Reshi,JKPDP,32161,Imtiyaz Ahmad Parray,INC,12065,406,0.51,Lok Dhaba (ECI),official
+AC-JK-2008-012,jk,Jammu and Kashmir,2014,12,0,12,Sangrama,,1,66159,38722,58.5,10,Syed Basharat Ahmed Bukhari,JKPDP,12146,Shuib Nabi Lone,INC,10392,Khwaja Mohammad Yaqoob Wani,JKN,6696,1754,4.53,Lok Dhaba (ECI),official
+AC-JK-2008-013,jk,Jammu and Kashmir,2014,12,0,13,Baramulla,,1,82937,32954,39.7,11,Javid Hassan Baig,JKPDP,14418,Gh. Hassan Rahi,JKN,7401,Salman Anees Soz,INC,6805,7017,21.29,Lok Dhaba (ECI),official
+AC-JK-2008-014,jk,Jammu and Kashmir,2014,12,0,14,Gulmarg,,1,94700,67905,71.7,8,Mohd. Abass Wani,JKPDP,22957,Ghulam Hassan Mir,JKDPN,20146,Shabir Ahmad Mir,IND,11083,2811,4.14,Lok Dhaba (ECI),official
+AC-JK-2008-015,jk,Jammu and Kashmir,2014,12,0,15,Pattan,,1,89416,52507,58.7,12,Imran Raza Ansari,JKPDP,21218,Aga Syed Mehmood Al Mosavi,JKN,11884,Reyaz Ahmad,INC,6629,9334,17.78,Lok Dhaba (ECI),official
+AC-JK-2008-016,jk,Jammu and Kashmir,2014,12,0,16,Kangan,,1,69590,54784,78.7,10,Altaf Ahmad,JKN,25812,Bashir Ahmad Mir,JKPDP,24380,Ajaz Ahmad Sheikh,INC,889,1432,2.61,Lok Dhaba (ECI),official
+AC-JK-2008-017,jk,Jammu and Kashmir,2014,12,0,17,Ganderbal,,1,90582,53539,59.1,13,Ishfaq Ahmad Sheikh,JKN,19478,Qazi Mohammad Afzal,JKPDP,18881,Sheikh Ghulam Ahmad,IND,6009,597,1.12,Lok Dhaba (ECI),official
+AC-JK-2008-018,jk,Jammu and Kashmir,2014,12,0,18,Hazratbal,,1,99857,29497,29.5,12,Asiea,JKPDP,13234,Mohammad Syed Akhoon,JKN,9834,Masood Ul Hassan,BJP,2635,3400,11.53,Lok Dhaba (ECI),official
+AC-JK-2008-019,jk,Jammu and Kashmir,2014,12,0,19,Zadibal,,1,76915,18404,23.9,13,Abid Hussain Ansari,JKPDP,7852,Peer Afaq Ahmad,JKN,4849,Shahid Ali Kachroo,IND,1329,3003,16.32,Lok Dhaba (ECI),official
+AC-JK-2008-020,jk,Jammu and Kashmir,2014,12,0,20,Eidgah,,1,58822,16352,27.8,8,Mubarik Ahmad Gul,JKN,6766,Ali Mohammad Wani,JKPDP,6158,Imtiyaz Ahmad Khan,INC,1274,608,3.72,Lok Dhaba (ECI),official
+AC-JK-2008-021,jk,Jammu and Kashmir,2014,12,0,21,Khanyar,,1,51011,13342,26.2,6,Ali Mohd Sagar,JKN,6505,Muhammad Khurshid Alam,JKPDP,5338,Firdous Ahmad Shiekh,IND,552,1167,8.75,Lok Dhaba (ECI),official
+AC-JK-2008-022,jk,Jammu and Kashmir,2014,12,0,22,Habba Kadal,,1,54858,11686,21.3,11,Shamim Firdous,JKN,4955,Moti Koul,BJP,2596,Zafar Meraj,JKPDP,992,2359,20.19,Lok Dhaba (ECI),official
+AC-JK-2008-023,jk,Jammu and Kashmir,2014,12,0,23,Amira Kadal,,1,86520,21488,24.8,14,Syed Mohammad Altaf Bukhari,JKPDP,11726,Nasir Aslam Wani,JKN,6385,Heena Shafi Bhat,BJP,1359,5341,24.86,Lok Dhaba (ECI),official
+AC-JK-2008-024,jk,Jammu and Kashmir,2014,12,0,24,Sonawar,,1,77512,34107,44.0,14,Mohammad Ashraf Mir,JKPDP,14283,Omar Abdullah,JKN,9500,Peer Bilal Ahmad,IND,4394,4783,14.02,Lok Dhaba (ECI),official
+AC-JK-2008-025,jk,Jammu and Kashmir,2014,12,0,25,Batmaloo,,1,120344,29466,24.5,16,Noor Mohd Sheikh,JKPDP,12542,Mohd Irfan Shah,JKN,8215,Abdul Qayoom Bhat,JKDPN,1409,4327,14.68,Lok Dhaba (ECI),official
+AC-JK-2008-026,jk,Jammu and Kashmir,2014,12,0,26,Chadoora,,1,84218,53403,63.4,7,Javaid Mustafa Mir,JKPDP,25770,Ali Mohammad Dar,JKN,24077,Gulam Mohamad Bhat,IND,1261,1693,3.17,Lok Dhaba (ECI),official
+AC-JK-2008-027,jk,Jammu and Kashmir,2014,12,0,27,Budgam,,1,103683,68758,66.3,7,Aga Syed Ruhullah Mehdi,JKN,30090,Gh Mohi-ud-din Bhat (Muntazir),JKPDP,27303,Fayaz Ahmad Dar,JKPDF,6387,2787,4.05,Lok Dhaba (ECI),official
+AC-JK-2008-028,jk,Jammu and Kashmir,2014,12,0,28,Beerwah,,1,93046,69397,74.6,6,Omar Abdullah,JKN,23717,Nazir Ahmad Khan,INC,22807,Shafi Ahmad Wani,JKPDP,17554,910,1.31,Lok Dhaba (ECI),official
+AC-JK-2008-029,jk,Jammu and Kashmir,2014,12,0,29,Khan Sahib,,1,86041,69828,81.2,6,Hakeem Mohammad Yaseen Shah,JKPDF,26649,Saif-u-din Bhat,JKPDP,25540,Manzoor Ahmad Wani,JKN,15397,1109,1.59,Lok Dhaba (ECI),official
+AC-JK-2008-030,jk,Jammu and Kashmir,2014,12,0,30,Chrar,,1,78359,64600,82.4,8,Ghulam Nabi Lone,JKPDP,32849,Abdul Rahim Rather,JKN,27682,Zahid Hussain,INC,922,5167,8.0,Lok Dhaba (ECI),official
+AC-JK-2008-031,jk,Jammu and Kashmir,2014,12,0,31,Tral,,1,84231,32193,38.2,7,Mushtaq Ahmad Shah,JKPDP,12415,Mohd Ashraf Bhat,JKN,8305,Gh Mohd Mir,INC,3649,4110,12.77,Lok Dhaba (ECI),official
+AC-JK-2008-032,jk,Jammu and Kashmir,2014,12,0,32,Pampore,,1,78176,36592,46.8,6,Zahoor Ahmad Mir,JKPDP,16239,Yawar Ali Abass Masoodi,JKN,12741,Mohammad Anwar Bhat,INC,4063,3498,9.56,Lok Dhaba (ECI),official
+AC-JK-2008-033,jk,Jammu and Kashmir,2014,12,0,33,Pulwama,,1,79175,30168,38.1,10,Mohd. Khalil Band,JKPDP,11631,Ghulam Nabi Wani,JKN,10599,Ab. Quyoom Mir,JKPDF,1850,1032,3.42,Lok Dhaba (ECI),official
+AC-JK-2008-034,jk,Jammu and Kashmir,2014,12,0,34,Rajpora,,1,90581,48997,54.1,8,Haseeb A Drabu,JKPDP,18103,Gh. Mohi-ud-din Mir,JKN,13830,Gh. Nabi Wani,IND,6477,4273,8.72,Lok Dhaba (ECI),official
+AC-JK-2008-035,jk,Jammu and Kashmir,2014,12,0,35,Wachi,,1,79257,36753,46.4,10,Aijaz Ahmad Mir,JKPDP,15610,Showkat Hussain Ganie,JKN,13805,Zahoor Ahmad Rather,CPM,2779,1805,4.91,Lok Dhaba (ECI),official
+AC-JK-2008-036,jk,Jammu and Kashmir,2014,12,0,36,Shopian,,1,82348,41706,50.6,10,Mohd Yousuf Bhat,JKPDP,14262,Shabir Ahmad Kullay,IND,11896,Sheikh Mohd Rafi,JKN,5280,2366,5.67,Lok Dhaba (ECI),official
+AC-JK-2008-037,jk,Jammu and Kashmir,2014,12,0,37,Noorabad,,1,73355,59339,80.9,15,Abdul Majid Padder,JKPDP,28698,Sakina Itoo,JKN,24990,Manzoor Ahmad Zargar,INC,1410,3708,6.25,Lok Dhaba (ECI),official
+AC-JK-2008-038,jk,Jammu and Kashmir,2014,12,0,38,Kulgam,,1,94362,53178,56.4,8,Mohamad Yousuf Tarigami,CPM,20574,Nazir Ahmad Laway,JKPDP,20240,Imran Nabi Dar,JKN,8273,334,0.63,Lok Dhaba (ECI),official
+AC-JK-2008-039,jk,Jammu and Kashmir,2014,12,0,39,Hom Shali Bugh,,1,75936,28518,37.6,8,Ab. Majeed,JKN,11406,Abdul Gaffar Sofi,JKPDP,10137,Anayatulla Rather,INC,3822,1269,4.45,Lok Dhaba (ECI),official
+AC-JK-2008-040,jk,Jammu and Kashmir,2014,12,0,40,Anantnag,,1,83607,33171,39.7,8,Mufti Mohd Sayeed,JKPDP,16983,Hilal Ahmad Shah,INC,10955,Iftikhar Hussain Misger,JKN,2403,6028,18.17,Lok Dhaba (ECI),official
+AC-JK-2008-041,jk,Jammu and Kashmir,2014,12,0,41,Devsar,,1,88991,57472,64.6,8,Mohammad Amin Bhat,INC,20162,Mohammad Sartaj Madni,JKPDP,18651,Peerzada Gh. Ahmad,JKN,11585,1511,2.63,Lok Dhaba (ECI),official
+AC-JK-2008-042,jk,Jammu and Kashmir,2014,12,0,42,Dooru,,1,74321,48303,65.0,10,Syed Farooq Ahmad Andrabi,JKPDP,18150,Ghulam Ahmad Mir,INC,17989,Farooq Ahmad Ganai,JKN,8251,161,0.33,Lok Dhaba (ECI),official
+AC-JK-2008-043,jk,Jammu and Kashmir,2014,12,0,43,Kokernag,,1,86825,57415,66.1,7,Abdul Rahim Rather,JKPDP,24284,Peerzada Mohammad Syed,INC,19713,Ghulam Nabi Bhat,JKN,8248,4571,7.96,Lok Dhaba (ECI),official
+AC-JK-2008-044,jk,Jammu and Kashmir,2014,12,0,44,Shangus,,1,82689,56866,68.8,9,Gulzar Ahmad Wani,INC,21085,Peerzada Mansoor Hussain,JKPDP,18896,Reyaz Ahmad Khan,JKN,10892,2189,3.85,Lok Dhaba (ECI),official
+AC-JK-2008-045,jk,Jammu and Kashmir,2014,12,0,45,Bijbehara,,1,86929,48334,55.6,5,Abdul Rehman Bhat,JKPDP,23581,Bashir Ahmad Shah,JKN,20713,Pushkar Nath Pandita,BJP,1591,2868,5.93,Lok Dhaba (ECI),official
+AC-JK-2008-046,jk,Jammu and Kashmir,2014,12,0,46,Pahalgam,,1,80985,56490,69.8,7,Altaf Ahmad Wani,JKN,25232,Rafi Ahmad Mir,JKPDP,24328,Irfan Abid,INC,2148,904,1.6,Lok Dhaba (ECI),official
+AC-JK-2008-047,jk,Jammu and Kashmir,2014,12,0,47,Nubra,,1,14109,10358,73.4,6,Deldan Namgail,INC,3936,Tsetan Namgyal,JKN,2318,Stanzin Delik,BJP,1947,1618,15.62,Lok Dhaba (ECI),official
+AC-JK-2008-048,jk,Jammu and Kashmir,2014,12,0,48,Leh,,1,70840,48156,68.0,2,Nawang Rigzin,INC,27585,Chering Dorjay,BJP,19909,,,,7676,15.94,Lok Dhaba (ECI),official
+AC-JK-2008-049,jk,Jammu and Kashmir,2014,12,0,49,Kargil,,1,60094,45357,75.5,4,Asgar Ali Karbalaie,INC,22911,Anayat Ali,JKPDP,12406,Kacho Mohammad Hussain,JKN,7363,10505,23.16,Lok Dhaba (ECI),official
+AC-JK-2008-050,jk,Jammu and Kashmir,2014,12,0,50,Zanskar,,1,21143,15657,74.0,4,Syed Mohammad Baqir Rizvi,IND,6763,Ghulam Raza,INC,6197,Stanzin Lakpa,BJP,2292,566,3.61,Lok Dhaba (ECI),official
+AC-JK-2008-051,jk,Jammu and Kashmir,2014,12,0,51,Kishtwar,,1,79174,61832,78.1,10,Sunil Kumar Sharma,BJP,28054,Sajjad Ahmed Kichloo,JKN,25202,Firdous Ahmed Tak,JKPDP,6432,2852,4.61,Lok Dhaba (ECI),official
+AC-JK-2008-052,jk,Jammu and Kashmir,2014,12,0,52,Inderwal,,1,83813,63396,75.6,12,Ghulam Mohd Saroori,INC,29754,Tariq Hussain Keen,BJP,17384,Abdul Majeed Batt,JKPDP,12570,12370,19.51,Lok Dhaba (ECI),official
+AC-JK-2008-053,jk,Jammu and Kashmir,2014,12,0,53,Doda,,1,84548,67084,79.3,11,Shakti Raj,BJP,24572,Abdul Majid Wani,INC,20532,Khalid Najib Suharwardy,JKN,16416,4040,6.02,Lok Dhaba (ECI),official
+AC-JK-2008-054,jk,Jammu and Kashmir,2014,12,0,54,Bhaderwah,,1,106302,73463,69.1,13,Daleep Singh,BJP,25953,Mohd Sharief Niaz,INC,24457,Sheikh Mehboob Iqbal,JKPDP,16673,1496,2.04,Lok Dhaba (ECI),official
+AC-JK-2008-055,jk,Jammu and Kashmir,2014,12,0,55,Ramban,Scheduled Castes,1,86604,59928,69.2,8,Neelam Kumar Langeh,BJP,25349,Dr. Chaman Lal,JKN,19985,Ashok Kumar,INC,5643,5364,8.95,Lok Dhaba (ECI),official
+AC-JK-2008-056,jk,Jammu and Kashmir,2014,12,0,56,Banihal,,1,78588,57663,73.4,6,Vikar Rasool Wani,INC,17671,Bashir Ahmed Runyal,JKPDP,13322,Sajad Shaheen,JKN,13002,4349,7.54,Lok Dhaba (ECI),official
+AC-JK-2008-057,jk,Jammu and Kashmir,2014,12,0,57,Gulab Garh,,1,68379,56132,82.1,7,Mumtaz Ahmed,INC,17964,Abdul Gani Malik,JKN,16148,Shafiq Ur Rehman,JKPDP,11202,1816,3.24,Lok Dhaba (ECI),official
+AC-JK-2008-058,jk,Jammu and Kashmir,2014,12,0,58,Reasi,,1,108535,87171,80.3,14,Ajay Nanda,BJP,22017,Saraf Singh,IND,20130,Jugal Kishore,INC,18929,1887,2.16,Lok Dhaba (ECI),official
+AC-JK-2008-059,jk,Jammu and Kashmir,2014,12,0,59,Gool Arnas,,1,61476,50766,82.6,10,Ajaz Ahmed Khan,INC,22966,Kuldeep Raj Dubey,BJP,16088,Imtiyaz Ahmed Shan,JKPDP,7132,6878,13.55,Lok Dhaba (ECI),official
+AC-JK-2008-060,jk,Jammu and Kashmir,2014,12,0,60,Udhampur,,1,107118,85091,79.4,10,Pawan Kumar Gupta,IND,36226,Balwant Singh Mankotia,JKNPP,21576,Pawan Khajuria,BJP,20174,14650,17.22,Lok Dhaba (ECI),official
+AC-JK-2008-061,jk,Jammu and Kashmir,2014,12,0,61,Chenani,Scheduled Castes,1,87627,65876,75.2,7,Dina Nath,BJP,33047,Krishan Chander,INC,12715,Dhani Ram Atri,JKNPP,11992,20332,30.86,Lok Dhaba (ECI),official
+AC-JK-2008-062,jk,Jammu and Kashmir,2014,12,0,62,Ram Nagar,,1,109209,82377,75.4,6,Ranbir Singh Pathania,BJP,45891,Harsh Dev Singh,JKNPP,28471,Raj Kapoor,JKN,3073,17420,21.15,Lok Dhaba (ECI),official
+AC-JK-2008-063,jk,Jammu and Kashmir,2014,12,0,63,Bani,,1,41533,32808,79.0,11,Jewan Lal,BJP,12841,Ghulam Hyder Malik,JKN,8429,Lal Chand,IND,5012,4412,13.45,Lok Dhaba (ECI),official
+AC-JK-2008-064,jk,Jammu and Kashmir,2014,12,0,64,Basohli,,1,76209,56163,73.7,12,Lal Singh,BJP,29808,Davinder Singh,JKN,12007,Jagdish Raj Spolia,INC,8809,17801,31.7,Lok Dhaba (ECI),official
+AC-JK-2008-065,jk,Jammu and Kashmir,2014,12,0,65,Kathua,,1,113075,91205,80.7,15,Rajiv Jasrotia,BJP,35670,Som Raj Majotra,BSP,28864,Charanjit Singh,IND,13242,6806,7.46,Lok Dhaba (ECI),official
+AC-JK-2008-066,jk,Jammu and Kashmir,2014,12,0,66,Billawar,,1,96599,74527,77.2,8,Dr. Nirmal Kumar Singh,BJP,43447,Dr. Manohar Lal Sharma,INC,25472,Sanjeev Khajuria,JKN,3084,17975,24.12,Lok Dhaba (ECI),official
+AC-JK-2008-067,jk,Jammu and Kashmir,2014,12,0,67,Hira Nagar,Scheduled Castes,1,110753,80118,72.3,8,Kuldeep Raj,BJP,55399,Girdhari Lal Chalotra,INC,16115,Bansi Lal Kandley,IND,3158,39284,49.03,Lok Dhaba (ECI),official
+AC-JK-2008-068,jk,Jammu and Kashmir,2014,12,0,68,Samba,Scheduled Castes,1,84916,64195,75.6,8,Devinder Kumar Manyal,BJP,34075,Yash Paul Kundal,JKNPP,11957,Subhash Chander,INC,9063,22118,34.45,Lok Dhaba (ECI),official
+AC-JK-2008-069,jk,Jammu and Kashmir,2014,12,0,69,Vijay Pur,,1,113082,88857,78.6,14,Chander Parkash,BJP,38607,Surjit Singh Slathia,JKN,26435,Manjit Singh,INC,15761,12172,13.7,Lok Dhaba (ECI),official
+AC-JK-2008-070,jk,Jammu and Kashmir,2014,12,0,70,Nagrota,,1,72907,60671,83.2,11,Devender Singh Rana,JKN,23678,Nand Kishore,BJP,19630,Rakesh Wazir,BSP,6422,4048,6.67,Lok Dhaba (ECI),official
+AC-JK-2008-071,jk,Jammu and Kashmir,2014,12,0,71,Gandhi Nagar,,1,169672,110762,65.3,11,Kavinder Gupta,BJP,56679,Raman Bhalla,INC,39902,Amrik Singh,JKPDP,9815,16777,15.15,Lok Dhaba (ECI),official
+AC-JK-2008-072,jk,Jammu and Kashmir,2014,12,0,72,Jammu East,,1,53346,35298,66.2,9,Rajesh Gupta,BJP,21776,Vikram Malhotra,INC,9082,Bharat Chowdhary,JKPDP,3072,12694,35.96,Lok Dhaba (ECI),official
+AC-JK-2008-073,jk,Jammu and Kashmir,2014,12,0,73,Jammu West,,1,153794,98574,64.1,15,Sat Paul Sharma,BJP,69626,Surinder Singh Shingari,INC,18997,Dharamveer Singh,JKN,4733,50629,51.36,Lok Dhaba (ECI),official
+AC-JK-2008-074,jk,Jammu and Kashmir,2014,12,0,74,Bishnah,,1,92694,70587,76.2,10,Kamal Verma,JKN,29380,Ashwani Kumar Sharma,BJP,26394,Faqir Chand,JKPDP,8112,2986,4.23,Lok Dhaba (ECI),official
+AC-JK-2008-075,jk,Jammu and Kashmir,2014,12,0,75,Ranbir Singh Pura,Scheduled Castes,1,79570,61694,77.5,11,Dr. Gagan Bhagat,BJP,25696,Bushan Lal,JKPDP,12086,B. R Kundal,IND,11140,13610,22.06,Lok Dhaba (ECI),official
+AC-JK-2008-076,jk,Jammu and Kashmir,2014,12,0,76,Suchet Garh,,1,65695,51451,78.3,12,Sham Lal Choudhary,BJP,19971,Taranjit Singh Toni,JKN,10554,Rajinder Singh Chib,INC,9684,9417,18.3,Lok Dhaba (ECI),official
+AC-JK-2008-077,jk,Jammu and Kashmir,2014,12,0,77,Marh,,1,73503,59965,81.6,9,Sukhnandan Kumar,BJP,25396,Ajay Kumar Sadhotra,JKN,13784,Balwan Singh,INC,11255,11612,19.36,Lok Dhaba (ECI),official
+AC-JK-2008-078,jk,Jammu and Kashmir,2014,12,0,78,Raipur Domana,Scheduled Castes,1,98420,73342,74.5,11,Bali Bhagat,BJP,49134,Mula Ram,INC,16991,Sat Paul,JKN,2767,32143,43.83,Lok Dhaba (ECI),official
+AC-JK-2008-079,jk,Jammu and Kashmir,2014,12,0,79,Akhnoor,,1,97125,78771,81.1,8,Rajeev Sharma,BJP,41901,Sham Lal Sharma,INC,32521,Dev Raj,JKPDP,1291,9380,11.91,Lok Dhaba (ECI),official
+AC-JK-2008-080,jk,Jammu and Kashmir,2014,12,0,80,Chhamb,Scheduled Castes,1,76763,59528,77.5,10,Dr. Kirshan Lal,BJP,36033,Tara Chand,INC,21243,Madan Lal,JKPDP,653,14790,24.85,Lok Dhaba (ECI),official
+AC-JK-2008-081,jk,Jammu and Kashmir,2014,12,0,81,Nowshera,,1,94729,75481,79.7,11,Ravinder Raina,BJP,37374,Surinder Choudhary,JKPDP,27871,Ravinder Kumar Sharma,INC,5342,9503,12.59,Lok Dhaba (ECI),official
+AC-JK-2008-082,jk,Jammu and Kashmir,2014,12,0,82,Darhal,,1,93646,77213,82.5,11,Chowdhary Zulfkar Ali,JKPDP,24381,Choudhary Liaqat Ali,JKN,19313,Mohd Iqbal Malik,INC,18605,5068,6.56,Lok Dhaba (ECI),official
+AC-JK-2008-083,jk,Jammu and Kashmir,2014,12,0,83,Rajouri,,1,115647,87992,76.1,13,Qamar Hussain,JKPDP,26954,Chowdhary Talib Hussain,BJP,24464,Shabir Ahmed Khan,INC,24296,2490,2.83,Lok Dhaba (ECI),official
+AC-JK-2008-084,jk,Jammu and Kashmir,2014,12,0,84,Kala Kote,,1,86303,66162,76.7,7,Abdul Ghani Kohli,BJP,25225,Rachhpal Singh,JKN,19047,Ashok Kumar Sharma,INC,10520,6178,9.34,Lok Dhaba (ECI),official
+AC-JK-2008-085,jk,Jammu and Kashmir,2014,12,0,85,Surankote,,1,86084,65845,76.5,10,Ch Mohd Akram,INC,30584,Mushtaq Ahmed Shah,JKN,22520,Iqbal Hussain Shah,JKPDP,8290,8064,12.25,Lok Dhaba (ECI),official
+AC-JK-2008-086,jk,Jammu and Kashmir,2014,12,0,86,Mendhar,,1,81554,65317,80.1,11,Javed Ahmed Rana,JKN,31186,Mohd Mahroof Khan,JKPDP,22161,Murtaza Ahmed Khan,INC,7255,9025,13.82,Lok Dhaba (ECI),official
+AC-JK-2008-087,jk,Jammu and Kashmir,2014,12,0,87,Poonch Haveli,,1,99958,76215,76.2,10,Shah Mohd Tantray,JKPDP,19488,Ajaz Ahmed Jan,JKN,15976,Chaudhary Abdul Ghani,IND,15110,3512,4.61,Lok Dhaba (ECI),official
+AC-JK-2008-040,jk,Jammu and Kashmir,2016,,1,40,Anantnag,,1,83607,28093,33.6,8,Mehbooba Mufti (E),JPDP,17701,Hilal Ahmad Shah,INC,5616,Iftikhar Hussain Misger,JNC,2811,12085,43.02,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JK-2024-001,jk,Jammu and Kashmir,2024,10,0,1,Karnah,,1,59224,41320,69.8,8,Javaid Ahmad Mirchal,JKN,14294,Naseer Ahmad Awan,JPC,8032,Firdous Ahmad Mir,JKPDP,6354,6262,15.15,in-rolls (ECI),official
+AC-JK-2024-002,jk,Jammu and Kashmir,2024,10,0,2,Trehgam,,1,79216,53348,67.3,10,Saifullah Mir,JKN,18002,Bashir Ahmad Dar,JPC,14376,Nazir Ahmad Mir,IND,8216,3626,6.8,in-rolls (ECI),official
+AC-JK-2024-003,jk,Jammu and Kashmir,2024,10,0,3,Kupwara,,1,95859,62055,64.7,8,Mir Mohammad Fayaz,JKPDP,27773,Nasir Aslam Wani,JKN,17976,Sajad Gani Lone,JPC,7457,9797,15.79,in-rolls (ECI),official
+AC-JK-2024-004,jk,Jammu and Kashmir,2024,10,0,4,Lolab,,1,91669,59344,64.7,11,Qaysar Jamshaid Lone,JKN,19603,Dawood Bashir Bhat,IND,11732,Waqar Ul Haq Khan,JKPDP,10508,7871,13.26,in-rolls (ECI),official
+AC-JK-2024-005,jk,Jammu and Kashmir,2024,10,0,5,Handwara,,1,99271,73100,73.6,7,Sajad Gani Lone,JPC,29812,Chowdry Mohammad Ramzan,JKN,29150,Abdul Majid Banday,IND,7639,662,0.91,in-rolls (ECI),official
+AC-JK-2024-006,jk,Jammu and Kashmir,2024,10,0,6,Langate,,1,120584,78062,64.7,15,Khursheed Ahmad Shiekh,IND,25984,Irfan Sultan Pandithpuri,JPC,24382,Junaid Jawaid Mir,IND,9125,1602,2.05,in-rolls (ECI),official
+AC-JK-2024-007,jk,Jammu and Kashmir,2024,10,0,7,Sopore,,1,112997,51553,45.6,20,Irshad Rasool Kar,JKN,26975,Mursaleen Aajir,IND,6619,Abdul Rashid Dar,INC,5167,20356,39.49,in-rolls (ECI),official
+AC-JK-2024-008,jk,Jammu and Kashmir,2024,10,0,8,Rafiabad,,1,113457,71203,62.8,12,Javid Ahmad Dar,JKN,28783,Yawar Ahmad Mir,JAKAP,19581,Muzafar Ahmad Dar,IND,8473,9202,12.92,in-rolls (ECI),official
+AC-JK-2024-009,jk,Jammu and Kashmir,2024,10,0,9,Uri,,1,105612,73908,70.0,6,Sajjad Shafi,JKN,39713,Taj Mohi Ud Din,IND,25244,Munir Ahmad,IND,3316,14469,19.58,in-rolls (ECI),official
+AC-JK-2024-010,jk,Jammu and Kashmir,2024,10,0,10,Baramulla,,1,126820,68779,54.2,25,Javid Hassan Baig,JKN,22523,Shoaib Nabi Lone,IND,10750,Muzafar Hussain Baig,IND,5872,11773,17.12,in-rolls (ECI),official
+AC-JK-2024-011,jk,Jammu and Kashmir,2024,10,0,11,Gulmarg,,1,90597,65386,72.2,13,Pirzada Farooq Ahmed Shah,JKN,26984,Ghulam Hassan Mir,JAKAP,22793,Shabir Ahmed Mir,JKPDP,6012,4191,6.41,in-rolls (ECI),official
+AC-JK-2024-012,jk,Jammu and Kashmir,2024,10,0,12,Wagoora - Kreeri,,1,72718,44545,61.3,12,Irfan Hafiz Lone,INC,17002,Syed Basharat Ahmed Bukhari,JKPDP,9251,Naseer Ahmad Rather,IND,6355,7751,17.4,in-rolls (ECI),official
+AC-JK-2024-013,jk,Jammu and Kashmir,2024,10,0,13,Pattan,,1,103574,70272,67.8,13,Javaid Riyaz,JKN,29893,Imran Raza Ansari,JPC,29290,Mohd Akbar Rather,IND,3316,603,0.86,in-rolls (ECI),official
+AC-JK-2024-014,jk,Jammu and Kashmir,2024,10,0,14,Sonawari,,1,121336,85077,70.1,18,Hilal Akbar Lone,JKN,31535,Yasir Reshi,IND,17791,Imtiyaz Ahmad Parray,JAKAP,17608,13744,16.15,in-rolls (ECI),official
+AC-JK-2024-015,jk,Jammu and Kashmir,2024,10,0,15,Bandipora,,1,117224,74296,63.4,19,Nizam Uddin Bhat,INC,20391,Usman Abdul Majid,IND,19580,Prince Parvez,IND,8138,811,1.09,in-rolls (ECI),official
+AC-JK-2024-016,jk,Jammu and Kashmir,2024,10,0,16,Gurez,Scheduled Tribes,1,22742,17962,79.0,5,Nazir Ahmad Khan,JKN,8378,Faqeer Mohammad Khan,BJP,7246,Nisar Ahmad Lone,DPAP,1966,1132,6.3,in-rolls (ECI),official
+AC-JK-2024-017,jk,Jammu and Kashmir,2024,10,0,17,Kangan,Scheduled Tribes,1,78960,57847,73.3,6,Mian Mehar Ali,JKN,28907,Syed Jamat Ali Shah,JKPDP,25088,Atta Mohammad Khatana,JAKAP,718,3819,6.6,in-rolls (ECI),official
+AC-JK-2024-018,jk,Jammu and Kashmir,2024,10,0,18,Ganderbal,,1,129188,74716,57.8,15,Omar Abdullah,JKN,32727,Bashir Ahmad Mir,JKPDP,22153,Ishfaq Ahmad Sheikh,IND,6060,10574,14.15,in-rolls (ECI),official
+AC-JK-2024-019,jk,Jammu and Kashmir,2024,10,0,19,Hazratbal,,1,113021,36668,32.4,13,Salman Sagar,JKN,18890,Asiea Naqash,JKPDP,8595,Peer Bilal Ahmad,DPAP,5471,10295,28.08,in-rolls (ECI),official
+AC-JK-2024-020,jk,Jammu and Kashmir,2024,10,0,20,Khanyar,,1,91300,23865,26.1,10,Ali Mohammad Sagar,JKN,14906,Sheikh Imran,IND,4994,Waseem Ahmed Shalla,IND,1951,9912,41.53,in-rolls (ECI),official
+AC-JK-2024-021,jk,Jammu and Kashmir,2024,10,0,21,Habbakadal,,1,95759,19229,20.1,16,Shamim Firdous,JKN,12437,Ashok Kumar Bhat,BJP,2899,Nazir Ahmad Gilkar,IND,1475,9538,49.6,in-rolls (ECI),official
+AC-JK-2024-022,jk,Jammu and Kashmir,2024,10,0,22,Lal Chowk,,1,107573,36811,34.2,10,Sheikh Ahsan Ahmed,JKN,16731,Mohammad Ashraf Mir,JAKAP,5388,Zuhaib Yousf Mir,JKPDP,4966,11343,30.81,in-rolls (ECI),official
+AC-JK-2024-023,jk,Jammu and Kashmir,2024,10,0,23,Channapora,,1,85809,25431,29.6,8,Mushtaq Guroo,JKN,13717,Syed Mohammad Altaf Bukhari,JAKAP,8029,Mohammed Iqbal Trumboo,JKPDP,1450,5688,22.37,in-rolls (ECI),official
+AC-JK-2024-024,jk,Jammu and Kashmir,2024,10,0,24,Zadibal,,1,113036,34893,30.9,10,Tanvir Sadiq,JKN,22189,Abid Hussain Ansari,JPC,6016,Junaid Azim Mattu,IND,2700,16173,46.35,in-rolls (ECI),official
+AC-JK-2024-025,jk,Jammu and Kashmir,2024,10,0,25,Eidgah,,1,62080,22985,37.0,13,Mubarik Gul,JKN,7700,Ghulam Nabi Bhat,IND,6020,Mohammad Khurshid Alam,JKPDP,3302,1680,7.31,in-rolls (ECI),official
+AC-JK-2024-026,jk,Jammu and Kashmir,2024,10,0,26,Central Shalteng,,1,108147,33891,31.3,13,Tariq Hameed Karra,INC,18933,Muhammad Irfan Shah,IND,4538,Noor Mohammad Sheikh,IND,4103,14395,42.47,in-rolls (ECI),official
+AC-JK-2024-027,jk,Jammu and Kashmir,2024,10,0,27,Budgam,,1,125855,66052,52.5,8,Omar Abdullah,JKN,36010,Aga Syed Muntazir Mehdi,JKPDP,17525,Nisar Ahmad Pal,JKPDFS,3365,18485,27.99,in-rolls (ECI),official
+AC-JK-2024-028,jk,Jammu and Kashmir,2024,10,0,28,Beerwah,,1,98652,66246,67.2,12,Shafi Ahmad Wani,JKN,20118,Nazir Ahmad Khan,IND,15957,Sarjan Ahmad Wagay,IND,12282,4161,6.28,in-rolls (ECI),official
+AC-JK-2024-029,jk,Jammu and Kashmir,2024,10,0,29,Khansahib,,1,94416,68330,72.4,10,Saif Ud Din Bhat,JKN,33225,Hakeem Mohammad Yaseen Shah,JKPDFS,21611,Manzoor Ahmad Wani,JKPDP,3334,11614,17.0,in-rolls (ECI),official
+AC-JK-2024-030,jk,Jammu and Kashmir,2024,10,0,30,Chrar-I- Sharief,,1,104791,74176,70.8,10,Advocate Abdul Rahim Rather,JKN,35957,Ghulam Nabi Lone,JKPDP,24461,Hakeem Mohammad Yaseen Shah,JKPDFS,4401,11496,15.5,in-rolls (ECI),official
+AC-JK-2024-031,jk,Jammu and Kashmir,2024,10,0,31,Chadoora,,1,88853,50321,56.6,6,Ali Mohammad Dar,JKN,31991,Mohmad Yaseen Bhat,JKPDP,14773,Faisal Fayaz,IND,942,17218,34.22,in-rolls (ECI),official
+AC-JK-2024-032,jk,Jammu and Kashmir,2024,10,0,32,Pampore,,1,100428,45419,45.2,14,Hasnain Masoodi,JKN,15088,Zahoor Ahmad Mir,JKPDP,12325,Mohammad Maqbool Shah,IND,5846,2763,6.08,in-rolls (ECI),official
+AC-JK-2024-033,jk,Jammu and Kashmir,2024,10,0,33,Tral,,1,98457,43378,44.1,9,Rafiq Ahmad Naik,JKPDP,10710,Surinder Singh,INC,10250,Ghulam Nabi Bhat,IND,9778,460,1.06,in-rolls (ECI),official
+AC-JK-2024-034,jk,Jammu and Kashmir,2024,10,0,34,Pulwama,,1,99758,50499,50.6,12,Waheed Ur Rehman Para,JKPDP,24716,Mohammad Khalil Band,JKN,16568,Talat Majid Alie,IND,1833,8148,16.13,in-rolls (ECI),official
+AC-JK-2024-035,jk,Jammu and Kashmir,2024,10,0,35,Rajpora,,1,109635,53467,48.8,10,Ghulam Mohi Uddin Mir,JKN,25627,Syed Bashir Ahmad,JKPDP,11314,Arsheed Ahmad Bhat,BJP,5584,14313,26.77,in-rolls (ECI),official
+AC-JK-2024-036,jk,Jammu and Kashmir,2024,10,0,36,Zainapora,,1,108582,60864,56.0,10,Showkat Hussain Ganie,JKN,28251,Aijaz Ahmad Mir,IND,15018,Gh Mohi Ud Din Wani,JKPDP,6209,13233,21.74,in-rolls (ECI),official
+AC-JK-2024-037,jk,Jammu and Kashmir,2024,10,0,37,Shopian,,1,100615,59457,59.1,11,Shabir Ahmad Kullay,IND,14113,Sheikh Mohammad Rafi,JKN,12906,Raja Abdul Waheed,IND,10440,1207,2.03,in-rolls (ECI),official
+AC-JK-2024-038,jk,Jammu and Kashmir,2024,10,0,38,D. H. Pora,,1,99290,68520,69.0,6,Sakeena Masood,JKN,36623,Gulzar Ahmad Dar,JKPDP,19174,Mohd Arif Dar,IND,4054,17449,25.47,in-rolls (ECI),official
+AC-JK-2024-039,jk,Jammu and Kashmir,2024,10,0,39,Kulgam,,1,117862,74978,63.6,10,Mohamad Yousuf Tarigami,CPM,33634,Sayar Ahmad Reshi,IND,25796,Mohd Amin Dar,JKPDP,7561,7838,10.45,in-rolls (ECI),official
+AC-JK-2024-040,jk,Jammu and Kashmir,2024,10,0,40,Devsar,,1,112835,65310,57.9,9,Peerzada Feroze Ahamad,JKN,18230,Mohammad Sartaj Madni,JKPDP,17390,Mohammad Amin Bhat,DPAP,6959,840,1.29,in-rolls (ECI),official
+AC-JK-2024-041,jk,Jammu and Kashmir,2024,10,0,41,Dooru,,1,117320,72397,61.7,10,Gulam Ahmad Mir,INC,44270,Mohammad Ashraf Malik,JKPDP,14542,Mohamad Saleem Paray,DPAP,2877,29728,41.06,in-rolls (ECI),official
+AC-JK-2024-042,jk,Jammu and Kashmir,2024,10,0,42,Kokernag,Scheduled Tribes,1,91504,57477,62.8,10,Zafar Ali Khatana,JKN,17949,Haroon Rashid Khatana,JKPDP,11787,Gulzar Ahmad Khatana,IND,8066,6162,10.72,in-rolls (ECI),official
+AC-JK-2024-043,jk,Jammu and Kashmir,2024,10,0,43,Anantnag West,,1,126483,61933,49.0,9,Abdul Majeed Bhat,JKN,25135,Abdul Gaffar Sofi,JKPDP,14700,Mohd Rafiq Wani,BJP,6574,10435,16.85,in-rolls (ECI),official
+AC-JK-2024-044,jk,Jammu and Kashmir,2024,10,0,44,Anantnag,,1,61318,28096,45.8,13,Peerzada Mohammad Syed,INC,6679,Mehboob Beg,JKPDP,4993,Hilal Ahmad Shah,JAKAP,4245,1686,6.0,in-rolls (ECI),official
+AC-JK-2024-045,jk,Jammu and Kashmir,2024,10,0,45,Srigufwara - Bijbehara,,1,102295,62096,60.7,3,Bashir Ahmad Shah Veeri,JKN,33299,Iltija Mehbooba Mufti,JKPDP,23529,Sofi Yousif,BJP,3716,9770,15.73,in-rolls (ECI),official
+AC-JK-2024-046,jk,Jammu and Kashmir,2024,10,0,46,Shangus - Anantnag East,,1,101707,57994,57.0,13,Reyaz Ahmad Khan,JKN,30345,Abdul Rehman Bhat,JKPDP,15813,Vir Ji Saraf,BJP,1988,14532,25.06,in-rolls (ECI),official
+AC-JK-2024-047,jk,Jammu and Kashmir,2024,10,0,47,Pahalgam,,1,69696,50163,72.0,6,Altaf Ahmad Wani,JKN,26210,Rafi Ahmed Mir,JAKAP,12454,Shabir Ahmad Sediqui,JKPDP,8051,13756,27.42,in-rolls (ECI),official
+AC-JK-2024-048,jk,Jammu and Kashmir,2024,10,0,48,Inderwal,,1,64207,53855,83.9,9,Payare Lal Sharma,IND,14195,Ghulam Mohd Saroori,IND,13552,Mohd Zafarullah,INC,12533,643,1.19,in-rolls (ECI),official
+AC-JK-2024-049,jk,Jammu and Kashmir,2024,10,0,49,Kishtwar,,1,75187,60524,80.5,7,Shagun Parihar,BJP,29053,Sajjad Ahmed Kichloo,JKN,28532,Firdoos Ahmed Tak,JKPDP,997,521,0.86,in-rolls (ECI),official
+AC-JK-2024-050,jk,Jammu and Kashmir,2024,10,0,50,Padder - Nagseni,,1,40910,33796,82.6,6,Sunil Kumar Sharma,BJP,17036,Pooja Thakur,JKN,15490,Sandesh Kumar,JKPDP,372,1546,4.57,in-rolls (ECI),official
+AC-JK-2024-051,jk,Jammu and Kashmir,2024,10,0,51,Bhadarwah,,1,125983,86016,68.3,10,Daleep Singh,BJP,42128,Sheikh Mehboob Iqbal,JKN,31998,Nadeem Sharief,INC,7151,10130,11.78,in-rolls (ECI),official
+AC-JK-2024-052,jk,Jammu and Kashmir,2024,10,0,52,Doda,,1,99026,72980,73.7,9,Mehraj Malik,AAAP,23228,Gajay Singh Rana,BJP,18690,Khalid Najib Suharwardy,JKN,13334,4538,6.22,in-rolls (ECI),official
+AC-JK-2024-053,jk,Jammu and Kashmir,2024,10,0,53,Doda West,,1,88023,67944,77.2,8,Shakti Raj Parihar,BJP,33964,Pardeep Kumar,INC,30511,Swarn Veer Singh Jaral,IND,857,3453,5.08,in-rolls (ECI),official
+AC-JK-2024-054,jk,Jammu and Kashmir,2024,10,0,54,Ramban,,1,98541,69207,70.2,8,Arjun Singh Raju,JKN,28425,Suraj Singh Parihar,IND,19412,Rakesh Singh Thakur,BJP,17511,9013,13.02,in-rolls (ECI),official
+AC-JK-2024-055,jk,Jammu and Kashmir,2024,10,0,55,Banihal,,1,126315,91082,72.1,7,Sajad Shaheen,JKN,33128,Imtiaz Ahmed Shan,JKPDP,27018,Vikar Rasool Wani,INC,20458,6110,6.71,in-rolls (ECI),official
+AC-JK-2024-056,jk,Jammu and Kashmir,2024,10,0,56,Gulabgarh,Scheduled Tribes,1,95570,71436,74.8,6,Khurshied Ahmed,JKN,30591,Aijaz Ahmad Khan,IND,24064,Mohd Akram,BJP,12215,6527,9.14,in-rolls (ECI),official
+AC-JK-2024-057,jk,Jammu and Kashmir,2024,10,0,57,Reasi,,1,86246,62430,72.4,7,Kuldeep Raj Dubey,BJP,39647,Mumtaz Ahmed,INC,20832,Arjun Singh,IND,501,18815,30.14,in-rolls (ECI),official
+AC-JK-2024-058,jk,Jammu and Kashmir,2024,10,0,58,Shri Mata Vaishno Devi,,1,56783,45544,80.2,7,Baldev Raj Sharma,BJP,18199,Jugal Kishore,IND,16204,Bhupinder Singh,INC,5655,1995,4.38,in-rolls (ECI),official
+AC-JK-2024-059,jk,Jammu and Kashmir,2024,10,0,59,Udhampur West,,1,117010,90603,77.4,12,Pawan Kumar Gupta,BJP,47164,Sumeet Magotra,INC,26412,Jasvir Singh,IND,12556,20752,22.9,in-rolls (ECI),official
+AC-JK-2024-060,jk,Jammu and Kashmir,2024,10,0,60,Udhampur East,,1,102054,79246,77.7,9,Ranbir Singh Pathania,BJP,32996,Pawan Khajuria,IND,30647,Balwan Singh,JKNPPI,8427,2349,2.96,in-rolls (ECI),official
+AC-JK-2024-061,jk,Jammu and Kashmir,2024,10,0,61,Chenani,,1,110037,85076,77.3,9,Balwant Singh Mankotia,BJP,47990,Harsh Dev Singh,JKNPPI,32379,Shabir,JKAADP,941,15611,18.35,in-rolls (ECI),official
+AC-JK-2024-062,jk,Jammu and Kashmir,2024,10,0,62,Ramnagar,Scheduled Castes,1,97662,71233,72.9,7,Sunil Bhardwaj,BJP,34550,Ashri Devi,JKNPPI,25244,Mool Raj,INC,7800,9306,13.06,in-rolls (ECI),official
+AC-JK-2024-063,jk,Jammu and Kashmir,2024,10,0,63,Bani,,1,58179,42992,73.9,8,Dr Rameshwar Singh,IND,18672,Jewan Lal,BJP,16624,Gouri Shanker,DPAP,4001,2048,4.76,in-rolls (ECI),official
+AC-JK-2024-064,jk,Jammu and Kashmir,2024,10,0,64,Billawar,,1,96211,69319,72.0,4,Satish Kumar Sharma,BJP,44629,Manohar Lal Sharma,INC,23261,Sanjay Kumar,BSP,595,21368,30.83,in-rolls (ECI),official
+AC-JK-2024-065,jk,Jammu and Kashmir,2024,10,0,65,Basohli,,1,70182,48749,69.5,4,Darshan Kumar,BJP,31874,Ch. Lal Singh,INC,15840,Pankaj Kumar,BSP,421,16034,32.89,in-rolls (ECI),official
+AC-JK-2024-066,jk,Jammu and Kashmir,2024,10,0,66,Jasrota,,1,90066,65768,73.0,8,Rajiv Jasrotia,BJP,34157,Brijeshwar Singh,IND,21737,Raman Kumar,BSP,3302,12420,18.88,in-rolls (ECI),official
+AC-JK-2024-067,jk,Jammu and Kashmir,2024,10,0,67,Kathua,Scheduled Castes,1,110873,83241,75.1,5,Dr. Bharat Bhushan,BJP,45944,Sandeep Majotra,BSP,33827,Subash Chander,JKN,1597,12117,14.56,in-rolls (ECI),official
+AC-JK-2024-068,jk,Jammu and Kashmir,2024,10,0,68,Hiranagar,,1,91832,67102,73.1,6,Vijay Kumar,BJP,36737,Rakesh Kumar,INC,28127,Balbir Singh,BSP,1015,8610,12.83,in-rolls (ECI),official
+AC-JK-2024-069,jk,Jammu and Kashmir,2024,10,0,69,Ramgarh,Scheduled Castes,1,92549,69224,74.8,7,Dr Devinder Kumar Manyal,BJP,35672,Yash Paul Kundal,INC,21470,Sahil Bharti,JAKAP,10426,14202,20.52,in-rolls (ECI),official
+AC-JK-2024-070,jk,Jammu and Kashmir,2024,10,0,70,Samba,,1,95131,69939,73.5,14,Surjeet Singh Slathia,BJP,43182,Ravinder Singh,IND,12873,Vinod Kumar,DPAP,4289,30309,43.34,in-rolls (ECI),official
+AC-JK-2024-071,jk,Jammu and Kashmir,2024,10,0,71,Vijaypur,,1,83312,62465,75.0,11,Chander Parkash,BJP,32859,Rajesh Kumar Pargotra,JKN,13819,Manjit Singh,JAKAP,13161,19040,30.48,in-rolls (ECI),official
+AC-JK-2024-072,jk,Jammu and Kashmir,2024,10,0,72,Bishnah,Scheduled Castes,1,124516,94611,76.0,9,Rajeev Kumar,BJP,53435,Neeraj Kundan,INC,37808,Prem Pal,IND,799,15627,16.52,in-rolls (ECI),official
+AC-JK-2024-073,jk,Jammu and Kashmir,2024,10,0,73,Suchetgarh,Scheduled Castes,1,118022,84847,71.9,11,Gharu Ram,BJP,39302,Bhusan Lal,INC,28161,Ajaib Singh,DPAP,8265,11141,13.13,in-rolls (ECI),official
+AC-JK-2024-074,jk,Jammu and Kashmir,2024,10,0,74,R. S. Pura- Jammu South,,1,131731,87990,66.8,14,Dr. Narinder Singh Raina,BJP,43317,Raman Bhalla,INC,41351,Gurdev Raj,BSP,737,1966,2.23,in-rolls (ECI),official
+AC-JK-2024-075,jk,Jammu and Kashmir,2024,10,0,75,Bahu,,1,121428,72975,60.1,12,Vikram Randhawa,BJP,40385,Taranjit Singh Tony,INC,29134,Varinder Singh,JKPDP,918,11251,15.42,in-rolls (ECI),official
+AC-JK-2024-076,jk,Jammu and Kashmir,2024,10,0,76,Jammu East,,1,107430,69298,64.5,9,Yudhvir Sethi,BJP,42589,Yogesh Sawhney,INC,24475,Aditya Gupta,JKPDP,448,18114,26.14,in-rolls (ECI),official
+AC-JK-2024-077,jk,Jammu and Kashmir,2024,10,0,77,Nagrota,,1,97603,74083,75.9,8,Devender Singh Rana,BJP,48113,Joginder Singh,JKN,17641,Balbir Singh,INC,5979,30472,41.13,in-rolls (ECI),official
+AC-JK-2024-078,jk,Jammu and Kashmir,2024,10,0,78,Jammu West,,1,106580,64820,60.8,12,Arvind Gupta,BJP,41963,Manmohan Singh,INC,19836,Gourav Chopra,DPAP,667,22127,34.14,in-rolls (ECI),official
+AC-JK-2024-079,jk,Jammu and Kashmir,2024,10,0,79,Jammu North,,1,112896,74178,65.7,17,Sham Lal Sharma,BJP,47219,Ajay Kumar Sadhotra,JKN,19856,Shiv Dev Singh,IND,2442,27363,36.89,in-rolls (ECI),official
+AC-JK-2024-080,jk,Jammu and Kashmir,2024,10,0,80,Marh,Scheduled Castes,1,96054,77039,80.2,6,Surinder Kumar,BJP,42563,Mula Ram,INC,19477,Mohan Lal Kaith,IND,12868,23086,29.97,in-rolls (ECI),official
+AC-JK-2024-081,jk,Jammu and Kashmir,2024,10,0,81,Akhnoor,Scheduled Castes,1,98658,76962,78.0,3,Mohan Lal,BJP,49927,Ashok Kumar,INC,25248,Chittar Manu,BSP,1009,24679,32.07,in-rolls (ECI),official
+AC-JK-2024-082,jk,Jammu and Kashmir,2024,10,0,82,Chhamb,,1,110285,86946,78.8,8,Satish Sharma,IND,33985,Rajeev Sharma,BJP,27056,Tara Chand,INC,16449,6929,7.97,in-rolls (ECI),official
+AC-JK-2024-083,jk,Jammu and Kashmir,2024,10,0,83,Kalakote - Sunderbani,,1,99788,68903,69.0,11,Randhir Singh,BJP,35010,Yashu Vardhan Singh,JKN,20601,Arun K Sharma,JAKAP,9380,14409,20.91,in-rolls (ECI),official
+AC-JK-2024-084,jk,Jammu and Kashmir,2024,10,0,84,Nowshera,,1,89255,64748,72.5,5,Surinder Kumar Choudhary,JKN,35069,Ravinder Raina,BJP,27250,Manohar Singh,BSP,1456,7819,12.08,in-rolls (ECI),official
+AC-JK-2024-085,jk,Jammu and Kashmir,2024,10,0,85,Rajouri,Scheduled Tribes,1,90791,64220,70.7,8,Iftkar Ahmed,INC,28923,Vibod Kumar,BJP,27519,Mian Mohd Mehfooz,IND,4052,1404,2.19,in-rolls (ECI),official
+AC-JK-2024-086,jk,Jammu and Kashmir,2024,10,0,86,Budhal,Scheduled Tribes,1,96420,68374,70.9,4,Javaid Iqbal,JKN,42043,Chowdhary Zulfkar Ali,BJP,23135,Guftar Ahmed,JKPDP,1885,18908,27.65,in-rolls (ECI),official
+AC-JK-2024-087,jk,Jammu and Kashmir,2024,10,0,87,Thannamandi,Scheduled Tribes,1,124168,91380,73.6,6,Muzaffar Iqbal Khan,IND,32645,Mohd Iqbal Malik,BJP,26466,Qamar Hussain,JKPDP,21986,6179,6.76,in-rolls (ECI),official
+AC-JK-2024-088,jk,Jammu and Kashmir,2024,10,0,88,Surankote,Scheduled Tribes,1,113956,86871,76.2,8,Choudhary Mohammed Akram,IND,34201,Mohd Shahnawaz,INC,25350,Mushtaq Ahmed Shah Bukhari,BJP,23773,8851,10.19,in-rolls (ECI),official
+AC-JK-2024-089,jk,Jammu and Kashmir,2024,10,0,89,Poonch Haveli,,1,130102,97855,75.2,8,Ajaz Ahmed Jan,JKN,41807,Choudhary Abdul Ghani,BJP,20928,Shah Mohd Tantray,JAKAP,9090,20879,21.34,in-rolls (ECI),official
+AC-JK-2024-090,jk,Jammu and Kashmir,2024,10,0,90,Mendhar,Scheduled Tribes,1,111252,82734,74.4,9,Javed Ahmed Rana,JKN,32176,Murtaza Ahmed Khan,BJP,17270,Mohd Ashfaq,IND,13750,14906,18.02,in-rolls (ECI),official
+AC-JK-2024-027,jk,Jammu and Kashmir,2025,11,1,27,Budgam,,1,126276,63099,50.0,17,Aga Syed Muntazir Mehdi,JKPDP,21576,Aga Syed Mahmood Al-mosavi,JKN,17098,Jibran Dar,IND,7152,4478,7.1,in-rolls (ECI),official
+AC-JK-2024-077,jk,Jammu and Kashmir,2025,11,1,77,Nagrota,,1,99494,73833,74.2,10,Devyani Rana,BJP,42350,Harsh Dev Singh,Jammu & Kashmir National Panthers Party (India),17703,Shamim Begum,JKN,10872,24647,33.38,in-rolls (ECI),official

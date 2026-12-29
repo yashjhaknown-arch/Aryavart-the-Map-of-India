@@ -1,0 +1,428 @@
+seat_id,state_code,state,year,month,by_election,seat_no,seat_name,reserved_for,seats_in_constituency,registered_voters,valid_votes,turnout_pct,candidates,winner,winner_party,winner_votes,second,second_party,second_votes,third,third_party,third_votes,margin_votes,margin_pct,source,confidence
+AC-JH-2005-001,jh,Jharkhand,2005,2,0,1,Rajmahal,,1,225100,141779,63.0,24,Thomas Hansda,INC,36472,Arun Mandal,IND,25296,Kamal Krishna Bhagat,BJP,21639,11176,7.88,Lok Dhaba (ECI),official
+AC-JH-2005-002,jh,Jharkhand,2005,2,0,2,Borio,Scheduled Tribes,1,192282,112106,58.3,15,Tala Marandi,BJP,44546,Lobin Hembrum,JMM,38227,Khudu Murmu,IND,7083,6319,5.64,Lok Dhaba (ECI),official
+AC-JH-2005-003,jh,Jharkhand,2005,2,0,3,Barhait,Scheduled Tribes,1,162489,92190,56.7,15,Thomas Soren,JMM,42332,Simon Malto,BJP,28593,Samuel Murmu,IND,3893,13739,14.9,Lok Dhaba (ECI),official
+AC-JH-2005-004,jh,Jharkhand,2005,2,0,4,Litipara,Scheduled Tribes,1,152751,91877,60.1,11,Sushila Hansdak,JMM,29661,Som Marandi,BJP,22464,Anil Murmu,IND,22116,7197,7.83,Lok Dhaba (ECI),official
+AC-JH-2005-005,jh,Jharkhand,2005,2,0,5,Pakaur,,1,220945,149145,67.5,12,Alamgir Alam,INC,71736,Beni Prasad Gupta,BJP,46000,Mohammad Iqbal,CPM,14773,25736,17.26,Lok Dhaba (ECI),official
+AC-JH-2005-006,jh,Jharkhand,2005,2,0,6,Maheshpur,Scheduled Tribes,1,172991,108444,62.7,8,Suphal Marandi,JMM,45520,Debidhan Besra,BJP,32704,Mistry Soren,AJSU,13812,12816,11.82,Lok Dhaba (ECI),official
+AC-JH-2005-007,jh,Jharkhand,2005,2,0,7,Sikaripara,Scheduled Tribes,1,173000,93471,54.0,14,Nalin Soren,JMM,27723,Raja Marandi,JD(U),24641,David Murmu,AJSU,18522,3082,3.3,Lok Dhaba (ECI),official
+AC-JH-2005-008,jh,Jharkhand,2005,2,0,8,Nala,,1,179650,102827,57.2,16,Rabindra Nath Mahato,JMM,30847,Satyanand Jha,BJP,29725,Bisheswar Khan,CPI,24493,1122,1.09,Lok Dhaba (ECI),official
+AC-JH-2005-009,jh,Jharkhand,2005,2,0,9,Jamtara,,1,210012,126575,60.3,18,Bishnu Prasad Bhaiya,BJP,49387,Irfan Ansari,INC,45895,Birendra Mandal,IND,5049,3492,2.76,Lok Dhaba (ECI),official
+AC-JH-2005-010,jh,Jharkhand,2005,2,0,10,Dumka,Scheduled Tribes,1,195067,106953,54.8,15,Stephen Marandi,IND,41340,Mohril Murmu,BJP,35993,Hemant Soren,JMM,19610,5347,5.0,Lok Dhaba (ECI),official
+AC-JH-2005-011,jh,Jharkhand,2005,2,0,11,Jama,Scheduled Tribes,1,166017,95308,57.4,11,Sunil Soren,BJP,44073,Durga Soren,JMM,37443,Manoj Kumar Singh,RJD,4254,6630,6.96,Lok Dhaba (ECI),official
+AC-JH-2005-012,jh,Jharkhand,2005,2,0,12,Jarmundi,,1,179564,110221,61.4,28,Hari Narayan Ray,IND,28480,Devendra Kunwar,BJP,22171,Chakradhar Yadav,RJD,8884,6309,5.72,Lok Dhaba (ECI),official
+AC-JH-2005-013,jh,Jharkhand,2005,2,0,13,Madhupur,,1,237299,149608,63.0,16,Raj Paliwar,BJP,48756,Hussain Ansari,JMM,42089,Saheem Khan,BSP,25506,6667,4.46,Lok Dhaba (ECI),official
+AC-JH-2005-014,jh,Jharkhand,2005,2,0,14,Sarath,,1,212216,133969,63.1,15,Uday Shankar Singh,RJD,66335,Shashank Sekhar Bhokta,JMM,51429,Satish Chandra Rao,JD(U),4495,14906,11.13,Lok Dhaba (ECI),official
+AC-JH-2005-015,jh,Jharkhand,2005,2,0,15,Deoghar,Scheduled Castes,1,284246,145746,51.3,14,Kameshwar Nath Das,JD(U),43065,Suresh Paswan,RJD,33442,Manoj Kumar Das,JMM,23930,9623,6.6,Lok Dhaba (ECI),official
+AC-JH-2005-016,jh,Jharkhand,2005,2,0,16,Poreyahat,,1,221773,137635,62.1,13,Pradeep Yadav,BJP,72342,Prashant Kumar,JMM,48050,Anand Kumar,SP,3693,24292,17.65,Lok Dhaba (ECI),official
+AC-JH-2005-017,jh,Jharkhand,2005,2,0,17,Godda,,1,239166,136824,57.2,33,Manohar Kumar Tekariwal,BJP,43728,Sanjay Prasad Yadav,RJD,30639,Rajnish Anand,INC,23877,13089,9.57,Lok Dhaba (ECI),official
+AC-JH-2005-018,jh,Jharkhand,2005,2,0,18,Mahagama,,1,242063,138102,57.0,21,Ashok Kumar,BJP,46253,Ataur Rahman Siddique,RJD,39825,Ashok Kumar Singh,BSP,12885,6428,4.65,Lok Dhaba (ECI),official
+AC-JH-2005-019,jh,Jharkhand,2005,2,0,19,Kodarma,,1,248912,149251,60.0,16,Annapurna Devi,RJD,46452,Sajid Hussain,IND,19998,Lalsa Singh,BJP,19805,26454,17.72,Lok Dhaba (ECI),official
+AC-JH-2005-020,jh,Jharkhand,2005,2,0,20,Barkatha,,1,237637,152774,64.3,11,Chitranjan Yadav,BJP,37052,Digambar Kumar Mehata,IND,30129,Janki Prasad Yadav,RJD,25781,6923,4.53,Lok Dhaba (ECI),official
+AC-JH-2005-021,jh,Jharkhand,2005,2,0,21,Barhi,,1,202742,126613,62.5,12,Manoj Kumar Yadav,INC,58313,Umashankar Akela,SP,49990,Kamta Prasad Agrawal,BJP,4525,8323,6.57,Lok Dhaba (ECI),official
+AC-JH-2005-022,jh,Jharkhand,2005,2,0,22,Barkagaon,,1,275221,162087,58.9,22,Lok Nath Mahto,BJP,47283,Yogendra Saw,INC,30902,Ramendra Kumar,CPI,23992,16381,10.11,Lok Dhaba (ECI),official
+AC-JH-2005-023,jh,Jharkhand,2005,2,0,23,Ramgarh,,1,234487,151233,64.5,18,Chandra Prakash Choudhary,AJSU,51249,Nadra Bagum,CPI,28970,Chhedi Mahto,JMM,15821,22279,14.73,Lok Dhaba (ECI),official
+AC-JH-2005-024,jh,Jharkhand,2005,2,0,24,Mandu,,1,291800,160337,55.0,17,Khiru Mahto,JD(U),33350,Ram Prakash Bhai Patel,JMM,23522,Parmeshwar Mahto,CPI(ML)(L),15280,9828,6.13,Lok Dhaba (ECI),official
+AC-JH-2005-025,jh,Jharkhand,2005,2,0,25,Hazaribagh,,1,270397,150929,55.8,35,Saurabh Narayan Singh,INC,39431,Braj Kishor Jaiswal,IND,36366,Deo Dayal,BJP,27964,3065,2.03,Lok Dhaba (ECI),official
+AC-JH-2005-026,jh,Jharkhand,2005,2,0,26,Simaria,Scheduled Castes,1,235995,105525,44.7,14,Upendra Nath Das,BJP,31858,Ram Chandra Ram,CPI,24438,Yogendra Nath Baitha,RJD,17859,7420,7.03,Lok Dhaba (ECI),official
+AC-JH-2005-027,jh,Jharkhand,2005,2,0,27,Chatra,Scheduled Castes,1,258832,127685,49.3,12,Satyanand Bhokta,BJP,50332,Janardan Paswan,RJD,45650,Sanjay Lal Paswan,INC,5412,4682,3.67,Lok Dhaba (ECI),official
+AC-JH-2005-028,jh,Jharkhand,2005,2,0,28,Dhanwar,,1,225924,142583,63.1,13,Ravindra Kumar Rai,BJP,42357,Raj Kumar Yadav,CPI(ML)(L),39023,Nizamuddin Ansari,JMM,38754,3334,2.34,Lok Dhaba (ECI),official
+AC-JH-2005-029,jh,Jharkhand,2005,2,0,29,Bagodar,,1,240882,143297,59.5,10,Binod Kr. Singh,CPI(ML)(L),68752,Nagendra Mahto,JMM,44272,Khargdhari Na. Singh,JD(U),6325,24480,17.08,Lok Dhaba (ECI),official
+AC-JH-2005-030,jh,Jharkhand,2005,2,0,30,Jamua,Scheduled Castes,1,226691,135735,59.9,11,Kedar Hazra,BJP,49336,Chandrika Mahtha,JMM,44202,Satya Narayan Das,CPI(ML)(L),26450,5134,3.78,Lok Dhaba (ECI),official
+AC-JH-2005-031,jh,Jharkhand,2005,2,0,31,Gandey,,1,198602,129470,65.2,14,Salkhan Soren,JMM,36849,Sarfaraz Ahmed,RJD,35337,Laxman Sawarnkar,BJP,32545,1512,1.17,Lok Dhaba (ECI),official
+AC-JH-2005-032,jh,Jharkhand,2005,2,0,32,Giridih,,1,207962,106024,51.0,21,Munna Lal,JMM,31895,Chandramohan Prasad,BJP,24920,Nirbhay Kumar Shahabadi,RJD,21029,6975,6.58,Lok Dhaba (ECI),official
+AC-JH-2005-033,jh,Jharkhand,2005,2,0,33,Dumri,,1,206716,100808,48.8,15,Jagarnath Mahto,JMM,41784,Lalchand Mahto,RJD,23774,Damodar Prasad Mahto,JD(U),16971,18010,17.87,Lok Dhaba (ECI),official
+AC-JH-2005-034,jh,Jharkhand,2005,2,0,34,Gomia,,1,212505,121315,57.1,16,Chhattu Ram Mahto,BJP,34669,Madhaw Lal Singh,IND,31227,Deo Narayan Prasad,BSP,23083,3442,2.84,Lok Dhaba (ECI),official
+AC-JH-2005-035,jh,Jharkhand,2005,2,0,35,Bermo,,1,253307,137602,54.3,22,Yogeshwar Mahto,BJP,47569,Rajendra Prasad Singh,INC,38108,Md. Aftab Alam Khan,CPI,29116,9461,6.88,Lok Dhaba (ECI),official
+AC-JH-2005-036,jh,Jharkhand,2005,2,0,36,Bokaro,,1,464418,222623,47.9,53,Md. Izrail Ansari,INC,44939,Ashok Chaudhary,JD(U),39898,Samresh Singh,JVC,35644,5041,2.26,Lok Dhaba (ECI),official
+AC-JH-2005-037,jh,Jharkhand,2005,2,0,37,Chandankiyari,Scheduled Castes,1,194752,109069,56.0,32,Haru Rajwar,JMM,17823,Uma Kant Rajak,AJSU,13706,Amar Kumar Bauri,JVC,12509,4117,3.77,Lok Dhaba (ECI),official
+AC-JH-2005-038,jh,Jharkhand,2005,2,0,38,Sindri,,1,264099,150086,56.8,17,Raj Kishore Mahato,BJP,41361,Anand Mahato,MCO,34358,Hafijuddin Ansari,SP,23937,7003,4.67,Lok Dhaba (ECI),official
+AC-JH-2005-039,jh,Jharkhand,2005,2,0,39,Nirsa,,1,266248,159325,59.8,12,Aparna Sengupta,AIFB,50533,Arup Chatterjee,MCO,48196,Ashok Mandal,BJP,30678,2337,1.47,Lok Dhaba (ECI),official
+AC-JH-2005-040,jh,Jharkhand,2005,2,0,40,Dhanbad,,1,376039,188087,50.0,25,Pashupati Nath Singh,BJP,83692,Mannan Mallik,INC,62012,Hatim Ansari,RJD,6191,21680,11.53,Lok Dhaba (ECI),official
+AC-JH-2005-041,jh,Jharkhand,2005,2,0,41,Jharia,,1,284225,144897,51.0,18,Kunti Devi,BJP,62900,Suresh Singh,INC,31312,Yogendra Yadav,RJD,20092,31588,21.8,Lok Dhaba (ECI),official
+AC-JH-2005-042,jh,Jharkhand,2005,2,0,42,Tundi,,1,225687,137719,61.0,12,Mathura Prasad Mahato,JMM,52112,Saba Ahmad,RJD,26175,Subhash Chatterjee,BJP,21501,25937,18.83,Lok Dhaba (ECI),official
+AC-JH-2005-043,jh,Jharkhand,2005,2,0,43,Baghmara,,1,251924,146994,58.4,26,Jaleshwar Mahato,JD(U),54206,Om Prakash Lal,INC,43955,Dulu Mahto,JVC,25132,10251,6.97,Lok Dhaba (ECI),official
+AC-JH-2005-044,jh,Jharkhand,2005,2,0,44,Baharagora,,1,185629,136068,73.3,12,Dinesh Ku. Sarangi,BJP,51753,Vidyut Varan Mahato,JMM,48441,Swapan Ku. Mahato,CPM,10459,3312,2.43,Lok Dhaba (ECI),official
+AC-JH-2005-045,jh,Jharkhand,2005,2,0,45,Ghatsila,Scheduled Tribes,1,200566,127505,63.6,8,Pradeep Kumar Balmuchu,INC,50936,Ramdas Soren,IND,34489,Ramdas Hansda,BJP,21352,16447,12.9,Lok Dhaba (ECI),official
+AC-JH-2005-046,jh,Jharkhand,2005,2,0,46,Potka,Scheduled Tribes,1,227267,132509,58.3,13,Amulya Sardar,JMM,53760,Menka Sardar,BJP,40001,Surya Singh Besra,JKPP,21162,13759,10.38,Lok Dhaba (ECI),official
+AC-JH-2005-047,jh,Jharkhand,2005,2,0,47,Jugsalai,Scheduled Castes,1,248132,140514,56.6,10,Dulal Bhuiyan,JMM,59649,Haradhan Das,BJP,56995,Baldeo Hazra,RJD,6796,2654,1.89,Lok Dhaba (ECI),official
+AC-JH-2005-048,jh,Jharkhand,2005,2,0,48,Jamshedpur East,,1,274948,122947,44.7,17,Raghubar Das,BJP,65116,Ramashray Prasad,INC,46718,Indrajit Singh Kalra,RJD,2867,18398,14.96,Lok Dhaba (ECI),official
+AC-JH-2005-049,jh,Jharkhand,2005,2,0,49,Jamshedpur West,,1,305950,146863,48.0,14,Saryu Roy,BJP,47428,Banna Gupta,SP,34733,Hedayatullah Khan,LJP,34124,12695,8.64,Lok Dhaba (ECI),official
+AC-JH-2005-050,jh,Jharkhand,2005,2,0,50,Ichagarh,,1,191611,133288,69.6,16,Sudhir Mahto,JMM,56244,Arvind Kumar Singh,BJP,45166,Hikim Chandra Mahato,AJSU,9213,11078,8.31,Lok Dhaba (ECI),official
+AC-JH-2005-051,jh,Jharkhand,2005,2,0,51,Seraikella,Scheduled Tribes,1,232129,149745,64.5,10,Champai Soren,JMM,61112,Lakxhman Tudu,BJP,60230,Basko Besra,AJSU,15096,882,0.59,Lok Dhaba (ECI),official
+AC-JH-2005-052,jh,Jharkhand,2005,2,0,52,Chaibasa,Scheduled Tribes,1,155917,92551,59.4,17,Putkar Hembrom,BJP,23448,Deepak Birua,IND,18383,Bimal Kumar Sumbrui,INC,15614,5065,5.47,Lok Dhaba (ECI),official
+AC-JH-2005-053,jh,Jharkhand,2005,2,0,53,Majhgaon,Scheduled Tribes,1,138565,86788,62.6,8,Niral Purty,JMM,38827,Barkuwar Gagrai,BJP,33626,Goberdhan Nayak,RJD,4006,5201,5.99,Lok Dhaba (ECI),official
+AC-JH-2005-054,jh,Jharkhand,2005,2,0,54,Jaganathpur,Scheduled Tribes,1,130744,73162,56.0,13,Madhu Kodah,IND,26882,Mangal Singh Sinku,INC,12095,Jwala Korah,UGDP,8438,14787,20.21,Lok Dhaba (ECI),official
+AC-JH-2005-055,jh,Jharkhand,2005,2,0,55,Manoharpur,Scheduled Tribes,1,150580,87386,58.0,12,Joba Majhi,UGDP,26810,Guru Charan Nayak,BJP,25213,Sukhdev Hembrom,JMM,15173,1597,1.83,Lok Dhaba (ECI),official
+AC-JH-2005-056,jh,Jharkhand,2005,2,0,56,Chakradharpur,Scheduled Tribes,1,145234,83494,57.5,12,Sukhram Oraon,JMM,41807,Laxman Gilua,BJP,21835,Dashrath Gagrai,AJSU,4156,19972,23.92,Lok Dhaba (ECI),official
+AC-JH-2005-057,jh,Jharkhand,2005,2,0,57,Kharsawan,Scheduled Tribes,1,164155,109308,66.6,16,Arjun Munda,BJP,74797,Kunti Soy,INC,19453,Shiv Charan Hansda,IND,4841,55344,50.63,Lok Dhaba (ECI),official
+AC-JH-2005-058,jh,Jharkhand,2005,2,0,58,Tamar,Scheduled Tribes,1,164740,86944,52.8,18,Ramesh Singh Munda,JD(U),22195,Gopal Krishna Patar,IND,16295,Jagannath Singh Munda,IND,12944,5900,6.79,Lok Dhaba (ECI),official
+AC-JH-2005-059,jh,Jharkhand,2005,2,0,59,Torpa,Scheduled Tribes,1,138394,82152,59.4,10,Koche Munda,BJP,28965,Niral Enem Horo,JKP,20833,Peter Bage,JMM,11300,8132,9.9,Lok Dhaba (ECI),official
+AC-JH-2005-060,jh,Jharkhand,2005,2,0,60,Khunti,Scheduled Tribes,1,152237,95289,62.6,15,Nilkanth Singh Munda,BJP,43663,Roshan Kumar Surin,INC,27963,Alistair Bodra,JKP,11240,15700,16.48,Lok Dhaba (ECI),official
+AC-JH-2005-061,jh,Jharkhand,2005,2,0,61,Silli,,1,164490,107069,65.1,30,Sudesh Kumar Mahto,AJSU,39281,Amit Kumar,JMM,19969,Sanjay Kumar Sidharth,CPM,13755,19312,18.04,Lok Dhaba (ECI),official
+AC-JH-2005-062,jh,Jharkhand,2005,2,0,62,Khijri,Scheduled Tribes,1,253476,147024,58.0,23,Karia Munda,BJP,46101,Sawna Lakra,INC,43473,Amulya Niraj Khalkho,UGDP,21345,2628,1.79,Lok Dhaba (ECI),official
+AC-JH-2005-063,jh,Jharkhand,2005,2,0,63,Ranchi,,1,285034,143936,50.5,20,Chandreshwar Prasad Singh,BJP,74239,Gopal Prasad Sahu,INC,48119,Krishna Yadav,RJD,11370,26120,18.15,Lok Dhaba (ECI),official
+AC-JH-2005-064,jh,Jharkhand,2005,2,0,64,Hatia,,1,326166,165837,50.8,43,Gopal S. N. Shahdeo,INC,46104,Krishna Kumar Poddar,BJP,40897,Abhay Kumar Singh,RJD,12481,5207,3.14,Lok Dhaba (ECI),official
+AC-JH-2005-065,jh,Jharkhand,2005,2,0,65,Kanke,Scheduled Castes,1,298108,151013,50.7,18,Ram Chander Baitha,BJP,61502,Samari Lal,JMM,46443,Ramjeet Ganjhu,IND,12521,15059,9.97,Lok Dhaba (ECI),official
+AC-JH-2005-066,jh,Jharkhand,2005,2,0,66,Mandar,Scheduled Tribes,1,243932,140230,57.5,15,Bandhu Tirkey,UGDP,56597,Deo Kumar Dhan,INC,36365,Dr. Diwakar Minz,BJP,26800,20232,14.43,Lok Dhaba (ECI),official
+AC-JH-2005-067,jh,Jharkhand,2005,2,0,67,Sisai,Scheduled Tribes,1,188104,102477,54.5,14,Sri Samir Oraon,BJP,34217,Sri Shashi Kant Bhagat,INC,33574,Sri Surya Mohan Oraon,IND,6056,643,0.63,Lok Dhaba (ECI),official
+AC-JH-2005-068,jh,Jharkhand,2005,2,0,68,Gumla,Scheduled Tribes,1,179636,93766,52.2,13,Bhushan Tirkey,JMM,36266,Sudarshan Bhagat,BJP,35397,Barnabas Hembrom,JKP,4079,869,0.93,Lok Dhaba (ECI),official
+AC-JH-2005-069,jh,Jharkhand,2005,2,0,69,Bishunpur,Scheduled Tribes,1,190207,97074,51.0,14,Chandresh Oraon,BJP,24099,Chamra Linda,IND,23530,Shiv Kumar Bhagat,INC,21846,569,0.59,Lok Dhaba (ECI),official
+AC-JH-2005-070,jh,Jharkhand,2005,2,0,70,Simdega,Scheduled Tribes,1,179358,115150,64.2,14,Neil Tirkey,INC,47230,Nirmal Kumar Besra,BJP,38119,Libnus Tete,IND,6388,9111,7.91,Lok Dhaba (ECI),official
+AC-JH-2005-071,jh,Jharkhand,2005,2,0,71,Kolebira,Scheduled Tribes,1,161495,99157,61.4,16,Enos Ekka,JKP,34067,Theodore Kiro,INC,29781,Chatur Baraik,IND,6625,4286,4.32,Lok Dhaba (ECI),official
+AC-JH-2005-072,jh,Jharkhand,2005,2,0,72,Lohardaga,Scheduled Tribes,1,182022,106767,58.7,15,Sukhdeo Bhagat,INC,35023,Sadhnu Bhagat,BJP,28243,Karma Oraon,IND,12158,6780,6.35,Lok Dhaba (ECI),official
+AC-JH-2005-073,jh,Jharkhand,2005,2,0,73,Manika,Scheduled Tribes,1,163871,84310,51.5,20,Ramchandra Singh,RJD,26460,Dr. Deepak Oraon,JMM,16577,Yamuna Singh,BJP,15680,9883,11.72,Lok Dhaba (ECI),official
+AC-JH-2005-074,jh,Jharkhand,2005,2,0,74,Latehar,Scheduled Castes,1,179062,69954,39.1,15,Prakash Ram,RJD,18819,Ramdev Ganjhu,JMM,13421,Baidyanath Ram,JD(U),13040,5398,7.72,Lok Dhaba (ECI),official
+AC-JH-2005-075,jh,Jharkhand,2005,2,0,75,Panki,,1,191080,109084,57.1,20,Bidesh Singh,RJD,43350,Vishwanath Singh,CPI(ML)(L),22928,Madhu Singh,IND,16729,20422,18.72,Lok Dhaba (ECI),official
+AC-JH-2005-076,jh,Jharkhand,2005,2,0,76,Daltonganj,,1,249929,143279,57.3,18,Indar Singh Namdhari,JD(U),45386,Anil Kumar Chaurasia,IND,41625,Gyanchand Pandey,RJD,22954,3761,2.62,Lok Dhaba (ECI),official
+AC-JH-2005-077,jh,Jharkhand,2005,2,0,77,Bishrampur,,1,231535,126987,54.9,16,Ramchandra Chandravansi,RJD,40658,Ajay Kumar Dubey,INC,22046,Krishna Kumar Mishra,BJP,15313,18612,14.66,Lok Dhaba (ECI),official
+AC-JH-2005-078,jh,Jharkhand,2005,2,0,78,Chhatarpur,Scheduled Castes,1,186955,101270,54.2,14,Radha Krishna Kishore,JD(U),39667,Pushpa Devi,RJD,23234,Sudha Chaudhary,IND,10399,16433,16.23,Lok Dhaba (ECI),official
+AC-JH-2005-079,jh,Jharkhand,2005,2,0,79,Hussainabad,,1,203556,109656,53.9,15,Kamlesh Kr. Singh,NCP,21661,Sanjay Kr. Singh Yadav,RJD,21626,Dashrath Kr. Singh,JD(U),20793,35,0.03,Lok Dhaba (ECI),official
+AC-JH-2005-080,jh,Jharkhand,2005,2,0,80,Garhwa,,1,234629,139059,59.3,20,Giri Nath Singh,RJD,34374,Sairaj Ahmed Ansari,JD(U),25841,Anil Sao,BSP,18225,8533,6.14,Lok Dhaba (ECI),official
+AC-JH-2005-081,jh,Jharkhand,2005,2,0,81,Bhawanathpur,,1,244124,154360,63.2,23,Bhanu Pratap Sahi,AIFB,38090,Anant Pratap Deo,INC,33040,Dr. Moh. Yasin Ansari,RJD,17897,5050,3.27,Lok Dhaba (ECI),official
+AC-JH-2005-076,jh,Jharkhand,2007,,1,76,Daltongunj,,1,253690,137077,54.0,24,Inder Singh Namdhari,IND,41637,Anil Kumar Chaurasiya,AJSU,31444,Sajid Ahmed Sidique,BSP,16132,10193,7.44,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JH-2005-026,jh,Jharkhand,2008,,1,26,Simaria,Scheduled Castes,1,243085,116660,48.0,14,Ramchandra Ram 'E',CPI,30700,Jai Prakash Singh Bhogta,JVMP,23092,Yogendra Nath Baitha,INC,19700,7608,6.52,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JH-2009-009,jh,Jharkhand,2009,,1,9,Jamtara,,1,216606,119705,55.3,19,Sibhu Soran,JMM,42668,Tarun Kumar Gupta,BJP,25036,Abbu Talib Ansari,JVM,13494,17632,14.73,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JH-2009-058,jh,Jharkhand,2009,,1,58,Tamar,Scheduled Tribes,1,165315,106910,64.7,15,G. K. Patra,JP,34127,Shibu Soren,JMM,25154,V. S. Mandi,AJP,17047,8973,8.39,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JH-2009-001,jh,Jharkhand,2009,12,0,1,Rajmahal,,1,233547,136118,58.3,12,Arun Mandal,BJP,51277,Md. Tajuddin,JMM,40874,Thomas Hansda,INC,14782,10403,7.64,Lok Dhaba (ECI),official
+AC-JH-2009-002,jh,Jharkhand,2009,12,0,2,Borio,Scheduled Tribes,1,203182,113973,56.1,15,Lobin Hembram,JMM,37586,Tala Marandi,BJP,28546,Surya Nrayan Hansda,JVM,25835,9040,7.93,Lok Dhaba (ECI),official
+AC-JH-2009-003,jh,Jharkhand,2009,12,0,3,Barhait,Scheduled Tribes,1,167515,101448,60.6,13,Hemlal Murmu,JMM,40621,Vijay Hansdak,IND,20303,Simon Malto,IND,14163,20318,20.03,Lok Dhaba (ECI),official
+AC-JH-2009-004,jh,Jharkhand,2009,12,0,4,Litipara,Scheduled Tribes,1,153589,94990,61.9,14,Simon Marandi,JMM,29875,Anil Murmu,INC,24478,Thakur Hansda,BJP,18842,5397,5.68,Lok Dhaba (ECI),official
+AC-JH-2009-005,jh,Jharkhand,2009,12,0,5,Pakhur,,1,232903,169148,72.6,13,Aquil Akhtar,JMM,62246,Alamgir Alam,INC,56570,Sanjeev Kumar,BJP,29748,5676,3.36,Lok Dhaba (ECI),official
+AC-JH-2009-006,jh,Jharkhand,2009,12,0,6,Maheshpur,Scheduled Tribes,1,174460,113529,65.1,14,Mistri Soren,JVM,50746,Devidhan Tudu,BJP,28772,Durga Marandi,AITC,15840,21974,19.36,Lok Dhaba (ECI),official
+AC-JH-2009-007,jh,Jharkhand,2009,12,0,7,Shikaripara,Scheduled Tribes,1,168335,107668,64.0,12,Nalin Soren,JMM,30474,Paritosh Soren,JVM,29471,Raja Marandi,JD(U),29009,1003,0.93,Lok Dhaba (ECI),official
+AC-JH-2009-008,jh,Jharkhand,2009,12,0,8,Nala,,1,182885,121478,66.4,24,Satyanand Jha,BJP,38119,Rabindra Nath Mahato,JMM,34171,Kanai Chandra Malpaharia,CPI,19014,3948,3.25,Lok Dhaba (ECI),official
+AC-JH-2009-009,jh,Jharkhand,2009,12,0,9,Jamtara,,1,216606,134741,62.2,14,Bishnu Prasad Bhaiya,JMM,62795,Furkan Ansari,INC,49952,Baby Sarkar,BJP,9228,12843,9.53,Lok Dhaba (ECI),official
+AC-JH-2009-010,jh,Jharkhand,2009,12,0,10,Dumka,Scheduled Tribes,1,194533,113376,58.3,22,Hemant Soren,JMM,35129,Lois Marandi,BJP,32460,Stephen Marandi,INC,27256,2669,2.35,Lok Dhaba (ECI),official
+AC-JH-2009-011,jh,Jharkhand,2009,12,0,11,Jama,Scheduled Tribes,1,162923,98012,60.2,22,Sita Soren,JMM,38550,Manoj Kumar Singh,BJP,25844,Sushil Marandi,INC,12948,12706,12.96,Lok Dhaba (ECI),official
+AC-JH-2009-012,jh,Jharkhand,2009,12,0,12,Jarmundi,,1,178901,116078,64.9,31,Harinarayan Ray,IND,33512,Devendra Kunwar,JMM,23025,Badal,INC,17955,10487,9.03,Lok Dhaba (ECI),official
+AC-JH-2009-013,jh,Jharkhand,2009,12,0,13,Madhupur,,1,242870,147564,60.8,24,Hussain Ansari,JMM,47880,Shiv Dutt Sharma,JVM,27412,Avishek Anand Jha,BJP,26915,20468,13.87,Lok Dhaba (ECI),official
+AC-JH-2009-014,jh,Jharkhand,2009,12,0,14,Sarath,,1,211723,135617,64.0,15,Sasank Shekhar Bhokta,JMM,40282,Uday Shankar Singh,INC,30862,Randhir Kumar Singh,LTSD,21721,9420,6.95,Lok Dhaba (ECI),official
+AC-JH-2009-015,jh,Jharkhand,2009,12,0,15,Deoghar,Scheduled Castes,1,288569,136267,47.2,15,Suresh Paswan,RJD,49602,Baldeo Das,JVM,31862,Kameshwar Nath Das,JD(U),13909,17740,13.02,Lok Dhaba (ECI),official
+AC-JH-2009-016,jh,Jharkhand,2009,12,0,16,Poreyahat,,1,219806,139137,63.3,16,Pradip Yadav,JVM,67105,Suraj Mandal,JMM,30401,Prashant Kumar,BJP,24133,36704,26.38,Lok Dhaba (ECI),official
+AC-JH-2009-017,jh,Jharkhand,2009,12,0,17,Godda,,1,240715,139934,58.1,25,Sanjay Prasad Yadav,RJD,43502,Raghu Nandan Mandal,BJP,34747,Manohar Kumar Tekriwal,JMM,22832,8755,6.26,Lok Dhaba (ECI),official
+AC-JH-2009-018,jh,Jharkhand,2009,12,0,18,Mahagama,,1,245415,140677,57.3,22,Rajesh Ranjan,INC,43834,Ashok Kumar,BJP,35648,Lal Bihari Sah,JMM,12237,8186,5.82,Lok Dhaba (ECI),official
+AC-JH-2009-019,jh,Jharkhand,2009,12,0,19,Kodarma,,1,247183,147339,59.6,16,Annapurna Devi,RJD,46922,Ramesh Singh,JVM,29639,Vijay Kumar Saw,BJP,27654,17283,11.73,Lok Dhaba (ECI),official
+AC-JH-2009-020,jh,Jharkhand,2009,12,0,20,Barkatha,,1,235729,142062,60.3,17,Amit Kumar Yadav,BJP,39485,Janki Pr Yadav,JVM,30117,Digambar Ku. Mehta,SP,21119,9368,6.59,Lok Dhaba (ECI),official
+AC-JH-2009-021,jh,Jharkhand,2009,12,0,21,Barhi,,1,207089,129034,62.3,12,Umashankar Akela,BJP,60044,Manoj Yadav,INC,51959,Hari Mehta,IND,3482,8085,6.27,Lok Dhaba (ECI),official
+AC-JH-2009-022,jh,Jharkhand,2009,12,0,22,Barkagaon,,1,273225,149246,54.6,22,Yogendra Saw,INC,38683,Loknath Mahto,BJP,37319,Roshan Lal Choudhary,AJSUP,26945,1364,0.91,Lok Dhaba (ECI),official
+AC-JH-2009-023,jh,Jharkhand,2009,12,0,23,Ramgarh,,1,231188,156272,67.6,18,Chandra Prakash Choudhary,AJSUP,61947,Shahzada Anwar,INC,36472,Arjun Ram,BJP,30166,25475,16.3,Lok Dhaba (ECI),official
+AC-JH-2009-024,jh,Jharkhand,2009,12,0,24,Mandhu,,1,293563,168825,57.5,21,Teklal Mahto,JMM,37198,Kumar Mahesh Singh,INC,29220,Chandra Nath Bhai Patel,CPI(ML)(L),25902,7978,4.73,Lok Dhaba (ECI),official
+AC-JH-2009-025,jh,Jharkhand,2009,12,0,25,Hazaribagh,,1,273592,147234,53.8,20,Saurabh Narain Singh,INC,66514,Deo Dayal,BJP,57227,Baldeo Ram,IND,4379,9287,6.31,Lok Dhaba (ECI),official
+AC-JH-2009-026,jh,Jharkhand,2009,12,0,26,Simaria,Scheduled Castes,1,245001,131684,53.8,12,Jai Prakash Singh Bhogta,JVM,34007,Ganesh Ganjhu,JMM,25982,Satyanand Bhogta,BJP,25613,8025,6.09,Lok Dhaba (ECI),official
+AC-JH-2009-027,jh,Jharkhand,2009,12,0,27,Chatra,Scheduled Castes,1,266597,132264,49.6,10,Janardan Paswan,RJD,67441,Subedar Paswan,BJP,28886,Sahindra Ram,INC,18883,38555,29.15,Lok Dhaba (ECI),official
+AC-JH-2009-028,jh,Jharkhand,2009,12,0,28,Dhanwar,,1,236726,145703,61.5,10,Nizamuddin Ansari,JVM,50392,Raj Kumar Yadav,CPI(ML)(L),45419,Ravindra Kumar Ray,BJP,27290,4973,3.41,Lok Dhaba (ECI),official
+AC-JH-2009-029,jh,Jharkhand,2009,12,0,29,Bagodar,,1,249264,148923,59.8,13,Vinod Kumar Singh,CPI(ML)(L),54436,Nagendra Mahto,JVM,47718,Goutam Sagar Rana,RJD,13499,6718,4.51,Lok Dhaba (ECI),official
+AC-JH-2009-030,jh,Jharkhand,2009,12,0,30,Jamua,Scheduled Castes,1,228323,126346,55.3,14,Chandrika Mahtha,JVM,42824,Satya Narayan Das,CPI(ML)(L),24297,Kedar Hazra,BJP,19439,18527,14.66,Lok Dhaba (ECI),official
+AC-JH-2009-031,jh,Jharkhand,2009,12,0,31,Gandey,,1,199596,131067,65.7,18,Sarfraz Ahmad,INC,39625,Salkhan Soren,JMM,31170,Punam Prakash,BJP,21865,8455,6.45,Lok Dhaba (ECI),official
+AC-JH-2009-032,jh,Jharkhand,2009,12,0,32,Giridih,,1,205538,109623,53.3,15,Nirbhay Kumar Shahabadi,JVM,28771,Munna Lal,IND,21669,Chandra Mohan Prasad,BJP,18283,7102,6.48,Lok Dhaba (ECI),official
+AC-JH-2009-033,jh,Jharkhand,2009,12,0,33,Dumri,,1,206919,99108,47.9,22,Jagarnath Mahto,JMM,33960,Damodar Prasad Mahto,JD(U),20292,Lalchand Mahto,IND,19084,13668,13.79,Lok Dhaba (ECI),official
+AC-JH-2009-034,jh,Jharkhand,2009,12,0,34,Gomiya,,1,212454,134839,63.5,22,Madhav Lal Singh,INC,31540,Yogendra Prasad,AJSUP,23237,Sabi Devi,IND,19023,8303,6.16,Lok Dhaba (ECI),official
+AC-JH-2009-035,jh,Jharkhand,2009,12,0,35,Bermo,,1,234875,140304,59.7,23,Rajendra Prasad Singh,INC,47744,Yogeshwar Mahto,BJP,41133,Md. Aftab Alam Khan,CPI,20549,6611,4.71,Lok Dhaba (ECI),official
+AC-JH-2009-036,jh,Jharkhand,2009,12,0,36,Bokaro,,1,444370,199452,44.9,45,Samresh Singh,JVM,53757,Md. Izrail Ansari,INC,37452,Shailendra Mahto,JD(U),34759,16305,8.17,Lok Dhaba (ECI),official
+AC-JH-2009-037,jh,Jharkhand,2009,12,0,37,Chandankyari,Scheduled Castes,1,185706,120167,64.7,27,Umakant Rajak,AJSUP,36620,Amar Kumar Bauri,JVM,33103,Haru Rajwar,JD(U),13176,3517,2.93,Lok Dhaba (ECI),official
+AC-JH-2009-038,jh,Jharkhand,2009,12,0,38,Sindri,,1,256466,140307,54.7,24,Phul Chand Mandal,JVM,40048,Anand Mahato,MCO,36288,Raj Kishor Mahato,BJP,18793,3760,2.68,Lok Dhaba (ECI),official
+AC-JH-2009-039,jh,Jharkhand,2009,12,0,39,Nirsa,,1,273338,157469,57.6,17,Arup Chatterjee,MCO,68965,Ashok Kumar Mandal,BJP,33388,Aparna Sengupta,AIFB,17597,35577,22.59,Lok Dhaba (ECI),official
+AC-JH-2009-040,jh,Jharkhand,2009,12,0,40,Dhanbad,,1,371634,158851,42.7,24,Manan Mallick,INC,55641,Raj Kumar Sinha,BJP,54751,Niraj Singh,IND,17801,890,0.56,Lok Dhaba (ECI),official
+AC-JH-2009-041,jh,Jharkhand,2009,12,0,41,Jharia,,1,276086,121257,43.9,23,Kunti Devi,BJP,49131,Suresh Singh,INC,46115,Abo Devi,RJD,9207,3016,2.49,Lok Dhaba (ECI),official
+AC-JH-2009-042,jh,Jharkhand,2009,12,0,42,Tundi,,1,234548,135427,57.7,25,Mathura Prasad Mahato,JMM,40787,Saba Ahmad,JVM,39869,Pradeep Kumar Agarwal,BJP,23199,918,0.68,Lok Dhaba (ECI),official
+AC-JH-2009-043,jh,Jharkhand,2009,12,0,43,Baghmara,,1,250496,138546,55.3,14,Dulu Mahato,JVM,56026,Jaleshwar Mahato,JD(U),36066,Om Prakash Lal,INC,27889,19960,14.41,Lok Dhaba (ECI),official
+AC-JH-2009-044,jh,Jharkhand,2009,12,0,44,Baharagora,,1,180792,137462,76.0,11,Bidyut Baran Mahato,JMM,59228,Dinesh Kumar Sarangi,BJP,42074,Samir Mahanty,AJSUP,11465,17154,12.48,Lok Dhaba (ECI),official
+AC-JH-2009-045,jh,Jharkhand,2009,12,0,45,Ghatshila,Scheduled Tribes,1,198121,126804,64.0,14,Ramdas Soren,JMM,38283,Pradeep Kumar Balmuchu,INC,37091,Surya Singh Besra,BJP,28561,1192,0.94,Lok Dhaba (ECI),official
+AC-JH-2009-046,jh,Jharkhand,2009,12,0,46,Potka,Scheduled Tribes,1,225909,132181,58.5,20,Menaka Sardar,BJP,44095,Subodh Singh Sardar,INC,28385,Amulya Sardar,JMM,24789,15710,11.89,Lok Dhaba (ECI),official
+AC-JH-2009-047,jh,Jharkhand,2009,12,0,47,Jugashlai,Scheduled Castes,1,249247,149549,60.0,11,Ram Chandra Sahis,AJSUP,42810,Rakhi Roy,BJP,39328,Dulal Bhuiyan,JMM,35629,3482,2.33,Lok Dhaba (ECI),official
+AC-JH-2009-048,jh,Jharkhand,2009,12,0,48,Jamshedpur East,,1,247387,111679,45.1,15,Raghubar Das,BJP,56165,Abhay Singh,JVM,33202,Anand Bihari Dubey,IND,10944,22963,20.56,Lok Dhaba (ECI),official
+AC-JH-2009-049,jh,Jharkhand,2009,12,0,49,Jamshedpur West,,1,291414,122837,42.1,20,Banna Gupta,INC,55638,Saryu Roy,BJP,52341,Mohan Karmakar,JMM,8002,3297,2.68,Lok Dhaba (ECI),official
+AC-JH-2009-050,jh,Jharkhand,2009,12,0,50,Ichagarh,,1,188130,141662,75.3,27,Arvind Kumar Singh,JVM,45465,Bishwa Ranjan Mahato,AJSUP,27829,Sudhir Mahato,JMM,21396,17636,12.45,Lok Dhaba (ECI),official
+AC-JH-2009-051,jh,Jharkhand,2009,12,0,51,Saraikella,Scheduled Tribes,1,226773,149082,65.7,15,Champai Soren,JMM,57156,Laxhman Tudu,BJP,53910,Kalipad Soren,INC,16668,3246,2.18,Lok Dhaba (ECI),official
+AC-JH-2009-052,jh,Jharkhand,2009,12,0,52,Chaibasa,Scheduled Tribes,1,156988,102983,65.6,15,Deepak Birua,JMM,30274,Bagun Sumbrui,INC,22726,Manoj Leyangi,BJP,19066,7548,7.33,Lok Dhaba (ECI),official
+AC-JH-2009-053,jh,Jharkhand,2009,12,0,53,Majhganon,Scheduled Tribes,1,143692,96767,67.3,15,Barkuwar Gagrai,BJP,34534,Niral Purty,JMM,24644,Anil Kumar Buriuly,INC,9416,9890,10.22,Lok Dhaba (ECI),official
+AC-JH-2009-054,jh,Jharkhand,2009,12,0,54,Jaganathpur,Scheduled Tribes,1,136974,82127,60.0,17,Geeta Kora,JBSP,37145,Sonaram Birua,BJP,11405,Mangal Singh Suren,JMM,8195,25740,31.34,Lok Dhaba (ECI),official
+AC-JH-2009-055,jh,Jharkhand,2009,12,0,55,Manoharpur,Scheduled Tribes,1,154936,97147,62.7,16,Guru Charan Nayak,BJP,27360,Navami Oraon,JMM,21090,Joba Majhi,UGDP,20828,6270,6.45,Lok Dhaba (ECI),official
+AC-JH-2009-056,jh,Jharkhand,2009,12,0,56,Chakradharpur,Scheduled Tribes,1,146002,95896,65.7,14,Laxman Giluwa,BJP,26984,Sukhram Oraon,JMM,26694,Sukhdeo Hembrom,INC,12202,290,0.3,Lok Dhaba (ECI),official
+AC-JH-2009-057,jh,Jharkhand,2009,12,0,57,Kharasawan,Scheduled Tribes,1,154453,112007,72.5,15,Mangal Singh Soy,BJP,52661,Basko Besra,INC,25442,Chhotray Kisku,JBSP,9906,27219,24.3,Lok Dhaba (ECI),official
+AC-JH-2009-058,jh,Jharkhand,2009,12,0,58,Tamar,Scheduled Tribes,1,165315,89240,54.0,17,Gopal Krishna Patar,JD(U),30678,Vikas Kumar Munda,AJSUP,29207,Ram Dayal Munda,INC,12359,1471,1.65,Lok Dhaba (ECI),official
+AC-JH-2009-059,jh,Jharkhand,2009,12,0,59,Torpa,Scheduled Tribes,1,141953,84721,59.7,14,Paulus Surin,JMM,34551,Koche Munda,BJP,18752,Vijay Mundu,JVM,16779,15799,18.65,Lok Dhaba (ECI),official
+AC-JH-2009-060,jh,Jharkhand,2009,12,0,60,Khunti,Scheduled Tribes,1,166586,95040,57.0,12,Nilkanth Singh Munda,BJP,32067,Masi Charan Munda,JMM,31631,Roshan Kumar Surin,INC,20116,436,0.46,Lok Dhaba (ECI),official
+AC-JH-2009-061,jh,Jharkhand,2009,12,0,61,Silli,,1,167840,117147,69.8,17,Sudesh Kumar Mahto,AJSUP,45673,Amit Kumar,JVM,37966,Keshav Mahto Kamlesh,INC,7348,7707,6.58,Lok Dhaba (ECI),official
+AC-JH-2009-062,jh,Jharkhand,2009,12,0,62,Khijri,Scheduled Tribes,1,274642,143421,52.2,24,Sawna Lakra,INC,41172,Ram Kumar Pahan,BJP,38394,Amulya Niraj Khalkho,JKP,15387,2778,1.94,Lok Dhaba (ECI),official
+AC-JH-2009-063,jh,Jharkhand,2009,12,0,63,Ranchi,,1,353461,116328,32.9,18,Chandreshwar Prasad Singh,BJP,66161,Pradeep Tulsyan,INC,39050,Md. Sharfuddin,JMM,5174,27111,23.31,Lok Dhaba (ECI),official
+AC-JH-2009-064,jh,Jharkhand,2009,12,0,64,Hatia,,1,380866,150164,39.4,23,Gopal S. N. Shahdeo,INC,39921,Ram Ji Lal Sharda,BJP,39896,Navin Jaiswal,AJSUP,22847,25,0.02,Lok Dhaba (ECI),official
+AC-JH-2009-065,jh,Jharkhand,2009,12,0,65,Kanke,Scheduled Castes,1,331582,144559,43.6,20,Ramchandra Baitha,BJP,45245,Suresh Baitha,INC,40674,Samri Lal,JMM,16228,4571,3.16,Lok Dhaba (ECI),official
+AC-JH-2009-066,jh,Jharkhand,2009,12,0,66,Mandar,Scheduled Tribes,1,255065,154805,60.7,23,Bandhu Tirkey,JHJAM,58924,Deo Kumar Dhan,INC,28953,Chamra Linda,RAKAP,27073,29971,19.36,Lok Dhaba (ECI),official
+AC-JH-2009-067,jh,Jharkhand,2009,12,0,67,Sisai,Scheduled Tribes,1,183053,114232,62.4,17,Geeta Shree Oraon,INC,39260,Samir Oraon,BJP,24319,Jiga Susaran Horo,JMM,17427,14941,13.08,Lok Dhaba (ECI),official
+AC-JH-2009-068,jh,Jharkhand,2009,12,0,68,Gumla,Scheduled Tribes,1,177355,103327,58.3,22,Kamlesh Oraon,BJP,39555,Bhushan Tirkey,JMM,27468,Joy Fredric Baxla,INC,21329,12087,11.7,Lok Dhaba (ECI),official
+AC-JH-2009-069,jh,Jharkhand,2009,12,0,69,Bishunpur,Scheduled Tribes,1,186306,120214,64.5,16,Chamra Linda,RAKAP,44461,Shiv Kumar Bhagat,INC,27751,Bhikhari Bhagat,BJP,23470,16710,13.9,Lok Dhaba (ECI),official
+AC-JH-2009-070,jh,Jharkhand,2009,12,0,70,Simdega,Scheduled Tribes,1,178863,115975,64.8,16,Vimla Pradhan,BJP,38476,Neil Tirkey,INC,37363,Anosh Ekka,JKP,18252,1113,0.96,Lok Dhaba (ECI),official
+AC-JH-2009-071,jh,Jharkhand,2009,12,0,71,Kolebira,Scheduled Tribes,1,158862,99863,62.9,17,Anosh Ekka,JKP,28834,Mahendra Bhagat,BJP,21332,Benjamin Lakra,INC,13499,7502,7.51,Lok Dhaba (ECI),official
+AC-JH-2009-072,jh,Jharkhand,2009,12,0,72,Lohardaga,Scheduled Tribes,1,197610,116556,59.0,14,Kamal Kishor Bhagat,AJSUP,35816,Sukhdeo Bhagat,INC,35210,Sadhnu Bhagat,BJP,28949,606,0.52,Lok Dhaba (ECI),official
+AC-JH-2009-073,jh,Jharkhand,2009,12,0,73,Manika,Scheduled Tribes,1,152558,84825,55.6,23,Harikrishna Singh,BJP,18645,Rameshwar Oraon,INC,16876,Ramchandra Singh,RJD,15214,1769,2.09,Lok Dhaba (ECI),official
+AC-JH-2009-074,jh,Jharkhand,2009,12,0,74,Latehar,Scheduled Castes,1,171628,105054,61.2,12,Baidyanath Ram,BJP,34522,Prakash Ram,RJD,34084,Ramdeo Ganjhu,JMM,10076,438,0.42,Lok Dhaba (ECI),official
+AC-JH-2009-075,jh,Jharkhand,2009,12,0,75,Panki,,1,189543,111139,58.6,24,Bidesh Singh,IND,38458,Madhu Singh,JD(U),18240,Shashi Bhushan Prakash Mehta,IND,11297,20218,18.19,Lok Dhaba (ECI),official
+AC-JH-2009-076,jh,Jharkhand,2009,12,0,76,Daltonganj,,1,267909,146920,54.8,24,Krishna Nand Tripathi,INC,43571,Dileep Singh Namdhari,BJP,39338,Anil Kumar Chaurasiya,BSP,37380,4233,2.88,Lok Dhaba (ECI),official
+AC-JH-2009-077,jh,Jharkhand,2009,12,0,77,Bishrampur,,1,245853,123308,50.2,24,Chandrashekhar Dubey,INC,25609,Ramchandra Chandravanshi,RJD,17257,Yugal Pal,JMM,16102,8352,6.77,Lok Dhaba (ECI),official
+AC-JH-2009-078,jh,Jharkhand,2009,12,0,78,Chattarpur,Scheduled Castes,1,223682,91585,40.9,15,Sudha Choudhary,JD(U),25854,Manoj Kumar,JMM,16108,Radha Krishna Kishore,INC,15575,9746,10.64,Lok Dhaba (ECI),official
+AC-JH-2009-079,jh,Jharkhand,2009,12,0,79,Hussainabad,,1,213029,113580,53.3,19,Sanjay Kumar Singh Yadav,RJD,26735,Kushwaha Shiv Pujan Mehta,BSP,23172,Dashrath Kr. Singh,JD(U),22163,3563,3.14,Lok Dhaba (ECI),official
+AC-JH-2009-080,jh,Jharkhand,2009,12,0,80,Garhwa,,1,249060,150022,60.2,23,Satyendra Nath Tiwari,JVM,50474,Girinath Singh,RJD,40412,Mithilesh Kumar Thakur,JMM,14180,10062,6.71,Lok Dhaba (ECI),official
+AC-JH-2009-081,jh,Jharkhand,2009,12,0,81,Bhawanathpur,,1,254216,157697,62.0,25,Anant Pratap Deo,INC,54690,Bhanu Pratap Shahi,NSAM,32522,Sogara Bibi,CPI(ML)(L),20901,22168,14.06,Lok Dhaba (ECI),official
+AC-JH-2009-024,jh,Jharkhand,2011,,1,24,Mandhu,,1,293563,167504,57.1,22,J. P. B. Patel,JMM,52404,K. M. Singh,INC,28636,M. Jaiswal,J.V.M. (P),23433,23768,14.19,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JH-2009-057,jh,Jharkhand,2011,,1,57,Kharasawan,Scheduled Tribes,1,154453,111671,72.3,7,Arjun Munda,BJP,61801,Dashrath Gagrai,J V (P),44355,Hari Orawn,IND,1843,17446,15.62,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JH-2009-064,jh,Jharkhand,2012,,1,64,Hatia,,1,380866,151991,39.9,29,N. Jaiswal (E),AJSUP,41566,A. N. Shahdeo,JVM(P),29682,R. Ji Lal Sharda,BJP,26151,11884,7.82,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JH-2009-001,jh,Jharkhand,2014,12,0,1,Rajmahal,,1,269959,195105,72.3,12,Anant Kumar Ojha,BJP,77481,Md. Tajuddin,JMM,76779,Bajrangi Prasad Yadav,IND,18866,702,0.36,Lok Dhaba (ECI),official
+AC-JH-2009-002,jh,Jharkhand,2014,12,0,2,Borio,Scheduled Tribes,1,233878,158169,67.6,11,Tala Marandi,BJP,57565,Lobin Hembrom,JMM,56853,Surya Narayan Hansda,JVM,26823,712,0.45,Lok Dhaba (ECI),official
+AC-JH-2009-003,jh,Jharkhand,2014,12,0,3,Barhait,Scheduled Tribes,1,185700,135382,72.9,11,Hemant Soren,JMM,62515,Hemlal Murmu,BJP,38428,Simon Malto,JVM,14161,24087,17.79,Lok Dhaba (ECI),official
+AC-JH-2009-004,jh,Jharkhand,2014,12,0,4,Litipara,Scheduled Tribes,1,192609,146304,76.0,8,Dr. Anil Murmu,JMM,67194,Simon Marandi,BJP,42111,Shiv Charan Malto,INC,12434,25083,17.14,Lok Dhaba (ECI),official
+AC-JH-2009-005,jh,Jharkhand,2014,12,0,5,Pakhur,,1,291418,235341,80.8,15,Alamgir Alam,INC,83338,Akil Akhtar,JMM,65272,Ranjit Kumar Tiwary,BJP,64479,18066,7.68,Lok Dhaba (ECI),official
+AC-JH-2009-006,jh,Jharkhand,2014,12,0,6,Maheshpur,Scheduled Tribes,1,201344,160831,79.9,12,Stephen Marandi,JMM,51866,Devidhan Tudu,BJP,45710,Mistry Soren,JVM,31276,6156,3.83,Lok Dhaba (ECI),official
+AC-JH-2009-007,jh,Jharkhand,2014,12,0,7,Shikaripara,Scheduled Tribes,1,193266,147195,76.2,11,Nalin Soren,JMM,61901,Paritosh Soren,JVM,37400,Shivdhan Murmu,LJP,21010,24501,16.65,Lok Dhaba (ECI),official
+AC-JH-2009-008,jh,Jharkhand,2014,12,0,8,Nala,,1,206648,166578,80.6,18,Rabindra Nath Mahto,JMM,56131,Satya Nand Jha,BJP,49116,Madhav Chandra Mahto,JVM,20970,7015,4.21,Lok Dhaba (ECI),official
+AC-JH-2009-009,jh,Jharkhand,2014,12,0,9,Jamtara,,1,244034,191827,78.6,13,Irfan Ansari,INC,67486,Birendra Mandal,BJP,58349,Bishnu Prasad Bhaiya,JMM,52029,9137,4.76,Lok Dhaba (ECI),official
+AC-JH-2009-010,jh,Jharkhand,2014,12,0,10,Dumka,Scheduled Tribes,1,225642,156222,69.2,11,Lois Marandi,BJP,69760,Hemant Soren,JMM,64846,Bablu Kumar Murmu,JVM,4552,4914,3.15,Lok Dhaba (ECI),official
+AC-JH-2009-011,jh,Jharkhand,2014,12,0,11,Jama,Scheduled Tribes,1,187170,133778,71.5,15,Sita Murmu Alias Sita Soren,JMM,53250,Suresh Murmu,BJP,50944,Sukh Lal Soren,JVM,9263,2306,1.72,Lok Dhaba (ECI),official
+AC-JH-2009-012,jh,Jharkhand,2014,12,0,12,Jarmundi,,1,206926,152573,73.7,15,Badal,INC,43981,Hari Narayan Ray,JMM,41273,Abhay Kant Prasad,BJP,29965,2708,1.77,Lok Dhaba (ECI),official
+AC-JH-2009-013,jh,Jharkhand,2014,12,0,13,Madhupur,,1,280478,199051,71.0,14,Raj Paliwar,BJP,74325,Hazi Hussain Ansari,JMM,67441,Sahim Khan,JVM,25756,6884,3.46,Lok Dhaba (ECI),official
+AC-JH-2009-014,jh,Jharkhand,2014,12,0,14,Sarath,,1,241885,185656,76.8,15,Randhir Kumar Singh,JVM,62717,Uday Shankar Singh,BJP,48816,Shashank Shekhar Bhokta,JMM,43013,13901,7.49,Lok Dhaba (ECI),official
+AC-JH-2009-015,jh,Jharkhand,2014,12,0,15,Deoghar,Scheduled Castes,1,335692,216954,64.6,12,Narayan Das,BJP,92022,Suresh Paswan,RJD,46870,Nirmala Bharti,JMM,23459,45152,20.81,Lok Dhaba (ECI),official
+AC-JH-2009-016,jh,Jharkhand,2014,12,0,16,Poreyahat,,1,263155,180310,68.5,13,Pradip Yadav,JVM,64036,Devendranath Singh,BJP,52878,Ashok Kumar,JMM,44737,11158,6.19,Lok Dhaba (ECI),official
+AC-JH-2009-017,jh,Jharkhand,2014,12,0,17,Godda,,1,270793,178916,66.1,14,Raghu Nandan Mandal,BJP,87158,Sanjay Prasad Yadav,RJD,52672,Rajesh Kumar Sah,JMM,17329,34486,19.27,Lok Dhaba (ECI),official
+AC-JH-2009-018,jh,Jharkhand,2014,12,0,18,Mahagama,,1,275642,179830,65.2,14,Ashok Kumar,BJP,70635,Shahid Iqbal,JVM,39075,Rajesh Ranjan,INC,18355,31560,17.55,Lok Dhaba (ECI),official
+AC-JH-2009-019,jh,Jharkhand,2014,12,0,19,Kodarma,,1,300276,197934,65.9,16,Dr. Neera Yadav,BJP,84874,Annapurna Devi,RJD,71349,Bhim Sahu,JVM,10629,13525,6.83,Lok Dhaba (ECI),official
+AC-JH-2009-020,jh,Jharkhand,2014,12,0,20,Barkatha,,1,301890,194716,64.5,13,Janki Prasad Yadav,JVM,63336,Amit Kumar Yadav,BJP,55129,Digamber Kumar Mehta,JMM,19282,8207,4.21,Lok Dhaba (ECI),official
+AC-JH-2009-021,jh,Jharkhand,2014,12,0,21,Barhi,,1,262939,174446,66.3,14,Manoj Kumar Yadav,INC,57818,Umashankar Akela,BJP,50733,Sabi Devi,JMM,39255,7085,4.06,Lok Dhaba (ECI),official
+AC-JH-2009-022,jh,Jharkhand,2014,12,0,22,Barkagaon,,1,321008,211410,65.9,20,Nirmala Devi,INC,61817,Roshan Lal Chaudhary,AJSUP,61406,Sanjeev Kumar,JMM,32496,411,0.19,Lok Dhaba (ECI),official
+AC-JH-2009-023,jh,Jharkhand,2014,12,0,23,Ramgarh,,1,285285,201750,70.7,17,Chandra Prakash Choudhary,AJSUP,98987,Shahzada Anwar,INC,45169,Binod Kisku,JMM,25721,53818,26.68,Lok Dhaba (ECI),official
+AC-JH-2009-024,jh,Jharkhand,2014,12,0,24,Mandhu,,1,353669,228316,64.6,16,Jai Prakash Bhai Patel,JMM,78499,Kumar Mahesh Singh,BJP,71487,Chandra Nath Bhai Patel,JVM,24622,7012,3.07,Lok Dhaba (ECI),official
+AC-JH-2009-025,jh,Jharkhand,2014,12,0,25,Hazaribagh,,1,335843,201708,60.1,21,Manish Jaiswal,BJP,89675,Pradip Prasad,IND,62546,Razi Ahmad,CPI,14290,27129,13.45,Lok Dhaba (ECI),official
+AC-JH-2009-026,jh,Jharkhand,2014,12,0,26,Simaria,Scheduled Castes,1,299532,184693,61.7,13,Ganesh Ganjhu,JVM,67404,Sujeet Kumar Bharati,BJP,51764,Manoj Kumar Chandra,RJD,26560,15640,8.47,Lok Dhaba (ECI),official
+AC-JH-2009-027,jh,Jharkhand,2014,12,0,27,Chatra,Scheduled Castes,1,339245,181904,53.6,7,Jay Prakash Singh Bhogta,BJP,69745,Satyanand Bhokta,JVM,49169,Janardan Paswan,RJD,37320,20576,11.31,Lok Dhaba (ECI),official
+AC-JH-2009-028,jh,Jharkhand,2014,12,0,28,Dhanwar,,1,277622,176687,63.6,13,Raj Kumar Yadaw,CPI(M (L)L),50634,Babulal Marandi,JVM,39922,Lakshman Prasad Singh,BJP,31659,10712,6.06,Lok Dhaba (ECI),official
+AC-JH-2009-029,jh,Jharkhand,2014,12,0,29,Bagodar,,1,288070,192177,66.7,14,Nagendra Mahto,BJP,74898,Vinod Kumar Singh,CPI(M (L)L),70559,Mohammad Iqbal,JVM,16823,4339,2.26,Lok Dhaba (ECI),official
+AC-JH-2009-030,jh,Jharkhand,2014,12,0,30,Jamua,Scheduled Castes,1,268949,158642,59.0,10,Kedar Hazra,BJP,56027,Satya Narayan Das,JVM,32927,Baldeo Hazra,RJD,23999,23100,14.56,Lok Dhaba (ECI),official
+AC-JH-2009-031,jh,Jharkhand,2014,12,0,31,Gandey,,1,239127,169016,70.7,18,Jai Prakash Verma,BJP,48838,Salakhan Soren,JMM,38559,Dr. Sarfraz Ahmad,INC,35727,10279,6.08,Lok Dhaba (ECI),official
+AC-JH-2009-032,jh,Jharkhand,2014,12,0,32,Giridih,,1,234535,149834,63.9,13,Nirbhay Kumar Shahabadi,BJP,57450,Sudivya Kumar,JMM,47517,Babu Lal Marandi,JVM,26665,9933,6.63,Lok Dhaba (ECI),official
+AC-JH-2009-033,jh,Jharkhand,2014,12,0,33,Dumri,,1,244827,173094,70.7,16,Jagarnath Mahto,JMM,77984,Lalchand Mahto,BJP,45503,Abdul Mobin,JD(U),16730,32481,18.76,Lok Dhaba (ECI),official
+AC-JH-2009-034,jh,Jharkhand,2014,12,0,34,Gomiya,,1,254191,177018,69.6,14,Yogendra Prasad,JMM,97799,Madhav Lal Singh,BJP,60285,Vimal Kumar Jaiswal,INC,3828,37514,21.19,Lok Dhaba (ECI),official
+AC-JH-2009-035,jh,Jharkhand,2014,12,0,35,Bermo,,1,286264,187209,65.4,12,Yogeshwar Mahto,BJP,80489,Rajendra Prasad Singh,INC,67876,Kashinath Singh,JVM,13880,12613,6.74,Lok Dhaba (ECI),official
+AC-JH-2009-036,jh,Jharkhand,2014,12,0,36,Bokaro,,1,492853,263513,53.5,28,Biranchi Narayan,BJP,114321,Samaresh Singh,IND,41678,Manjur Ansari,INC,28295,72643,27.57,Lok Dhaba (ECI),official
+AC-JH-2009-037,jh,Jharkhand,2014,12,0,37,Chandankyari,Scheduled Castes,1,218047,160084,73.4,10,Amar Kumar Bauri,JVM,81925,Uma Kant Rajak,AJSUP,47761,Haru Rajwar,JMM,9189,34164,21.34,Lok Dhaba (ECI),official
+AC-JH-2009-038,jh,Jharkhand,2014,12,0,38,Sindri,,1,287618,202044,70.2,21,Fulchand Mandal,BJP,58623,Anand Mahato,MCO,52075,Mannu Alam,JMM,44045,6548,3.24,Lok Dhaba (ECI),official
+AC-JH-2009-039,jh,Jharkhand,2014,12,0,39,Nirsa,,1,294847,201060,68.2,11,Arup Chatterjee,MCO,51581,Ganesh Mishra,BJP,50546,Ashok Kumar Mandal,JMM,43329,1035,0.51,Lok Dhaba (ECI),official
+AC-JH-2009-040,jh,Jharkhand,2014,12,0,40,Dhanbad,,1,383351,227076,59.2,12,Raj Sinha,BJP,132091,Mannan Mallick,INC,79094,Ramesh Kumar Rahi,JVM,4195,52997,23.34,Lok Dhaba (ECI),official
+AC-JH-2009-041,jh,Jharkhand,2014,12,0,41,Jharia,,1,266487,153845,57.7,14,Sanjeev Singh,BJP,74062,Niraj Singh,INC,40370,Md. Rustam Ansari,MCO,18723,33692,21.9,Lok Dhaba (ECI),official
+AC-JH-2009-042,jh,Jharkhand,2014,12,0,42,Tundi,,1,253824,176561,69.6,10,Raj Kishore Mahato,AJSUP,55466,Mathura Prasad Mahato,JMM,54340,Saba Ahmad,JVM,45229,1126,0.64,Lok Dhaba (ECI),official
+AC-JH-2009-043,jh,Jharkhand,2014,12,0,43,Baghmara,,1,260002,167662,64.5,14,Dulu Mahato,BJP,86603,Jaleshwar Mahato,JD(U),56980,Suraj Mahato,JMM,8053,29623,17.67,Lok Dhaba (ECI),official
+AC-JH-2009-044,jh,Jharkhand,2014,12,0,44,Baharagora,,1,213264,162030,76.0,9,Kunal Sharangi,JMM,57973,Dineshananda Goswami,BJP,42618,Samir Kumar Mohanty,JVM,42130,15355,9.48,Lok Dhaba (ECI),official
+AC-JH-2009-045,jh,Jharkhand,2014,12,0,45,Ghatshila,Scheduled Tribes,1,233408,161635,69.2,11,Lakshman Tudu,BJP,52506,Ramdas Soren,JMM,46103,Cinderella Balmuchu,INC,36672,6403,3.96,Lok Dhaba (ECI),official
+AC-JH-2009-046,jh,Jharkhand,2014,12,0,46,Potka,Scheduled Tribes,1,270603,185859,68.7,12,Menaka Sardar,BJP,68191,Sanjib Sardar,JMM,61485,Dukhni Mai Sardar,INC,14227,6706,3.61,Lok Dhaba (ECI),official
+AC-JH-2009-047,jh,Jharkhand,2014,12,0,47,Jugashlai,Scheduled Castes,1,303248,204317,67.4,14,Ram Chandra Sahis,AJSUP,82302,Mangal Kalindi,JMM,57257,Dulal Bhuiyan,INC,42101,25045,12.26,Lok Dhaba (ECI),official
+AC-JH-2009-048,jh,Jharkhand,2014,12,0,48,Jamshedpur East,,1,276309,168237,60.9,14,Raghubar Das,BJP,103427,Anand Bihari Dubey,INC,33270,Abhay Singh,JVM,20815,70157,41.7,Lok Dhaba (ECI),official
+AC-JH-2009-049,jh,Jharkhand,2014,12,0,49,Jamshedpur West,,1,320568,191225,59.6,15,Saryu Roy,BJP,95346,Banna Gupta,INC,84829,Upendra Singh,JMM,2899,10517,5.5,Lok Dhaba (ECI),official
+AC-JH-2009-050,jh,Jharkhand,2014,12,0,50,Ichagarh,,1,222532,177346,79.7,24,Sadhu Charan Mahato,BJP,75634,Sabita Mahato,JMM,33384,Arvind Kumar Singh,JVM,28999,42250,23.82,Lok Dhaba (ECI),official
+AC-JH-2009-051,jh,Jharkhand,2014,12,0,51,Saraikella,Scheduled Tribes,1,289858,208698,72.0,14,Champai Soren,JMM,94746,Ganesh Mahali,BJP,93631,Basko Besra,INC,6890,1115,0.53,Lok Dhaba (ECI),official
+AC-JH-2009-052,jh,Jharkhand,2014,12,0,52,Chaibasa,Scheduled Tribes,1,194165,141266,72.8,12,Deepak Birua,JMM,68801,Jyoti Bhramar Tubid,BJP,34086,John Miran Munda,IND,10983,34715,24.57,Lok Dhaba (ECI),official
+AC-JH-2009-053,jh,Jharkhand,2014,12,0,53,Majhganon,Scheduled Tribes,1,175337,128343,73.2,8,Niral Purty,JMM,45272,Madhu Kora,JBSP,34090,Barkuwar Gagrai,BJP,28969,11182,8.71,Lok Dhaba (ECI),official
+AC-JH-2009-054,jh,Jharkhand,2014,12,0,54,Jaganathpur,Scheduled Tribes,1,159777,113318,70.9,8,Geeta Kora,JBSP,48546,Mangal Singh Suren,BJP,23935,Mangal Singh Bobonga,JMM,19834,24611,21.72,Lok Dhaba (ECI),official
+AC-JH-2009-055,jh,Jharkhand,2014,12,0,55,Manoharpur,Scheduled Tribes,1,185511,127460,68.7,12,Joba Manjhi,JMM,57558,Gurucharan Nayak,BJP,40989,Birsa Munda,JBSP,6434,16569,13.0,Lok Dhaba (ECI),official
+AC-JH-2009-056,jh,Jharkhand,2014,12,0,56,Chakradharpur,Scheduled Tribes,1,171874,122951,71.5,9,Shashibhushan Samad,JMM,64396,Navami Oraon,BJP,37948,Vijay Singh Samad,INC,6441,26448,21.51,Lok Dhaba (ECI),official
+AC-JH-2009-057,jh,Jharkhand,2014,12,0,57,Kharasawan,Scheduled Tribes,1,188397,146482,77.8,8,Dashrath Gagrai,JMM,72002,Arjun Munda,BJP,60036,Chhotray Kisku,INC,4927,11966,8.17,Lok Dhaba (ECI),official
+AC-JH-2009-058,jh,Jharkhand,2014,12,0,58,Tamar,Scheduled Tribes,1,188918,133957,70.9,13,Vikash Kumar Munda,AJSUP,57428,Gopal Krishna Patar,IND,31422,Prakash Chandra Oraon,INC,18479,26006,19.41,Lok Dhaba (ECI),official
+AC-JH-2009-059,jh,Jharkhand,2014,12,0,59,Torpa,Scheduled Tribes,1,170330,103993,61.0,8,Paulus Surin,JMM,32003,Koche Munda,BJP,31960,Suman Bhengra,JKP,18966,43,0.04,Lok Dhaba (ECI),official
+AC-JH-2009-060,jh,Jharkhand,2014,12,0,60,Khunti,Scheduled Tribes,1,190333,119825,63.0,12,Nilkanth Singh Munda,BJP,47032,Jidan Horo,JMM,25517,Pushpa Surin,INC,17544,21515,17.96,Lok Dhaba (ECI),official
+AC-JH-2009-061,jh,Jharkhand,2014,12,0,61,Silli,,1,184393,143156,77.6,11,Amit Kumar,JMM,79747,Sudesh Kumar Mahto,AJSUP,50007,Rangowati Devi,CPM,3279,29740,20.77,Lok Dhaba (ECI),official
+AC-JH-2009-062,jh,Jharkhand,2014,12,0,62,Khijri,Scheduled Tribes,1,297332,180239,60.6,25,Ramkumar Pahan,BJP,94581,Sundri Devi,INC,29669,Antu Tirkey,JMM,22661,64912,36.01,Lok Dhaba (ECI),official
+AC-JH-2009-063,jh,Jharkhand,2014,12,0,63,Ranchi,,1,305969,148737,48.6,17,Chandreshwar Prasad Singh,BJP,95760,Mahua Maji,JMM,36897,Surendra Singh,INC,7935,58863,39.58,Lok Dhaba (ECI),official
+AC-JH-2009-064,jh,Jharkhand,2014,12,0,64,Hatia,,1,380876,218129,57.3,29,Navin Jaiswal,JVM,88228,Seema Sharma,BJP,80210,Dr. Jawed Ahmed,JMM,22561,8018,3.68,Lok Dhaba (ECI),official
+AC-JH-2009-065,jh,Jharkhand,2014,12,0,65,Kanke,Scheduled Castes,1,347392,207623,59.8,14,Dr. Jitu Charan Ram,BJP,115702,Suresh Kumar Baitha,INC,55898,Ashok Kumar Nag,JMM,17411,59804,28.8,Lok Dhaba (ECI),official
+AC-JH-2009-066,jh,Jharkhand,2014,12,0,66,Mandar,Scheduled Tribes,1,287377,190147,66.2,13,Gangotri Kujur,BJP,54200,Bandhu Tirkey,AITC,46595,Deo Kumar Dhan,IND,38801,7605,4.0,Lok Dhaba (ECI),official
+AC-JH-2009-067,jh,Jharkhand,2014,12,0,67,Sisai,Scheduled Tribes,1,217337,143378,66.0,10,Dinesh Oraon,BJP,44472,Jiga Susaran Horo,JMM,41879,Geetashree Oraon,INC,26128,2593,1.81,Lok Dhaba (ECI),official
+AC-JH-2009-068,jh,Jharkhand,2014,12,0,68,Gumla,Scheduled Tribes,1,213739,129793,60.7,14,Shivshankar Oraon,BJP,50473,Bhushan Tirkey,JMM,46441,Binod Kispotta,INC,12847,4032,3.11,Lok Dhaba (ECI),official
+AC-JH-2009-069,jh,Jharkhand,2014,12,0,69,Bishunpur,Scheduled Tribes,1,219936,147161,66.9,13,Chamra Linda,JMM,55851,Samir Oraon,BJP,45008,Ashok Oraon,IND,11994,10843,7.37,Lok Dhaba (ECI),official
+AC-JH-2009-070,jh,Jharkhand,2014,12,0,70,Simdega,Scheduled Tribes,1,206181,135852,65.9,12,Vimla Pradhan,BJP,45343,Menon Ekka,JKP,42149,Benjamin Lakra,INC,20601,3194,2.35,Lok Dhaba (ECI),official
+AC-JH-2009-071,jh,Jharkhand,2014,12,0,71,Kolebira,Scheduled Tribes,1,188443,123701,65.6,9,Anosh Ekka,JKP,48978,Manoj Nagesiya,BJP,31835,Louis Kujur,JMM,17083,17143,13.86,Lok Dhaba (ECI),official
+AC-JH-2009-072,jh,Jharkhand,2014,12,0,72,Lohardaga,Scheduled Tribes,1,216477,146657,67.8,15,Kamal Kishore Bhagat,AJSUP,56920,Sukhdeo Bhagat,INC,56328,Sukhdeo Oraon,JMM,13510,592,0.4,Lok Dhaba (ECI),official
+AC-JH-2009-073,jh,Jharkhand,2014,12,0,73,Manika,Scheduled Tribes,1,213888,127845,59.8,13,Harikrishn Singh,BJP,31583,Ramchandra Singh,RJD,30500,Muneshwar Oraon,INC,27731,1083,0.85,Lok Dhaba (ECI),official
+AC-JH-2009-074,jh,Jharkhand,2014,12,0,74,Latehar,Scheduled Castes,1,242068,160169,66.2,9,Prakash Ram,JVM,71189,Brajmohan Ram,BJP,44402,Mohan Ganjhu,JMM,23022,26787,16.72,Lok Dhaba (ECI),official
+AC-JH-2009-075,jh,Jharkhand,2014,12,0,75,Panki,,1,240584,156962,65.2,19,Bidesh Singh,INC,41175,Kushwaha Shashi Bhushan Mehta,IND,39180,Amit Kumar Tiwari,BJP,29058,1995,1.27,Lok Dhaba (ECI),official
+AC-JH-2009-076,jh,Jharkhand,2014,12,0,76,Daltonganj,,1,307237,198767,64.7,26,Alok Kr. Chaurasiya,JVM,59202,Krishna Nand Tripathi,INC,54855,Manoj Kumar Singh,BJP,42597,4347,2.19,Lok Dhaba (ECI),official
+AC-JH-2009-077,jh,Jharkhand,2014,12,0,77,Bishrampur,,1,272888,167269,61.3,22,Ram Chandra Chandravanshi,BJP,37974,Anju Singh,IND,24064,Ajay Kumar Dubey,INC,22417,13910,8.32,Lok Dhaba (ECI),official
+AC-JH-2009-078,jh,Jharkhand,2014,12,0,78,Chattarpur,Scheduled Castes,1,240087,143077,59.6,11,Radha Krishna Kishore,BJP,43805,Manoj Kumar,RJD,37943,Prabhat Kumar,JVM,17974,5862,4.1,Lok Dhaba (ECI),official
+AC-JH-2009-079,jh,Jharkhand,2014,12,0,79,Hussainabad,,1,248498,154800,62.3,13,Kushwaha Shivpujan Mehta,BSP,57275,Kamlesh Kr. Singh,NCP,29523,Kameshwar Prasad Kushwaha,BJP,25430,27752,17.93,Lok Dhaba (ECI),official
+AC-JH-2009-080,jh,Jharkhand,2014,12,0,80,Garhwa,,1,300191,203496,67.8,20,Satyendra Nath Tiwari,BJP,75196,Girinath Singh,RJD,53441,Mithilesh Kumar Thakur,JMM,47579,21755,10.69,Lok Dhaba (ECI),official
+AC-JH-2009-081,jh,Jharkhand,2014,12,0,81,Bhawanathpur,,1,310943,211904,68.2,17,Bhanu Pratap Shahi,NSAM,58908,Anant Pratap Deo,BJP,56247,Tahir Ansari,BSP,45523,2661,1.26,Lok Dhaba (ECI),official
+AC-JH-2009-072,jh,Jharkhand,2015,,1,72,Lohardaga,Scheduled Tribes,1,216477,146430,67.6,9,Sukhdeo Bhagat,INC,73859,Niru Shanti Bhagat,AP,50571,Bandu Tirkey,JVM,16951,23288,15.9,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JH-2009-017,jh,Jharkhand,2016,,1,17,Godda,,1,270793,160385,59.2,15,Amit Kumar Mandal 'E',BJP,83987,Sanjay Prasad Yadav,RJD,49436,Sanjiv Marik Yadav,JMM,18337,34551,21.54,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JH-2009-075,jh,Jharkhand,2016,,1,75,Panki,,1,240584,154257,64.1,9,Devendra Kumar Singh,INC,56343,Kushwaha Shashi Bhushan Mehta,JMM,52785,Lal Suraj,BJP,36028,3558,2.31,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JH-2009-004,jh,Jharkhand,2017,,1,4,Litipara,Scheduled Tribes,1,192609,138643,72.0,10,Simon Marandi,JMM,65551,Hemlal Murmu,BJP,52651,Kistu Soren,JVM(Prajatankrik),9208,12900,9.3,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JH-2009-034,jh,Jharkhand,2018,,1,34,Gomiya,,1,267433,174000,65.1,14,Babita Devi,JMM,60552,Lambodar Mahto,AJSUP,59211,Madhav Lal Singh,BJP,42038,1341,0.77,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JH-2009-061,jh,Jharkhand,2018,,1,61,Silli,,1,194497,147517,75.8,11,Seema Devi,JMM,77129,Sudesh Kumar Mahto,AP,63619,Nota,IND,2357,13510,9.16,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JH-2009-071,jh,Jharkhand,2018,,1,71,Kolebira,Scheduled Tribes,1,188829,118949,63.0,6,Naman Bixal Kongari,INC,40355,Basant Soreng,BJP,30690,Anil Kandulna,RSP,23802,9665,8.13,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JH-2009-001,jh,Jharkhand,2019,12,0,1,Rajmahal,,1,301867,210394,69.7,23,Anant Kumar Ojha,BJP,88904,Md. Tajuddin,AJSUP,76532,Ketabuddin Sekh,JMM,24619,12372,5.88,Lok Dhaba (ECI),official
+AC-JH-2009-002,jh,Jharkhand,2019,12,0,2,Borio,Scheduled Tribes,1,250607,163232,65.1,12,Lobin Hembrom,JMM,77365,Surya Narayan Hansada,BJP,59441,Tala Marandi,AJSUP,8955,17924,10.98,Lok Dhaba (ECI),official
+AC-JH-2009-003,jh,Jharkhand,2019,12,0,3,Barhait,Scheduled Tribes,1,195453,137822,70.5,12,Hemant Soren,JMM,73725,Simon Malto,BJP,47985,Hopna Tudu,JVM,2622,25740,18.68,Lok Dhaba (ECI),official
+AC-JH-2009-004,jh,Jharkhand,2019,12,0,4,Litipara,Scheduled Tribes,1,199843,144199,72.2,11,Dinesh William Marandi,JMM,66675,Daniel Kisku,BJP,52772,Raska Hembram,JVM,7195,13903,9.64,Lok Dhaba (ECI),official
+AC-JH-2009-005,jh,Jharkhand,2019,12,0,5,Pakhur,,1,320122,247227,77.2,11,Alamgir Alam,INC,128218,Veni Prasad Gupta,BJP,63110,Aquil Akhtar,AJSUP,39444,65108,26.34,Lok Dhaba (ECI),official
+AC-JH-2009-006,jh,Jharkhand,2019,12,0,6,Maheshpur,Scheduled Tribes,1,216533,165366,76.4,12,Stephen Marandi,JMM,89197,Mistry Soren,BJP,55091,Gopin Soren,CPM,5176,34106,20.62,Lok Dhaba (ECI),official
+AC-JH-2009-007,jh,Jharkhand,2019,12,0,7,Shikaripara,Scheduled Tribes,1,208651,153333,73.5,13,Nalin Soren,JMM,79400,Paritosh Soren,BJP,49929,Rajesh Murmu,JVM,5164,29471,19.22,Lok Dhaba (ECI),official
+AC-JH-2009-008,jh,Jharkhand,2019,12,0,8,Nala,,1,223179,175462,78.6,16,Rabindra Nath Mahato,JMM,61356,Satyanand Jha,BJP,57836,Kanai Chandra Malpahria,CPI,21394,3520,2.01,Lok Dhaba (ECI),official
+AC-JH-2009-009,jh,Jharkhand,2019,12,0,9,Jamtara,,1,277191,212451,76.6,13,Irfan Ansari,INC,112829,Birendra Mandal,BJP,74088,Tarun Kumar Gupta,IND,6219,38741,18.24,Lok Dhaba (ECI),official
+AC-JH-2009-010,jh,Jharkhand,2019,12,0,10,Dumka,Scheduled Tribes,1,246984,165779,67.1,13,Hemant Soren,JMM,81007,Lois Marandi,BJP,67819,Anjula Murmu,JVM,3156,13188,7.96,Lok Dhaba (ECI),official
+AC-JH-2009-011,jh,Jharkhand,2019,12,0,11,Jama,Scheduled Tribes,1,205913,143591,69.7,15,Sita Murmu,JMM,60925,Suresh Murmu,BJP,58499,Arjun Marandi,JVM,5897,2426,1.69,Lok Dhaba (ECI),official
+AC-JH-2009-012,jh,Jharkhand,2019,12,0,12,Jarmundi,,1,227038,162951,71.8,26,Badal,INC,52507,Devendra Kunwar,BJP,49408,Fulkumari Devi,IND,17313,3099,1.9,Lok Dhaba (ECI),official
+AC-JH-2009-013,jh,Jharkhand,2019,12,0,13,Madhupur,,1,310976,229491,73.8,13,Haji Hussain Ansari,JMM,88115,Raj Paliwar,BJP,65046,Ganga Narayan Ray,AJSUP,45620,23069,10.05,Lok Dhaba (ECI),official
+AC-JH-2009-014,jh,Jharkhand,2019,12,0,14,Sarath,,1,274163,213882,78.0,21,Randhir Kumar Singh,BJP,90895,Uday Shankar Singh,JVM,62175,Parimal Kumar Singh,JMM,25482,28720,13.43,Lok Dhaba (ECI),official
+AC-JH-2009-015,jh,Jharkhand,2019,12,0,15,Deoghar,Scheduled Castes,1,364659,232865,63.9,12,Narayan Das,BJP,95491,Suresh Paswan,RJD,92867,Nirmala Bharti,JVM,9970,2624,1.13,Lok Dhaba (ECI),official
+AC-JH-2009-016,jh,Jharkhand,2019,12,0,16,Poreyahat,,1,274662,188662,68.7,8,Pradeep Yadav,JVM,77358,Gajadhar Singh,BJP,63761,Ashok Kumar,JMM,34745,13597,7.21,Lok Dhaba (ECI),official
+AC-JH-2009-017,jh,Jharkhand,2019,12,0,17,Godda,,1,288545,191478,66.4,14,Amit Kumar Mandal,BJP,87578,Sanjay Prasad Yadav,RJD,83066,Ravindra Mahto,JD(U),6417,4512,2.36,Lok Dhaba (ECI),official
+AC-JH-2009-018,jh,Jharkhand,2019,12,0,18,Mahagama,,1,297621,196119,65.9,17,Deepika Pandey Singh,INC,89224,Ashok Kumar,BJP,76725,Ashok Kumar Singh,AIMIM,5719,12499,6.37,Lok Dhaba (ECI),official
+AC-JH-2009-019,jh,Jharkhand,2019,12,0,19,Kodarma,,1,340202,203121,59.7,17,Dr. Neera Yadav,BJP,63675,Amitabh Kumar,RJD,61878,Shalini Gupta,AJSUP,45014,1797,0.88,Lok Dhaba (ECI),official
+AC-JH-2009-020,jh,Jharkhand,2019,12,0,20,Barkatha,,1,338721,211618,62.5,20,Amit Kumar Yadav,IND,72572,Janki Prasad Yadav,BJP,47760,Bateshwar Prasad Mehta,JVM,33526,24812,11.72,Lok Dhaba (ECI),official
+AC-JH-2009-021,jh,Jharkhand,2019,12,0,21,Barhi,,1,287892,180319,62.6,14,Umashankar Akela,INC,84358,Manoj Kumar Yadav,BJP,72987,Arbind Kumar,JVM,4282,11371,6.31,Lok Dhaba (ECI),official
+AC-JH-2009-022,jh,Jharkhand,2019,12,0,22,Barkagaon,,1,340643,224045,65.8,23,Amba Prasad,INC,98862,Roshan Lal Choudhary,AJSUP,67348,Loknath Mahto,BJP,31761,31514,14.07,Lok Dhaba (ECI),official
+AC-JH-2009-023,jh,Jharkhand,2019,12,0,23,Ramgarh,,1,313312,223577,71.4,25,Mamta Devi,INC,99944,Sunita Choudhary,AJSUP,71226,Rananjay Kumar @ Kuntu Babu,BJP,31874,28718,12.84,Lok Dhaba (ECI),official
+AC-JH-2009-024,jh,Jharkhand,2019,12,0,24,Mandhu,,1,386617,238894,61.8,22,Jai Prakash Bhai Patel,BJP,49855,Nirmal Mahto,AJSUP,47793,Ram Prakash Bhai Patel,JMM,44768,2062,0.86,Lok Dhaba (ECI),official
+AC-JH-2009-025,jh,Jharkhand,2019,12,0,25,Hazaribagh,,1,385044,216223,56.2,15,Manish Jaiswal,BJP,106208,Dr. Ramchandra Prasad,INC,54396,Munna Singh,JVM,31885,51812,23.96,Lok Dhaba (ECI),official
+AC-JH-2009-026,jh,Jharkhand,2019,12,0,26,Simaria,Scheduled Castes,1,329361,203104,61.7,18,Kishun Kumar Das,BJP,61438,Manoj Kumar Chandra,AJSUP,50442,Ramadev Singh Bhogta,JVM,31346,10996,5.41,Lok Dhaba (ECI),official
+AC-JH-2009-027,jh,Jharkhand,2019,12,0,27,Chatra,Scheduled Castes,1,372980,219137,58.8,9,Satyanand Bhokta,RJD,101710,Janardan Paswan,BJP,77655,Kedar Bhuiyan,JD(U),7292,24055,10.98,Lok Dhaba (ECI),official
+AC-JH-2009-028,jh,Jharkhand,2019,12,0,28,Dhanwar,,1,307716,189838,61.7,14,Babulal Marandi,JVM,52352,Lakshman Prasad Singh,BJP,34802,Raj Kumar Yadav,CPI(ML)(L),32245,17550,9.24,Lok Dhaba (ECI),official
+AC-JH-2009-029,jh,Jharkhand,2019,12,0,29,Bagodar,,1,320283,212795,66.4,12,Vinod Kumar Singh,CPI(ML)(L),98201,Nagendra Mahto,BJP,83656,Rajani Kaur,JVM,8749,14545,6.84,Lok Dhaba (ECI),official
+AC-JH-2009-030,jh,Jharkhand,2019,12,0,30,Jamua,Scheduled Castes,1,292834,173627,59.3,14,Kedar Hazra,BJP,58468,Manju Kumari,INC,40293,Chandrika Mahtha,JVM,25865,18175,10.47,Lok Dhaba (ECI),official
+AC-JH-2009-031,jh,Jharkhand,2019,12,0,31,Gandey,,1,269330,187343,69.6,12,Dr Sarfraz Ahmad,JMM,65023,Jai Prakash Verma,BJP,56168,Arjun Baitha,AJSUP,15361,8855,4.73,Lok Dhaba (ECI),official
+AC-JH-2009-032,jh,Jharkhand,2019,12,0,32,Giridih,,1,264814,167822,63.4,12,Sudivya Kumar,JMM,80871,Nirbhay Kumar Shahabadi,BJP,64987,Chunnu Kant,JVM,6903,15884,9.46,Lok Dhaba (ECI),official
+AC-JH-2009-033,jh,Jharkhand,2019,12,0,33,Dumri,,1,272808,190289,69.8,15,Jagarnath Mahto,JMM,71128,Yashoda Devi,AJSUP,36840,Pradeep Kumar Sahu,BJP,36013,34288,18.02,Lok Dhaba (ECI),official
+AC-JH-2009-034,jh,Jharkhand,2019,12,0,34,Gomiya,,1,275139,189588,68.9,15,Lambodar Mahto,AJSUP,71859,Babita Devi,JMM,60922,Madhav Lal Singh,IND,26103,10937,5.77,Lok Dhaba (ECI),official
+AC-JH-2009-035,jh,Jharkhand,2019,12,0,35,Bermo,,1,311390,189734,60.9,20,Rajendra Pd. Singh,INC,88945,Yogeshwar Mahto,BJP,63773,Kashi Nath Singh,AJSUP,16546,25172,13.27,Lok Dhaba (ECI),official
+AC-JH-2009-036,jh,Jharkhand,2019,12,0,36,Bokaro,,1,526660,271225,51.5,25,Biranchi Narayan,BJP,112333,Shweta Singh,INC,99020,Rajendra Mahato,AJSUP,14517,13313,4.91,Lok Dhaba (ECI),official
+AC-JH-2009-037,jh,Jharkhand,2019,12,0,37,Chandankyari,Scheduled Castes,1,240900,178123,73.9,15,Amar Kumar Bauri,BJP,67739,Uma Kant Rajak,AJSUP,58528,Bijay Kumar Rajwar,JMM,36400,9211,5.17,Lok Dhaba (ECI),official
+AC-JH-2009-038,jh,Jharkhand,2019,12,0,38,Sindri,,1,317169,227567,71.8,16,Indrajit Mahato,BJP,80967,Anand Mahato,MCO,72714,Fulchand Mandal,JMM,33583,8253,3.63,Lok Dhaba (ECI),official
+AC-JH-2009-039,jh,Jharkhand,2019,12,0,39,Nirsa,,1,309439,211063,68.2,8,Aparna Sengupta,BJP,89082,Arup Chatterjee,MCO,63624,Ashok Kumar Mandal,JMM,47168,25458,12.06,Lok Dhaba (ECI),official
+AC-JH-2009-040,jh,Jharkhand,2019,12,0,40,Dhanbad,,1,433191,230893,53.3,22,Raj Sinha,BJP,120773,Mannan Mallick,INC,90144,Ranjeet Singh Alias Bablu Singh,IND,2852,30629,13.27,Lok Dhaba (ECI),official
+AC-JH-2009-041,jh,Jharkhand,2019,12,0,41,Jharia,,1,302949,158509,52.3,17,Purnima Niraj Singh,INC,79786,Ragini Singh,BJP,67732,Yogendra Yadav,JVM,2779,12054,7.6,Lok Dhaba (ECI),official
+AC-JH-2009-042,jh,Jharkhand,2019,12,0,42,Tundi,,1,280475,193536,69.0,13,Mathura Prasad Mahato,JMM,72552,Vikram Pandey,BJP,46893,Saba Ahmad,JVM,25547,25659,13.26,Lok Dhaba (ECI),official
+AC-JH-2009-043,jh,Jharkhand,2019,12,0,43,Baghmara,,1,285966,179134,62.6,15,Dulu Mahato,BJP,78291,Jaleshwar Mahato,INC,77467,Subhash Ray,JD(U),6528,824,0.46,Lok Dhaba (ECI),official
+AC-JH-2009-044,jh,Jharkhand,2019,12,0,44,Baharagora,,1,225068,171017,76.0,14,Samir Kr. Mohanty,JMM,106017,Kunal Shadangi,BJP,45452,Swapan Kumar Mahato,CPM,8167,60565,35.41,Lok Dhaba (ECI),official
+AC-JH-2009-045,jh,Jharkhand,2019,12,0,45,Ghatshila,Scheduled Tribes,1,242798,170041,70.0,16,Ramdas Soren,JMM,63531,Lakhan Chandra Mardi,BJP,56807,Pradeep Kumar Balmuchu,AJSUP,31910,6724,3.95,Lok Dhaba (ECI),official
+AC-JH-2009-046,jh,Jharkhand,2019,12,0,46,Potka,Scheduled Tribes,1,288142,199150,69.1,10,Sanjib Sardar,JMM,110753,Menka Sardar,BJP,67643,Bulu Rani Singh,AJSUP,5735,43110,21.65,Lok Dhaba (ECI),official
+AC-JH-2009-047,jh,Jharkhand,2019,12,0,47,Jugashlai,Scheduled Castes,1,327048,216313,66.1,10,Mangal Kalindi,JMM,88581,Muchiram Bauri,BJP,66647,Ram Chandra Sahis,AJSUP,46779,21934,10.14,Lok Dhaba (ECI),official
+AC-JH-2009-048,jh,Jharkhand,2019,12,0,48,Jamshedpur East,,1,304972,173618,56.9,20,Saryu Roy,IND,73945,Raghubar Das,BJP,58112,Gourav Vallabh,INC,18976,15833,9.12,Lok Dhaba (ECI),official
+AC-JH-2009-049,jh,Jharkhand,2019,12,0,49,Jamshedpur West,,1,357169,192476,53.9,20,Banna Gupta,INC,96778,Devendra Nath Singh,BJP,74195,Reyaz Sharif,AIMIM,8005,22583,11.73,Lok Dhaba (ECI),official
+AC-JH-2009-050,jh,Jharkhand,2019,12,0,50,Ichagarh,,1,260120,196729,75.6,31,Sabita Mahato,JMM,57546,Hare Lal Mahato,AJSUP,38836,Sadhu Charan Mahato,BJP,38485,18710,9.51,Lok Dhaba (ECI),official
+AC-JH-2009-051,jh,Jharkhand,2019,12,0,51,Saraikella,Scheduled Tribes,1,337174,229622,68.1,7,Champai Soren,JMM,111554,Ganesh Mahali,BJP,95887,Anant Ram Tudu,AJSUP,9956,15667,6.82,Lok Dhaba (ECI),official
+AC-JH-2009-052,jh,Jharkhand,2019,12,0,52,Chaibasa,Scheduled Tribes,1,207455,137944,66.5,13,Deepak Birua,JMM,69485,J. B. Tubid,BJP,43326,Chandmani Balmuchu,JVM,6808,26159,18.96,Lok Dhaba (ECI),official
+AC-JH-2009-053,jh,Jharkhand,2019,12,0,53,Majhganon,Scheduled Tribes,1,192939,131352,68.1,16,Niral Purty,JMM,67750,Bhupendra Pingua,BJP,20558,Barkuwar Gagrai,BHAZS,13502,47192,35.93,Lok Dhaba (ECI),official
+AC-JH-2009-054,jh,Jharkhand,2019,12,0,54,Jaganathpur,Scheduled Tribes,1,174375,113558,65.1,13,Sona Ram Sinku,INC,32499,Mangal Singh Bobonga,JVM,20893,Sudhir Kumar Sundi,BJP,16450,11606,10.22,Lok Dhaba (ECI),official
+AC-JH-2009-055,jh,Jharkhand,2019,12,0,55,Manoharpur,Scheduled Tribes,1,197524,120962,61.2,14,Joba Majhi,JMM,50945,Gurucharan Nayak,BJP,34926,Birsa Munda,AJSUP,13468,16019,13.24,Lok Dhaba (ECI),official
+AC-JH-2009-056,jh,Jharkhand,2019,12,0,56,Chakradharpur,Scheduled Tribes,1,181771,119203,65.6,12,Sukhram Oraon,JMM,43832,Laxman Giluwa,BJP,31598,Shashibhusan Samad,JVM,17487,12234,10.26,Lok Dhaba (ECI),official
+AC-JH-2009-057,jh,Jharkhand,2019,12,0,57,Kharasawan,Scheduled Tribes,1,209017,152311,72.9,16,Dashrath Gagrai,JMM,73341,Jawahar Lal Banra,BJP,50546,Sanjay Jarika,AJSUP,9451,22795,14.97,Lok Dhaba (ECI),official
+AC-JH-2009-058,jh,Jharkhand,2019,12,0,58,Tamar,Scheduled Tribes,1,206595,141476,68.5,17,Vikas Kumar Munda,JMM,55491,Ram Durlav Singh Munda,AJSUP,24520,Reeta Devi,BJP,18082,30971,21.89,Lok Dhaba (ECI),official
+AC-JH-2009-059,jh,Jharkhand,2019,12,0,59,Torpa,Scheduled Tribes,1,181744,116993,64.4,8,Koche Munda,BJP,43482,Sudeep Guria,JMM,33852,Paulus Surin,IND,19234,9630,8.23,Lok Dhaba (ECI),official
+AC-JH-2009-060,jh,Jharkhand,2019,12,0,60,Khunti,Scheduled Tribes,1,211074,132392,62.7,11,Nilkanth Singh Munda,BJP,59198,Sushil Pahan,JMM,32871,Dayamani Barla,JVM,20726,26327,19.89,Lok Dhaba (ECI),official
+AC-JH-2009-061,jh,Jharkhand,2019,12,0,61,Silli,,1,205955,158708,77.1,15,Sudesh Kumar Mahto,AJSUP,83700,Seema Devi,JMM,63505,Bishwadeo Singh Munda,CPM,2766,20195,12.72,Lok Dhaba (ECI),official
+AC-JH-2009-062,jh,Jharkhand,2019,12,0,62,Khijri,Scheduled Tribes,1,336222,215267,64.0,14,Rajesh Kachhap,INC,83829,Ram Kumar Pahan,BJP,78360,Ramdhan Bediya,AJSUP,29091,5469,2.54,Lok Dhaba (ECI),official
+AC-JH-2009-063,jh,Jharkhand,2019,12,0,63,Ranchi,,1,347064,170276,49.1,12,Chandreshwar Prasad Singh,BJP,79646,Mahua Maji,JMM,73742,Pawan Kumar Sharma,IND,6479,5904,3.47,Lok Dhaba (ECI),official
+AC-JH-2009-064,jh,Jharkhand,2019,12,0,64,Hatia,,1,448166,251815,56.2,22,Navin Jaiswal,BJP,115431,Ajay Nath Shahdeo,INC,99167,Subhash Munda,CPM,14215,16264,6.46,Lok Dhaba (ECI),official
+AC-JH-2009-065,jh,Jharkhand,2019,12,0,65,Kanke,Scheduled Castes,1,415081,254259,61.3,12,Sammari Lal,BJP,111975,Suresh Kumar Baitha,INC,89435,Ramjeet Ganjhu,AJSUP,29127,22540,8.86,Lok Dhaba (ECI),official
+AC-JH-2009-066,jh,Jharkhand,2019,12,0,66,Mandar,Scheduled Tribes,1,332615,224785,67.6,13,Bandhu Tirkey,JVM,92491,Deo Kumar Dhan,BJP,69364,Shishir Lakra,AIMIM,23592,23127,10.29,Lok Dhaba (ECI),official
+AC-JH-2009-067,jh,Jharkhand,2019,12,0,67,Sisai,Scheduled Tribes,1,235231,161997,68.9,10,Jiga Susaran Horo,JMM,93720,Dinesh Oraon,BJP,55302,Lohor Main Oraon,JVM,2154,38418,23.72,Lok Dhaba (ECI),official
+AC-JH-2009-068,jh,Jharkhand,2019,12,0,68,Gumla,Scheduled Tribes,1,221055,140598,63.6,12,Bhushan Tirkey,JMM,67416,Mishir Kujur,BJP,59749,Rajneel Tigga,JVM,2510,7667,5.45,Lok Dhaba (ECI),official
+AC-JH-2009-069,jh,Jharkhand,2019,12,0,69,Bishunpur,Scheduled Tribes,1,235502,164401,69.8,12,Chamra Linda,JMM,80864,Ashok Oraon,BJP,63482,Mahatma Oraon,JVM,5005,17382,10.57,Lok Dhaba (ECI),official
+AC-JH-2009-070,jh,Jharkhand,2019,12,0,70,Simdega,Scheduled Tribes,1,226151,146270,64.7,11,Bhushan Bara,INC,60651,Shradhanand Besra,BJP,60366,Rezi Dungdung,JKP,10753,285,0.19,Lok Dhaba (ECI),official
+AC-JH-2009-071,jh,Jharkhand,2019,12,0,71,Kolebira,Scheduled Tribes,1,196667,127264,64.7,9,Naman Bixal Kongari,INC,48574,Sujan Jojo,BJP,36236,Ireen Ekka,JKP,18700,12338,9.69,Lok Dhaba (ECI),official
+AC-JH-2009-072,jh,Jharkhand,2019,12,0,72,Lohardaga,Scheduled Tribes,1,245547,174312,71.0,11,Rameshwar Oraon,INC,74380,Sukhdeo Bhagat,BJP,44230,Neru Shanti Bhagat,AJSUP,39916,30150,17.3,Lok Dhaba (ECI),official
+AC-JH-2009-073,jh,Jharkhand,2019,12,0,73,Manika,Scheduled Tribes,1,238041,150190,63.1,10,Ramchandra Singh,INC,74000,Raghupal Singh,BJP,57760,Victor Kerketta,SP,2941,16240,10.81,Lok Dhaba (ECI),official
+AC-JH-2009-074,jh,Jharkhand,2019,12,0,74,Latehar,Scheduled Castes,1,269835,181967,67.4,11,Baidyanath Ram,JMM,76507,Prakash Ram,BJP,60179,Santosh Kumar Paswan,IND,15985,16328,8.97,Lok Dhaba (ECI),official
+AC-JH-2009-075,jh,Jharkhand,2019,12,0,75,Panki,,1,266961,177902,66.6,15,Kushwaha Shashi Bhushan Mehta,BJP,93184,Devendra Kumar Singh,INC,55994,Mumtaz Ahmad Khan,IND,9419,37190,20.9,Lok Dhaba (ECI),official
+AC-JH-2009-076,jh,Jharkhand,2019,12,0,76,Daltonganj,,1,346781,217999,62.9,15,Alok Kumar Chaurasiya,BJP,103698,Krishna Nand Tripathi,INC,82181,Rahul Agrawal,JVM,12061,21517,9.87,Lok Dhaba (ECI),official
+AC-JH-2009-077,jh,Jharkhand,2019,12,0,77,Bishrampur,,1,309629,188207,60.8,19,Ramchandra Chandravanshi,BJP,40635,Rajesh Mehta,BSP,32122,Naresh Prasad Singh,IND,27820,8513,4.52,Lok Dhaba (ECI),official
+AC-JH-2009-078,jh,Jharkhand,2019,12,0,78,Chattarpur,Scheduled Castes,1,263916,162802,61.7,12,Pushpa Devi,BJP,64127,Vijay Kumar,RJD,37335,Radha Krishana Kishore,AJSUP,16018,26792,16.46,Lok Dhaba (ECI),official
+AC-JH-2009-079,jh,Jharkhand,2019,12,0,79,Hussainabad,,1,278361,163876,58.9,19,Kamlesh Kumar Singh,NCP,41293,Sanjay Kumar Singh Yadav,RJD,31444,Sher Ali,BSP,28877,9849,6.01,Lok Dhaba (ECI),official
+AC-JH-2009-080,jh,Jharkhand,2019,12,0,80,Garhwa,,1,366065,239930,65.5,16,Mithilesh Kumar Thakur,JMM,106681,Satyendra Nath Tiwari,BJP,83159,Birendra Prasad,BSP,10638,23522,9.8,Lok Dhaba (ECI),official
+AC-JH-2009-081,jh,Jharkhand,2019,12,0,81,Bhawanathpur,,1,378363,255498,67.5,28,Bhanu Pratap Shahi,BJP,96818,Sogra Bibi,BSP,56914,Anant Pratap Deo,IND,53050,39904,15.62,Lok Dhaba (ECI),official
+AC-JH-2009-010,jh,Jharkhand,2020,,1,10,Dumka,Scheduled Tribes,1,250720,165117,65.9,13,Basant Soren,JMM,80559,Lois Marandi,BJP,73717,Nota,IND,3665,6842,4.14,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JH-2009-035,jh,Jharkhand,2020,,1,35,Bermo,,1,312212,190498,61.0,17,Kumar Jaimangal (Anup Singh),INC,94022,Yogeshwar Mahto 'Batul',BJP,79797,Lal Chand Mahto,BSP,4281,14225,7.47,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JH-2009-013,jh,Jharkhand,2021,,1,13,Madhupur,,1,322090,230869,71.7,7,Hafizul Hassan,JMM,110812,Ganga Narayan Singh,BJP,105565,Nota,IND,5123,5247,2.27,Lok Dhaba (ECI),"official, a figure or the month is missing"
+AC-JH-2009-066,jh,Jharkhand,2022,6,1,66,Mandar,Scheduled Tribes,1,351320,217543,61.9,14,Shilpi Neha Tirkey,INC,95486,Gangotri Kujur,BJP,71796,Deo Kumar Dhan,IND,22424,23690,10.89,in-rolls (ECI),official
+AC-JH-2009-023,jh,Jharkhand,2023,2,1,23,Ramgarh,,1,336052,228280,67.9,18,Sunita Choudhary,AJSUP,115669,Bajrang Mahto,INC,93699,Ramawtar Mahto,IND,2967,21970,9.62,in-rolls (ECI),official
+AC-JH-2009-033,jh,Jharkhand,2023,9,1,33,Dumri,,1,298857,193826,64.9,6,Bebi Devi,JMM,100317,Yashoda Devi,AJSUP,83164,Abdul Mobin Rizvi,AIMIM,3472,17153,8.85,in-rolls (ECI),official
+AC-JH-2009-031,jh,Jharkhand,2024,5,1,31,Gandey,,1,316514,217288,68.7,11,Kalpana Murmu Soren,JMM,109827,Dilip Kumar Verma,BJP,82678,Arjun Baitha,IND,6960,27149,12.49,in-rolls (ECI),official
+AC-JH-2009-001,jh,Jharkhand,2024,11,0,1,Rajmahal,,1,356322,261163,73.3,14,Md. Tajuddin,JMM,140176,Anant Kumar Ojha,BJP,96744,Sunil Yadav,IND,14012,43432,16.63,in-rolls (ECI),official
+AC-JH-2009-002,jh,Jharkhand,2024,11,0,2,Borio,Scheduled Tribes,1,284763,191590,67.3,15,Dhananjay Soren,JMM,97317,Lobin Hembram,BJP,78044,Suryanarayan Hansda,JLKM,2937,19273,10.06,in-rolls (ECI),official
+AC-JH-2009-003,jh,Jharkhand,2024,11,0,3,Barhait,Scheduled Tribes,1,225960,162197,71.8,9,Hemant Soren,JMM,95612,Gamliyel Hembrom,BJP,55821,Thomas Soren,JLKM,2181,39791,24.53,in-rolls (ECI),official
+AC-JH-2009-004,jh,Jharkhand,2024,11,0,4,Litipara,Scheduled Tribes,1,217898,163925,75.2,9,Hemlal Murmu,JMM,88469,Babudhan Murmu,BJP,61720,Nirmal Murmu,IND,2470,26749,16.32,in-rolls (ECI),official
+AC-JH-2009-005,jh,Jharkhand,2024,11,0,5,Pakaur,,1,390303,298116,76.4,16,Nisat Alam,INC,155827,Azhar Islam,AJSUP,69798,Aquil Akhtar,SP,47039,86029,28.86,in-rolls (ECI),official
+AC-JH-2009-006,jh,Jharkhand,2024,11,0,6,Maheshpur,Scheduled Tribes,1,240157,192744,80.3,15,Stephen Marandi,JMM,114924,Navneet Anthony Hembrom,BJP,53749,Gopin Soren,CPM,5329,61175,31.74,in-rolls (ECI),official
+AC-JH-2009-007,jh,Jharkhand,2024,11,0,7,Sikaripara,Scheduled Tribes,1,230874,174313,75.5,11,Alok Kumar Soren,JMM,102199,Paritosh Soren,BJP,61025,Habil Murmu,IND,2158,41174,23.62,in-rolls (ECI),official
+AC-JH-2009-008,jh,Jharkhand,2024,11,0,8,Nala,,1,242742,196876,81.1,17,Rabindra Nath Mahato,JMM,92702,Madhav Chandra Mahato,BJP,82219,Kanai Chandra Malpaharia,CPI,6111,10483,5.32,in-rolls (ECI),official
+AC-JH-2009-009,jh,Jharkhand,2024,11,0,9,Jamtara,,1,321605,244009,75.9,13,Irfan Ansari,INC,133266,Sita Murmu,BJP,89590,Tarun Ku. Gupta,JLKM,5151,43676,17.9,in-rolls (ECI),official
+AC-JH-2009-010,jh,Jharkhand,2024,11,0,10,Dumka,Scheduled Tribes,1,260088,186419,71.7,13,Basant Soren,JMM,95685,Sunil Soren,BJP,81097,Sushil Marandi,IND,1714,14588,7.83,in-rolls (ECI),official
+AC-JH-2009-011,jh,Jharkhand,2024,11,0,11,Jama,Scheduled Tribes,1,225298,162973,72.3,18,Lois Marandi,JMM,76424,Suresh Murmu,BJP,70686,Rasik Murmu,IND,2811,5738,3.52,in-rolls (ECI),official
+AC-JH-2009-012,jh,Jharkhand,2024,11,0,12,Jarmundi,,1,271833,194742,71.6,17,Devendra Kunwar,BJP,94892,Badal,INC,77346,Murari Kapri,IND,4635,17546,9.01,in-rolls (ECI),official
+AC-JH-2009-013,jh,Jharkhand,2024,11,0,13,Madhupur,,1,368735,282427,76.6,15,Hafizul Hassan,JMM,143953,Ganga Narayan Singh,BJP,123926,Sahud Mian,IND,3399,20027,7.09,in-rolls (ECI),official
+AC-JH-2009-014,jh,Jharkhand,2024,11,0,14,Sarath,,1,316883,248952,78.6,17,Uday Shankar Singh,JMM,135219,Randhir Kumar Singh,BJP,97790,Sanjay Pandit,IND,3306,37429,15.03,in-rolls (ECI),official
+AC-JH-2009-015,jh,Jharkhand,2024,11,0,15,Deoghar,Scheduled Castes,1,438372,291577,66.5,7,Suresh Paswan,RJD,156079,Narayan Das,BJP,116358,Bajrangi Mahtha,IND,4414,39721,13.62,in-rolls (ECI),official
+AC-JH-2009-016,jh,Jharkhand,2024,11,0,16,Poreyahat,,1,317374,222763,70.2,13,Pradeep Yadav,INC,117842,Devendranath Singh,BJP,83712,Rajendra Pandit,IND,3665,34130,15.32,in-rolls (ECI),official
+AC-JH-2009-017,jh,Jharkhand,2024,11,0,17,Godda,,1,314979,220916,70.1,15,Sanjay Prasad Yadav,RJD,109487,Amit Kumar Mandal,BJP,88016,Parimal Kumar Thakur,JLKM,9237,21471,9.72,in-rolls (ECI),official
+AC-JH-2009-018,jh,Jharkhand,2024,11,0,18,Mahagama,,1,334512,223545,66.8,10,Deepika Pandey Singh,INC,114069,Ashok Kumar,BJP,95424,Jawahar Lal Yadav,JLKM,5117,18645,8.34,in-rolls (ECI),official
+AC-JH-2009-019,jh,Jharkhand,2024,11,0,19,Kodarma,,1,405742,257434,63.5,13,Dr. Neera Yadav,BJP,86734,Subhash Prasad Yadav,RJD,80919,Shalini Gupta,IND,69537,5815,2.26,in-rolls (ECI),official
+AC-JH-2009-020,jh,Jharkhand,2024,11,0,20,Barkatha,,1,389481,250905,64.4,20,Amit Kumar Yadav,BJP,82221,Janki Prasad Yadav,JMM,78561,Bateshwer Pd. Mehta,IND,39524,3660,1.46,in-rolls (ECI),official
+AC-JH-2009-021,jh,Jharkhand,2024,11,0,21,Barhi,,1,335656,221693,66.0,17,Manoj Kumar Yadav,BJP,113274,Arun Sahu,INC,63983,Umashankar Akela,SP,23629,49291,22.23,in-rolls (ECI),official
+AC-JH-2009-022,jh,Jharkhand,2024,11,0,22,Barkagaon,,1,386652,265680,68.7,26,Roshan Lal Choudhary,BJP,124468,Amba Prasad,INC,93075,Baleshwar Kumar,JLKM,26867,31393,11.82,in-rolls (ECI),official
+AC-JH-2009-023,jh,Jharkhand,2024,11,0,23,Ramgarh,,1,357298,260291,72.8,17,Mamta Devi,INC,89818,Sunita Choudhary,AJSUP,83028,Paneshwar Kumar,JLKM,70979,6790,2.61,in-rolls (ECI),official
+AC-JH-2009-024,jh,Jharkhand,2024,11,0,24,Mandu,,1,431888,285343,66.1,18,Nirmal Mahto,AJSUP,90871,Jai Prakash Bhai Patel,INC,90640,Bihari Kumar,JLKM,71276,231,0.08,in-rolls (ECI),official
+AC-JH-2009-025,jh,Jharkhand,2024,11,0,25,Hazaribagh,,1,441027,268643,60.9,23,Pradip Prasad,BJP,139458,Munna Singh,INC,95981,Uday Kumar Mehta,JLKM,14070,43477,16.18,in-rolls (ECI),official
+AC-JH-2009-026,jh,Jharkhand,2024,11,0,26,Simaria,Scheduled Castes,1,378063,251640,66.6,11,Kumar Ujjwal,BJP,111906,Manoj Kumar Chandra,JMM,107905,Jitendra Kumar,JLKM,11164,4001,1.59,in-rolls (ECI),official
+AC-JH-2009-027,jh,Jharkhand,2024,11,0,27,Chatra,Scheduled Castes,1,428319,268657,62.7,11,Janardhan Paswan,LJPRV,109019,Rashmi Prakash,RJD,90618,Ashok Bharti,JLKM,16776,18401,6.85,in-rolls (ECI),official
+AC-JH-2009-028,jh,Jharkhand,2024,11,0,28,Dhanwar,,1,371310,234416,63.1,24,Babu Lal Marandi,BJP,106296,Nizam Uddin Ansari,JMM,70858,Raj Kumar Yadav,CPI(ML)(L),32187,35438,15.12,in-rolls (ECI),official
+AC-JH-2009-029,jh,Jharkhand,2024,11,0,29,Bagodar,,1,387661,253898,65.5,13,Nagendra Mahto,BJP,127501,Vinod Kumar Singh,CPI(ML)(L),94884,Md Salim,JLKM,17736,32617,12.85,in-rolls (ECI),official
+AC-JH-2009-030,jh,Jharkhand,2024,11,0,30,Jamua,Scheduled Castes,1,359735,220077,61.2,8,Manju Kumari,BJP,117532,Kedar Hazra,JMM,84901,Rohit Kumar Das,JLKM,5083,32631,14.83,in-rolls (ECI),official
+AC-JH-2009-031,jh,Jharkhand,2024,11,0,31,Gandey,,1,320211,236339,73.8,15,Kalpana Murmu Soren,JMM,119372,Muniya Devi,BJP,102230,Arjun Baitha,ASPKR,2760,17142,7.25,in-rolls (ECI),official
+AC-JH-2009-032,jh,Jharkhand,2024,11,0,32,Giridih,,1,305172,207682,68.0,14,Sudivya Kumar,JMM,94042,Nirbhay Kumar Shahabadi,BJP,90204,Navin Anand,JLKM,10787,3838,1.85,in-rolls (ECI),official
+AC-JH-2009-033,jh,Jharkhand,2024,11,0,33,Dumri,,1,316483,226057,71.4,12,Jairam Kumar Mahato,JLKM,94496,Bebi Devi,JMM,83551,Yashoda Devi,AJSUP,35890,10945,4.84,in-rolls (ECI),official
+AC-JH-2009-034,jh,Jharkhand,2024,11,0,34,Gomia,,1,313994,225569,71.8,12,Yogendra Prasad,JMM,95170,Puja Kumari,JLKM,59077,Lambodar Mahto,AJSUP,54508,36093,16.0,in-rolls (ECI),official
+AC-JH-2009-035,jh,Jharkhand,2024,11,0,35,Bermo,,1,329025,223718,68.0,14,Kumar Jaimangal (Anup Singh),INC,90246,Jairam Kumar Mahato,JLKM,60871,Ravindra Kumar Pandey,BJP,58352,29375,13.13,in-rolls (ECI),official
+AC-JH-2009-036,jh,Jharkhand,2024,11,0,36,Bokaro,,1,585921,315173,53.8,14,Shwettaa Singh,INC,133438,Biranchi Narayan,BJP,126231,Saroj Kumari,JLKM,39621,7207,2.29,in-rolls (ECI),official
+AC-JH-2009-037,jh,Jharkhand,2024,11,0,37,Chandankiyari,Scheduled Castes,1,281390,211513,75.2,8,Uma Kant Rajak,JMM,90027,Arjun Rajwar,JLKM,56294,Amar Kumar Bauri,BJP,56091,33733,15.95,in-rolls (ECI),official
+AC-JH-2009-038,jh,Jharkhand,2024,11,0,38,Sindri,,1,365443,265202,72.6,9,Chandradeo Mahato,CPI(ML)(L),105136,Tara Devi,BJP,101688,Usha Devi,JLKM,42664,3448,1.3,in-rolls (ECI),official
+AC-JH-2009-039,jh,Jharkhand,2024,11,0,39,Nirsa,,1,332433,239735,72.1,9,Arup Chatterjee,CPI(ML)(L),104855,Aparna Sengupta,BJP,103047,Ashok Kumar Mondal,JLKM,16316,1808,0.75,in-rolls (ECI),official
+AC-JH-2009-040,jh,Jharkhand,2024,11,0,40,Dhanbad,,1,468605,252960,54.0,18,Raj Sinha,BJP,136336,Ajay Kumar Dubey,INC,87595,Sapan Kumar Modak,JLKM,16664,48741,19.27,in-rolls (ECI),official
+AC-JH-2009-041,jh,Jharkhand,2024,11,0,41,Jharia,,1,303500,170758,56.3,11,Ragini Singh,BJP,87892,Purnima Niraj Singh,INC,73381,Md. Rustam Ansari,JLKM,5060,14511,8.5,in-rolls (ECI),official
+AC-JH-2009-042,jh,Jharkhand,2024,11,0,42,Tundi,,1,319872,231383,72.3,20,Mathura Prasad Mahato,JMM,95527,Vikash Kumar Mahato,BJP,69924,Motilal Mahto,JLKM,44464,25603,11.07,in-rolls (ECI),official
+AC-JH-2009-043,jh,Jharkhand,2024,11,0,43,Baghmara,,1,295972,199623,67.5,13,Shatrughan Mahto,BJP,87529,Jaleshwar Mahato,INC,68847,Rohit Yadav,IND,18314,18682,9.36,in-rolls (ECI),official
+AC-JH-2009-044,jh,Jharkhand,2024,11,0,44,Baharagora,,1,240151,191264,79.6,14,Samir Kumar Mohanty,JMM,96870,Dineshananda Goswami,BJP,78745,Swapan Kumar Mahato,CPM,4518,18125,9.48,in-rolls (ECI),official
+AC-JH-2009-045,jh,Jharkhand,2024,11,0,45,Ghatsila,Scheduled Tribes,1,250659,190966,76.2,12,Ram Das Soren,JMM,98356,Babu Lal Soren,BJP,75910,Ramdas Murmu,JLKM,8092,22446,11.75,in-rolls (ECI),official
+AC-JH-2009-046,jh,Jharkhand,2024,11,0,46,Potka,Scheduled Tribes,1,312038,231528,74.2,16,Sanjib Sardar,JMM,120322,Meera Munda,BJP,92420,Bhagirathi Hansda,JLKM,5723,27902,12.05,in-rolls (ECI),official
+AC-JH-2009-047,jh,Jharkhand,2024,11,0,47,Jugsalai,Scheduled Castes,1,353828,251349,71.0,12,Mangal Kalindi,JMM,121290,Ram Chandra Sahis,AJSUP,77845,Binod Swansi,JLKM,36998,43445,17.28,in-rolls (ECI),official
+AC-JH-2009-048,jh,Jharkhand,2024,11,0,48,Jamshedpur East,,1,336883,197096,58.5,24,Purnima Sahu,BJP,107191,Ajoy Kumar,INC,64320,Shiv Shankar Singh,IND,15471,42871,21.75,in-rolls (ECI),official
+AC-JH-2009-049,jh,Jharkhand,2024,11,0,49,Jamshedpur West,,1,387200,221722,57.3,28,Saryu Roy,JD(U),103631,Banna Gupta,INC,95768,Rashid Hussain,AIMIM,4787,7863,3.55,in-rolls (ECI),official
+AC-JH-2009-050,jh,Jharkhand,2024,11,0,50,Ichagarh,,1,289483,228753,79.0,23,Sabita Mahato,JMM,77552,Hare Lal Mahato,AJSUP,51029,Tarun Mahato,JLKM,41138,26523,11.59,in-rolls (ECI),official
+AC-JH-2009-051,jh,Jharkhand,2024,11,0,51,Seraikella,Scheduled Tribes,1,369980,269654,72.9,13,Champai Soren,BJP,119379,Ganesh Mahali,JMM,98932,Prem Mardi,JLKM,40056,20447,7.58,in-rolls (ECI),official
+AC-JH-2009-052,jh,Jharkhand,2024,11,0,52,Chaibasa,Scheduled Tribes,1,234269,165575,70.7,14,Deepak Birua,JMM,107430,Geeta Balmuchu,BJP,42559,Ramesh Balmuchu,IND,4144,64871,39.18,in-rolls (ECI),official
+AC-JH-2009-053,jh,Jharkhand,2024,11,0,53,Majhgaon,Scheduled Tribes,1,217005,154464,71.2,12,Niral Purty,JMM,94163,Barkuwar Gagrai,BJP,34560,Madhav Chandra Kunkal,IND,16139,59603,38.59,in-rolls (ECI),official
+AC-JH-2009-054,jh,Jharkhand,2024,11,0,54,Jaganathpur,Scheduled Tribes,1,198673,139556,70.2,8,Sona Ram Sinku,INC,57065,Geeta Kora,BJP,49682,Mangal Singh Bobonga,IND,12559,7383,5.29,in-rolls (ECI),official
+AC-JH-2009-055,jh,Jharkhand,2024,11,0,55,Manoharpur,Scheduled Tribes,1,221602,141737,64.0,12,Jagat Majhi,JMM,73034,Dinesh Chandra Boipai,AJSUP,41078,Dilbar Khakha,JLKM,6927,31956,22.55,in-rolls (ECI),official
+AC-JH-2009-056,jh,Jharkhand,2024,11,0,56,Chakradharpur,Scheduled Tribes,1,208918,144290,69.1,12,Sukhram Oraon,JMM,58639,Shashibhushan Samad,BJP,49329,Vijay Singh Gagrai,IND,20148,9310,6.45,in-rolls (ECI),official
+AC-JH-2009-057,jh,Jharkhand,2024,11,0,57,Kharsawan,Scheduled Tribes,1,227724,181571,79.7,10,Dashrath Gagrai,JMM,85772,Sonaram Bodra,BJP,53157,Pandu Ram Haiburu,JLKM,33841,32615,17.96,in-rolls (ECI),official
+AC-JH-2009-058,jh,Jharkhand,2024,11,0,58,Tamar,Scheduled Tribes,1,218930,163001,74.5,18,Vikas Kumar Munda,JMM,65655,Gopal Krishna Patar,JD(U),41409,Damayanti Munda,JLKM,26562,24246,14.87,in-rolls (ECI),official
+AC-JH-2009-059,jh,Jharkhand,2024,11,0,59,Torpa,Scheduled Tribes,1,199984,135354,67.7,12,Sudeep Gudhiya,JMM,80887,Koche Munda,BJP,40240,Wilson Bhengra,JLKM,2832,40647,30.03,in-rolls (ECI),official
+AC-JH-2009-060,jh,Jharkhand,2024,11,0,60,Khunti,Scheduled Tribes,1,226864,159842,70.5,11,Ram Surya Munda,JMM,91721,Nilkanth Singh Munda,BJP,49668,Bi Anil Kumar,JLKM,3865,42053,26.31,in-rolls (ECI),official
+AC-JH-2009-061,jh,Jharkhand,2024,11,0,61,Silli,,1,225111,174572,77.5,15,Amit Kumar,JMM,73169,Sudesh Kumar Mahto,AJSUP,49302,Devendra Nath Mahto,JLKM,41725,23867,13.67,in-rolls (ECI),official
+AC-JH-2009-062,jh,Jharkhand,2024,11,0,62,Khijri,Scheduled Tribes,1,376489,263332,69.9,20,Rajesh Kachhap,INC,124049,Ram Kumar Pahan,BJP,94984,Samundar Pahan,JLKM,27030,29065,11.04,in-rolls (ECI),official
+AC-JH-2009-063,jh,Jharkhand,2024,11,0,63,Ranchi,,1,379355,199027,52.5,18,Chandreshwar Prasad Singh,BJP,107290,Mahua Maji,JMM,85341,Mahtab Alam,AIMIM,934,21949,11.03,in-rolls (ECI),official
+AC-JH-2009-064,jh,Jharkhand,2024,11,0,64,Hatia,,1,527902,311120,58.9,27,Navin Jaiswal,BJP,152949,Ajay Nath Shahdeo,INC,138326,Bharat Kanshi,IND,6668,14623,4.7,in-rolls (ECI),official
+AC-JH-2009-065,jh,Jharkhand,2024,11,0,65,Kanke,Scheduled Castes,1,482834,307093,63.6,13,Suresh Kumar Baitha,INC,133499,Dr. Jitu Charan Ram,BJP,132531,Phuleshwar Baitha,JLKM,25965,968,0.32,in-rolls (ECI),official
+AC-JH-2009-066,jh,Jharkhand,2024,11,0,66,Mandar,Scheduled Tribes,1,381944,277366,72.6,17,Shilpi Neha Tirkey,INC,135936,Sunny Toppo,BJP,113133,Jagre Oraon,BHRTADVSIP,7129,22803,8.22,in-rolls (ECI),official
+AC-JH-2009-067,jh,Jharkhand,2024,11,0,67,Sisai,Scheduled Tribes,1,265197,192521,72.6,15,Jiga Susaran Horo,JMM,106058,Arun Kumar Oraon,BJP,67069,Madua Kachhap,CPM,3994,38989,20.25,in-rolls (ECI),official
+AC-JH-2009-068,jh,Jharkhand,2024,11,0,68,Gumla,Scheduled Tribes,1,249117,164866,66.2,15,Bhushan Tirkey,JMM,84974,Sudarshan Bhagat,BJP,58673,Mishir Kujur,IND,9873,26301,15.95,in-rolls (ECI),official
+AC-JH-2009-069,jh,Jharkhand,2024,11,0,69,Bishunpur,Scheduled Tribes,1,283264,202140,71.4,14,Chamra Linda,JMM,100336,Samir Oraon,BJP,67580,Jagarnath Oraon,IND,10899,32756,16.2,in-rolls (ECI),official
+AC-JH-2009-070,jh,Jharkhand,2024,11,0,70,Simdega,Scheduled Tribes,1,244191,170827,70.0,14,Bhushan Bara,INC,75392,Shradhanand Besra,BJP,66164,Ireen Ekka,JKP,16700,9228,5.4,in-rolls (ECI),official
+AC-JH-2009-071,jh,Jharkhand,2024,11,0,71,Kolebira,Scheduled Tribes,1,210377,145351,69.1,18,Naman Bixal Kongari,INC,75376,Sujan Jojo,BJP,38345,Vibhav Sandesh Ekka,JKP,18878,37031,25.48,in-rolls (ECI),official
+AC-JH-2009-072,jh,Jharkhand,2024,11,0,72,Lohardaga,Scheduled Tribes,1,288861,213940,74.1,17,Rameshwar Oraon,INC,113507,Neru Shanti Bhagat,AJSUP,78837,Rameshwar Lohra,IND,4010,34670,16.21,in-rolls (ECI),official
+AC-JH-2009-073,jh,Jharkhand,2024,11,0,73,Manika,Scheduled Tribes,1,261326,176351,67.5,9,Ramchandra Singh,INC,74946,Harikrishna Singh,BJP,58092,Muneshwar Oraon,IND,18748,16854,9.56,in-rolls (ECI),official
+AC-JH-2009-074,jh,Jharkhand,2024,11,0,74,Latehar,Scheduled Castes,1,308621,219204,71.0,11,Prakash Ram,BJP,98062,Baidyanath Ram,JMM,97628,Santosh Kumar Paswan,JLKM,4295,434,0.2,in-rolls (ECI),official
+AC-JH-2009-075,jh,Jharkhand,2024,11,0,75,Panki,,1,326891,215928,66.1,14,Kushwaha Shashi Bhushan Mehta,BJP,75991,Devendra Kumar Singh,IND,66195,Lal Suraj,INC,27446,9796,4.54,in-rolls (ECI),official
+AC-JH-2009-076,jh,Jharkhand,2024,11,0,76,Daltonganj,,1,403667,265856,65.9,23,Alok Kumar Chaurasiya,BJP,102175,Krishna Nand Tripathi,INC,101285,Dilip Singh Namdhari,IND,21232,890,0.33,in-rolls (ECI),official
+AC-JH-2009-077,jh,Jharkhand,2024,11,0,77,Bishrampur,,1,360810,229859,63.7,17,Naresh Prasad Singh,RJD,74338,Ramchandra Chandravanshi,BJP,59751,Rajesh Mehta,BSP,24272,14587,6.35,in-rolls (ECI),official
+AC-JH-2009-078,jh,Jharkhand,2024,11,0,78,Chhatarpur,Scheduled Castes,1,320465,196745,61.4,14,Radha Krishana Kishore,INC,71857,Pushpa Devi,BJP,71121,Vijay Kumar,RJD,20963,736,0.37,in-rolls (ECI),official
+AC-JH-2009-079,jh,Jharkhand,2024,11,0,79,Hussainabad,,1,324199,194079,59.9,18,Sanjay Kumar Singh Yadav,RJD,81476,Kamlesh Kumar Singh,BJP,47112,Kushwaha Shivpujan Mehta,BSP,24523,34364,17.71,in-rolls (ECI),official
+AC-JH-2009-080,jh,Jharkhand,2024,11,0,80,Garhwa,,1,420314,293209,69.8,20,Satyendra Nath Tiwari,BJP,133109,Mithilesh Kumar Thakur,JMM,116356,Girinath Singh,SP,8096,16753,5.71,in-rolls (ECI),official
+AC-JH-2009-081,jh,Jharkhand,2024,11,0,81,Bhawanathpur,,1,440722,301643,68.4,17,Anant Pratap Deo,JMM,146265,Bhanu Pratap Shahi,BJP,124803,Rahul Prasad Gupta,IND,5946,21462,7.12,in-rolls (ECI),official
+AC-JH-2009-045,jh,Jharkhand,2025,11,1,45,Ghatsila,Scheduled Tribes,1,256724,191552,74.6,13,Somesh Chandra Soren,JMM,104936,Babu Lal Soren,BJP,66335,Ramdas Murmu,Jharkhand Loktantrik Krantikari Morcha,11563,38601,20.15,in-rolls (ECI),official
