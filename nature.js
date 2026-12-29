@@ -4,7 +4,7 @@
    #rain #monsoon #cyclones #cyclones-12 #earthquakes #earthquakes-7 #forests #forests-change #tigers #tigers-3 #heritage #heritage-5 */
 (()=>{
 const $=i=>document.getElementById(i),F=window.files;if(!F)return;
-let A,cv,cx,W=0,H=0,R=1,t={k:1,x:0,y:0},bt=null,on=false,raf=0,turn=0,last=0,D=null,V='',sel=-1,chg=false,DL=null,p=0,tv=0,place=null,fly=null,zoom=null,hov=null,mouse=null,bakeT=0,C={},dark=false,swipe=0;
+let A,cv,cx,W=0,H=0,R=1,t={k:1,x:0,y:0},bt=null,on=false,raf=0,turn=0,last=0,D=null,V='',sel=-1,chg=false,DL=null,p=0,tv=0,place=null,fly=null,zoom=null,hov=null,mouse=null,bakeT=0,C={},dark=false,deepS=false,/* dark: dark land. deepS: a night ground, whatever the land is */swipe=0;
 const lo=document.createElement('canvas'),hi=document.createElement('canvas'),ac=document.createElement('canvas');let acK='',acN=0;
 const TAB=[['rain','Rain'],['monsoon','Monsoons'],['cyclones','Cyclones'],['earthquakes','Earthquakes'],['forests','Forests'],['fields','Fields'],['wells','Well water'],['tigers','Tigers'],['heritage','Heritage']];
 /* ---- the sheet: the same one as on the other maps ---- */
@@ -21,11 +21,11 @@ const PALS={rain:[['#f4efe0','#dceaea','#b4d9ea','#7dbfe6','#459bd8','#2473bd','
  well:[['#9ccbe3','#5fa8d3','#2f82bd','#22609c','#293f7c','#35205a'],['#2a6f9e','#3f93c8','#6db6e2','#a2d5f0','#d3ecfa','#ffffff']],
   fall:[['#a4541a','#d69a55','#b7b5aa','#5bacb4','#0f5c78'],['#f3a552','#b0752f','#59646a','#3f9aa5','#8be6ec']],
   less:[['#a25a12','#d9a660','#efe9da','#8cc79a','#1f7f4d'],['#f0a850','#8d6330','#2a3238','#2f7a50','#7fe0a4']]};
-const P=k=>PALS[k][+dark],RS=[0,25,75,150,300,500,800,1300],YS=[0,300,600,1000,1500,2200,3200,5000],MS=[40,62,82,100,118,140,175],WS=[34,48,64,90,120],WN=['Cyclonic storm','Severe cyclonic storm','Very severe','Extremely severe','Super cyclone'],FS=[5,15,30,50,75],CS=[-10,-1,1,10],
+const P=k=>PALS[k][+(k=='wind'?deepS:dark)],RS=[0,25,75,150,300,500,800,1300],YS=[0,300,600,1000,1500,2200,3200,5000],MS=[40,62,82,100,118,140,175],WS=[34,48,64,90,120],WN=['Cyclonic storm','Severe cyclonic storm','Very severe','Extremely severe','Super cyclone'],FS=[5,15,30,50,75],CS=[-10,-1,1,10],
  cls=(S,v)=>{let i=0;while(i<S.length&&v>=S[i])i++;return i},wc=w=>Math.max(0,cls(WS,w)-1),
  /* a table of 256 colours along the stops */
  lut=(c,s,f)=>{const L=new Uint32Array(256),K=c.map(hex);for(let i=0;i<256;i++){const v=f(i);let j=0;while(j<s.length-2&&s[j+1]<v)j++;const u=cl((v-s[j])/(s[j+1]-s[j])),q=[0,1,2].map(z=>Math.round(K[j][z]+(K[j+1][z]-K[j][z])*u));L[i]=(255<<24|q[2]<<16|q[1]<<8|q[0])>>>0}return L};
-const inks=()=>{for(const k of['bland','bline','bedge','ink','mute','bg','card','mari','nb','grat','wave','sea','none'])C[k]=css('--'+k);dark=A.isDark();LU={};for(const k in YV)delete YV[k]};let LU={};
+const inks=()=>{for(const k of['bland','bline','bedge','ink','mute','bg','card','mari','nb','grat','wave','sea','none'])C[k]=css('--'+k);deepS=A.isDark();{const m=C.bland.match(/[\d.]+/g).map(Number),q=/srgb/.test(C.bland)?1:255;dark=.3*m[0]+.59*m[1]+.11*m[2]<.5*q}LU={};for(const k in YV)delete YV[k]};let LU={};
 /* ---- the files ---- */
 const unp=(v,n)=>{const o=[],a=Array(n).fill(0);for(let i=0;i<v.length;i+=n)o.push(a.map((_,j)=>a[j]+=v[i+j]));return o};
 const load=()=>D?Promise.resolve(D):LD??=F.get('data/nature.json').then(b=>{const d=JSON.parse(new TextDecoder().decode(b));
@@ -77,7 +77,7 @@ function field(){let a,b,u,L;if(V=='monsoon'){const o=PX['monsoon!'];if(!o)retur
 const mix=(a,b,u)=>{let o=0;for(const s of[0,8,16]){const x=a>>>s&255,y=b>>>s&255;o|=(x+(y-x)*u&255)<<s}return(o|255<<24)>>>0};
 /* hills as light and shade, to lie over any colour */
 let SH=null,RB={};const shade=()=>SH??=A.img('data/relief.webp').then(im=>{const c=document.createElement('canvas');c.width=1000;c.height=1090;const g=c.getContext('2d',{willReadFrequently:true});g.drawImage(im,0,0,1000,1090);const I=g.getImageData(0,0,1000,1090),d=I.data;for(let i=0;i<d.length;i+=4){const v=d[i];if(v<128){d[i]=8;d[i+1]=22;d[i+2]=40;d[i+3]=(128-v)*1.15}else{d[i]=d[i+1]=d[i+2]=255;d[i+3]=(v-128)*.8}}g.putImageData(I,0,0);return SH.c=c}).catch(()=>{SH=null});
-const base=()=>{const k=+dark;if(!RB[k])RB[k]=A.relief(dark).then(c=>{RB[k].c=c;if(on)bake()}).catch(()=>{delete RB[k]});return RB[k].c};
+const base=()=>{const k=dark?1:!deepS?0:/purple/.test(document.documentElement.dataset.kite)?2:3;if(!RB[k])RB[k]=A.relief(k).then(c=>{RB[k].c=c;if(on)bake()}).catch(()=>{delete RB[k]});return RB[k].c};
 /* ---- the still parts, drawn once for each position of the map ---- */
 const S_=()=>V=='rain'||V=='monsoon'||V=='forests'||V=='fields'||V=='wells',size=()=>{const e=cv.parentNode,w=e.clientWidth,h=e.clientHeight,r=Math.min(2,devicePixelRatio||1);if(!w||w==W&&h==H&&r==R)return false;W=w;H=h;R=r;cv.width=W*R;cv.height=H*R;return true};
 function goal(){let b=V=='cyclones'?[[-430,0],[1000,1320]]:V=='earthquakes'?[[-8,-22],[1022,1150]]:[[18,8],[985,1086]];const ph=W<=620;
@@ -105,7 +105,7 @@ const LONG=2.3,qr=m=>1.1+.62*2.05**(m-5);
 /* what has already happened is kept on a sheet of its own; only the newest is drawn every time */
 function keep(){const g=ac.getContext('2d'),k=t.k,key=[V,sel>=0,bt.k,bt.x,bt.y,W,H,dark].join(),fresh=()=>{if(ac.width!=lo.width||ac.height!=lo.height){ac.width=lo.width;ac.height=lo.height}g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,ac.width,ac.height);g.setTransform(R*k,0,0,R*k,R*t.x,R*t.y);g.lineJoin='round';acN=0;acK=key};
  if(V=='cyclones'){let n=0;while(n<D.S.length&&D.S[n].at+LONG<=tv)n++;if(acK!=key||n<acN)fresh();g.globalAlpha=sel>=0?.16:.72;for(;acN<n;acN++)track(g,D.S[acN],1,k,sel>=0?.8:1);g.globalAlpha=1}
- else{let n=0;const E=D.E,z=tv;let a=0,b=E.length;while(a<b){const m=a+b>>1;if(E[m].at<=z)a=m+1;else b=m}n=a;if(acK!=key||n<acN)fresh();const c=dark?'#ff9a5c':'#c8401a',s=Math.max(1,Math.min(2.2,k**.35));g.fillStyle=c;g.strokeStyle=C.card;for(;acN<n;acN++){const e=E[acN],r=qr(e.m)*s/k;g.globalAlpha=(e.m<6?.34:e.m<7?.5:.62)*(sel>=0?.5:1);g.beginPath();g.arc(e.xy[0],e.xy[1],r,0,7);g.fill();if(e.m>=6.5){g.globalAlpha=.9;g.lineWidth=.8/k;g.stroke()}}g.globalAlpha=1}}
+ else{let n=0;const E=D.E,z=tv;let a=0,b=E.length;while(a<b){const m=a+b>>1;if(E[m].at<=z)a=m+1;else b=m}n=a;if(acK!=key||n<acN)fresh();const c=deepS?dark?'#ff9a5c':'#fc7a28':'#c8401a',s=Math.max(1,Math.min(2.2,k**.35));g.fillStyle=c;g.strokeStyle=C.card;for(;acN<n;acN++){const e=E[acN],r=qr(e.m)*s/k;g.globalAlpha=(e.m<6?.34:e.m<7?.5:.62)*(sel>=0?.5:1);g.beginPath();g.arc(e.xy[0],e.xy[1],r,0,7);g.fill();if(e.m>=6.5){g.globalAlpha=.9;g.lineWidth=.8/k;g.stroke()}}g.globalAlpha=1}}
 const PUT=[],free=(x,y,w,h=9)=>!PUT.some(q=>Math.abs(q[0]-x)<q[2]+w&&Math.abs(q[1]-y)<q[3]+h);
 function word(s,x,y,o={}){cx.font=`${o.b?700:600} ${o.f||13}px Mukta,sans-serif`;const w=cx.measureText(s).width/2+3,X=o.c?x:x+w;if(!o.f0&&(X-w<4||X+w>W-4||y<8||y>H-8||!free(X,y,w)))return false;PUT.push([X,y,w,9]);cx.textAlign='center';cx.textBaseline='middle';cx.lineJoin='round';cx.lineWidth=3.6;cx.strokeStyle=C.card;cx.globalAlpha=o.a??1;cx.strokeText(s,X,y);cx.fillStyle=o.i||C.ink;cx.fillText(s,X,y);cx.globalAlpha=1;return true}
 const BORN=new Map;/* when a mark came onto the map */
@@ -164,7 +164,7 @@ function start(){cv=$('ncv');cx=cv.getContext('2d');zoom=d3.zoom().filter(e=>!e.
  for(const[i,k]of[['nzi',1.7],['nzo',1/1.7]])$(i).onclick=()=>{const c=[W/2,H/2],g=fly?fly.to:t,q=Math.max(.16,Math.min(24,g.k*k))/g.k;flyTo({k:g.k*q,x:c[0]-(c[0]-g.x)*q,y:c[1]-(c[1]-g.y)*q},260)};$('nzr').onclick=()=>flyTo(goal(),420);
  $('npan').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.more){b.previousElementSibling.classList.add('all');b.remove()}if(b.dataset.x){place=null;panel();kick()}});
  $('npan').addEventListener('change',e=>{if(e.target.id=='nps'){const f=D.f.get(e.target.value);if(f)pick(f,f.c);else{place=null;panel();kick()}}});
- new ResizeObserver(()=>{if(on&&size()&&D){t=goal();fly=null;sync();bake()}}).observe(cv.parentNode);const th=()=>{if(!D)return;inks();fK='';if(on){legend();bake()}};new MutationObserver(th).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme','data-mode','data-pal']});matchMedia('(prefers-color-scheme:dark)').addEventListener('change',th);
+ new ResizeObserver(()=>{if(on&&size()&&D){t=goal();fly=null;sync();bake()}}).observe(cv.parentNode);const th=()=>{if(!D)return;inks();fK='';if(on){legend();bake()}};new MutationObserver(th).observe(document.documentElement,{attributes:true,attributeFilter:['data-kite']});
  DL=A.dial($('nyr'),{lab:'Time on the map',step:()=>Y().ms,get dwell(){return V=='rain'?.34:V=='fields'||V=='wells'?.45:0},get lead(){return V=='fields'?.27:0},set:i=>{mark(i);if(V=='tigers'||V=='heritage')kick()},say:()=>Y().cap(DL.Y.i),cap:()=>Y().cap(DL.Y.i),big:()=>Y().big(DL.Y.i),get lbl(){return Y().lbl},rib:(q,g,w,h,X)=>{g.fillStyle=C.none;g.fillRect(0,0,w,h);Y().rib(g,w,h,X)},mv:u=>{const q=DL.Y,n=q.S.length-1;p=V=='tigers'||V=='heritage'?q.i:u*n;kick()}})}
 function pick(f,xy){if(!FD)fieldJ().then(()=>{if(on&&place&&V!='fields')panel()}).catch(()=>{});if(!WJ)wellJ().then(()=>{if(on&&place&&V!='wells')panel()}).catch(()=>{});place={f,xy:xy||f.c,n:f.p.n};panel();kick();if(innerWidth>900)$('npan').querySelector('.npl')?.scrollIntoView({block:'nearest',behavior:A.calm()?'auto':'smooth'})}
 /* ---- the dial: its stops, its ring and its words ---- */

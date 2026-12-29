@@ -482,6 +482,10 @@ A sheet can be read without a mistake and still be shown in the wrong place. The
 | `pre`, `twice`, `serial`, `const`, `up17fix` | First pass over the finished tables: counting rounds, booths that stand twice, columns with running numbers instead of votes; Uttar Pradesh 2017, where the source gives the turnout of every booth |
 | `slip`, `fixls`, `fixraw`, `numfix` | Rows whose numbers slipped into a neighbouring column, printed totals inside a row, wrong names over a column. A change is made only if it takes away votes that stand above the official result. `fixraw` writes the corrections, `numfix` after it takes apart booth numbers that were glued to a serial number |
 
+### Background colours: `look/`
+
+`python3 tools/look/grounds.py` works out the flat grounds of the site (cream, peach, orange, pink, teal, two blues, purple and navy, each with a dark partner) with the text, card and map colours that go with them, checks that every text stands out enough from what lies behind it, and puts them into `style.css`. Nothing is written if one contrast is too weak. Which part of the site has which ground stands in `app.js` (`GDV`, `SCN`) and at the top of `index.html`.
+
 ### Shared helpers: `shared/`
 
 Used by the scripts above, not run by themselves.
