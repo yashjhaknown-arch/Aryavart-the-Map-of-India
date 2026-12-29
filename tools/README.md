@@ -437,6 +437,7 @@ The years before 2019 and the Vidhan Sabha elections came later and from many pl
 | `off` | The official results of Lok Dhaba (Trivedi Centre for Political Data) for the check |
 | `mt` | Which column is which candidate: by name and by the official sums |
 | `cv`, `vs` | The same for tables others have already typed or read (DataMeet, Raphael Susewind, india-boothresults, SAGE) |
+| `samebooth 2019v od` | Where both houses were elected on one day, the booths of the state election take name and place from the Lok Sabha set, if the number of votes agrees |
 | `l2`, `pk2`, `ix2` | Place, pack and index, as `l1`, `pk` and `ix`, with a line for every election: `2014`, `2010v` and so on |
 | `acc`, `strays` | How far off an estimated place is; places that fall outside their state |
 
