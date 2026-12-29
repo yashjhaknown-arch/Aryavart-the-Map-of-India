@@ -15,7 +15,7 @@ def fit(X,Y):# s,o: the columns X laid on the found borders Y
 def job(a):
     n,d=a
     if not d.get('SH'):return n,None,'no layout'
-    N,a_,j,q=d['SH'][0][1:5];f=sheets.B+f'f/{K}/{n}.pdf';D=pymupdf.open(f);ok=collections.Counter(b['p'] for b in d['B']);bd=collections.Counter(b[0] for b in d['bad']);T=None;tt=0
+    N,a_,j,q=d['SH'][0][1:5];f=sheets.B+f'f/{K}/'+(d.get('f') or f'{n}.pdf');D=pymupdf.open(f);ok=collections.Counter(b['p'] for b in d['B']);bd=collections.Counter(b[0] for b in d['bad']);T=None;tt=0
     for p in sorted(range(len(D)),key=lambda p:-ok[p])[:3]:# the best page gives the columns
         im=grid.page(D[p]);w=im.shape[0]<=im.shape[1]*1.05
         for t in((0,180) if w else (90,270,0)):

@@ -118,7 +118,7 @@ if __name__=='__main__':
                         elif no and sum(j<k-1 for j in z)>=k-kc-1:nota=V[:,-1];V=V[:,:-1];z=[j for j in range(k-1) if V[:,j].sum()==0];dr=set(sorted(z,reverse=True)[:k-1-kc]);KP[a]=[j for j in range(k-1) if j not in dr];V=V[:,KP[a]]
                         elif kind=='AE' and k<=kc+3:# rejected votes, NOTA … among the candidates: told apart by the official totals
                             m_,r_=match(V.sum(0),[c[2] for c in of]);re_=[j for j in range(k) if j not in m_]
-                            if any(V[:,j].sum()>max(60,.03*V.sum()) for j in re_):odd.append((a,'k',k,'of',kc));del S[a];continue
+                            if any(V[:,j].sum()>max(60,.03*V.sum()) and not (no and abs(V[:,j].sum()-no[0]*r_)<.15*no[0]*r_) for j in re_):odd.append((a,'k',k,'of',kc));del S[a];continue
                             if no:nota=V[:,min(re_,key=lambda j:abs(V[:,j].sum()-no[0]*r_))]
                             KP[a]=sorted(m_);V=V[:,KP[a]]
                         else:odd.append((a,'k',k,'of',kc));del S[a];continue
