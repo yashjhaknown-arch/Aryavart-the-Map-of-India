@@ -371,16 +371,17 @@ The last step. These are the only scripts that read or change the website itself
 | `recount` | Counts the councils with a named head in the finished district files → data/local.json |
 | `cut` | The three typefaces, cut down to the characters of the site → out/*.woff2 (fonts/ of the website) |
 
-### The cubes of the first page: `cubes/`
+### The map of the first page: `cubes/`
 
 | Script | What it does |
 | --- | --- |
-| `base` | Which squares of about 23 km lie in India, with their seat and district |
-| `grid` | People (census of 2011) and night light (2023), added up from villages and towns to the squares |
+| `base`, `base4` | Which squares lie in India, with their seat and district (squares of about 23 km for phones, about 12 km for computers) |
+| `grid`, `grid4` | People (census of 2011) and night light (2023), added up from villages and towns to the squares |
 | `turbines1`, `turbines2`, `turbines3` | Wind turbines and metro stations from Overture Maps (December 2026): find the parts of the files over India, read them, keep what is needed |
 | `dist` | The district borders as the page draws them |
-| `cube` | Everything together → data/cube.bin |
-| `things` | The turbine, the bulb, the tap and the other things made of cubes → data/things.bin |
+| `elevation` | Heights of the land from [Terrain Tiles](https://registry.opendata.aws/terrain-tiles/), zoom 7 → work/heights/ |
+| `cube` | Everything together → data/cube.bin (phones), data/cubef.bin (computers), data/lines.bin (borders, rivers, roads, railways, lakes) and data/relief.webp (the shaded land) |
+| `heights` | How high each river runs from its spring to its mouth, written into data/rivers.json, and data/height.webp for the relief in the stories |
 
 ### Polling booths: `booths/`
 

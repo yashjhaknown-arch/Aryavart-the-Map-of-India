@@ -18,6 +18,9 @@ def put(st,key,S,src):# S: ac → (candidates official, votes booths×candidates
     o=[];mp={}
     for ac in sorted(S):
         C,V,b,bad=S[ac];i=f'{st}-{ac}';n=NM.get(i,f'Seat {ac}')
+        ot=[j for j,c in enumerate(C) if c[1]=='OTH']
+        if ot:# only the first three are known by name: the others go into one column
+            ke=[j for j in range(len(C)) if j not in ot];V=np.asarray(V);V=np.column_stack([V[:,ke],V[:,ot].sum(1)]);C=[C[j] for j in ke]+[('Other candidates','',0)]
         o.append(dict(n=f'{n}|{ac}',c=[(nice(c[0]),party(c[1])) for c in C],b=[(str(x),nm or None,None,None,None,None) for x,nm in b],v=np.asarray(V,np.int32),dup=0,bad=int(bad),t='x'));mp[f'{key}|{st}|{n}|{ac}']=dict(ac=i,pc=f'{st}-ls-{LS[i]}')
     pickle.dump(o,open(RAW+f'{st}{key}.pkl','wb'),4);f=B+'booth/map2_b14.json';M=json.load(open(f)) if os.path.exists(f) else {};M.update(mp);json.dump(M,open(f,'w'))
     print(key,st,'segments',len(o),'booths',sum(len(x['b']) for x in o),'votes',sum(int(x['v'].sum()) for x in o),'named',sum(1 for x in o for y in x['b'] if y[1]),flush=True)
