@@ -170,19 +170,44 @@ def rounds(f):# all pages of such a file
                 continue
             O.append(dict(p=n,y=c,h=[hd],v=w[0],t=w[1],e=[],fix=w[2],lab='',x0=0,seq=seq,hc=[M[h][c][1]] if h is not None else [0]))
     return f,dict(B=O,T=[],bad=bad,k=kk,SH=[('scan',kk+2,1,kk+1,None)],pages=len(d),un=un,fx=sum(b['fix'] for b in O),turned=1)
+WANT={}# seat → number of candidates in the official result, when it is known
+ZERO=set()# seats whose sheets print a dash, or nothing, for no votes; every row must still add up
+def dash(im):
+    x=cells(im,True)
+    if not x:return x
+    R=[]
+    for y,r in x[0]:
+        f=sum(t[0]!='' for t in r);R.append((y,[t if t[0]!='' else ('0',.5,[]) for t in r] if f>=4 else r))
+    return R,x[1]
+def layw(X,W):# only arrangements with that many columns of votes (NOTA may be one more); one misread number per row is allowed
+    c=collections.Counter()
+    for y,r in X:
+        n=len(r)
+        for a in range(5):
+            for j in(a+W,a+W+1):
+                if j<n and (val(r[j]) or 0)>=20 and right(r,a,j,None) is not None:c[(n,a,j)]+=1
+    return c
 def one(f):
     try:
-        d=pymupdf.open(f);PG=[];last=0
+        d=pymupdf.open(f);PG=[];last=0;W=WANT.get(num(f));Z0=num(f) in ZERO;lays=globals()['lays'] if not W else lambda X:layw(X,W)
         for n in range(len(d)):
             try:im=grid.page(d[n])
             except Exception:PG.append(None);continue
             hi=im.shape[0]>im.shape[1]*1.05;tr=[0,180] if not hi else [90,270,0,180,'s'];tr=sorted(tr,key=lambda t:t!=last);b=None# s: a wide sheet squeezed onto an upright page
             for t in tr:
-                i2=cv2.resize(im,(im.shape[0],round(im.shape[0]/1.414)),interpolation=cv2.INTER_AREA) if t=='s' else im;x=cells(i2 if t in(0,'s') else cv2.rotate(i2,ROT[t]))
+                i2=cv2.resize(im,(im.shape[0],round(im.shape[0]/1.414)),interpolation=cv2.INTER_AREA) if t=='s' else im;x=(dash if Z0 else cells)(i2 if t in(0,'s') else cv2.rotate(i2,ROT[t]))
                 if not x:continue
                 c=lays(x[0]);g=max(c.values()) if c else 0
                 if b is None or g>b[0]:b=(g,x,t,i2)
                 if g>=.5*len(x[0]):break
+            if W and (not b or b[0]==0):# pale lines: once more with the print made stronger
+                for lo in(False,True):
+                    for t in[t for t in tr if t!='s']:
+                        i2=strong(im);x=cells(i2 if t==0 else cv2.rotate(i2,ROT[t]),loose=lo)
+                        if not x:continue
+                        c=lays(x[0]);g=max(c.values()) if c else 0
+                        if g and (b is None or g>b[0]):b=(g,x,t,i2)
+                    if b and b[0]>0:break
             if b and b[0]>0:last=b[2]
             PG.append([b[0],b[1],0 if b[2]=='s' else b[2],b[3]] if b else [0,None,0,im])
         c=collections.Counter()
@@ -262,7 +287,7 @@ def one(f):
                 for t,lo_,st_ in([(b[2],True,False),(b[2],False,True),(b[2],True,True)] if X else [(t,l_,s_) for l_,s_ in((True,False),(False,True)) for t in([0,180] if b[3].shape[0]<=b[3].shape[1]*1.05 else [90,270,0,180])]):
                     if X and sum(r[2] is None for r in X)<=1 and g:break
                     try:
-                        im=strong(b[3]) if st_ else b[3];Z=cells(im if t==0 else cv2.rotate(im,ROT[t]),loose=lo_)
+                        im=strong(b[3]) if st_ else b[3];Z=dash(im if t==0 else cv2.rotate(im,ROT[t])) if Z0 else cells(im if t==0 else cv2.rotate(im,ROT[t]),loose=lo_)
                         if Z and SKP and Z[1]==SKP[0]:Z=[[(y,[t2 for i,t2 in enumerate(r) if i!=SKP[1]]) for y,r in Z[0]],Z[1]-1]
                         Z=rows(less(Z))
                     except Exception:Z=None

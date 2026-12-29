@@ -462,6 +462,21 @@ Many sheets are scans. A small reader of printed digits, trained on scans whose 
 | `addpar KEY n,n` | Sheets that arrived later, four at a time, added to the ones already read |
 | `addscan`, `again`, `renum` | Single sheets once more; the weak seats once more; the numbers of the booths |
 | `heads`, `perseat` | Which seat each page of a district's file belongs to, and one file for each seat |
+| `wanted`, `drift`, `drift2` | Sheets of which few rows could be proven, read again with the number of candidates in hand; sheets without lines whose columns stand higher or lower than their neighbours |
+| `halves`, `joinrows`, `miss`, `merge` | Typed sheets whose columns go on over a second run of pages or whose rows are broken in two; what is still missing; putting the parts together |
+| `skew`, `skall`, `skmerge`, `jw`, `wb22` | Word lists of tilted pages and of tables on their side (Andhra Pradesh, 2014); one table for all seven segments of a Lok Sabha seat (West Bengal, 2014) |
+
+A sheet can be read without a mistake and still be shown in the wrong place. These checks look for that:
+
+| Script | What it does |
+| --- | --- |
+| `dupe`, `soft`, `size` | Two seats of one election with the same booths, also when the copy was read badly; seats of which only the totals had been read |
+| `whose`, `dup5` | Is every sheet filed under the right seat? Order, size and party shares of the booths beside another election of the same state |
+| `wrong` | What was found that way: sheets taken out or moved to the seat they belong to |
+| `ballot` | Do the columns follow the ballot paper (recognised parties first, by the alphabet of the state)? In a seat of which only a part is there, two candidates of like strength can be taken for each other |
+| `colnames`, `nmfix` | Reads the names printed over the columns of a scan and puts the columns right |
+| `undecided`, `order`, `recol` | Seats in which two candidates could change places without any sum rising above the official one; the columns in the order of the ballot paper, for sheets in Hindi; the correction in the finished tables |
+| `sameday`, `sums` | Lok Sabha and state election of one day side by side; the sum of all booths beside the official result |
 
 ### Shared helpers: `shared/`
 

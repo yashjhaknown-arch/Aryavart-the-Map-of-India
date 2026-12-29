@@ -64,7 +64,7 @@ if __name__=='__main__':
         if yy==2009 and st=='rj' and P.get(40):# this file holds the whole seat: the first segment ends where the numbers begin again
             q=P[40]['B'];n=next((i for i in range(1,len(q)) if (q[i]['ps'] or 0)<(q[i-1]['ps'] or 0)-20),len(q));P[40]['B']=q[:n];print('segment 40:',n,'of',len(q))
         if st=='au' and yy==2014:# pages that were scanned twice
-            P[217]=None # this file holds the sheets of two different segments, neither of them named
+            if P.get(217) and P[217].get('SH')!=[(17,1,12,12)]:P[217]=None # the file as it is holds the sheets of two different segments: skmerge.py takes them apart
             for a,p in P.items():
                 if not p or not p['B']:continue
                 u={};o=[]
