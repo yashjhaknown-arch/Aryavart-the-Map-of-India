@@ -24,6 +24,53 @@ def byloose(im):# rows and columns by the numbers alone, without the printed lin
         if sum(any(c[0]<b[j]+2 and c[2]>a[j]-2 for j in range(k)) for c in x)<.8*len(x) or len(x)>k+1:continue
         R.append([(int(u),y0,int(v),y1) for u,v in zip(a,b)])
     return R
+def _cut(im,c):
+    try:return grid.cut(im,c)
+    except ValueError:return None# nothing but the edge of a line
+def lattice(im,O,o,k):# rows that were not found, or cut in the wrong place: read again where the even spacing of the proven rows puts them; taken only when they add up
+    c=lays([(y,r) for (y,_),r in zip(O,o)])
+    if not c:return O,o
+    (n,a,j),m=c.most_common(1)[0]
+    if m<5 or m<.3*len(O):return O,o
+    def good(r):
+        v=[val(t) for t in r[a:j+1]];return None not in v and v[-1]>=20 and sum(v[:-1])==v[-1]
+    G=[i for i,r in enumerate(o) if good(r)];D=[O[y][0]-O[x][0] for x,y in zip(G,G[1:])];D=[d for d in D if d>9]
+    if len(G)<5 or not D:return O,o
+    D.sort();pi=float(np.median(D[:max(3,int(.8*len(D)))]))
+    if sum(abs(d/pi-round(d/pi))<.14 for d in D)<.7*len(D):return O,o# rows of uneven height
+    def read(Q):
+        L=[[_cut(im,c) if c[1]>=0 and c[3]<im.shape[0] else None for c in r] for _,r in Q];I=[(i,j2) for i,r in enumerate(L) for j2,q in enumerate(r) if q is not None];T=net.read2([L[i][j2] for i,j2 in I],True) if I else [];w=[[('',0,[])]*k for _ in Q]
+        for (i,j2),t in zip(I,T):w[i][j2]=t
+        return w
+    N=[]
+    for x,y in zip(G,G[1:]):
+        q=round((O[y][0]-O[x][0])/pi)
+        if q<2 or abs((O[y][0]-O[x][0])/pi-q)>.3 or q>30:continue
+        for i in range(1,q):
+            t=i/q;N.append((O[x][0]+(O[y][0]-O[x][0])*t,[tuple(int(round(u+(v-u)*t)) for u,v in zip(p,z)) for p,z in zip(O[x][1],O[y][1])]))
+    w=read(N) if N else [];A=[(N[i],r) for i,r in enumerate(w) if good(r)]
+    i0,i1=G[0],G[-1];st=max(1,round((O[i1][0]-O[i0][0])/pi));dx=[(z[0]-p[0])/st for p,z in zip(O[i0][1],O[i1][1])]
+    for g,sg in((i0,-1),(i1,1)):
+        i=1
+        while i<40:
+            Q=[]
+            for e in range(i,i+3):
+                y=O[g][0]+sg*e*pi
+                if y<0 or y>im.shape[0]:break
+                Q.append((y,[(int(c[0]+sg*e*d),int(c[1]+sg*e*pi),int(c[2]+sg*e*d),int(c[3]+sg*e*pi)) for c,d in zip(O[g][1],dx)]))
+            if not Q:break
+            w=read(Q);h=[good(r) for r in w];A+=[(q,r) for q,r,z in zip(Q,w,h) if z]
+            if not any(h):break
+            i+=3
+    # a row read a second time from between two rows (the same votes as its neighbour) is no row of its own
+    vt=lambda r:tuple(val(t) for t in r[a:j+1]);Z=sorted([(O[i][0],0,vt(o[i]),None) for i in G]+[(q[0],1,vt(r),(q,r)) for q,r in A],key=lambda t:(t[0],t[1]));A=[]
+    for n0,(y,new,v,x) in enumerate(Z):
+        if new and not any(abs(Z[m][0]-y)<1.7*pi and Z[m][2]==v and (not Z[m][1] or m<n0) for m in range(max(0,n0-3),min(len(Z),n0+4)) if m!=n0):A.append(x)
+    if not A:return O,o
+    E=[(O[i],o[i]) for i in range(len(O)) if i in set(G) or not any(abs(q[0]-O[i][0])<.62*pi for q,_ in A)]
+    for q,r in A:
+        if not any(abs(q[0]-O[i][0])<.5*pi for i in G):E.append((q,r))
+    E.sort(key=lambda t:t[0][0]);return [e[0] for e in E],[e[1] for e in E]
 def cells(im,keep=False,loose=False):# → rows of read cells, all with the same number of columns
     im=grid.straight(im);R=[] if loose else grid.table(im)[0]
     q=collections.Counter(len(r) for r in R if len(r)>5)
@@ -57,8 +104,9 @@ def cells(im,keep=False,loose=False):# → rows of read cells, all with the same
                 for i in range(1,q):
                     t=i/q;O.append((Z[n-1][0]+(y-Z[n-1][0])*t,[tuple(int(round(u+(v-u)*t)) for u,v in zip(a,b)) for a,b in zip(Z[n-1][1],r)]))
         O.append((y,r))
-    L=[[grid.cut(im,c) for c in r] for _,r in O];I=[(i,j) for i,r in enumerate(L) for j,q in enumerate(r) if q is not None];T=net.read2([L[i][j] for i,j in I],True);o=[[('',0,[])]*k for _ in O]
+    L=[[_cut(im,c) for c in r] for _,r in O];I=[(i,j) for i,r in enumerate(L) for j,q in enumerate(r) if q is not None];T=net.read2([L[i][j] for i,j in I],True);o=[[('',0,[])]*k for _ in O]
     for (i,j),t in zip(I,T):o[i][j]=t
+    if not keep:O,o=lattice(im,O,o,k)
     N=[i for i in range(len(o)) if sum(t[0]!='' for t in o[i])>=.3*k]
     if len(N)>=4 and not keep:
         bl=[j for j in range(2,k) if sum(o[i][j][0]=='' for i in N)>=.97*len(N)-(len(N)>=8)]
@@ -200,6 +248,16 @@ def one(f):
                 c=lays(x[0]);g=max(c.values()) if c else 0
                 if b is None or g>b[0]:b=(g,x,t,i2)
                 if g>=.5*len(x[0]):break
+            if not Z0 and (not b or b[0]<.34*len(b[1][0])):# upright lines with gaps: two columns were read as one
+                for gp in(13,-2.5,-5):
+                    grid.GAP=gp
+                    for t in [t for t in tr if t!='s'][:2]:
+                        x=cells(im if t==0 else cv2.rotate(im,ROT[t]))
+                        if not x:continue
+                        c=lays(x[0]);g=max(c.values()) if c else 0
+                        if g and (b is None or g>b[0]):b=(g,x,t,im)
+                    grid.GAP=0
+                    if b and b[0]>=.34*len(b[1][0]):break
             if W and (not b or b[0]==0):# pale lines: once more with the print made stronger
                 for lo in(False,True):
                     for t in[t for t in tr if t!='s']:
@@ -269,7 +327,11 @@ def one(f):
                 l2=best(lays(X))
                 if not l2 or l2[2]-l2[1]!=j-a:return None
                 n2,a2,j2=l2;q2=None
-            else:a2,j2,q2=a,j,q
+            else:
+                a2,j2,q2=a,j,q
+                if len(X)>4 and sum(right(r,a,j,q) is not None for _,r in X)<.3*len(X):# as many columns, but moved: the first ones were cut off
+                    l2=best(lays(X))
+                    if l2 and l2[2]-l2[1]==j-a and sum(right(r,l2[1],l2[2],None) is not None for _,r in X)>.5*len(X):n2,a2,j2=l2;q2=None
             o=[]
             for y,r in X:
                 w=right(r,a2,j2,q2);h=[t[0] for t in r[:a2]]
@@ -297,6 +359,13 @@ def one(f):
                         if gz>2:X,g=Z,gz;break
                         continue
                     ys=np.diff(sorted(r[0] for r in X));hh=float(np.median(ys)) if len(ys) else 30
+                    # the numbers alone stand lower than the top of their row: both readings are laid over one another by the rows they share
+                    dl=[r[0]-m[0] for r in Z if r[2] is not None for m in X if m[2] is not None and list(m[2])==list(r[2]) and m[3]>20 and abs(m[0]-r[0])<1.3*hh]
+                    if not dl and lo_:dl=[r[0]-max(x[0] for x in X if x[0]<=r[0]+4) for r in Z if any(x[0]<=r[0]+4 for x in X)]
+                    if dl:
+                        dl=float(np.median(dl))
+                        if abs(dl)>.12*hh:
+                            for r in Z:r[0]-=dl
                     for r in Z:
                         if r[2] is None:continue
                         m=min(X,key=lambda x:abs(x[0]-r[0]))

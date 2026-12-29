@@ -450,6 +450,11 @@ The years before 2019 and the Vidhan Sabha elections came later and from many pl
 | `pair`, `mz09` | Typed sheets whose rows stand on two lines or run over two pages; the first four seats of Mizoram, 2009 |
 | `names`, `allpk` | Party codes and their full names; packs every election again |
 | `cmp`, `weak` | One seat page by page beside its official result; the seats that fall short of it |
+| `ds`, `el`, `openpages`, `offices`, `ls`, `fetch`, `bulk` | Look for Form 20 sheets on the sites of the districts and the election offices, and fetch them one after the other |
+| `chain`, `up` | Some offices leave out a certificate in the middle of the chain: it is fetched from its issuer, and the whole chain is checked |
+| `split_kind`, `pyheads`, `py09`, `fixpy`, `ut2` | Typed and scanned sheets apart; one file for a whole small state cut into its seats; Puducherry 2009; Daman and Diu |
+| `mhset`, `mhtyped`, `mhid`, `mhjoin` | Maharashtra 2024, from the sites of eleven districts: which seat a sheet belongs to follows from its sums |
+| `orgap`, `orgap2` | Andhra Pradesh 2014: seats taken from the tables of [Orgpedia](https://github.com/orgpedia/ap-form20) |
 
 Many sheets are scans. A small reader of printed digits, trained on scans whose numbers are known from a typed copy, reads them. A row is kept only when its votes add up to the total printed on the sheet, with at most one cell worked out from that total; everything else is left out and counted as not readable (folder `work/ocr/`):
 
@@ -464,6 +469,11 @@ Many sheets are scans. A small reader of printed digits, trained on scans whose 
 | `addscan`, `again`, `renum` | Single sheets once more; the weak seats once more; the numbers of the booths |
 | `heads`, `perseat` | Which seat each page of a district's file belongs to, and one file for each seat |
 | `wanted`, `drift`, `drift2` | Sheets of which few rows could be proven, read again with the number of candidates in hand; sheets without lines whose columns stand higher or lower than their neighbours |
+| `big KEY width n…` | Very small print, read at almost the full size of the scan |
+| `twopage` | Scans whose candidates stand on two pages: the left half and the right half, which has the total, are put together row by row |
+| `frontnum`, `seqnum`, `fillps`, `numchk` | The numbers of the booths: the narrow columns in front, read on their own; which column counts up best; lines whose number is hidden; a check against the printed ones |
+| `postal`, `dropend`, `twice`, `twiceraw` | Lines that are no booths go out: postal votes, counting rounds, rows read twice |
+| `two`, `near`, `gapcol`, `wide`, `again1` | Digits that run into the lines; rows on uneven lines; a column that was not printed; sheets over several pages side by side; single sheets once more |
 | `halves`, `joinrows`, `miss`, `merge` | Typed sheets whose columns go on over a second run of pages or whose rows are broken in two; what is still missing; putting the parts together |
 | `skew`, `skall`, `skmerge`, `jw`, `wb22` | Word lists of tilted pages and of tables on their side (Andhra Pradesh, 2014); one table for all seven segments of a Lok Sabha seat (West Bengal, 2014) |
 
@@ -474,6 +484,12 @@ A sheet can be read without a mistake and still be shown in the wrong place. The
 | `dupe`, `soft`, `size` | Two seats of one election with the same booths, also when the copy was read badly; seats of which only the totals had been read |
 | `whose`, `dup5` | Is every sheet filed under the right seat? Order, size and party shares of the booths beside another election of the same state |
 | `wrong` | What was found that way: sheets taken out or moved to the seat they belong to |
+| `swapraw`, `reorder` | More votes in the booths than in the final result cannot be: seats whose columns fit the official votes better in another order, and the exchange. Found the first three of Balrampur (Bihar, 2025) and the first two of Rapar (Gujarat, 2022) in each other's place |
+| `closeraw`, `closeballot`, `wideclose` | Candidates so close to each other that the sums cannot tell their columns apart; what the order on the ballot paper says about them |
+| `txtnames`, `txtfix`, `swapnames` | The names printed over the columns of sheets with real text against the candidates the columns were given to, and the exchange. Put right, among others, the two leaders of Tirunelveli (Tamil Nadu, 2016) |
+| `pagenum`, `pagenum2` | The last line of a page stands under the words "Page 2 of 9": rows in which the page number had been taken for the first candidate's votes |
+| `roundraw`, `dropraw` | Rows that are the sum of the rows before them (counting rounds, page totals) go out of the finished files |
+| `over` | Named candidates with more votes in the booths than in the final result |
 | `ballot` | Do the columns follow the ballot paper (recognised parties first, by the alphabet of the state)? In a seat of which only a part is there, two candidates of like strength can be taken for each other |
 | `colnames`, `nmfix` | Reads the names printed over the columns of a scan and puts the columns right |
 | `undecided`, `order`, `recol` | Seats in which two candidates could change places without any sum rising above the official one; the columns in the order of the ballot paper, for sheets in Hindi; the correction in the finished tables |

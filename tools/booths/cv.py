@@ -31,6 +31,13 @@ def label(s,ok=True):# the words of a row that are the name of the booth
         return s if len(re.findall('[\u0900-\u0dff]',s))>4 else None
     a=re.sub(r'[^A-Za-z]','',s);return s if len(a)>=4 and len(a)>.5*len(s.replace(' ','')) and not re.search(r'total|initial|returning|officer|sheet|create pdf',s,re.I) else None
 CNT=None
+def tidy(L):# village names of the Haryana sheets: machine numbers behind them, a number in front, old Hindi typefaces and names that are the same in every row go out
+    o=[]
+    for x in L:
+        x=re.sub(r'\s+[A-Z]{1,2}\s?-?\s?\d{4,}\s*$','',x or '');x=re.sub(r'^\d+\s*-?\s*[A-E]?\s*[-. ]\s*','',x).strip(' -.,')
+        if re.search(r'[\[\]{}|+;~^]|[a-z][A-Z][a-z]|[a-z][A-Z]\b',x) or not re.search(r'[AEIOUYaeiouy]',x) or re.match(r'(P\.? ?S\.? ?No|Ward|Booth|No\.?|Round)\b',x,re.I) and not re.search(r'[A-Za-z]{4,}.*[A-Za-z]{4,}',x):x=''
+        o.append(x if len(re.sub(r'[^A-Za-z]','',x))>=4 else None)
+    g=[x for x in o if x];return [None]*len(o) if g and len(set(g))<max(2,.03*len(g)) else o
 def expect(i):# polling stations of the seat in the list of 2017
     global CNT
     if CNT is None:CNT=collections.Counter((s,a) for s,a,*_ in pickle.load(open(B+'out12/ps.pkl','rb')))
@@ -48,7 +55,8 @@ def frommt(d,key,names=False,low=.8,cut=False):
             if a in part:continue
             W=V[:,cols];t=W.sum();sh=W.sum(0)/max(1,t)
             if len(x['S'])>1 and ((sh>.3)&(big<.02)).any():no.append((a,'odd column',[(round(float(s),2),round(float(b),3)) for s,b in zip(sh,big) if s>.3 and b<.02]));continue
-            S[a]=(C,W,[(b['ps'] if b.get('ps') is not None else j+1,label(b['lab'],names)) for j,b in enumerate(p['B'])],len(p['bad']) if p['SH'] and p['SH'][0]!='fronts' else 0)
+            lb=[label(b['lab'],names) for b in p['B']];lb=tidy(lb) if d[:2]=='hr' else lb
+            S[a]=(C,W,[(b['ps'] if b.get('ps') is not None else '',lb[j]) for j,b in enumerate(p['B'])],len(p['bad']) if p['SH'] and p['SH'][0]!='fronts' else 0)
     F=collections.defaultdict(list)
     for a,q in P.items():
         if q and q['SH'] and q['SH'][0]=='fronts':F[LS[f'{st}-{a}']].append(a)
@@ -254,4 +262,4 @@ if __name__=='__main__':
         elif w[:3]=='gjx':each('gj','20'+w[3:],gj(f"gujarat-20{w[3:5]}-{'assembly' if w.endswith('v') else 'parliament'}-general"),'AE' if w.endswith('v') else 'GE')
         elif w=='up09':csvs('up','2009',up_wide(R+'uploksabha2009/results.csv'),'GE')
         elif w=='up12v':csvs('up','2012v',up_wide(R+'upvidhansabha2012/results.csv'),'AE')
-        else:frommt(w,'20'+w[2:4]+('v' if w[4:]=='v' or w[2:4] not in('09','14','19','24') else ''),names=w[:2] in('ml','mz','sk','au'),cut=w in CUT)
+        else:frommt(w,'20'+w[2:4]+('v' if w[4:]=='v' or w[2:4] not in('09','14','19','24') else ''),names=w[:2] in('ml','mz','sk','au') or w in('hr09','hr09v','hr14','hr14v'),cut=w in CUT)

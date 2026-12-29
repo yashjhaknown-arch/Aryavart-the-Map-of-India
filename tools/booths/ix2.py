@@ -2,6 +2,8 @@ import json,glob,numpy as np,collections,re,os,sys
 from PIL import Image
 B='work/booth/';R='./'
 a=open(R+'app.js',encoding='utf-8').read();COL=dict(re.findall(r"'?([\w()]+)'?:'(#[0-9a-f]{6})'",re.search(r'const COL=\{(.*?)\};',a)[1]+','+re.search(r'const MORE=\{(.*?)\}',open(R+'booth.js',encoding='utf-8').read())[1]))
+def won(yy,r):# the winner of the seat had fewer votes in the booths found than another candidate: his place among them
+    return [sum(x[0]>r[0][0] for x in r[1:])] if yy[0]=='v' and len(r)>1 and r[0][0]<r[1][0] else []
 for yy in sys.argv[1:]:
     I={};low=[];ex=[];lead=collections.Counter();K=2;W,H=1000*K,1090*K;cnt=collections.defaultdict(lambda:np.zeros(W*H,np.uint32));nseg=0
     for f in sorted(glob.glob(B+f'raw/_ix{yy}_*.json')):
@@ -20,7 +22,7 @@ for yy in sys.argv[1:]:
     pal=[0,0,0]+[int((COL.get(k) or '#9aa5a4')[i:i+2],16) for k in ks for i in(1,3,5)];im=Image.fromarray(px,'P');im.putpalette(pal);im.info['transparency']=0
     im.save(R+f'b/{yy}.png',optimize=True,transparency=0)
     print(yy,'states',len(I),'seats',nseg,'png',os.path.getsize(R+f'b/{yy}.png'),'lead',lead.most_common(12),'under 95:',len(low),sorted(low,key=lambda x:x[1])[:30],'too many',len(ex),ex[:6])
-    o={st:{**{k:v for k,v in d.items() if k!='l'},'l':{k.split('-')[-1] if k.startswith(st) else k:[v[0],v[2],1 if any(x>1.012*y for x,y in v[1][:2]) else 0] for k,v in d['l'].items()}} for st,d in I.items()}
+    o={st:{**{k:v for k,v in d.items() if k!='l'},'l':{k.split('-')[-1] if k.startswith(st) else k:[v[0],v[2],1 if any(x>1.012*y for x,y in v[1][:2]) else 0]+won(yy,v[1]) for k,v in d['l'].items()}} for st,d in I.items()}
     o['pic']=[[k,'#'+''.join('%02x'%c for c in pal[3+3*i:6+3*i])] for i,k in enumerate(ks)];s=json.dumps(o,ensure_ascii=False,separators=(',',':'));open(R+f'b/i{yy}.json','w').write(s);import gzip;print('index',len(s),len(gzip.compress(s.encode())))
 
 # which elections there are, which states each has, and where they came from

@@ -42,13 +42,19 @@ def load(d,want,nota):
         for a,B in by.items():
             if LS.get(f'{d[:2]}-{a}')==g and len(B)>20:o[a]=dict(B=B,T=[],bad=[],k=q['k'],SH=q['SH'],pages=q['pages'])
         print(f,'segments',{a:len(B) for a,B in by.items()})
+    if int(d[2:4])>=19:# the Election Commission's own program: numbers hidden under "Page 1", lines for postal votes
+        import fillps;N=[fillps.fill(x) for x in o.values() if x and x.get('B')];print('   numbers filled in %d, postal lines out %d, still without %d'%tuple(sum(n[i] for n in N) for i in range(3)))
     pickle.dump(o,open(c,'wb'),4);return o
 def match(T,O,Q=None,lock=True):# columns to candidates; T sums, O official votes, Q likeness of the names printed over each column
     T=np.array(T,float);O=np.array(O,float);r=min(1.05,T.sum()/max(1,O.sum()));E=O*r
     c=np.abs(T[:,None]-E[None,:])/np.sqrt(E[None,:]+30)
     if Q is not None:c=np.minimum(c,40)+np.where(Q.max(1,keepdims=True)>=70,60*(1-Q/100),0)
     if lock and r>.97:c=c-100*(np.abs(T[:,None]-O[None,:])<=np.maximum(3,.0006*O[None,:]))# the sums agree to the vote
-    i,j=LSA(c);return dict(zip(i.tolist(),j.tolist())),r
+    i,j=LSA(c)
+    if Q is None and r>.96:# all but every booth is there: no candidate can have more votes in the booths than in the final result
+        d=T[:,None]-O[None,:];c2=np.where(d>0,3*d,-d)/np.sqrt(O[None,:]+30);i2,j2=LSA(c2)
+        if c2[i2,j2].sum()<c2[i,j].sum()-3:i,j=i2,j2
+    return dict(zip(i.tolist(),j.tolist())),r
 if __name__=='__main__':
     for d in sys.argv[1:]:
         st,yy=d[:2],int('20'+d[2:4]);kind='AE' if (yy not in(2009,2014,2019,2024) or 'v' in d[4:]) else 'GE';OF=getattr(off,kind)
