@@ -30,6 +30,41 @@ def base(s):
 EX={'Government (ECI polling station GPS)','Government (KGIS polling station)','Government (Odisha CEO booth map)','Government (UDISE+ school)','Government (UDISE+ village schools)','Government (KGIS polling area)'}
 def near(q,x,y,tol=1.2):
     X,Yy=proj(x,y);return distance(q,points(X,Yy))<=tol
+def crowd(xy):# a point that carries a third of a seat is a stand-in, not a place
+    k=[(round(float(a),4),round(float(b),4)) for a,b in xy];c=collections.Counter(z for z in k if z[0]==z[0]);n=max(1,sum(c.values()));bad={z for z,v in c.items() if v>60 and v>.3*n or v>25 and v>.6*n};return np.array([z in bad for z in k],bool)
+for _k,_l in list(LI.items()):
+    if len(_l)>25:
+        _w=crowd([(l[1],l[2]) for l in _l])
+        if _w.any():
+            LI[_k]=[l for l,w in zip(_l,_w) if not w]
+            if len(LI[_k])<10:del LI[_k]
+from seqpl import place
+OTHER={}
+def exact(st,y):# the booths of the other election that stand at a known place: {seat:{number:(x,y)}}
+    if (st,y) not in OTHER:
+        D={};g=B+f'raw/{st}{y}l.pkl'
+        if os.path.exists(g):
+            for x in pickle.load(open(g,'rb')):
+                if x['ac'] and x['ac'].startswith(st):_w=crowd(zip(x['x'],x['y']));D[x['ac']]={base(b[0]):(float(u),float(v)) for b,u,v,k,w in zip(x['b'],x['x'],x['y'],x['s'],_w) if k in(1,2,4) and base(b[0]) and not w}
+        OTHER[(st,y)]=D
+    return OTHER[(st,y)]
+def seq(st,KEY,ac,b,lon,lat,src,L):# booths of which only the number is known: from the same seat's list in the other election and in 2017, laid side by side
+    if KEY not in('2019','2024') or not ac or st in('as','jk','la'):return
+    li=[exact(st,'2024' if KEY=='2019' else '2019').get(ac,{}),{base(l[0]):(l[1],l[2]) for l in L if base(l[0]) and base(l[0])<2000}]
+    no=np.array([base(z[0]) or 0 for z in b]);cap=max(1.35*len(b)+30,1.1*max([max(l) for l in li if l] or [0]))
+    g=no[no>0];top=max([max(l) for l in li if l] or [0])
+    if top and len(g) and np.quantile(g,.02)>1.05*top and np.quantile(g,.98)-np.quantile(g,.02)<cap:no=np.where(no>0,no-int(np.quantile(g,.0))+1,0);T['numbers that run on from seat to seat']+=1
+    li[0]={k:v for k,v in li[0].items() if k<=cap}
+    for j in np.where((no>cap)|(no<1))[0]:no[j]=no[j-1] if j and no[j-1]<=cap else 0# a misread number: next to the row above
+    kn=np.isin(src,(1,2,4))&(no>0);w=np.isin(src,(0,3))&(no>0)
+    if not w.any():return
+    if max(map(len,li))<15:return
+    i=np.where(no>0)[0];X,Q=place(no[i],np.c_[lon,lat][i].astype(float),kn[i],li,int(no.max()));p=i[(Q>0)&w[i]];q=(Q>0)&w[i];lon[p]=X[q,0];lat[p]=X[q,1];src[p]=5;T['from the other election']+=int((Q[w[i]]==1).sum());T['from the list']+=int((Q[w[i]]==2).sum())
+    g=np.where((src>0)&(src!=3)&(no>0))[0]
+    for j in np.where(np.isin(src,(0,3))&(no>0))[0]:
+        if len(g):
+            h=g[np.argmin(np.abs(no[g]-no[j]))]
+            if abs(no[h]-no[j])<=3:lon[j],lat[j]=lon[h],lat[h];src[j]=5;T['next to its neighbour']+=1
 T=collections.Counter()
 for st in sys.argv[2].split(','):
     KEY=sys.argv[1];Y=int(KEY[:4]);f=B+f'raw/{st}{KEY}.pkl'
@@ -41,12 +76,17 @@ for st in sys.argv[2].split(','):
         for x in pickle.load(open(B+f'raw/{st}{ref}l.pkl','rb')):
             if x['ac'] or x['pc']=='dn-ls-1':LI[(st,int(x['ac'].split('-')[1]) if x['ac'] else 1)]=[(base(b[0]),float(u),float(v),b[1] or b[2]) for b,u,v,k in zip(x['b'],x['x'],x['y'],x['s']) if k>0 and u==u and base(b[0])]
     else:ref=None
+    if not old:# a list whose stations do not lie in the seat of that number belongs to another seat
+        for (s1,a1),l in list(LI.items()):
+            q1=PG.get(f'{st}-{a1}') if s1==st else None
+            if q1 is not None and len(l)>=30 and near(q1,np.array([t[1] for t in l],float),np.array([t[2] for t in l],float)).mean()<.5:del LI[(s1,a1)];T['lists of another seat']+=1
     for y in('2019','2024','2014'):# a seat that neither the list nor that election has: another election
         g=B+f'raw/{st}{y}l.pkl'
         if old or not os.path.exists(g) or y==KEY:continue
         for x in pickle.load(open(g,'rb')):
             if x['ac'] and x['ac'].split('-')[0]==st and not LI.get((st,int(x['ac'].split('-')[1]))):
                 l=[(base(b[0]),float(u),float(v),b[1] or b[2]) for b,u,v,k in zip(x['b'],x['x'],x['y'],x['s']) if k>0 and u==u and base(b[0])]
+                if l:l=[q for q,w in zip(l,crowd([(q[1],q[2]) for q in l])) if not w]
                 if len(l)>10:LI[(st,int(x['ac'].split('-')[1]))]=l
     ol={(s,a):nm(n) for (s,a),n in SN.items() if s==st or st=='jk' and s in('jk','la')} if old else {}
     for x in S:
@@ -55,6 +95,8 @@ for st in sys.argv[2].split(','):
         lon=np.array([z[4] for z in b2],float);lat=np.array([z[3] for z in b2],float);ty=[z[5] for z in b2]
         kind=np.array([0 if t is None else 3 if t.startswith('Inferred') else 1 if t.replace(' (same building)','') in EX else 2 for t in ty])# 1 exact 2 by village or address 3 estimated 0 none
         kind[~(lon==lon)]=0
+        if n and (kind>0).any():
+            _w=crowd(np.where((kind>0)[:,None],np.c_[lon,lat],np.nan));T['stand-in points']+=int(_w.sum());kind[_w]=0
         if st=='ld':# the name of every station ends with its island
             for j in range(n):
                 k=next((v for q,v in ISL.items() if q in (b[j][1] or '').lower()),None)
@@ -97,6 +139,7 @@ for st in sys.argv[2].split(','):
                     off=np.abs(pos-j/max(1,n-1));s=np.maximum(E[a],D[a]*.96)-120*np.maximum(0,off-.04);k=int(np.argmax(s))
                     if max(E[a][k],D[a][k]*.96)>=86 and off[k]<.12 and len(ln[k])>=4:
                         if src[j]==0 or src[j]==3:lon[j],lat[j]=L[k][1],L[k][2];src[j]=4;used[j]=k
+            seq(st,KEY,ac,b,lon,lat,src,L)
             if ref:# by the number, when both elections count the stations alike
                 no=[base(z[0]) for z in b];mx=max([z for z in no if z] or [0]);ix={}
                 for k,l in enumerate(L):ix.setdefault(base(l[0]),k)
@@ -113,6 +156,7 @@ for st in sys.argv[2].split(','):
             ax=[-1]+[c[0] for c in ch]+[n];ay=[-1]+[c[1] for c in ch]+[nL]
             for j in np.where(src==0)[0]:
                 k=int(round(np.interp(j,ax,ay)));k=min(max(k,0),nL-1);lon[j],lat[j]=L[k][1],L[k][2];src[j]=5
+        if not L:seq(st,KEY,ac,b,lon,lat,src,[])
         i=np.where(src==0)[0]
         g=np.where(src>0)[0]
         if len(i) and len(g):

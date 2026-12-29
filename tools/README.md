@@ -417,7 +417,7 @@ Run from the main folder, in this order. The last two write `data/nature.json`, 
 
 ### Polling booths: `booths/`
 
-Run from the main folder, e.g. `python3 -I tools/booths/a2.py 2024 up,ga`. The two tables of [SAGE](https://doi.org/10.7910/DVN/YGJR1L) (India 2019 and 2024) go to `work/sage/`; `site.json` (official results), `acpoly.json` (seat outlines) and the Election Commission's station list of 2017 are taken from the site and the earlier steps.
+Run from the main folder, e.g. `python3 -I tools/booths/a2.py 2024 up,ga`. The two tables of [SAGE](https://doi.org/10.7910/DVN/YGJR1L) (India 2019 and 2024) go to `work/sage/`; the official votes of every candidate of 2019 and 2024 ([India Data Portal](https://ckandev.indiadataportal.com/dataset/loksabha-general-election-results), from the Commission's statistical reports) go to `work/more/ls24c/j2019.json` and `j2024.json`; `site.json` (official results), `acpoly.json` (seat outlines) and the Election Commission's station list of 2017 are taken from the site and the earlier steps.
 
 | Script | What it does |
 | --- | --- |
@@ -443,6 +443,7 @@ The years before 2019 and the Vidhan Sabha elections came later and from many pl
 | `cv`, `vs` | The same for tables others have already typed or read (DataMeet, Raphael Susewind, india-boothresults, SAGE) |
 | `samebooth 2019v od` | Where both houses were elected on one day, the booths of the state election take name and place from the Lok Sabha set, if the number of votes agrees |
 | `l2`, `pk2`, `ix2` | Place, pack and index, as `l1`, `pk` and `ix`, with a line for every election: `2014`, `2010v` and so on |
+| `seqpl`, `all` | Booths of which only the number is known: the lists of two elections of a seat are laid side by side, booths known in both show how the numbers moved. Tested on hidden booths: half of them come out within 1 km of the right place, three quarters within 3 km; `all 2024 2019 v` places and packs whole years |
 | `hist` | Every election of a seat side by side: how many booths each party led → `b/h/<state>.json`. Run it after `ix2` |
 | `sets`, `cohere` | Booths without a name are placed by their number or their order in a list. Which list suits an election: the one after which neighbours on the map vote most alike |
 | `acc`, `strays` | How far off an estimated place is; places that fall outside their state |
@@ -477,6 +478,9 @@ A sheet can be read without a mistake and still be shown in the wrong place. The
 | `colnames`, `nmfix` | Reads the names printed over the columns of a scan and puts the columns right |
 | `undecided`, `order`, `recol` | Seats in which two candidates could change places without any sum rising above the official one; the columns in the order of the ballot paper, for sheets in Hindi; the correction in the finished tables |
 | `sameday`, `sums` | Lok Sabha and state election of one day side by side; the sum of all booths beside the official result |
+| `cand`, `candv`, `cand2` | Every candidate of a seat beside the official votes: Lok Sabha 2019 and 2024 (votes of the machines and postal votes apart), all other elections; what stands above the official votes |
+| `pre`, `twice`, `serial`, `const`, `up17fix` | First pass over the finished tables: counting rounds, booths that stand twice, columns with running numbers instead of votes; Uttar Pradesh 2017, where the source gives the turnout of every booth |
+| `slip`, `fixls`, `fixraw`, `numfix` | Rows whose numbers slipped into a neighbouring column, printed totals inside a row, wrong names over a column. A change is made only if it takes away votes that stand above the official result. `fixraw` writes the corrections, `numfix` after it takes apart booth numbers that were glued to a serial number |
 
 ### Shared helpers: `shared/`
 
