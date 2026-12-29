@@ -28,7 +28,7 @@ def num(f):return int(re.sub(r'\D','',f.split('/')[-1].split('_')[0]) or 0)
 MULTI={'wb14s':[('f/wb14m/7.pdf',7),('f/wb14m/8.pdf',8)]}
 def load(d,want,nota):
     c=D+f'par_{d}.pkl';
-    if d=='tn09' or os.path.exists(D+f'scan_{d}'):return pickle.load(open(c,'rb'))# read by tn9.py, or from scans by ocr/sheets.py
+    if d=='tn09' or os.path.exists(D+f'scan_{d}'):o=pickle.load(open(c,'rb'));o.update(pickle.load(open(D+f'pair_{d}.pkl','rb')) if os.path.exists(D+f'pair_{d}.pkl') else {});return o# read by tn9.py, or from scans by ocr/sheets.py
     F=sorted(glob.glob(D+f'f/{d}/*.pdf'))
     with Pool(4) as p:R=dict(p.map(one,[(f,want(num(f)),nota) for f in F],chunksize=4))
     o={}

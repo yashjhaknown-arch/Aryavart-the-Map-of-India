@@ -396,7 +396,7 @@ Run from the main folder, in this order, e.g. `python3 tools/people/mpi1.py`. `w
 | `inst`, `inst4` | The institutes of national importance with their places, and four places moved after a look at the open map → data/life.json |
 | `lf1` | A look at the ranges of the figures, to find misread ones |
 
-### Rain, storms, earthquakes, forests, tigers and heritage: `nature/`
+### Rain, storms, earthquakes, forests, fields, tigers and heritage: `nature/`
 
 Run from the main folder, in this order. The last two write `data/nature.json`, `data/rain.json`, `data/rain.webp` and `data/monsoon.webp`, exactly as they are on the site.
 
@@ -410,6 +410,8 @@ Run from the main folder, in this order. The last two write `data/nature.json`, 
 | `nature`, `nature2` | Cyclones, earthquakes, forests, tiger reserves and heritage sites, put on the map |
 | `nature3` | The rain without the points that fitted neither their surroundings nor NASA’s record: averages, districts, states and the two pictures |
 | `land` | Where each cyclone crossed the coast, and on which day |
+| `villages` | Every village of 2011 with its place, its district of today and its sown land |
+| `fields` | Crops by district and season, fruit and spices by state, sown and watered land → `data/fields.bin` (one dot for 5,000 hectares) and `data/fields.json`. The tables of the India Data Portal lie in work/lang: `upag.csv`, `apy.csv`, `irr.csv`, `cls.csv`, `hort.csv` |
 
 ### Polling booths: `booths/`
 
@@ -439,6 +441,7 @@ The years before 2019 and the Vidhan Sabha elections came later and from many pl
 | `cv`, `vs` | The same for tables others have already typed or read (DataMeet, Raphael Susewind, india-boothresults, SAGE) |
 | `samebooth 2019v od` | Where both houses were elected on one day, the booths of the state election take name and place from the Lok Sabha set, if the number of votes agrees |
 | `l2`, `pk2`, `ix2` | Place, pack and index, as `l1`, `pk` and `ix`, with a line for every election: `2014`, `2010v` and so on |
+| `hist` | Every election of a seat side by side: how many booths each party led → `b/h/<state>.json`. Run it after `ix2` |
 | `acc`, `strays` | How far off an estimated place is; places that fall outside their state |
 | `pair`, `mz09` | Typed sheets whose rows stand on two lines or run over two pages; the first four seats of Mizoram, 2009 |
 | `names`, `allpk` | Party codes and their full names; packs every election again |

@@ -2,7 +2,7 @@
 import sys,re,urllib.parse,pickle,gzip,os,io,requests,concurrent.futures as cf,time
 C=pickle.load(open('work/b14/ccfiles.pkl','rb'));D='work/b14/f/'
 fo,rx=sys.argv[1],re.compile(sys.argv[2],re.I);num=re.compile(sys.argv[3]) if len(sys.argv)>3 else re.compile(r'(\d+)\D*$')
-L=[k for k in C if rx.search(k)];os.makedirs(D+fo,exist_ok=True);J=[]
+L=[k for k in C if rx.search(k) and C[k]['best'][0]<int(os.environ.get('MAX','99000000'))];os.makedirs(D+fo,exist_ok=True);J=[]
 for k in L:
     m=num.search(k);n=m.group(1).lstrip('0') or '0' if m else re.sub(r'\W+','_',k)[-40:]
     J.append((n,k))
