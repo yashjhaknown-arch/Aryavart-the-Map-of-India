@@ -21,6 +21,12 @@ for i,(st,ac,part,lo,la,an,bn) in enumerate(P0):
     x,y=XY[i]
     if x==x and y==y and 60<x<100:LI[(st,ac)].append((part,x,y,bn))
     SN[(st,ac)]=an.strip()
+# elections held soon before or after another one, in the same stations: the booth of the same number stands where it stood then
+REF={('mz','2009'):'2014',('br','2020v'):'2019',('rj','2018v'):'2019',('rj','2023v'):'2024',('wb','2021v'):'2024',('tn','2021v'):'2019',('hr','2014v'):'2014',('dn','2009'):'2019',('mz','2018v'):'2019',('mz','2013v'):'2014',('uk','2017v'):'2019',('br','2015v'):'2014',('br','2025v'):'2024',('tn','2016v'):'2019',('tn','2011v'):'2009',('hr','2009v'):'2009',('mn','2014'):'2019'}
+# the middle of each inhabited island of Lakshadweep, from the outlines of the villages
+ISL=dict(agatti=(72.191,10.851),kadmat=(72.775,11.219),amini=(72.725,11.124),kavaratti=(72.633,10.559),andr=(73.681,10.812),kiltan=(73.005,11.482),chetlat=(72.711,11.692),bitra=(72.187,11.598),kalpeni=(73.643,10.074),minicoy=(73.046,8.291))
+def base(s):
+    m=re.match(r'\s*(\d+)',str(s or ''));return int(m[1]) if m else None
 EX={'Government (ECI polling station GPS)','Government (KGIS polling station)','Government (Odisha CEO booth map)','Government (UDISE+ school)','Government (UDISE+ village schools)','Government (KGIS polling area)'}
 def near(q,x,y,tol=1.2):
     X,Yy=proj(x,y);return distance(q,points(X,Yy))<=tol
@@ -29,6 +35,18 @@ for st in sys.argv[2].split(','):
     KEY=sys.argv[1];Y=int(KEY[:4]);f=B+f'raw/{st}{KEY}.pkl'
     if not os.path.exists(f):continue
     S=pickle.load(open(f,'rb'));old=st=='as' and Y<2024 or st=='jk' and Y<2022
+    ref=REF.get((st,KEY))
+    if ref and os.path.exists(B+f'raw/{st}{ref}l.pkl'):
+        for x in pickle.load(open(B+f'raw/{st}{ref}l.pkl','rb')):
+            if x['ac'] or x['pc']=='dn-ls-1':LI[(st,int(x['ac'].split('-')[1]) if x['ac'] else 1)]=[(base(b[0]),float(u),float(v),b[1] or b[2]) for b,u,v,k in zip(x['b'],x['x'],x['y'],x['s']) if k>0 and u==u and base(b[0])]
+    else:ref=None
+    for y in('2019','2024','2014'):# a seat that neither the list nor that election has: another election
+        g=B+f'raw/{st}{y}l.pkl'
+        if old or not os.path.exists(g) or y==KEY:continue
+        for x in pickle.load(open(g,'rb')):
+            if x['ac'] and x['ac'].split('-')[0]==st and not LI.get((st,int(x['ac'].split('-')[1]))):
+                l=[(base(b[0]),float(u),float(v),b[1] or b[2]) for b,u,v,k in zip(x['b'],x['x'],x['y'],x['s']) if k>0 and u==u and base(b[0])]
+                if len(l)>10:LI[(st,int(x['ac'].split('-')[1]))]=l
     ol={(s,a):nm(n) for (s,a),n in SN.items() if s==st or st=='jk' and s in('jk','la')} if old else {}
     for x in S:
         m=M[f"{KEY}|{st}|{x['n']}"];ac=m['ac'];b=x['b'];n=len(b);q=PG.get(ac)
@@ -36,6 +54,10 @@ for st in sys.argv[2].split(','):
         lon=np.array([z[4] for z in b2],float);lat=np.array([z[3] for z in b2],float);ty=[z[5] for z in b2]
         kind=np.array([0 if t is None else 3 if t.startswith('Inferred') else 1 if t.replace(' (same building)','') in EX else 2 for t in ty])# 1 exact 2 by village or address 3 estimated 0 none
         kind[~(lon==lon)]=0
+        if st=='ld':# the name of every station ends with its island
+            for j in range(n):
+                k=next((v for q,v in ISL.items() if q in (b[j][1] or '').lower()),None)
+                if k:lon[j],lat[j]=k;kind[j]=2
         if q is not None and n:
             i=np.where(kind>0)[0]
             if len(i):
@@ -43,8 +65,8 @@ for st in sys.argv[2].split(','):
         if ac:L=LI.get((st,int(ac.split('-')[1])),[]) if st!='la' else []
         elif old:
             k=process.extractOne(nm(x['n']),ol,score_cutoff=80);L=LI.get(k[2],[]) if k else []
-        else:L=LI.get((st,1),[]) if st in('ch','ld') else []
-        L=sorted(L);T['booths']+=n
+        else:L=LI.get((st,1),[]) if st in('ch','ld','dn') else []
+        L=sorted(L,key=lambda t:(t[0] if isinstance(t[0],(int,np.integer)) else base(t[0]) or 10**6,t[1],t[2],str(t[3])))# in the order of the numbers, not of their letters;T['booths']+=n
         if L and q is None and old:# old seats: only places of the list that lie in the state and not far from the rest of the seat
             la=np.array([(l[1],l[2]) for l in L],float);ok=np.zeros(len(L),bool)
             for k2,q2 in PG.items():
@@ -74,6 +96,12 @@ for st in sys.argv[2].split(','):
                     off=np.abs(pos-j/max(1,n-1));s=np.maximum(E[a],D[a]*.96)-120*np.maximum(0,off-.04);k=int(np.argmax(s))
                     if max(E[a][k],D[a][k]*.96)>=86 and off[k]<.12 and len(ln[k])>=4:
                         if src[j]==0 or src[j]==3:lon[j],lat[j]=L[k][1],L[k][2];src[j]=4;used[j]=k
+            if ref:# by the number, when both elections count the stations alike
+                no=[base(z[0]) for z in b];mx=max([z for z in no if z] or [0]);ix={}
+                for k,l in enumerate(L):ix.setdefault(l[0],k)
+                if mx and abs(max(ix)/mx-1)<.03:
+                    for j in range(n):
+                        if src[j]==0 and no[j] in ix:k=ix[no[j]];lon[j],lat[j]=L[k][1],L[k][2];src[j]=5;used[j]=k;T['by number']+=1
             # the rest: between the neighbours that are known in the list
             an=[(j,used[j]) for j in range(n) if used[j]>=0]
             # keep a rising chain of anchors

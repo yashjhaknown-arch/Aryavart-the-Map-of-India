@@ -440,6 +440,21 @@ The years before 2019 and the Vidhan Sabha elections came later and from many pl
 | `samebooth 2019v od` | Where both houses were elected on one day, the booths of the state election take name and place from the Lok Sabha set, if the number of votes agrees |
 | `l2`, `pk2`, `ix2` | Place, pack and index, as `l1`, `pk` and `ix`, with a line for every election: `2014`, `2010v` and so on |
 | `acc`, `strays` | How far off an estimated place is; places that fall outside their state |
+| `pair`, `mz09` | Typed sheets whose rows stand on two lines or run over two pages; the first four seats of Mizoram, 2009 |
+| `names`, `allpk` | Party codes and their full names; packs every election again |
+| `cmp`, `weak` | One seat page by page beside its official result; the seats that fall short of it |
+
+Many sheets are scans. A small reader of printed digits, trained on scans whose numbers are known from a typed copy, reads them. A row is kept only when its votes add up to the total printed on the sheet, with at most one cell worked out from that total; everything else is left out and counted as not readable (folder `work/ocr/`):
+
+| Script | What it does |
+| --- | --- |
+| `grid` | Straightens a page, finds the lines or the rows and columns of the table, cuts out the cells |
+| `collect`, `collect2`, `train`, `export` | Digits with a known value from scans and printed fonts; training; the reader as an ONNX file |
+| `net`, `pp` | Reads the cells; a ready-made reader (RapidOCR) used as a teacher at the start |
+| `sheets KEY` | Reads all sheets of one election: turn, layout, sums, sub-totals, postal votes, pages scanned twice |
+| `rounds`, `tmpl` | Sheets written round by round; pages with broken lines, read with the columns of the best page |
+| `addscan`, `again`, `renum` | Single sheets once more; the weak seats once more; the numbers of the booths |
+| `heads`, `perseat` | Which seat each page of a district's file belongs to, and one file for each seat |
 
 ### Shared helpers: `shared/`
 

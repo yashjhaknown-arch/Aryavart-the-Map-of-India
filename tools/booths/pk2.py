@@ -1,12 +1,15 @@
 # b/<state><yy>.bin: first the dots of the whole state, then one block for each seat; what is where goes to raw/_ix<yy>_<state>.json
 import pickle,json,glob,os,sys,re,math,collections,zlib,gzip,difflib,numpy as np
-sys.path.insert(0,'work/booth');from tr import name;from sc import SC
+sys.path.insert(0,'work/booth');import names;from tr import name;from sc import SC
 B='work/booth/';OUT='./b/';J=json.load(open(B+'site.json'));AP=json.load(open(B+'acpoly.json'))
 LSOF={i:i.split('-')[0]+'-ls-'+str(c) for i,n,c,d,_ in AP};NEED=collections.defaultdict(set);[NEED[v].add(k) for k,v in LSOF.items()]
 PC={'Bharatiya Janata Party':'BJP','Indian National Congress':'INC','All India Trinamool Congress':'AITC','Samajwadi Party':'SP','Bahujan Samaj Party':'BSP','Independent':'IND','Yuvajana Sramika Rythu Congress Party':'YSRCP','Dravida Munnetra Kazhagam':'DMK','Telugu Desam Party':'TDP','Communist Party of India (Marxist)':'CPM','Biju Janata Dal':'BJD','Shiv Sena':'SHS','All India Anna Dravida Munnetra Kazhagam':'ADMK','Janata Dal (United)':'JD(U)','Rashtriya Janata Dal':'RJD','Nationalist Congress Party':'NCP','Aam Aadmi Party':'AAAP','Shiv Sena (Uddhav Balasaheb Thackeray)':'SHSUBT','Telangana Rashtra Samithi':'TRS','Bharat Rashtra Samithi':'TRS','Communist Party of India':'CPI','Janata Dal (Secular)':'JD(S)','Nationalist Congress Party (Sharadchandra Pawar)':'NCPSP','Naam Tamilar Katchi':'NTK','Vanchit Bahujan Aaghadi':'VBA','Shiromani Akali Dal':'SAD','Jharkhand Mukti Morcha':'JMM','Pattali Makkal Katchi':'PMK','Indian Union Muslim League':'IUML','Janasena Party':'JnP','Lok Jan Shakti Party':'LJP','Lok Janshakti Party (Ram Vilas)':'LJPRV','Asom Gana Parishad':'AGP','All India Majlis-E-Ittehadul Muslimeen':'AIMIM','Communist Party of India (Marxist-Leninist) (Liberation)':'CPI(ML)(L)','Rashtriya Lok Dal':'RLD','Desiya Murpokku Dravida Kazhagam':'DMDK','All India United Democratic Front':'AIUDF','Apna Dal (Soneylal)':'ADAL','Vikassheel Insaan Party':'VIP','Viduthalai Chiruthaigal Katchi':'VCK','Revolutionary Socialist Party':'RSP','Rashtriya Loktantrik Party':'RLP','Bharat Adivasi Party':'BAP','Bodoland Peoples Front':'BOPF','All Jharkhand Students Union':'AJSU','Nationalist Democratic Progressive Party':'NDPP',"National People's Party":'NPP',"United People's Party Liberal":'UPPL','Kerala Congress (M)':'KEC(M)','Kerala Congress':'KEC','Aazad Samaj Party (Kanshi Ram)':'ASPKR',"Naga People's Front":'NPF','Suheldev Bharatiya Samaj Party':'SBSP','All India Forward Bloc':'AIFB','Voice of the People Party':'VPP','Marumalarchi Dravida Munnetra Kazhagam':'MDMK','Indian National Lok Dal':'INLD','Mizo National Front':'MNF','Sikkim Krantikari Morcha':'SKM','United Democratic Party':'UDP','Jammu & Kashmir National Conference':'JKN','Sikkim Democratic Front':'SDF','All India N.R. Congress':'AINRC',"Zoram People's Movement":'ZPM','Jammu & Kashmir Peoples Democratic Party':'JKPDP','Tamil Maanila Congress (Moopanar)':'TMC(M)'}
 sys.path.insert(0,'work/b14');import off,cv
 for a in list(cv.FULL)+list(cv.EX):PC.setdefault(cv.party(a),'AAAP' if a=='AAP' else a)
 for a in cv.INV:PC.setdefault(cv.INV[a],a)
+PC.update({'National Peoples Party':'NPP','Rashtriya Lok Samta Party':'BLSP','Hindustani Awam Morcha (Secular)':'HAMS','Rashtriya Lok Morcha':'RSHTLKM','Nishad Party':'NINSHAD','Nirbal Indian Shoshit Hamara Aam Dal':'NINSHAD','Jharkhand Vikas Morcha Prajatantrik':'JVM','Jharkhand Vikas Morcha (Prajatantrik)':'JVM','Swabhimani Paksha':'SWP','Bahujan Vikas Aaghadi':'BVA','Assam Jatiya Parishad':'AJP','Jannayak Janta Party':'JNJP','Bhartiya Tribal Party':'BTP','Bharatiya Tribal Party':'BTP','Apna Dal (Kamerawadi)':'AD(K)','Rashtriya Samaj Paksha':'RSPS','Loktantrik Janata Dal':'LJD'})
+PC['National People\'s Party']='NPP'
+PC['']=''# the row of all other candidates has no party
 sx=lambda v:v if isinstance(v,str) else '';KEY=sys.argv[1];Y=int(KEY[:4]);VS=KEY.endswith('v');yy=('v' if VS else '')+str(Y)[2:]
 R=math.pi/180;sc=1000/((97.6-68)*R);y0=math.log(math.tan(math.pi/4+37.3*R/2))
 def proj(x,y):return (x-68)*R*sc,(y0-np.log(np.tan(np.pi/4+y*R/2)))*sc
@@ -50,7 +53,7 @@ for st in sys.argv[2].split(','):
         for (c,p),q in zip(x['c'],v.sum(0)):LT[pc][(sx(c),sx(p))]+=int(q)
         got[pc].add(x['ac'] or x['n'])
         o=np.argsort(-v.sum(0),kind='stable');o=[k for k in o if v[:,k].any() or sx(x['c'][k][0])]
-        v=v[:,o];C=[(re.sub(r'\s+',' ',sx(x['c'][k][0])).strip(),sx(x['c'][k][1]) or 'Independent') for k in o]
+        v=v[:,o];C=[(re.sub(r'\s+',' ',sx(x['c'][k][0])).strip(),sx(x['c'][k][1]) or ('' if sx(x['c'][k][0])=='Other candidates' else 'Independent')) for k in o]
         nm=[name(sx(b[1]) or sx(b[2])) for b in x['b']];ind=sum(a[1] for a in nm);T['names']+=sum(bool(a[0]) for a in nm);T['by rule']+=ind
         px,py=proj(np.where(s>0,X,80),np.where(s>0,Yy,20));px=np.where(s>0,px,np.nan);py=np.where(s>0,py,np.nan)
         kind=np.array([0,1,2,3,2,3])[s]# 0 no place, 1 official or school point, 2 found by its name, 3 estimated
@@ -62,7 +65,8 @@ for st in sys.argv[2].split(','):
     has=not tot and np.isfinite(ax).any();bb=[float(np.nanmin(ax)),float(np.nanmin(ay)),float(np.nanmax(ax)),float(np.nanmax(ay))] if has else [0,0,0,0]
     pi={};pt=[]
     def pid(p):
-        if p not in pi:pi[p]=len(pt);pt.append([PC.get(p,''),p])
+        p0=p;p=names.full(p)
+        if p not in pi:pi[p]=len(pt);pt.append([PC.get(p) or PC.get(p0) or (p0 if p0!=p else ''),p])
         return pi[p]
     blocks=[];ent=[]
     for g in seg:

@@ -27,12 +27,13 @@ def one(a):
 def num(f):return int(re.sub(r'\D','',f.split('/')[-1].split('_')[0]) or 0)
 MULTI={'wb14s':[('f/wb14m/7.pdf',7),('f/wb14m/8.pdf',8)]}
 def load(d,want,nota):
-    c=D+f'par_{d}.pkl'
-    if d=='tn09':return pickle.load(open(c,'rb'))# read by tn9.py
+    c=D+f'par_{d}.pkl';
+    if d=='tn09' or os.path.exists(D+f'scan_{d}'):return pickle.load(open(c,'rb'))# read by tn9.py, or from scans by ocr/sheets.py
     F=sorted(glob.glob(D+f'f/{d}/*.pdf'))
     with Pool(4) as p:R=dict(p.map(one,[(f,want(num(f)),nota) for f in F],chunksize=4))
     o={}
     for f,x in R.items():o[num(f)]=x
+    if os.path.exists(D+f'pair_{d}.pkl'):o.update(pickle.load(open(D+f'pair_{d}.pkl','rb')))
     for f,g in MULTI.get(d,[]):# one sheet for a whole seat: the first column is the number of the segment
         q=one((D+f,want(('g',g)),nota))[1]
         if not q:print('unread',f);continue
@@ -60,6 +61,8 @@ if __name__=='__main__':
         res=[];OUT={};import hdr
         J=[(a,b) for acs in G.values() for a in [x for x in acs if P[x] and P[x]['B']][:5] for b in [next((q for q in(D+f'f/{d}/{a}.pdf',) if os.path.exists(q)),None) or next((q for q in glob.glob(D+f'f/{d}/*.pdf') if num(q)==a),None)] if b]
         with Pool(4) as pl:HD=dict(zip([a for a,_ in J],pl.map(hdr.one,[(f,P[a]['B'],P[a]['k']) for a,f in J],chunksize=8)))
+        if yy==2009 and st=='rj' and P.get(40):# this file holds the whole seat: the first segment ends where the numbers begin again
+            q=P[40]['B'];n=next((i for i in range(1,len(q)) if (q[i]['ps'] or 0)<(q[i-1]['ps'] or 0)-20),len(q));P[40]['B']=q[:n];print('segment 40:',n,'of',len(q))
         if st=='au' and yy==2014:# pages that were scanned twice
             P[217]=None # this file holds the sheets of two different segments, neither of them named
             for a,p in P.items():
@@ -86,6 +89,9 @@ if __name__=='__main__':
             if S and q.most_common(1)[0][0]<kr and sum(n for k,n in q.items() if k>=kr)<.3*len(S):# the sheets list only some of the candidates
                 kk=q.most_common(1)[0][0];sh=kr-kk;T=np.zeros(kk)
             kc=len(T)
+            whole=False
+            if len(S)>=4 and all(V.shape[1]>=kc for p,V in S.values()):# all segments together give the official result: then none of them is laid out differently, however unlike it votes
+                Z=sum(V.sum(0)[:kc] for p,V in S.values());_,rw=match(Z,[c[2] for c in of]);mw=_;iw={j:i for i,j in mw.items()};q3=lambda Z:[Z[iw[j]]/max(1,of[j][2]) if j in iw else 0 for j in range(min(3,len(of)))];whole=all(.985<=q<=1.003 for q in q3(Z))
             for a in list(S):
                 if S[a][1].shape[1]<kc:odd.append((a,'k',S[a][1].shape[1],'of',kc));del S[a]
             # a sheet whose columns do not fit the others of the seat was laid out in another way
@@ -93,7 +99,12 @@ if __name__=='__main__':
                 U={a:V.sum(0)[:kc]/max(1,V.sum()) for a,(p,V) in S.items()};cos=lambda a,b:float(a@b/np.sqrt((a@a)*(b@b)+1e-12))
                 for a in list(S):
                     r=np.median([U[b] for b in U if b!=a],0);c=cos(U[a],r)
-                    if c<(.6 if S[a][0]['SH'] and S[a][0]['SH'][0]=='plain' else .3):odd.append((a,'unlike',round(c,2)));del S[a]
+                    if not whole and c<(.6 if S[a][0]['SH'] and S[a][0]['SH'][0]=='plain' else .3):odd.append((a,'unlike',round(c,2)));del S[a]
+            if odd and len(S)>=4 and any(o_[1]=='unlike' for o_ in odd) and not whole and all(V.shape[1]>=kc for p,V in S.values()):# the seat's official result is met better with them than without: they vote differently, their columns are the same
+                ot=[o_[0] for o_ in odd if o_[1]=='unlike'];Zo=sum(V.sum(0)[:kc] for p,V in S.values());Zw=Zo+sum(np.array([b['v'] for b in P[a_]['B']]).sum(0)[:kc] for a_ in ot);qo,qw=q3(Zo),q3(Zw)
+                if max(qw)<=1.003 and min(qw)>.9 and min(qw)>min(qo)+.02:
+                    print('  kept, though they vote differently:',g,ot,[round(x,3) for x in qo],'→',[round(x,3) for x in qw]);odd=[o_ for o_ in odd if o_[1]!='unlike']
+                    for a_ in ot:S[a_]=(P[a_],np.array([b['v'] for b in P[a_]['B']]))
             # columns nobody uses (sheets with a fixed number of columns), then NOTA as the last one
             if S:
                 kk={a:V.shape[1] for a,(p,V) in S.items()}
@@ -104,7 +115,12 @@ if __name__=='__main__':
                         if no and k==kc+1:nota=V[:,-1];V=V[:,:-1];KP[a]=KP[a][:-1]
                         elif len(z)>=k-kc:# drop unused ones from the right
                             dr=set(sorted(z,reverse=True)[:k-kc]);KP[a]=[j for j in range(k) if j not in dr];V=V[:,KP[a]]
-                        elif no and len(z)>=k-kc-1:nota=V[:,-1];V=V[:,:-1];z=[j for j in range(k-1) if V[:,j].sum()==0];dr=set(sorted(z,reverse=True)[:k-1-kc]);KP[a]=[j for j in range(k-1) if j not in dr];V=V[:,KP[a]]
+                        elif no and sum(j<k-1 for j in z)>=k-kc-1:nota=V[:,-1];V=V[:,:-1];z=[j for j in range(k-1) if V[:,j].sum()==0];dr=set(sorted(z,reverse=True)[:k-1-kc]);KP[a]=[j for j in range(k-1) if j not in dr];V=V[:,KP[a]]
+                        elif kind=='AE' and k<=kc+3:# rejected votes, NOTA … among the candidates: told apart by the official totals
+                            m_,r_=match(V.sum(0),[c[2] for c in of]);re_=[j for j in range(k) if j not in m_]
+                            if any(V[:,j].sum()>max(60,.03*V.sum()) for j in re_):odd.append((a,'k',k,'of',kc));del S[a];continue
+                            if no:nota=V[:,min(re_,key=lambda j:abs(V[:,j].sum()-no[0]*r_))]
+                            KP[a]=sorted(m_);V=V[:,KP[a]]
                         else:odd.append((a,'k',k,'of',kc));del S[a];continue
                     if no and nota is None:# among the numbers after the candidates
                         L=min((len(b['e']) for b in p['B']),default=0)

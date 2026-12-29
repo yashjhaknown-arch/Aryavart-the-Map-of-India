@@ -23,7 +23,11 @@ def pages(f):
             z=72/(p.get('dpi') or 300);O.append([(w['bbox'][0]*z,w['bbox'][1]*z,w['bbox'][2]*z,w['bbox'][3]*z,w['text']) for w in p['words'] if w.get('text')])
         yield from turned(O);return
     t=subprocess.run(['pdftotext','-bbox',f,'-'],capture_output=True,timeout=120).stdout.decode('utf8','replace')
-    for p in t.split('<page ')[1:]:yield [(float(a),float(b),float(c),float(d),html.unescape(w)) for a,b,c,d,w in WR.findall(p)]
+    for p in t.split('<page ')[1:]:
+        o=[(float(a),float(b),float(c),float(d),html.unescape(w)) for a,b,c,d,w in WR.findall(p)]
+        if sum(w[4]=='-' for w in o)>max(12,.08*sum(w[4].isdigit() for w in o)):o=[(*w[:4],'0') if w[4]=='-' else w for w in o]# a dash stands for no votes
+        if f.endswith('/rj09/141.pdf'):o=[(2000-d,a,2000-b,c,w) for a,b,c,d,w in o]# printed with rows and columns exchanged
+        yield o
 NU=re.compile(r'^\d{1,7}$')
 def clean(w):
     w=w.replace(',','').strip("'`|.:;")

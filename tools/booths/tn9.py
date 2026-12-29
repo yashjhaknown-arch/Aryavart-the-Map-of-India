@@ -2,7 +2,7 @@
 # or the candidates stand in lines and the stations in columns. A row counts only if its votes add up to the printed sum.
 # → par_tn09.pkl, the form mt.py works with
 import sys,glob,os,pickle,re,collections,statistics as st
-sys.path.insert(0,'tools/booths')
+sys.path.insert(0,'work/b14')
 from multiprocessing import Pool
 import f20,off,mt
 NU=re.compile(r'^\d{1,6}$');LAB=re.compile(r'^(\d{1,3})\s*[-/]?\s*([A-Z(). /&]*)$')
