@@ -1,5 +1,9 @@
 # Aryavart-the-Map-of-India
 
+**The atlas has moved to https://aryavartmaps.github.io/** and is kept up to date in https://github.com/Aryavartmaps/aryavartmaps.github.io
+
+This page only forwards old links. The files below stay as they were on 30 December 2026.
+
 An interactive atlas of India's assembly and Lok Sabha seats, districts, villages, wards and streets:
 https://yashjhaknown-arch.github.io/Aryavart-the-Map-of-India/
 
