@@ -1694,7 +1694,7 @@ const PRG={},prog=n=>PRG[n]??=new Promise((ok,no)=>{const s=document.createEleme
 /* an address opened before the maps are ready: show its page, which says that it is loading */
 const early=()=>{const h=location.hash.slice(1)||'home',n=h=='home'?'front':h=='story'?'home':/^booths/.test(h)?'booth':NTR.test(h)?'nature':/^research/.test(h)?'research':'map';boot();for(const x of['front','home','map','booth','nature','research'])$(x).hidden=x!=n;scrollTo(0,0)};
 async function route(){if(!ready)return early();const h=location.hash.slice(1)||'home',me=++turn,wasD=DR,wasZ=ZP;DR=false;ZP=null;markZ();$('tip').hidden=true;hov=pin=null;foc=-1;$('hits').hidden=true;HLD=null;if(TRC&&!TRC.end)TRC=null;if(ready)hush();freeS();
- if(h=='home'){const stay=me<2&&!$('front').hidden;return page('front',()=>{document.title='Aryavart';if(!stay){let y=0;try{y=(history.state||{}).y||0}catch{}scrollTo(0,y)}window.Front?.show()})}
+ if(h=='home'){const stay=me<2&&!$('front').hidden;return page('front',()=>{document.title="Aryavart: map of India's seats, districts and villages";if(!stay){let y=0;try{y=(history.state||{}).y||0}catch{}scrollTo(0,y)}window.Front?.show()})}
  if(h=='story'){if(!hbR){await prepH();if(me!=turn)return}return page('home',()=>{document.title='Stories, Aryavart';let y=0;try{y=(history.state||{}).y||0}catch{}scrollTo(0,y);enterH()})}
  {const k={voters:'vl',water:'xtn',bank:'xjd',light:'xlg'}[h],d=h=='water';if(k){pick0[d?'lo':'seat']='k:'+k;return location.replace(d?'#villages':'#india')}}
  if(NTR.test(h)){atl();if(onpg=='nature')kite(Ground.of(h));return opens('nature','Nature','nature.js','npan',h,me)}
